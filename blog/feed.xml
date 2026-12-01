@@ -15,6 +15,13 @@
       <description>A database-agnostic MES demo (TypeScript + Kysely) on SQL Server and PostgreSQL. At 10M rows a summary-table design kept dashboard refreshes near 20 ms while the naive design reached 24 s; one core of good design beat six cores of bad; and archiving dead rows without maintenance made one case 40x slower.</description>
     </item>
     <item>
+      <title>The Agent Factory: how one person ships many apps with a team of AI agents</title>
+      <link>https://jasmantan.com/blog/agent-factory/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/agent-factory/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <description>How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.</description>
+    </item>
+    <item>
       <title>Building with AI agents without losing control</title>
       <link>https://jasmantan.com/blog/ai-agents-without-losing-control/</link>
       <guid isPermaLink="true">https://jasmantan.com/blog/ai-agents-without-losing-control/</guid>

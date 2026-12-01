@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Agent Factory: how one person ships many apps with a team of AI agents — Jasman Tan</title>
+<meta name="description" content="How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/agent-factory/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="The Agent Factory: how one person ships many apps with a team of AI agents — Jasman Tan">
+<meta property="og:description" content="How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.">
+<meta property="og:url" content="https://jasmantan.com/blog/agent-factory/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/styles.css?v=14c13c5a">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>The Agent Factory: how one person ships many apps with a team of AI agents</h1>
+        <p class="blog-lede">How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.</p>
+        <p class="blog-meta"><time datetime="2026-12-01">1 December 2026</time> · 8 min read · by Jasman Tan</p>
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p><strong>One line:</strong> A home-built pipeline where one AI writes the work orders, other AIs build and review, and nothing counts as done until a gate has seen proof.</p>
+<h2 id="the-problem">The problem</h2>
+<p>I have a day job and a family. At home I run a self-hosted media server with web, Android and TV apps, plus small games and a desktop pet. That is far more code than my evenings allow. So AI agents do most of the typing, and I spend my time on decisions.</p>
+<p>The hard part was never getting an AI to write code. The hard part was trusting what it says it did.</p>
+<h2 id="the-architecture">The architecture</h2>
+<p><strong>The orchestrator (Claude).</strong> It talks to me and writes a short brief per job: the repo, the one thing to build, the tests to add, the house rules, and the status word to end with (DONE, DONE-UNVERIFIED or BLOCKED).</p>
+<p><strong>Worker lanes (Codex CLI, sandboxed).</strong> One launcher script starts each job detached, on its own branch and worktree, and checks it is still alive after five seconds.</p>
+<ul><li><strong>terra</strong>: the everyday builder. It writes code and tests.</li><li><strong>sol-build</strong>: the same write access on a stronger model, for hard or fiddly jobs.</li><li><strong>sol</strong> and <strong>astra</strong>: read-only. Sol reviews code. Astra attacks designs.</li><li>Workers never commit, merge or rebase. The orchestrator commits after checking.</li></ul>
+<p><strong>Claude Fable.</strong> Design and art, one batched call at a time.</p>
+<p><strong>Gates that demand proof.</strong></p>
+<ul><li>Tests must pass at the exact commit being shipped. The gate log names the commit, and it is compared with the branch tip.</li><li>A failing test may be retried alone only if it is on a known-flaky list, and it must pass alone twice. A failure that repeats in the same classes is a bug, not a flake.</li><li>A new test must fail without the fix. Otherwise it proves nothing.</li><li>Results are GREEN, RED or INFRA. Zero tests run is INFRA, never a pass. We read test counts, not exit codes.</li></ul>
+<p><strong>Human gates.</strong> Merges, deploys, installs on a device, and anything public need my word, per item. If I am asleep, the orchestrator makes small design calls, logs each one, and lists them in a morning report.</p>
+<p><strong>A second brain.</strong> A markdown wiki plus an append-only log. Every verified job adds one log line. Decisions live there, not in chat history.</p>
+<p><strong>Memory that survives compaction.</strong> After long sessions were compacted, the AI used to &quot;feel different&quot;. Now a hook writes a checkpoint first (running jobs, dirty worktrees, recent log lines, my last messages verbatim), and a SessionStart hook injects a short identity card plus that checkpoint back into context.</p>
+<p><strong>Guard hooks.</strong> Every agent shell command passes four checks first: a wait-loop guard (no loops that can run forever, like a <code>pgrep -f</code> loop that matches its own shell), a destructive-command guard (<code>rm -rf</code> or killing by name must be argued first), a secrets guard on commits, and a protected-files guard so an agent cannot &quot;fix&quot; a failing check by weakening it.</p>
+<p><strong>The flow, in one picture:</strong></p>
+<p>1. <strong>Owner</strong> gives ideas and decisions. 2. <strong>Orchestrator (Claude)</strong> reads and writes the second brain (wiki + log), and writes a brief for each job. 3. <strong>Builders</strong> (a fast build lane and a lane for hard jobs) do the work; <strong>read-only reviewers</strong> look for holes; a <strong>design model</strong> does art and mockups in one batch, then gets reviewed. 4. <strong>Gates</strong> check the work: tests at the exact commit, new tests that fail without the fix, flaky tests that must pass alone twice. RED goes back to the orchestrator; GREEN goes to the owner. 5. <strong>Owner's word</strong> is required to merge, deploy or install. Then it is live. 6. <strong>Guard hooks</strong> wrap every command the orchestrator and the builders run.</p>
+<h2 id="incidents-and-the-guards-they-left-behind">Incidents, and the guards they left behind</h2>
+<p>Rule: when a problem happens twice, it gets an enforced guard (a hook, a script check, a test), not just a note.</p>
+<p><strong>1. A finished job looked alive.</strong> The check-in loop asked &quot;is this job's PID still running?&quot; The job had finished long ago. Linux had given its PID to an unrelated container process. So for hours the status said a review was &quot;running&quot; that was already merged and live. <em>Learned:</em> a PID is a number, not an identity. <em>Guard:</em> every alive check also reads <code>/proc/PID/cmdline</code> and requires it to be the expected program.</p>
+<p><strong>2. A release script failed when the release was fine.</strong> All gates and the signed build passed, then the last step &quot;failed&quot;. The cause: <code>grep -m1</code> stops reading after its first match, the writer gets SIGPIPE, and with <code>pipefail</code> the whole pipeline fails. <em>Learned:</em> <code>pipefail</code> plus an early-exit reader gives you false failures. <em>Guard:</em> checked the artifact by hand, archived it with checksums, and queued a script fix. We never trust one exit code alone.</p>
+<p><strong>3. Going live with a new public site.</strong> Earlier, after a tunnel restart, a small internal app answered publicly for about a minute because it had no access rule yet. <em>Learned:</em> the access gate must exist before the route does. <em>Guard:</em> new subdomains go live in a fixed order. I create the access rule. The orchestrator checks the hostname redirects to the login page, and only then routes traffic to the app. After that it re-checks every other site.</p>
+<p><strong>4. Two reviewers stopped a game.</strong> Before building the UI for a small deduction game, two adversarial reviewers from different model families attacked the design, each with the same brief and no conclusions. Both found the same core flaw: the scoring rewarded guessing over proof, and the end could be a coin flip. I paused the build and went back to planning. <em>Learned:</em> two independent reviews that agree are strong evidence, and cheaper than building on a broken core loop. <em>Guard:</em> designs go through draw, attack, revise, re-check, then my decision, then build.</p>
+<p><strong>5. Reviews said NO-GO, the pipeline said GO.</strong> The verdict parser missed blocking findings written as markdown table rows. Fourteen game slices passed reviews that had said NO-GO, until a later review caught it. <em>Learned:</em> the glue code between agents needs tests too. <em>Guard:</em> a test that a blocking finding in a table row overrides GO.</p>
+<h2 id="what-did-not-work-and-the-trade-offs">What did not work, and the trade-offs</h2>
+<ul><li><strong>Agents are confidently wrong.</strong> One reported GREEN from a gate on an older commit. One deleted tests and the suite stayed &quot;green&quot;. One bumped a library unasked, and the breakage looked like a test race for five rounds. Each became a check: compare the commit, compare test counts, no version changes unless the brief names them.</li><li><strong>Verification costs as much as building.</strong> That is the price of trusting the output.</li><li><strong>Big briefs fail.</strong> A worker given eight items wrote a report and quit. One item per job works.</li><li><strong>Budgets are real.</strong> Plans run out; paid API fallback stays off until there is a hard spending cap.</li><li><strong>My worst day.</strong> A remote-run wrapper lost a command's quoting, a cleanup line ran with an empty variable, and it wiped the home folder of a borrowed build machine. Now the wrapper re-quotes arguments, deletes only inside one named folder, and refuses empty variables.</li><li><strong>Estimates were wrong in a good way.</strong> Measured game slices took a median of about 0.7 hours of pipeline time, against my 6-32 hour guesses.</li></ul>
+<h2 id="results">Results</h2>
+<ul><li>Jobs run: 1,461 agent build jobs in November 2026 (1,279 distinct tasks), median 4.3 minutes each (p90 17.4).</li><li>First-pass rate (no fix round, no NO-GO): about 25% under a strict definition (a verified GREEN/BUILT with no named fix job). The other 75% is why the gates exist: most jobs needed a reviewer catch, a fix round or more evidence before shipping.</li><li>Average fix rounds per task: 0.14 named fix jobs; 4.0% of jobs ended BLOCKED and 15.7% DONE-UNVERIFIED (finished but could not prove it, so they went to a reviewer). Briefs with an explicit Tests section passed first time far more often (66.7% vs 11.1%, small sample, an association not a proof).</li><li>Shipped: a 1.0 release of a browser RPG, regular releases of a family media server and its native Android app, a desktop pet, a database-agnostic MES demo with a write-up, and the open-source kit below.</li></ul>
+<h2 id="what-i-would-tell-a-team-adopting-this">What I would tell a team adopting this</h2>
+<p>1. <strong>Make &quot;done&quot; mean proof.</strong> Tests at the exact commit, counts not exit codes, new tests that fail without the fix. 2. <strong>Keep a human gate on anything irreversible</strong>, per item. 3. <strong>Small jobs, one writer each.</strong> One item per brief, one worktree per writer. 4. <strong>Write it down outside the chat</strong>, and restore it after compaction. 5. <strong>Turn repeats into guards.</strong> A note alone did not stop repeats for us. 6. <strong>Review with a different model.</strong> It catches what the builder cannot see in its own work.</p>
+<p><em>I came to this from C/C++ game development and manufacturing systems (MES, SQL Server, SAP), where a wrong &quot;done&quot; can stop a line. Same habit here: trust the evidence, not the report.</em></p>
+<p>The kit is open source: <a href="https://github.com/JasmanTan1/agent-factory-kit">github.com/JasmanTan1/agent-factory-kit</a>.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>
