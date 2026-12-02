@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e171b">
+  <meta name="robots" content="noindex">
+  <title>Critter Nightshift</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <main class="game">
+    <header class="masthead">
+      <div class="brand-mark" aria-hidden="true"><span></span></div>
+      <div class="masthead-copy">
+        <p id="case-label" class="eyebrow"></p>
+        <h1 id="case-title">Critter Nightshift</h1>
+        <p class="rotate-tip">↻ Turn your phone for a bigger room</p>
+      </div>
+      <button type="button" id="open-cases" class="button quiet" aria-haspopup="dialog">Cases</button>
+    </header>
+
+    <section class="stage" aria-label="Diorama">
+      <canvas id="room" tabindex="0" aria-label="Kitchen diorama. Drag left or right, or use arrow keys to turn. Tap an object to inspect it."></canvas>
+      <div id="clue-glows" aria-hidden="true"></div>
+      <header class="stage-header">
+        <p class="location"><span aria-hidden="true">✦</span> <span id="location"></span></p>
+        <button type="button" id="fullscreen" class="button stage-back" aria-label="Play fullscreen" aria-pressed="false" hidden></button>
+        <button type="button" id="zoom-back" class="button stage-back" aria-label="Back to the whole room" hidden>← Room</button>
+      </header>
+
+      <section id="coach" class="coach" aria-label="Tutorial" hidden>
+        <div class="coach-copy" aria-live="polite">
+          <p id="coach-step" class="eyebrow"></p>
+          <h2 id="coach-title"></h2>
+          <p id="coach-detail"></p>
+        </div>
+        <button type="button" id="coach-skip" class="button" aria-label="Dismiss tutorial">×</button>
+      </section>
+
+      <section id="inspection" class="inspection" aria-live="polite" hidden>
+        <div class="inspection-mark" aria-hidden="true">✦</div>
+        <div>
+          <h2 id="inspection-title"></h2>
+          <p id="inspection-text"></p>
+        </div>
+      </section>
+
+      <div id="orbit" class="orbit" aria-label="Turn the room">
+        <button type="button" id="turn-left" class="button turn" aria-label="Previous view">‹</button>
+        <output id="view-label" aria-live="polite"></output>
+        <div class="angles" aria-hidden="true"></div>
+        <button type="button" id="turn-right" class="button turn" aria-label="Next view">›</button>
+      </div>
+      <p id="graphics-error" class="graphics-error" hidden>This diorama needs WebGL 2 to display. Try a browser with hardware acceleration enabled.</p>
+    </section>
+
+    <div class="night" id="night" hidden>
+      <label for="replay"><span aria-hidden="true">☾</span> Night Replay</label>
+      <input type="range" id="replay" min="1320" max="1800" step="60" value="1800">
+      <output id="time-label" for="replay">6:00 AM</output>
+    </div>
+
+    <section class="desk" aria-label="Investigation">
+      <div class="goal">
+        <h2 id="goal"></h2>
+        <p id="setup"></p>
+      </div>
+      <div id="cast" class="cast" aria-label="Witness cards"></div>
+      <div class="notebook-control">
+        <button type="button" id="notebook" class="button notebook" aria-haspopup="dialog" aria-expanded="false" aria-controls="notebook-panel">
+          <strong>Notebook</strong>
+          <span id="clue-count"></span>
+          <span class="notebook-dot" aria-hidden="true"></span>
+          <span class="notebook-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p id="clue-toast" class="clue-toast" role="status" aria-atomic="true"></p>
+      </div>
+      <footer class="actions">
+        <button type="button" id="hint" class="button quiet" aria-haspopup="dialog"><span aria-hidden="true">✧</span> Hint <small id="score"></small></button>
+        <button type="button" id="accuse" class="button primary" aria-haspopup="dialog">Accuse <span aria-hidden="true">↗</span></button>
+      </footer>
+    </section>
+  </main>
+
+  <dialog id="notebook-panel" aria-labelledby="notebook-title">
+    <div class="panel-head">
+      <div>
+        <p id="notebook-label" class="eyebrow"></p>
+        <h2 id="notebook-title" tabindex="-1">Notebook</h2>
+      </div>
+      <form method="dialog"><button class="button icon-button" aria-label="Close">×</button></form>
+    </div>
+    <div id="notebook-body" class="notebook-body"></div>
+  </dialog>
+
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow" id="panel-label"></p>
+        <h2 id="panel-title" tabindex="-1"></h2>
+      </div>
+      <form method="dialog"><button class="button icon-button" aria-label="Close">×</button></form>
+    </div>
+    <div id="panel-body" class="panel-body"></div>
+  </dialog>
+</body>
+</html>

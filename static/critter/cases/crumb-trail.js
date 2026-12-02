@@ -1,0 +1,156 @@
+const quarter = Math.PI / 2;
+const windowWall = [0, 0, -3.38];
+const item = { name: 'Honey cake', text: 'This is the plate where the baker left a whole honey cake.' };
+
+export const crumbTrail = {
+  id: 'crumb-trail',
+  title: 'The Crumb Trail',
+  location: 'Baker’s Kitchen',
+  number: 1,
+  tutorial: true,
+  requiredClues: ['crumbs', 'trail', 'whisker'],
+  goal: 'What happened to the honey cake?',
+  setup: 'The baker’s breakfast cake vanished before morning.',
+  hook: [
+    'A honey cake sat ready for breakfast.',
+    'By dawn, only crumbs were left.',
+  ],
+  item,
+  timeLayers: true,
+  deeds: [],
+  animals: [
+    { id: 'hedgehog', statement: 'I slept curled up by the stove, snug as a bun.', sneakiness: 0 },
+    { id: 'rabbit', statement: 'Out in the garden, I was. The whole night!', sneakiness: 0 },
+    {
+      id: 'mouse', statement: 'Me? Tucked up in bed the whole night. I never got out.', sneakiness: 1,
+      disprovedBy: [['trail'], ['whisker']],
+    },
+  ],
+  room: [
+    { id: 'floor', part: 'floor' },
+    { id: 'back-wall', part: 'wall', at: windowWall, options: { window: true }, cutaway: true },
+    { id: 'side-wall', part: 'wall', at: [-4.28, 0, .02], turn: quarter, options: { width: 6.98, height: 2.55, color: 0x3f696c }, cutaway: true },
+    { id: 'sash-early', part: 'windowSash', at: windowWall, cutaway: true, time: [1320, 1440] },
+    { id: 'sash-open', part: 'windowSash', at: windowWall, cutaway: true, time: [1440, 1620], options: { open: true } },
+    { id: 'sash-late', part: 'windowSash', at: windowWall, cutaway: true, time: [1620, 1801] },
+    { id: 'rug', part: 'rug', at: [.55, 0, .75], turn: -.28 },
+    {
+      id: 'table', part: 'table', at: [.48, .065, .72],
+      inspect: {
+        name: 'Cake table', text: item.text,
+        anchors: [[1.24, 1.44, .52]],
+      },
+    },
+    {
+      id: 'counter', part: 'counter', at: [.18, 0, -2.50],
+      inspect: { name: 'Baking counter', text: 'The baker set out a jug and a row of jars for the morning bake.', anchors: [[.15, 1.17, -2.35]] },
+    },
+    {
+      id: 'shelf', part: 'shelf', at: [2.82, 0, -2.73], turn: -.04,
+      inspect: { name: 'Pantry shelf', text: 'Flour and other baking ingredients live on this shelf.', anchors: [[2.78, 1.87, -2.31]] },
+    },
+    { id: 'ladder', part: 'ladder', at: [3.89, 0, -1.56], turn: -.68, scale: .78 },
+    {
+      id: 'stove', part: 'stove', at: [-2.79, 0, -2.89], turn: .1,
+      inspect: { name: 'Stove', text: 'The last embers still glow, just warm enough for a nap beside the stove.', anchors: [[-2.79, .65, -2.28]] },
+    },
+    {
+      id: 'bread-bin', part: 'breadBin', at: [-2.83, 0, -.77], turn: .10,
+      inspect: {
+        name: 'Bread bin', text: 'The low wooden bread bin has a lid that slides open.',
+        anchors: [[-2.83, .98, -.69]], zoom: 1.87,
+      },
+    },
+    { id: 'plant', part: 'plant', at: [-3.68, 0, 2.70], scale: 1.33 },
+    { id: 'sill-pot', part: 'plant', at: [-.89, 1.56, -3.07], scale: .61 },
+    { id: 'crate', part: 'crate', at: [3.47, 0, .42], turn: -.31 },
+    { id: 'crate-pot', part: 'plant', at: [3.19, 0, 1.49], scale: .88, options: { color: 0x538f82 } },
+    { id: 'hole', part: 'mouseHole', at: [-4.22, 0, -1.82], turn: quarter, cutaway: true },
+    {
+      id: 'table-crumbs', part: 'crumbs', at: [.48, 1.49, .76], solid: false,
+      options: { pieces: [[-.14, 0, .17, .085], [.07, 0, -.07], [.21, 0, .15, .045], [-.04, 0, -.22], [.3, 0, .21, .044], [-.2, 0, .29, .05]] },
+    },
+    {
+      id: 'floor-crumbs', part: 'crumbs', solid: false,
+      options: { pieces: [[-1.60, .005, -.44, .082], [-1.77, .005, -.59, .08], [-1.97, .005, -.82, .071], [-2.20, .005, -1.11, .075], [-2.47, .005, -1.40, .082], [-2.77, .005, -1.64, .075], [-3.11, .005, -1.71, .083], [-3.37, .005, -1.78, .070], [-3.64, .005, -1.84, .063], [-3.88, .005, -1.81, .058], [-4.05, .005, -1.79, .05]] },
+    },
+    { id: 'caught-whisker', part: 'whisker', at: [-4.135, .338, -2.055], turn: quarter, solid: false },
+  ],
+  clues: [
+    {
+      id: 'crumbs',
+      name: 'Table crumbs',
+      text: 'Golden crumbs cling to a smear of honey on the empty plate.',
+      visual: 'table-crumbs',
+      anchors: [[.48, 1.52, .76]],
+      angles: [0, 1, 7],
+      zoom: 2.75,
+      hiddenness: 0,
+      informationValue: 0,
+      missed: 'on the empty plate',
+      nudges: [
+        { text: 'Start where the baker left breakfast.', cost: 3 },
+        { text: 'From the front view, tap the middle of the plate on the table.', cost: 4 },
+      ],
+    },
+    {
+      id: 'trail',
+      facts: [{ kind: 'theft', options: [['mouse', 'squeezed']] }],
+      name: 'Crumb trail',
+      text: 'Cake crumbs lead behind the bread bin and through the tiny hole to Mouse’s bed.',
+      visual: 'floor-crumbs',
+      anchors: [[-2.66, .06, -1.51], [-3.48, .055, -1.81], [-1.60, .06, -.44], [-1.97, .06, -.82]],
+      focus: [-3.18, .17, -1.65],
+      angles: [0, 2],
+      occludedBy: ['bread-bin', 'stove', 'table'],
+      zoom: 2.06,
+      hiddenness: 1,
+      informationValue: 2,
+      missed: 'on the floor behind the bread bin',
+      decidingWords: ['mouse', 'hole', 'honey'],
+      nudges: [
+        { text: 'Look down between the table and the bread bin.', cost: 4 },
+        { text: 'From view 3, tap the floor behind the bread bin.', cost: 6 },
+      ],
+    },
+    {
+      id: 'whisker',
+      name: 'Caught whisker',
+      text: 'A tiny mouse whisker sticky with honey snagged in the doorway to Mouse’s bed.',
+      visual: 'caught-whisker',
+      anchors: [[-4.10, .415, -2.095], [-4.12, .34, -2.055]],
+      angles: [2],
+      occludedBy: ['bread-bin', 'stove'],
+      zoom: 3.45,
+      tiny: true,
+      hiddenness: 3,
+      informationValue: 2,
+      missed: 'on the wall behind the bread bin',
+      decidingWords: ['mouse', 'whisker', 'honey'],
+      nudges: [
+        { text: 'Turn the room twice from the front, then look near the floor.', cost: 5 },
+        { text: 'In view 3, tap the edge of the small doorway on the wall beyond the bread bin.', cost: 7 },
+      ],
+    },
+  ],
+  solver: {
+    solutionPaths: [['trail'], ['whisker']],
+    decidingClues: ['trail', 'whisker'],
+    signatures: [
+      { who: ['mouse'], why: { mouse: 'took' }, how: { mouse: 'squeezed' }, worlds: [['crumbs', 'trail', 'whisker']] },
+      { who: ['mouse'], why: { mouse: 'took' }, how: { mouse: 'door' }, worlds: [['crumbs']] },
+      { who: ['rabbit'], why: { rabbit: 'took' }, how: { rabbit: 'jumped' }, worlds: [['crumbs']] },
+    ],
+  },
+  answer: {
+    who: ['mouse'],
+    why: { mouse: 'took' },
+    how: { mouse: { core: 'squeezed', also: ['carried'] } },
+  },
+  resultTitle: 'Mouse took the cake',
+  reveal: [
+    'Mouse slipped out of bed for a midnight snack and took the whole honey cake.',
+    'On the way back, Mouse dropped crumbs behind the bread bin and squeezed through a gap too small for anyone else.',
+    'A honey-sticky whisker snagged in the doorway, giving away the trip Mouse swore never happened.',
+  ],
+};
