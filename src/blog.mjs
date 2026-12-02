@@ -3,9 +3,51 @@
 // Public wording rule: engineering only, honest about AI-agent authorship (see the owner's wording rule).
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { esc, inline } from './markdown.mjs';
 
 const WPM = 200;
+const staticDir = fileURLToPath(new URL('../static/', import.meta.url));
+const imagePath = String.raw`\/img\/blog\/[a-z0-9-]+\/[\w-]+\.(?:png|webp|svg)`;
+const figureLine = new RegExp(String.raw`^!\[([^\]]*)\]\((${imagePath})\s+"(.*)"\)\s*$`);
+const blogImagePath = new RegExp(`^${imagePath}$`);
+const bulletLine = /^[-*]\s+/;
+const numberedLine = /^(\d{1,9})\.\s+/;
+
+function imageSize(src, { optional = false } = {}) {
+  let bytes;
+  try {
+    bytes = readFileSync(join(staticDir, src));
+  } catch (error) {
+    if (optional && error.code === 'ENOENT') return null;
+    throw error;
+  }
+
+  if (src.endsWith('.png') && bytes.length >= 24 && bytes.toString('ascii', 12, 16) === 'IHDR') {
+    return [bytes.readUInt32BE(16), bytes.readUInt32BE(20)];
+  }
+  if (src.endsWith('.webp') && bytes.length >= 30 && bytes.toString('ascii', 8, 12) === 'WEBP') {
+    switch (bytes.toString('ascii', 12, 16)) {
+      case 'VP8X': return [bytes.readUIntLE(24, 3) + 1, bytes.readUIntLE(27, 3) + 1];
+      case 'VP8 ': return [bytes.readUInt16LE(26) & 0x3fff, bytes.readUInt16LE(28) & 0x3fff];
+      case 'VP8L': {
+        const size = bytes.readUInt32LE(21);
+        return [(size & 0x3fff) + 1, ((size >>> 14) & 0x3fff) + 1];
+      }
+    }
+  }
+  if (src.endsWith('.svg')) {
+    const tag = bytes.toString().match(/<svg\b[^>]*>/)?.[0];
+    const width = Number(tag?.match(/\swidth=["']([1-9]\d*)["']/)?.[1]);
+    const height = Number(tag?.match(/\sheight=["']([1-9]\d*)["']/)?.[1]);
+    if (width && height) return [width, height];
+  }
+  throw new Error(`Cannot read blog image dimensions: ${src}`);
+}
+
+function imageTag(src, alt, [width, height], attrs = '') {
+  return `<img src="${esc(src)}" alt="${esc(alt)}"${attrs} width="${width}" height="${height}">`;
+}
 
 function parse(file, raw) {
   const m = raw.replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
@@ -46,6 +88,16 @@ export function renderBody(md) {
       out.push(`<pre class="bp-code" tabindex="0"${lang ? ` data-lang="${esc(lang)}"` : ''}><code>${esc(buf.join('\n'))}</code></pre>`);
       continue;
     }
+    const figure = line.match(figureLine);
+    if (figure) {
+      const [, alt, src, caption] = figure;
+      const size = imageSize(src);
+      const [width, height] = size;
+      const className = width / height < 2 / 3 ? 'bp-figure bp-figure-portrait' : 'bp-figure';
+      out.push(`<figure class="${className}">${imageTag(src, alt, size, ' loading="lazy"')}<figcaption>${esc(caption)}</figcaption></figure>`);
+      i++;
+      continue;
+    }
     const h = line.match(/^(#{2,3})\s+(.*)$/);
     if (h) {
       const level = h[1].length;
@@ -55,10 +107,14 @@ export function renderBody(md) {
       i++;
       continue;
     }
-    if (/^[-*]\s+/.test(line)) {
+    const numbered = line.match(numberedLine);
+    if (numbered || bulletLine.test(line)) {
+      const list = numbered ? numberedLine : bulletLine;
+      const tag = numbered ? 'ol' : 'ul';
+      const start = numbered && Number(numbered[1]) !== 1 ? ` start="${Number(numbered[1])}"` : '';
       const items = [];
-      while (i < lines.length && /^[-*]\s+/.test(lines[i])) items.push(lines[i++].replace(/^[-*]\s+/, ''));
-      out.push(`<ul>${items.map((t) => `<li>${inline(t)}</li>`).join('')}</ul>`);
+      while (i < lines.length && list.test(lines[i])) items.push(lines[i++].replace(list, ''));
+      out.push(`<${tag}${start}>${items.map((t) => `<li>${inline(t)}</li>`).join('')}</${tag}>`);
       continue;
     }
     if (line.startsWith('> ')) {
@@ -68,7 +124,7 @@ export function renderBody(md) {
       continue;
     }
     const buf = [];
-    while (i < lines.length && lines[i].trim() && !/^(```|#{2,3}\s|[-*]\s|> )/.test(lines[i])) buf.push(lines[i++]);
+    while (i < lines.length && lines[i].trim() && !/^(```|#{2,3}\s|[-*]\s|> )/.test(lines[i]) && !numberedLine.test(lines[i]) && !figureLine.test(lines[i])) buf.push(lines[i++]);
     out.push(`<p>${inline(buf.join(' '))}</p>`);
   }
   return out.join('\n');
@@ -110,6 +166,8 @@ export function blogIndexMain(posts) {
 
 export function postMain(p, posts) {
   const others = posts.filter((x) => x.slug !== p.slug);
+  const heroSize = blogImagePath.test(p.hero) && imageSize(p.hero, { optional: true });
+  const hero = heroSize ? `\n        ${imageTag(p.hero, p['hero-alt'] || '', heroSize, ' class="blog-hero-image"')}` : '';
   return `
 <main id="main" class="blog">
   <article class="blog-post">
@@ -118,7 +176,7 @@ export function postMain(p, posts) {
         <p class="kicker"><a href="/blog/">// blog</a></p>
         <h1>${esc(p.title)}</h1>
         <p class="blog-lede">${esc(p.summary)}</p>
-        <p class="blog-meta"><time datetime="${p.date}">${fmtDate(p.date)}</time> · ${p.minutes} min read · by Jasman Tan</p>
+        <p class="blog-meta"><time datetime="${p.date}">${fmtDate(p.date)}</time> · ${p.minutes} min read · by Jasman Tan</p>${hero}
       </div>
     </header>
     <div class="blog-wrap blog-body">

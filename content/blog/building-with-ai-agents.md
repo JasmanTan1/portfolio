@@ -1,6 +1,7 @@
 ---
 title: Building with AI agents without losing control
 slug: ai-agents-without-losing-control
+hero: /img/blog/ai-agents-without-losing-control/hero.webp
 date: 2026-10-16
 order: 1
 summary: The rules I use so AI coding agents can move fast on a family app without me trusting their reports: branch-only agents, owner-run merges, a separate test instance, and verifying claims instead of believing them.

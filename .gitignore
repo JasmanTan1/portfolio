@@ -1,4 +1,5 @@
 node_modules/
 dist/
+/build-shots/
 .DS_Store
 Thumbs.db

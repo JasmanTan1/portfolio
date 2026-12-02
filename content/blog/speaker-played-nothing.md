@@ -1,6 +1,7 @@
 ---
 title: Why my speaker played nothing
 slug: speaker-played-nothing
+hero: /img/blog/speaker-played-nothing/hero.webp
 date: 2026-10-16
 order: 2
 summary: Casting a video's sound to a smart speaker showed "playing" and made no noise. Reproducing it in real Chrome, a range request answered wrongly, a flaky test that was a real race, and a sandbox bug the tests could not see.

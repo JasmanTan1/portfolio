@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="408" viewBox="0 0 760 408" role="img" aria-labelledby="title description">
+  <title id="title">What changed from Critter v6 to v9</title>
+  <desc id="description">v6 used text and echoes, v8 used liar logic and animal clues, and v9 used 3D rooms and Night Replay. In every version, the player gathered evidence and made an accusation.</desc>
+  <rect width="760" height="408" rx="22" fill="#21191e"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="38" y="55" fill="#fff0d7" font-size="30" font-weight="700">What changed</text>
+    <g fill="#34272d" stroke="#86654d" stroke-width="2">
+      <rect x="38" y="79" width="200" height="144" rx="14"/>
+      <rect x="280" y="79" width="200" height="144" rx="14"/>
+      <rect x="522" y="79" width="200" height="144" rx="14"/>
+    </g>
+    <g fill="none" stroke="#ffca82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M248 150h21m-7-7 7 7-7 7"/>
+      <path d="M490 150h21m-7-7 7 7-7 7"/>
+    </g>
+    <g fill="#ffca82" font-size="30" font-weight="700">
+      <text x="56" y="123">v6</text>
+      <text x="298" y="123">v8</text>
+      <text x="540" y="123">v9</text>
+    </g>
+    <g fill="#fff0d7" font-size="26">
+      <text x="56" y="165">Text cases<tspan x="56" dy="32">Trace echoes</tspan></text>
+      <text x="298" y="165">Liar logic<tspan x="298" dy="32">Animal clues</tspan></text>
+      <text x="540" y="165">3D rooms<tspan x="540" dy="32">Night Replay</tspan></text>
+    </g>
+    <path d="M38 249h684" stroke="#86654d" stroke-width="2"/>
+    <text x="38" y="295" fill="#fff0d7" font-size="30" font-weight="700">What stayed</text>
+    <rect x="38" y="316" width="684" height="56" rx="14" fill="#224139"/>
+    <text x="380" y="352" text-anchor="middle" fill="#fff0d7" font-size="28">Gather evidence → Make an accusation</text>
+  </g>
+</svg>
