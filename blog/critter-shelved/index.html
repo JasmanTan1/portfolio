@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why I shelved my detective game — Jasman Tan</title>
+<meta name="description" content="I built a one-thumb detective game with cozy animal dioramas. All five cases had a unique solution and 103 checks passed. Then I noticed how I actually played.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/critter-shelved/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="Why I shelved my detective game — Jasman Tan">
+<meta property="og:description" content="I built a one-thumb detective game with cozy animal dioramas. All five cases had a unique solution and 103 checks passed. Then I noticed how I actually played.">
+<meta property="og:url" content="https://jasmantan.com/blog/critter-shelved/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/styles.css?v=6d930b02">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>Why I shelved my detective game</h1>
+        <p class="blog-lede">I built a one-thumb detective game with cozy animal dioramas. All five cases had a unique solution and 103 checks passed. Then I noticed how I actually played.</p>
+        <p class="blog-meta"><time datetime="2026-12-02">2 December 2026</time> · 7 min read · by Jasman Tan</p>
+        <img src="/img/blog/critter-shelved/hero.webp" alt="" class="blog-hero-image" width="1536" height="1024">
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p>“I spam click everything to find as many clues as I can, then just answer it 1 shot”</p>
+<p>That was my last playtest note on Critter, a detective game I designed to play with one thumb, with cozy little rooms and animal suspects. In the first case, a honey cake goes missing from a baker’s kitchen. There’s a plate with crumbs on it, a bread bin by the stove and three small animals with stories to tell. I wanted to look around, get a hunch and go back to the room to see if I was right. In practice I tapped around until I had enough clues, opened the accusation sheet and took a shot.</p>
+<p>I directed the project and made the design decisions. AI coding agents did most of the building, from the case logic to the rooms and tests. I read their reports, played the builds and decided what to try next. The agents could turn a playtest note into a working change quickly. That made it easy for me to keep asking for one more round.</p>
+<figure class="bp-figure bp-figure-portrait"><img src="/img/blog/critter-shelved/room-portrait.webp" alt="The baker’s kitchen in portrait, with the Night Replay slider and three animal suspects below it" loading="lazy" width="390" height="844"><figcaption>The first case, The Crumb Trail, in a 390 × 844 portrait viewport.</figcaption></figure>
+<h2 id="three-versions-of-the-same-idea">Three versions of the same idea</h2>
+<p><strong>v6 was a text game.</strong> You read a case, looked at the suspects and asked for “echoes” of traces left in different places. An echo might tell you what kind of fur was left behind. I wanted each one to narrow the possibilities a little, so you had to put a few details together. You guessed who took the item and where it ended up. The ranks encouraged you to make an early call with some uncertainty left. On my phone, the chat layout sent the cards and places scrolling out of sight. Comparing two pieces of evidence meant going back up to find one of them. I wanted the case to fit on one screen.</p>
+<p><strong>v8 tried liar logic.</strong> Read what the animals said, then use physical clues like paw prints or how high an animal could jump to check their stories. The thief would lie. A high shelf, for instance, could narrow down which animals could have reached the missing food. The first case worked for me as a tutorial. By the second, I could get the answer without looking closer. It felt like a knights-and-knaves puzzle, the kind where you work out who is telling the truth by comparing statements. I wanted the room itself to give me a reason to look.</p>
+<p><strong>v9 made the room a 3D diorama.</strong> Drag with one thumb and it snaps to one of eight views. Tap and the camera moves closer. A clue can sit behind a piece of furniture or come into view when fragments line up from the right angle. With Night Replay you can move from 10 pm to 6 am and see what changes in the room. The last step was an accusation with three parts. <strong>WHO</strong> got up to mischief, <strong>WHY</strong> they lied and <strong>HOW</strong> they did it. The sheet could account for a second animal hiding mischief of its own.</p>
+<figure class="bp-figure"><img src="/img/blog/critter-shelved/versions.svg" alt="Diagram showing text and echoes in v6, liar logic and animal clues in v8, and 3D rooms and Night Replay in v9. Every version had the player gather evidence and make an accusation." loading="lazy" width="760" height="408"><figcaption>The tools for finding evidence changed. The basic play stayed the same.</figcaption></figure>
+<h2 id="what-the-tests-proved">What the tests proved</h2>
+<p>By v9 we had five cases and a solver that tried the possible answers against the evidence. In one pass it found six answers that fit each of the last two cases. A separate visibility check found eight clues with no clear line of sight. We adjusted the cases until every one had a single answer supported by evidence the player could reach. That mattered to me. If you do the work and two stories still fit, getting the right one comes down to luck.</p>
+<p>I also had AI agents review the game by trying to break it. They found that you could give up, read the solution and enter it for an A. Night Replay let you log certain clues before the thing that left them had even happened. We fixed those, and we changed the scoring so a correct accusation without enough evidence to prove it got a “Lucky guess” result and a capped score. The last build passed 103 out of 103 automated browser checks across eight screen sizes. The solver passed all five cases.</p>
+<figure class="bp-figure bp-figure-portrait"><img src="/img/blog/critter-shelved/accusation.webp" alt="The accusation sheet showing Who, Why and How, with Hedgehog selected and the other answers blank" loading="lazy" width="390" height="844"><figcaption>The v9 accusation sheet asks for the animals involved, their motives and their methods.</figcaption></figure>
+<h2 id="what-my-thumb-did">What my thumb did</h2>
+<p>“I was expecting for bread bin to open” was one of my notes. The game zoomed in on a bin that looked like it should open. We made it open. When I wrote “I think, this time, it's too hard”, there were concrete things to fix there too. We enlarged the touch targets for clues and made sure the hints didn’t run out while a required clue was still missing. Turning the phone sideways gave the room more space. Then came “it looks weird on the pc”, so we reworked the wide layout and tucked the notebook behind a button. Each change made sense when I played that part of the game.</p>
+<figure class="bp-figure"><img src="/img/blog/critter-shelved/room-landscape.webp" alt="The baker’s kitchen on an 844 × 390 landscape screen with the suspects and controls on the right" loading="lazy" width="844" height="390"><figcaption>Turning the phone sideways gives the room about two-thirds of the screen.</figcaption></figure>
+<p>The last note was different. I was describing a strategy that worked. A wrong accusation cost points. A hint cost points. Tapping another object cost nothing. The safest thing to do was keep tapping and turning until I had enough in the notebook, then submit once. I could have the proof in the notebook without ever forming a hunch about where to look next. I’d built a scavenger hunt, with most of the thinking squeezed into the last screen.</p>
+<p>Making a clue harder to tap would only make that hunt slower. I could give each case a limited number of inspections. Then I’d have to choose whether the bread bin was worth one of my taps. That choice only works if the room gives me a reason to choose one object over another. A limit on blind tapping would make missing a clue feel worse.</p>
+<p>The other approach is to let me gather everything and put more of the puzzle in the answer. <em>The Case of the Golden Idol</em> and <em>Return of the Obra Dinn</em> are inspirations for that. Imagine a sentence with blanks for who moved an object, where they put it and why they moved it. Two names can fit the first blank on its own. Working out where the object ended up might rule one of them out. The evidence can be right in front of you and you still have to build a story that holds together.</p>
+<figure class="bp-figure"><img src="/img/blog/critter-shelved/room-pc.webp" alt="The final PC layout with a large kitchen view and the notebook collapsed to a button beside the room" loading="lazy" width="1600" height="900"><figcaption>On PC, the last layout gave the kitchen more space and opened the notebook on demand.</figcaption></figure>
+<h2 id="why-i-stopped">Why I stopped</h2>
+<p>“I'm honestly thinking if I should shelf Critter. We've tried a few but doesn't feel like it would work.”</p>
+<p>The rooms looked better, the cases got fairer and the buttons worked. From v6 to v9, I still spent most of my time getting evidence and saved the decision for the end. Fourteen rounds on v9 made the game easier to use. That work was already done, and doing another round just because I’d spent so much time on it would have been sunk cost. What I wanted to test next was a different way to play.</p>
+<p>For my next game I’ll start with one case in text or on paper. I’ll hand someone the clues and see if they can tell me what happened and point to the detail that changed their mind. I’ll decide when to stop before I start building. If players keep sweeping up clues and guessing after a change to the rules, that’s a reason to shelve the idea. As soon as there’s a phone version, I’ll watch someone play it with a real thumb and see what they actually do. A passing test suite tells me the game works as written. I have to play it to find out if I want another case.</p>
+<p>Critter is still playable at <a href="/critter/">jasmantan.com/critter</a>.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/family-home-server/">A family home server, written for families</a> <span class="muted small">· 10 min</span></li>
+        <li><a href="/blog/building-mes-erp-browser/">Building an MES + ERP that runs in your browser</a> <span class="muted small">· 11 min</span></li>
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>

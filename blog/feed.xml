@@ -22,6 +22,13 @@
       <description>FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.</description>
     </item>
     <item>
+      <title>Why I shelved my detective game</title>
+      <link>https://jasmantan.com/blog/critter-shelved/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/critter-shelved/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>I built a one-thumb detective game with cozy animal dioramas. All five cases had a unique solution and 103 checks passed. Then I noticed how I actually played.</description>
+    </item>
+    <item>
       <title>When an MES dashboard gets slower, start with the data design</title>
       <link>https://jasmantan.com/blog/mes-dashboard-data-design/</link>
       <guid isPermaLink="true">https://jasmantan.com/blog/mes-dashboard-data-design/</guid>
