@@ -173,8 +173,8 @@ const details = (p) => `
 const ARTS = { jhub: [13, 210], 'camp-nightfall': [7, 265], 'the-signal': [23, 190], 'baby-roadmap': [41, 330] };
 
 function smallCard(p) {
-  const media = p.id === 'kubrix'
-    ? `<img class="card-img" src="/img/kubrix.png" alt="Kubrix in the browser: a voxel waterfall level called Lunor Falls" loading="lazy" width="1264" height="625">`
+  const media = p.image
+    ? `<img class="card-img" src="${esc(p.image.src)}" alt="${esc(p.image.alt)}" loading="lazy" width="${p.image.width}" height="${p.image.height}">`
     : art(...(ARTS[p.id] || [3, 187]));
   const action = p.link && !p.link.pending
     ? `<a class="card-link" href="${p.link.href}" rel="noopener">${esc(p.link.label)} <span aria-hidden="true">↗</span></a>`

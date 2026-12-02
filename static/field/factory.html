@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An in-browser manufacturing execution system with live production and an operator workstation.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <title>FIELD / MES</title>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main id="demo-in-use" class="wrap" hidden>
+    <section class="card">
+      <h1>The demo is open in another tab.</h1>
+      <button type="button" id="use-demo-here">Use it here instead</button>
+    </section>
+  </main>
+  <p id="session-notice" class="success" role="status" hidden></p>
+  <section id="replay-failures" hidden role="status"><h2 id="replay-failures-title"></h2><ul id="replay-failures-list"></ul></section>
+  <div class="shell">
+    <header class="bar">
+      <a class="brand" href="field.html">◈ FIELD / MES</a>
+      <nav aria-label="Supervisor views">
+        <button id="overview-tab" aria-pressed="true" aria-controls="overview">Factory overview</button>
+        <button id="benchmarks-tab" aria-pressed="false" aria-controls="benchmarks">Benchmarks</button>
+      </nav>
+      <button type="button" id="reset-demo">Reset demo</button>
+      <span class="right" id="hall">North hall · Day shift</span>
+      <a id="open-operator" href="#operator" aria-haspopup="dialog">Open operator view ↗</a>
+    </header>
+
+    <main class="wrap">
+      <section id="overview">
+        <div class="dash-header">
+          <div>
+            <h1>Factory overview</h1>
+            <p class="muted" id="shift">Today · 6:00 AM–2:00 PM · simulated data</p>
+            <a class="field-gallery-link" href="dashboards.html">FIELD / MES dashboards ↗</a>
+          </div>
+          <div class="dash-controls">
+            <label for="speed">Simulator speed</label>
+            <select id="speed" disabled data-db-control>
+              <option value="1">1×</option><option value="10">10×</option><option value="60">60×</option>
+            </select>
+            <span class="pill" id="database-status" role="status" data-state="loading">Loading browser database…</span>
+          </div>
+        </div>
+
+        <div class="oee-grid">
+          <article class="card">
+            <h3>Line 1 · Assembly</h3><div class="value"><span id="oee-1">—</span> <small>OEE</small></div>
+            <p class="muted" id="line-1">Waiting for the simulator</p>
+          </article>
+          <article class="card">
+            <h3>Line 2 · Press</h3><div class="value"><span id="oee-2">—</span> <small>OEE</small></div>
+            <p class="muted" id="line-2">Waiting for the simulator</p>
+          </article>
+        </div>
+
+        <div class="lower">
+          <article class="card">
+            <h2>Downtime causes <span class="muted">· this shift</span></h2>
+            <div id="pareto"></div>
+            <p class="note" id="pareto-total">Waiting for downtime data</p>
+          </article>
+          <article class="card">
+            <h2>Factory map <span class="muted">· machine status</span></h2>
+            <div class="machine-grid" id="map"></div>
+            <div class="legend">
+              <span class="running">● Running</span><span class="down">■ Down</span><span class="idle">◆ Idle</span>
+            </div>
+          </article>
+        </div>
+
+        <article class="card erp-loop" aria-labelledby="erp-title">
+          <h2 id="erp-title">ERP order to shipment</h2>
+          <div class="rule"><span>Production order</span><strong id="erp-order">Waiting for the simulator</strong></div>
+          <div class="rule"><span>Origin 04 inspections</span><strong id="erp-quality">—</strong></div>
+          <div class="rule"><span>Outbound delivery</span><strong id="erp-delivery">—</strong></div>
+          <div class="rule"><span>Latest goods issue (601)</span><strong id="erp-issue">—</strong></div>
+          <details id="erp-pallets" hidden><summary>Shipping pallet SSCCs</summary><ul id="erp-pallet-list"></ul></details>
+          <h3>Integration administration</h3>
+          <ul id="erp-errors" class="erp-errors"><li>No posting errors</li></ul>
+          <p id="erp-retry-result" role="status" hidden></p>
+        </article>
+
+        <div class="columns">
+          <article class="card sql-card">
+            <h2>SQL console <span class="muted">· read-only snapshot</span></h2>
+            <div class="console">
+              <form id="query-form">
+                <label class="sr-only" for="sql">SQL statement</label>
+                <textarea id="sql" rows="3" maxlength="10000" spellcheck="false" autocomplete="off" autocapitalize="off">SELECT "LineId", SUM("GoodQty") AS good_parts
+FROM "LineHour" GROUP BY "LineId" ORDER BY "LineId";</textarea>
+                <div class="query-actions">
+                  <button class="run-query" type="submit" disabled data-db-control>Run query</button>
+                  <button type="button" data-example="summary">Shift summary</button>
+                  <button type="button" data-example="events">Recent events</button>
+                  <button type="button" data-example="plan">Query plan</button>
+                </div>
+              </form>
+              <p id="query-status" role="status">Results will appear here.</p>
+              <div id="query-results" tabindex="0" aria-label="Query results" hidden></div>
+            </div>
+            <p class="note">One SELECT, WITH or EXPLAIN statement · up to 200 rows and 256 KiB. The snapshot refreshes about every five seconds and includes recent detail rows. Latest snapshot as of <time id="console-copy-time">—</time>.</p>
+          </article>
+          <article class="card">
+            <h2>Architecture <span class="muted">· live metrics</span></h2>
+            <div class="rule"><span>Demo work orders</span><strong id="metric-orders">Seeded open orders —</strong></div>
+            <div class="rule"><span>Line OEE uses hourly summaries</span><strong id="metric-summary">Summary age —</strong></div>
+            <div class="rule"><span>Raw events · last two simulated hours</span><strong id="metric-live-rows">Live rows —</strong></div>
+            <div class="rule"><span>One live database connection</span><strong id="metric-waits">Write queue delay —</strong></div>
+            <div class="rule"><span>Terminals store and forward offline</span><strong id="metric-queue">Queued 0 posts</strong></div>
+            <div class="rule"><span>Transactional outbox · dispatch not simulated</span><strong id="metric-outbox">Outbox pending —</strong></div>
+            <div class="rule"><span>Measure each posting stage</span><strong id="metric-timing">Awaiting first post</strong></div>
+            <p class="note">Write queue delay runs from submission to the live worker until the write starts. Console queries run in a separate worker.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="benchmarks" hidden>
+        <div class="dash-header">
+          <div><h1>Recorded benchmarks</h1><p class="muted">Server database experiments · median dashboard refresh · lower is better</p></div>
+          <span class="pill">Recorded 30 Nov 2026</span>
+        </div>
+        <p>Recorded on a desktop, not run in your browser. Each configuration was run once on a six-core mini PC.</p>
+        <div id="benchmark-charts" class="charts"></div>
+        <p class="note" id="benchmark-sources">Sources: bench/cores.md, bench/results-10m.md, bench/results.md and bench/backlog.md.</p>
+        <p id="benchmark-status" role="status"></p>
+      </section>
+    </main>
+  </div>
+
+  <div id="operator-home">
+    <section class="operator" id="operator" aria-label="Operator workstation">
+      <div class="phone-status">
+        <span id="phone-clock">—</span><button id="open-supervisor" type="button">Supervisor view</button><button id="close-operator" type="button">Close operator view ×</button>
+      </div>
+      <header class="phone-top">
+        <a class="brand" href="field.html">◈ FIELD / MES</a>
+        <span class="pill" id="phone-status" role="status">Loading database…</span>
+      </header>
+
+      <div class="phone-content" id="phone-content" role="main">
+        <p class="notice phone-error" id="phone-error" role="alert" hidden></p>
+
+        <section data-screen="pick">
+          <span class="eyebrow">Your workstation</span>
+          <h2 tabindex="-1">Ready to work?</h2>
+          <p>Choose the machine you are working on.</p>
+          <div class="card">
+            <label for="machine"><strong>Machine</strong></label>
+            <select id="machine" class="select"></select>
+            <p class="muted"><span data-current-status>Loading…</span> · North hall</p>
+          </div>
+          <div class="card">
+            <span class="eyebrow">Current work order</span>
+            <h3 data-order-part></h3>
+            <p>Target <span data-target>2,000</span> parts</p>
+            <div class="row"><strong><span data-good>—</span> good</strong><span class="pill">In progress</span></div>
+          </div>
+          <button class="phone-button block" id="open-workstation" disabled data-db-control>Open workstation →</button>
+        </section>
+
+        <section data-screen="work" hidden>
+          <span class="eyebrow" data-machine-label></span>
+          <h2 tabindex="-1">Post production</h2>
+          <p data-order-part></p>
+          <div class="card compact row"><span>Good parts this order</span><strong data-progress>—</strong></div>
+          <div class="card compact">
+            <h3>Quantity</h3>
+            <div class="row">
+              <button class="select stepper" type="button" data-step="-1" aria-label="Decrease quantity">−</button>
+              <output class="big" data-quantity aria-label="Quantity">10</output>
+              <button class="select stepper" type="button" data-step="1" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <p class="post-prompt"><strong>Choose what to post</strong></p>
+          <div class="post">
+            <button class="phone-button" data-post="good" disabled data-db-control><span aria-hidden="true">✓</span><br>Good</button>
+            <button class="phone-button scrap" data-post="scrap" disabled data-db-control><span aria-hidden="true">!</span><br>Scrap</button>
+          </div>
+          <p class="muted scrap-hint">Scrap will ask for a defect code.</p>
+          <div class="card compact last-card">
+            <span class="eyebrow">Last post</span>
+            <p data-last-post>Waiting for the first post.</p>
+            <span class="pill" data-last-timing hidden></span>
+          </div>
+          <div class="work-actions">
+            <button class="text-button" data-downtime disabled data-db-control>Report downtime</button>
+            <button class="text-button" data-machine-change>Change machine</button>
+          </div>
+        </section>
+
+        <section data-screen="reason" hidden>
+          <span class="eyebrow" data-machine-label></span>
+          <h2 tabindex="-1" id="reason-title">Report downtime</h2>
+          <p id="reason-question">What stopped the machine?</p>
+          <div class="reasons" id="reason-choices" role="group" aria-labelledby="reason-question"></div>
+          <div class="card" id="started-card">
+            <h3>Started</h3>
+            <div class="row"><time id="started-display"></time><button class="text-button" id="change-start">Change</button></div>
+            <label for="started-input" id="started-label" hidden>Start time (UTC)</label>
+            <input id="started-input" type="datetime-local" step="1" hidden>
+          </div>
+          <button class="phone-button block" id="confirm-reason" disabled data-db-control>Start downtime</button>
+          <div class="work-actions">
+            <span class="muted" id="reason-note">You can end downtime later.</span>
+            <button class="text-button" id="cancel-reason">Cancel</button>
+          </div>
+        </section>
+
+        <section data-screen="offline" hidden>
+          <span class="eyebrow" data-machine-label></span>
+          <h2 tabindex="-1">Keep working</h2>
+          <p class="notice"><strong>Network dropped</strong><br>Your posts are saved locally on this device.</p>
+          <div class="card">
+            <div class="row"><div><span class="eyebrow">Waiting to send</span><div class="big" data-queued>0 posts</div></div><span class="pill">Saved locally</span></div>
+            <p class="muted">They will send automatically when the connection returns.</p>
+          </div>
+          <div class="row offline-quantity">
+            <button class="select stepper" type="button" data-step="-1" aria-label="Decrease quantity">−</button>
+            <output class="big" data-quantity aria-label="Quantity">10</output>
+            <button class="select stepper" type="button" data-step="1" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="post">
+            <button class="phone-button" data-post="good" disabled data-db-control><span aria-hidden="true">✓</span><br>Good</button>
+            <button class="phone-button scrap" data-post="scrap" disabled data-db-control><span aria-hidden="true">!</span><br>Scrap</button>
+          </div>
+          <div class="work-actions"><button class="text-button" data-downtime disabled data-db-control>Report downtime</button></div>
+        </section>
+
+        <section data-screen="timing" hidden>
+          <span class="eyebrow" data-machine-label></span>
+          <h2 tabindex="-1" id="timing-title">Post saved ✓</h2>
+          <p id="timing-message"></p>
+          <div class="success" id="sync-message" role="status" hidden></div>
+          <div class="card">
+            <span class="eyebrow">This posting</span>
+            <h3 data-last-post></h3>
+            <span class="pill" data-last-timing hidden></span>
+            <p class="muted">Time spent at each step of this post.</p>
+          </div>
+          <div class="card row"><span>Order progress</span><strong data-progress>—</strong></div>
+          <button class="phone-button block" id="post-more">Post more parts</button>
+          <button class="phone-button secondary block" data-machine-change>Back to workstation</button>
+        </section>
+
+        <section data-screen="history" hidden>
+          <span class="eyebrow" data-machine-label></span>
+          <h2 tabindex="-1">History</h2>
+          <p class="muted" id="history-empty">Your saved posts will appear here.</p>
+          <ol class="post-history" id="history-list"></ol>
+        </section>
+
+        <section data-screen="help" hidden>
+          <span class="eyebrow">Operator workstation</span>
+          <h2 tabindex="-1">Help</h2>
+          <div class="card">
+            <h3>Post production</h3>
+            <p>Choose your machine and set the quantity. Tap Good to save it or Scrap to choose a defect code first.</p>
+          </div>
+          <div class="card">
+            <h3>Work offline</h3>
+            <p>Use Simulate network drop to queue posts. Turn it off to send them in order.</p>
+          </div>
+        </section>
+      </div>
+
+      <label class="network-controls">
+        <span>Simulate network drop</span>
+        <input type="checkbox" role="switch" id="network-drop" disabled data-db-control>
+      </label>
+      <nav class="bottom" aria-label="Operator views">
+        <button type="button" data-navigation="work" aria-current="page">Work</button>
+        <button type="button" data-navigation="history">History</button>
+        <button type="button" data-navigation="help">Help</button>
+      </nav>
+    </section>
+  </div>
+
+  <dialog id="operator-dialog" aria-label="Operator view"></dialog>
+</body>
+</html>

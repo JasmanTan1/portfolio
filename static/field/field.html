@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FIELD joins the office and shop floor in one worked manufacturing order.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="field-erp.css">
+  <title>FIELD</title>
+  <script type="module" src="field.js"></script>
+</head>
+<body data-surface="erp">
+  <header class="top" id="field-top">
+    <a class="brand" href="hub.html"><i aria-hidden="true"></i>FIELD</a>
+    <nav aria-label="FIELD workspaces">
+      <a href="hub.html">Hub</a><a href="#trace">Trace one order</a><a href="#planner">Planner</a><a href="#warehouse">Warehouse</a>
+      <a href="#buyer">Buyer</a><a href="#sales">Sales</a><a href="#finance">Finance</a><a href="#quality">Quality</a>
+      <a href="#admin">ERP admin</a><a href="#exec">Overview</a>
+    </nav>
+    <span class="plant" id="field-plant"></span>
+  </header>
+  <main id="field-main" aria-busy="true">
+    <p role="status">Loading the worked order…</p>
+  </main>
+  <dialog id="field-record" aria-labelledby="record-title"></dialog>
+</body>
+</html>

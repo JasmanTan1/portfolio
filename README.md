@@ -26,7 +26,7 @@ static/              copied verbatim into dist/: styles.css, main.js, favicon.sv
 tools/og.html        canvas that draws the 1200x630 link-preview image
 tools/make-og.mjs    one-off helper that renders tools/og.html and saves static/og.png
 tools/make-pdf.mjs   prints dist/resume/ to static/resume.pdf with the local Chrome
-.github/workflows/   deploy.yml — builds and publishes dist/ to GitHub Pages
+tools/sync-field.mjs builds and refreshes the FIELD browser demo in static/field/
 dist/                build output (gitignored — regenerate with `node build.mjs`)
 ```
 
@@ -38,6 +38,7 @@ dist/                build output (gitignored — regenerate with `node build.mj
 | `resume/index.html` | The résumé, rendered from `content/resume.md`, with a print stylesheet |
 | `resume.pdf` | The résumé as a 2-page A4 PDF, printed from the page above |
 | `resume.md` | The Markdown résumé, downloadable |
+| `field/` | The FIELD browser demo, including its license and third-party notices |
 | `404.html` | Not-found page (GitHub Pages serves this automatically) |
 | `og.png`, `favicon.svg` | Link preview image and icon |
 | `sitemap.xml`, `robots.txt` | |
@@ -53,6 +54,27 @@ Rebuild after any change.
 button, the footer, the résumé CTA *and* the rendered résumé page — the build rewrites whatever
 address is in `content/resume.md` to match it, so the site can never show two different addresses.
 When `hello@jasmantan.com` is routing, change that one line, rebuild, redeploy.
+
+## Refreshing the FIELD browser demo
+
+With Node 22 and FIELD's dependencies already installed in the source checkout, run:
+
+```sh
+node tools/sync-field.mjs
+node build.mjs
+node serve.mjs
+```
+
+The sync script copies the browser build inputs from `/home/jasman/projects/fieldpublic-1202`
+to a temporary directory, reuses FIELD's installed dependencies, and runs `npm run build:web`
+there. On success it replaces `static/field/` with the complete `web/dist/`, including `LICENSE`
+and `THIRD_PARTY_NOTICES.md`. The normal portfolio build copies `static/field/` to `dist/field/`.
+Keep `static/field/` with the portfolio source so a clean build can ship the demo.
+
+Open `http://127.0.0.1:5193/field/`. The trailing slash keeps the relative URLs under `/field/`,
+which is also the scope of FIELD's fallback service worker. The `.wasm.gz` files are served as
+compressed bytes. FIELD decompresses them and passes `application/wasm` responses to the browser's
+streaming compiler.
 
 ## The résumé PDF
 
@@ -103,13 +125,12 @@ it must be served from a **domain root**, not a sub-path.
 
 ### GitHub Pages (this is the target)
 
-`.github/workflows/deploy.yml` already does the work: on every push to `main` it checks out, sets
-up Node 20, runs `node build.mjs`, asserts every expected file exists and is non-empty, then
-publishes `dist/` with `actions/deploy-pages`. There is nothing to install, so a run takes seconds.
+GitHub Pages serves the built site from `gh-pages`. Run `node build.mjs` to produce the publishable
+files in `dist/`, including the vendored FIELD demo. There is nothing to install for this build.
 
 1. Create `JasmanTan1/portfolio` on GitHub and push `main`.
-2. **Settings → Pages → Build and deployment → Source: GitHub Actions.** (Not "Deploy from a
-   branch" — the workflow uses the Pages artifact API, which needs this setting.)
+2. **Settings → Pages → Build and deployment → Source: Deploy from a branch.** Select `gh-pages`
+   and `/(root)`.
 3. Settings → Pages → Custom domain: `jasmantan.com`. `dist/CNAME` is written by the build, so the
    setting survives every deploy. Tick **Enforce HTTPS** once the certificate is issued.
 4. In Cloudflare DNS for `jasmantan.com`, replace whatever the apex points at with the four GitHub

@@ -37,6 +37,12 @@ export const PROJECTS = [
     name: 'Kubrix',
     tagline: 'A browser remake of a Game-of-the-Year student title — playable in one click.',
     featured: true,
+    image: {
+      src: '/img/kubrix.png',
+      alt: 'Kubrix in the browser: a voxel waterfall level called Lunor Falls',
+      width: 1264,
+      height: 625,
+    },
     link: { href: 'https://kubrix.jasmantan.com', label: 'Play it' },
     problem:
       'Kubrix was built in 2019 by a nine-person DigiPen Singapore team on a custom C++ engine, and took First Place — the Claude Comair Grand Prize for Game of the Year — at the DigiPen Game Awards. I was one of its four programmers. It then became unrunnable: a Windows build, a 27 GB SVN repository and an engine nobody has compiled since.',
@@ -87,6 +93,22 @@ export const PROJECTS = [
     outcome:
       'Live from the home server through Cloudflare Tunnel: phones open /play, the TV opens /screen. One server process hosts one game at a time — it is an evening with friends, not a public multiplayer service.',
     stack: ['TypeScript', 'Fastify', 'Socket.IO', 'React', 'SQLite', 'Vite'],
+  },
+  {
+    id: 'field',
+    name: 'FIELD',
+    tagline: 'A fictional plant with an MES, ERP-lite and a pharma pack demo. Not validated GxP software.',
+    image: {
+      src: '/img/blog/building-mes-erp-browser/dashboard-gallery.webp',
+      alt: 'FIELD dashboard gallery showing shop-floor and office views',
+      width: 1440,
+      height: 790,
+    },
+    link: { href: '/field/', label: 'Try FIELD in your browser' },
+    problem: 'Show how a manufacturing order connects the shop floor to planning, stock, quality and cost.',
+    built: 'A simulated plant with operator controls, live dashboards, order traceability and a pharma batch walkthrough.',
+    outcome: 'The demo runs in the browser with PGlite and simulated plant data.',
+    stack: ['TypeScript', 'Kysely', 'PGlite', 'WebAssembly'],
   },
   {
     id: 'jhub',
