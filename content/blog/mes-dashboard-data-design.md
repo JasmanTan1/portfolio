@@ -1,6 +1,7 @@
 ---
 title: When an MES dashboard gets slower, start with the data design
 slug: mes-dashboard-data-design
+hero: /img/blog/mes-dashboard-data-design/hero.webp
 date: 2026-12-01
 order: 4
 summary: A database-agnostic MES demo (TypeScript + Kysely) on SQL Server and PostgreSQL. At 10M rows a summary-table design kept dashboard refreshes near 20 ms while the naive design reached 24 s; one core of good design beat six cores of bad; and archiving dead rows without maintenance made one case 40x slower.

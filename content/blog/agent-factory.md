@@ -1,6 +1,7 @@
 ---
 title: The Agent Factory: how one person ships many apps with a team of AI agents
 slug: agent-factory
+hero: /img/blog/agent-factory/hero.webp
 date: 2026-12-01
 order: 5
 summary: How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.

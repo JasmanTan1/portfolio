@@ -1,6 +1,7 @@
 ---
 title: The playlist sync that ran for six days
 slug: playlist-sync-six-days
+hero: /img/blog/playlist-sync-six-days/hero.webp
 date: 2026-10-16
 order: 3
 summary: A media server API quirk made my sync delete and recreate playlists on every pass. Nothing alerted me for six days. How I found it, fixed it in two passes, and added a 03:00 health check.
