@@ -1,0 +1,1 @@
+var o=self;self.addEventListener("message",t=>{let e=t,n=e.source;if(n&&(e.data.kind==="identify"&&e.ports[0]?.postMessage(n.id),e.data.kind==="route")){let{to:s,payload:a}=e.data;e.waitUntil(o.clients.get(s).then(i=>i?.postMessage({source:n.id,payload:a})))}});

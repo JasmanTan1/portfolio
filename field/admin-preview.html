@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · FIELD / MES r3</title>
+<style>
+/* FIELD / MES design system r3. Rule: the brand has no hue. Hue belongs to machine states. */
+*{box-sizing:border-box;margin:0}
+:root{--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace;--ink:#0C1016;--chalk:#F4F0E8}
+body{font:15px/1.4 var(--sans);-webkit-font-smoothing:antialiased}
+.dark{--bg:#0C1016;--sf:#151B24;--sf2:#1F2733;--ln:#323D4D;--tx:#F4F0E8;--mu:#A9B3C1;--pri:#F4F0E8;--pon:#0C1016;--bar:#F4F0E8;--bon:#0C1016;color-scheme:dark}
+.paper{--bg:#F2EEE6;--sf:#FFFDF8;--sf2:#E9E3D6;--ln:#CDC5B4;--tx:#12161C;--mu:#525C69;--pri:#12161C;--pon:#F4F0E8;--bar:#12161C;--bon:#F4F0E8;color-scheme:light}
+.dark,.paper{background:var(--bg);color:var(--tx)}
+/* states: --s bright (dark theme text, fills), --sd deep (paper text), --f fill, --so text on fill */
+.st-run{--s:#47C98B;--sd:#0B6238;--f:#47C98B;--so:#0C1016}
+.st-down{--s:#FF8A80;--sd:#B0131D;--f:#D0222B;--so:#FFFFFF}
+.st-setup{--s:#F6B73C;--sd:#7A4D00;--f:#F6B73C;--so:#0C1016}
+.st-idle{--s:#6CB0FF;--sd:#1552B0;--f:#6CB0FF;--so:#0C1016}
+.st-off{--s:#AEB7C4;--sd:#444E5C;--f:#8D98A8;--so:#0C1016}
+.st-block{--s:#BBA7FF;--sd:#5335BF;--f:#BBA7FF;--so:#0C1016}
+.st-plan{--s:#AEB7C4;--sd:#444E5C;--f:#3A4556;--so:#F4F0E8}
+[class*="st-"]{--sc:var(--sd);--tint:color-mix(in srgb,var(--sd) 11%,var(--sf))}
+.dark [class*="st-"],.dark[class*="st-"]{--sc:var(--s);--tint:color-mix(in srgb,var(--s) 15%,var(--sf))}
+.fill{background:var(--f);color:var(--so)}
+.fill.st-off{background:repeating-linear-gradient(135deg,#8D98A8 0 10px,#7C8797 10px 20px)}
+.sc{color:var(--sc)}.tint{background:var(--tint)}
+/* utils */
+.fx{display:flex}.col{flex-direction:column}.ac{align-items:center}.as{align-items:flex-start}.ae{align-items:flex-end}.ab{align-items:baseline}.jb{justify-content:space-between}.je{justify-content:flex-end}.jc{justify-content:center}.gr{flex:1;min-width:0;min-height:0}.wr{flex-wrap:wrap}.ml{margin-left:auto}
+.g{display:grid}.g2{gap:2px}.g4{gap:4px}.g6{gap:6px}.g8{gap:8px}.g10{gap:10px}.g12{gap:12px}.g16{gap:16px}.g20{gap:20px}.g24{gap:24px}
+.mu{color:var(--mu)}.mono{font-family:var(--mono)}.num{font-variant-numeric:tabular-nums}.b{font-weight:700}.xb{font-weight:800}.r{text-align:right}.c{text-align:center}.nw{white-space:nowrap}.el{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rel{position:relative}.hid{overflow:hidden}
+.k{font-size:.74em;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--mu)}
+.s12{font-size:12px}.s13{font-size:13px}.s14{font-size:14px}.s16{font-size:16px}.s18{font-size:18px}.s20{font-size:20px}.s24{font-size:24px}.s28{font-size:28px}.s32{font-size:32px}.s40{font-size:40px}.s48{font-size:48px}.s64{font-size:64px}
+.lh1{line-height:1}.tight{letter-spacing:-.02em}
+a{color:inherit}
+/* icons (mask, currentColor) */
+.i{display:inline-block;width:1.15em;height:1.15em;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;vertical-align:-.2em}
+.i-run{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 4.5v15l12.5-7.5z' fill='%23000'/%3E%3C/svg%3E")}
+.i-down{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 6l12 12M18 6 6 18' fill='none' stroke='%23000' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-setup{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-idle{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='8' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-plan{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8.5 5v14M15.5 5v14' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-off{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19v-2M10 19v-6M15 19v-10M20 19V5M3 3l18 18' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-block{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12h13m-5-5 5 5-5 5M20 5v14' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-starve{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 5v14m4-7h13m-5-5 5 5-5 5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='3 1'/%3E%3C/svg%3E")}
+.i-lock{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='5' y='11' width='14' height='10' rx='2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 8 0v3' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-warn{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.5 22 20H2z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 10v4.5M12 17.3v.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-check{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-x{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 6l12 12M18 6 6 18' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-user{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='8' r='4' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-printer{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 8V3h10v5M7 17H4.5A1.5 1.5 0 0 1 3 15.5v-6A1.5 1.5 0 0 1 4.5 8h15A1.5 1.5 0 0 1 21 9.5v6a1.5 1.5 0 0 1-1.5 1.5H17M7 14h10v7H7z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-label{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12V4h8l10 10-8 8z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='7.6' cy='8.6' r='1.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-box{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-pallet{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 17h18M3 21h18M5 17v4M12 17v4M19 17v4M6 5h12v9H6z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-scan{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 6v12M8 6v12M11 6v12M15 6v12M17.5 6v12M20.5 6v12' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-tool{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 4h14v5H5zM9 9v4h6V9M4 17h16v3H4z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-wifi{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5v.1' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-clock{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 7v5l3.5 2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-search{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='6.5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 16l5 5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-home{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-chev{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-gear{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='6' r='2.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='10' cy='12' r='2.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='18' cy='18' r='2.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-moon{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-globe{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-export{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M4 20h16' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-refresh{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 12a8 8 0 1 1-2.6-5.9M20 4v5h-5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-bell{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-plus{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-history{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 12a9 9 0 1 0 3-6.7M3 4v5h5M12 7v5l3 2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-bolt{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h7l-1 8 9-12h-7z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-link{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-info{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 11v6M12 7.4v.2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-mail{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 6h18v12H3zM3 7l9 6 9-6' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-db{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-phone{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='7' y='2' width='10' height='20' rx='2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 18h2' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-tv{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='4' width='20' height='13' rx='1.5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M8 21h8M12 17v4' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-chart{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-9' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-up{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 20V5M6 11l6-6 6 6' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' /%3E%3C/svg%3E")}
+.i-trash{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-list{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 6h12M8 12h12M8 18h12M4 6v.1M4 12v.1M4 18v.1' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-grid{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.i-file{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+/* brand */
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:800;letter-spacing:.14em;font-size:14px;white-space:nowrap}
+.brand i{width:16px;height:16px;border:2.5px solid currentColor;position:relative;flex:none}
+.brand i:after{content:"";position:absolute;inset:3px;background:currentColor}
+.brand b{opacity:.45;font-weight:400;margin:0 -3px}
+/* surfaces */
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:16px}
+.card.flat{background:transparent}
+.hr{height:1px;background:var(--ln);flex:none}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 8px;border-radius:99px;font-weight:700;font-size:.86em;white-space:nowrap;background:var(--tint,var(--sf2));color:var(--sc,var(--tx));border:1px solid color-mix(in srgb,var(--sc,var(--ln)) 45%,transparent)}
+.chip.sq{border-radius:6px}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:1.6em;height:1.6em;padding:0 .45em;border-radius:99px;background:var(--sf2);font-size:.78em;font-weight:800;font-variant-numeric:tabular-nums}
+.badge.hot{background:#D0222B;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:0 16px;border-radius:8px;border:1.5px solid var(--ln);background:var(--sf2);color:var(--tx);font:700 1em var(--sans);white-space:nowrap;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--pri);color:var(--pon);border-color:var(--pri)}
+.btn.ghost{background:transparent}
+.btn.warn{border-color:var(--sc);color:var(--sc);background:var(--tint)}
+.btn.off{opacity:.45}
+.btn.t{min-height:72px;font-size:22px;border-radius:12px;padding:0 22px;border-width:2px}
+.btn.m{min-height:56px;font-size:18px;border-radius:10px}
+.btn.sm{min-height:30px;padding:0 10px;font-size:13px;border-radius:6px}
+:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
+.bar{height:10px;border-radius:99px;background:var(--sf2);position:relative;overflow:hidden}
+.bar>span{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--sc,var(--tx))}
+.bar.t80:after{content:"";position:absolute;left:80%;top:0;bottom:0;width:2px;background:var(--tx);opacity:.7}
+.av{width:44px;height:44px;border-radius:50%;background:var(--sf2);border:2px solid var(--ln);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;flex:none}
+.why{border:1px dashed var(--mu);border-radius:8px;padding:10px 12px;font-size:13px;background:color-mix(in srgb,var(--sf2) 50%,transparent)}
+.why code,.code{font:12.5px/1.5 var(--mono)}
+table.tb{width:100%;border-collapse:collapse;font-size:13px}
+.tb th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700;padding:7px 10px;border-bottom:1.5px solid var(--ln);white-space:nowrap;background:var(--sf)}
+.tb td{padding:7px 10px;border-bottom:1px solid color-mix(in srgb,var(--ln) 60%,transparent);white-space:nowrap;vertical-align:middle}
+.tb td.r,.tb th.r{text-align:right;font-variant-numeric:tabular-nums}
+.tb tr.sel td{background:var(--sf2)}
+.tb .ix{color:var(--mu);font:11px var(--mono);width:28px}
+/* storyboard page */
+.board{padding:28px 32px 60px;min-width:max-content}
+.board>header{display:flex;align-items:center;gap:20px;margin-bottom:22px}
+.board h1{font-size:26px;letter-spacing:-.02em}
+.cap{display:flex;align-items:baseline;gap:12px;margin:26px 0 12px;font-size:15px}
+.cap b{font:800 13px var(--mono);background:var(--tx);color:var(--bg);padding:3px 8px;border-radius:4px}
+.cap strong{font-size:17px}
+.frame{position:relative;overflow:hidden;border-radius:6px;box-shadow:0 0 0 10px #05070A,0 0 0 11px #3A4556,0 24px 50px -12px rgba(0,0,0,.45);margin:10px 10px 0;flex:none}
+.f-term{width:1280px;height:800px;font-size:20px;line-height:1.25}
+.f-desk{width:1440px;height:900px;box-shadow:0 0 0 1px var(--ln),0 24px 50px -16px rgba(0,0,0,.35);margin:0}
+.f-wall{width:1920px;height:1080px;box-shadow:0 0 0 16px #05070A,0 0 0 17px #3A4556,0 30px 60px -12px rgba(0,0,0,.5);margin:16px 16px 0}
+.f-phone{width:390px;height:844px;border-radius:38px;box-shadow:0 0 0 9px #05070A,0 0 0 10px #3A4556,0 24px 50px -12px rgba(0,0,0,.45);font-size:16px}
+.gloss{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 28px;max-width:1280px;margin-top:34px;font-size:13.5px}
+.gloss b{display:block}
+/* ---------- terminal ---------- */
+.th{height:104px;display:flex;background:var(--sf);border-bottom:1px solid var(--ln)}
+.th .ms{width:400px;padding:12px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.th .ms .k{color:inherit;font-size:14px}
+.th .ms .w{font-size:36px;font-weight:800;letter-spacing:-.01em;line-height:1;display:flex;align-items:center;gap:12px}
+.th .ms .w .tm{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700}
+.th .cr{flex:1;padding:12px 18px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;border-right:1px solid var(--ln)}
+.th .cr .k,.th .sy .k{font-size:14px}
+.op{display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px;border-radius:99px;background:var(--sf2);border:1.5px solid var(--ln);height:54px}
+.op .n{font-size:17px;font-weight:700;line-height:1.15}.op .m{font-size:14px;color:var(--mu);line-height:1.15}
+.op.empty{border-style:dashed;background:transparent;padding-left:14px;color:var(--mu);font-weight:700;font-size:17px}
+.th .sy{width:236px;padding:12px 18px;display:flex;flex-direction:column;justify-content:space-between;font-size:16px}
+.tbd{height:600px;padding:16px 20px;position:relative}
+.tba{height:96px;padding:12px 20px;display:flex;gap:12px;border-top:1px solid var(--ln);background:var(--sf)}
+.tba .btn{flex:1}
+.f-term .card{padding:18px 20px;border-radius:14px}
+.f-term .k{font-size:14px}
+.row{display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.row:last-child{border-bottom:0}
+.row .t{font-weight:700}.row .m{font-size:16px;color:var(--mu)}
+.tick{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none;border:2px solid var(--ln);font-size:20px}
+.tick.ok{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.crate{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.crate i{aspect-ratio:1;border-radius:4px;background:var(--sf2);border:1px solid var(--ln)}
+.crate i.on{background:var(--tx);border-color:var(--tx)}
+.crate i.last{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--tx)}
+.seg{display:flex;gap:3px}.seg i{flex:1;height:22px;border-radius:3px;background:var(--sf2);border:1px solid var(--ln)}.seg i.on{background:var(--tx);border-color:var(--tx)}.seg i.cur{border:2px solid var(--tx)}
+.sheet{position:absolute;inset:0;background:rgba(5,7,10,.72);display:flex;align-items:center;justify-content:center;z-index:5}
+.sheet>div{background:var(--sf);border:1.5px solid var(--ln);border-radius:18px;padding:26px 28px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.pad{display:grid;grid-template-columns:repeat(3,76px);gap:8px}
+.pad span{height:60px;border-radius:10px;background:var(--sf2);border:1.5px solid var(--ln);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700}
+.pin{display:flex;gap:10px}.pin i{width:18px;height:18px;border-radius:50%;border:2px solid var(--tx)}.pin i.on{background:var(--tx)}
+.tile{border-radius:14px;border:2px solid var(--ln);background:var(--sf2);padding:14px 16px;display:flex;flex-direction:column;justify-content:space-between;min-height:104px;font-weight:700}
+.tile.sel{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.tile .i{font-size:30px}
+/* printed label */
+.lbl{background:#fff;color:#000;border-radius:4px;padding:12px 14px;font:700 13px/1.25 var(--sans);position:relative;overflow:hidden}
+.lbl .big{font-size:30px;font-weight:800;line-height:1}
+.lbl .demo{position:absolute;right:12px;top:10px;background:#000;color:#fff;font-size:10px;letter-spacing:.1em;padding:2px 4px}
+.lbl .band{background:#000;color:#fff;padding:2px 8px;letter-spacing:.12em;font-size:12px;display:inline-block}
+.lbl hr{border:0;border-top:2px solid #000;margin:7px 0}
+/* ---------- desk shell ---------- */
+.dh{height:56px;background:var(--bar);color:var(--bon);display:flex;align-items:center;gap:18px;padding:0 20px}
+.dh .ttl{font-size:17px;font-weight:700}
+.dh .kp{display:flex;gap:22px;margin-left:auto;font-size:12px}
+.dh .kp b{display:block;font-size:17px;font-variant-numeric:tabular-nums;line-height:1.1}
+.dh .ib{width:34px;height:34px;border-radius:8px;border:1.5px solid color-mix(in srgb,var(--bon) 30%,transparent);display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+.dh .lang{height:34px;padding:0 10px;border-radius:8px;border:1.5px solid color-mix(in srgb,var(--bon) 30%,transparent);display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13px}
+.dt{height:44px;display:flex;align-items:stretch;gap:4px;padding:0 20px;background:var(--sf);border-bottom:1px solid var(--ln);font-size:14px;font-weight:700}
+.dt span{display:flex;align-items:center;gap:7px;padding:0 12px;color:var(--mu);border-bottom:3px solid transparent}
+.dt span.on{color:var(--tx);border-bottom-color:var(--tx)}
+.df{height:44px;display:flex;align-items:center;gap:8px;padding:0 20px;border-bottom:1px solid var(--ln);font-size:13px}
+.dd{height:30px;padding:0 10px;border:1.5px solid var(--ln);border-radius:6px;display:inline-flex;align-items:center;gap:8px;background:var(--sf);font-weight:600}
+.dd:after{content:"";border:4px solid transparent;border-top-color:var(--mu);margin-top:4px}
+.dd.plain:after{display:none}
+.db{height:724px;padding:16px 20px;overflow:hidden}
+.dft{height:32px;display:flex;align-items:center;gap:18px;padding:0 20px;border-top:1px solid var(--ln);font-size:12px;color:var(--mu);background:var(--sf)}
+.cd{display:inline-block;width:64px;height:4px;border-radius:9px;background:var(--sf2);position:relative;overflow:hidden;vertical-align:middle;margin-left:6px}
+.cd:after{content:"";position:absolute;inset:0 30% 0 0;background:var(--tx)}
+.f-desk .card{padding:14px 16px}
+.f-desk h3{font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.f-desk h3 .mu{font-weight:500}
+.mt{border-radius:8px;border:1px solid var(--ln);background:var(--sf);padding:12px 14px 12px 18px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:5px;font-size:13px}
+.mt:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--f)}
+.mt.loud{background:var(--f);color:var(--so);border-color:transparent}
+.mt.loud .mu{color:inherit;opacity:.9}
+.mt.st-off{background:repeating-linear-gradient(135deg,var(--sf) 0 9px,var(--sf2) 9px 18px)}
+.leg{display:flex;gap:14px;font-size:12px;font-weight:600;flex-wrap:wrap}
+.leg span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:12px;height:12px;border-radius:3px;background:var(--f);flex:none}
+.stat b{display:block;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.side{width:216px;border-right:1px solid var(--ln);background:var(--sf);padding:14px 10px;display:flex;flex-direction:column;gap:2px;font-size:14px;font-weight:600}
+.side span{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:7px;color:var(--mu)}
+.side span.on{background:var(--tx);color:var(--bg)}
+.side span .badge{margin-left:auto}
+.side span.on .badge{background:color-mix(in srgb,var(--bg) 22%,transparent);color:inherit}
+.diff{font:12.5px/1.7 var(--mono);border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.diff div{padding:0 12px;white-space:pre}
+.diff .a{background:color-mix(in srgb,#0B6238 14%,var(--sf))}.diff .d{background:color-mix(in srgb,#B0131D 12%,var(--sf))}
+.diff .h{background:var(--sf2);font-weight:700}
+/* ---------- wall ---------- */
+.wh{height:96px;display:flex;align-items:center;gap:36px;padding:0 40px;border-bottom:2px solid var(--ln)}
+.wg{height:752px;padding:20px 28px 20px 40px;display:grid;grid-template-rows:repeat(3,1fr);gap:16px}
+.wl{display:grid;grid-template-columns:64px repeat(4,1fr);gap:16px}
+.wl>.ln{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:26px;font-weight:800;letter-spacing:.08em;color:var(--mu);border-left:4px solid var(--ln)}
+.wt{border-radius:16px;background:var(--sf);border:2px solid var(--ln);padding:16px 22px 16px 30px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;white-space:nowrap}
+.wt:before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:var(--f)}
+.wt .nm{font-size:44px;font-weight:800;line-height:1;letter-spacing:-.01em}
+.wt .tm{font-size:44px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.wt .sw2{font-size:66px;font-weight:800;line-height:1;display:flex;align-items:center;gap:16px;color:var(--s);letter-spacing:-.01em}
+.wt .sub{font-size:30px;font-weight:600;color:var(--mu);line-height:1.1;overflow:hidden;text-overflow:ellipsis}
+.wt.loud{background:var(--f);border-color:var(--f);color:var(--so)}
+.wt.loud .sw2,.wt.loud .sub{color:inherit}
+.wt.loud:before{display:none}
+.wt.st-off{background:repeating-linear-gradient(135deg,#151B24 0 14px,#1F2733 14px 28px)}
+.wt .esc{position:absolute;right:16px;bottom:14px;background:#fff;color:#B0131D;font-size:26px;font-weight:800;padding:4px 14px;border-radius:8px;display:flex;align-items:center;gap:8px}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,138,128,0)}50%{box-shadow:0 0 0 12px rgba(255,138,128,.55)}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;box-shadow:0 0 0 8px rgba(255,138,128,.55)}}
+.wf{height:231px;border-top:2px solid var(--ln);display:grid;white-space:nowrap;grid-template-columns:repeat(3,minmax(0,1fr)) 420px;background:var(--sf)}
+.wf>div{min-width:0;padding:16px 24px;border-right:2px solid var(--ln);display:flex;flex-direction:column;justify-content:space-between}
+.wf .ta{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:end}
+.wf .ta b{display:block;font-size:64px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.wf .ta span{font-size:24px;font-weight:700;color:var(--mu);letter-spacing:.06em}
+.wf .tv{height:16px;border-radius:9px;background:var(--sf2);position:relative}
+.wf .tv i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:var(--tx)}
+.stale .wg,.stale .wf{filter:grayscale(1) brightness(.6)}
+.staleb{position:absolute;left:0;right:0;top:96px;height:120px;background:#F6B73C;color:#0C1016;display:flex;align-items:center;justify-content:center;gap:30px;font-size:64px;font-weight:800;letter-spacing:.02em;z-index:3}
+/* ---------- phone ---------- */
+.ph{height:100%;display:flex;flex-direction:column}
+.ph .sb{height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 28px 6px;font-size:14px;font-weight:700}
+.ph .nav{height:76px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border-top:1px solid var(--ln);background:var(--sf);padding-bottom:16px}
+.ph .nav span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:700;color:var(--mu);position:relative}
+.ph .nav span.on{color:var(--tx)}
+.ph .nav .i{font-size:22px}
+.ph .nav .badge{position:absolute;top:8px;left:54%;font-size:10px}
+.ph .bd{flex:1;min-height:0;padding:12px 16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.ph .btn{min-height:56px;font-size:17px;border-radius:12px}
+/* wall tile v2: state flag on the left holds the icon */
+.wt{padding:0;flex-direction:row;justify-content:flex-start}
+.wt:before{display:none}
+.wt .fl{width:72px;display:flex;align-items:center;justify-content:center;font-size:46px;flex:none}
+.wt.loud .fl{background:rgba(0,0,0,.2)}
+.wt .bd{flex:1;min-width:0;padding:16px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.wt .nm,.wt .tm{font-size:40px}
+.wt .sw2{font-size:60px}
+.wt .sub{font-size:24px}
+.wt .esc{position:static;font-size:24px;padding:2px 12px;flex:none}
+.mt.loud .sc{color:inherit}
+.loud .bar{background:rgba(0,0,0,.28)}.loud .bar>span{background:currentColor}
+.bul{height:8px;border-radius:9px;background:var(--sf2);position:relative}
+.bul i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:var(--tx)}
+.bul:after{content:"";position:absolute;right:0;top:-3px;bottom:-3px;width:2px;background:var(--mu)}
+.loud .bul{background:rgba(0,0,0,.28)}.loud .bul i{background:currentColor}.loud .bul:after{background:currentColor}
+.tb.cm th,.tb.cm td{padding:6px 5px}
+.frac{display:inline-flex;flex-direction:column;align-items:center;font-variant-numeric:tabular-nums;font-weight:700}
+.frac span:first-child{border-bottom:2px solid var(--tx);padding:0 8px 3px}
+.frac span:last-child{padding:3px 8px 0}
+.frac small{font-weight:500;color:var(--mu);font-size:12px}
+.sheetp{background:#fff;color:#12161C;box-shadow:0 2px 0 var(--ln),0 18px 40px -18px rgba(0,0,0,.35);border:1px solid var(--ln)}
+.tl{position:relative;padding-left:22px;border-left:2px solid var(--ln);margin-left:6px}
+.tl>div{position:relative;padding-bottom:14px}
+.tl>div:before{content:"";position:absolute;left:-29px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--sf);border:2.5px solid var(--tx)}
+.heat td{text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.frac span{white-space:nowrap}
+.hb{display:inline-flex;gap:2px;align-items:flex-end;height:18px}.hb i{width:4px;border-radius:1px;background:var(--tx);height:100%}.hb i.m{background:transparent;border:1px solid var(--mu);height:40%}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--ln);font-size:13px}.kv>span:first-child{color:var(--mu)}.kv>span:last-child{font-weight:700;text-align:right}
+.tree div{padding:5px 0 5px 10px;border-left:2px solid var(--ln);margin-left:6px;font-size:13px}.tree b{display:block;padding:5px 0;font-size:13px}
+.sw3{width:44px;height:24px;border-radius:12px;border:2px solid var(--mu);position:relative;flex:none;display:inline-block}.sw3:after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--mu)}
+.sw3.on{background:var(--tx);border-color:var(--tx)}.sw3.on:after{left:22px;background:var(--bg)}
+.inp{border:1.5px solid var(--tx);border-radius:7px;padding:6px 10px;font-weight:700;background:var(--sf);display:inline-flex;align-items:center;gap:6px;min-height:34px}
+.hubc{border:1px solid var(--ln);border-radius:12px;background:var(--sf);padding:16px 18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;position:relative}
+.hubc.soon{border-style:dashed;background:transparent}.hubc.soon>*{opacity:.72}
+.hubc .pv{height:74px;border-radius:8px;overflow:hidden;display:flex;gap:4px;padding:8px;align-items:stretch}
+.hubc .pv i{flex:1;border-radius:3px}
+.sw4{display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:10px;overflow:hidden;font-size:12px}
+.sw4 b{height:64px;display:flex;align-items:flex-end;padding:8px 10px;font-size:13px}
+.sw4 span{padding:6px 10px;background:var(--sf);display:flex;justify-content:space-between;gap:6px}
+a.lnk{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pbig{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+
+/* Native-size device views and operable controls */
+body.device-preview{overflow:hidden}
+.device-preview .frame{margin:0;box-shadow:none;border-radius:0}
+.cap .btn{margin-left:8px}
+button{color:inherit;font:inherit;cursor:pointer}
+button:disabled{cursor:default}
+.btn:disabled{opacity:.55}
+.f-term :is(button,a,input,select){min-width:56px;min-height:56px}
+.f-phone :is(button,a,input,select){min-width:44px;min-height:44px}
+.op{height:56px;text-align:left;white-space:nowrap}
+.th .cr{padding-inline:12px}
+.th .sy{width:178px;flex:none}
+.tba .btn{padding-inline:14px}
+.f-term .field,.f-phone .field,.f-desk .field{font:inherit;color:inherit;background:var(--sf2);border:1.5px solid var(--mu);border-radius:8px;padding:8px 12px;max-width:100%}
+.f-term label,.f-desk label{display:grid;gap:5px}
+.f-term .key{width:76px;height:60px;border-radius:10px;background:var(--sf2);border:1.5px solid var(--ln);font-size:24px;font-weight:700}
+.tile{text-align:left}
+dialog.sheet{margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;color:var(--tx)}
+dialog.sheet:not([open]){display:none}
+.dt a{display:flex;align-items:center;gap:7px;padding:0 12px;color:var(--mu);border-bottom:3px solid transparent;text-decoration:none}
+.dt a[aria-current]{color:var(--tx);border-bottom-color:var(--tx)}
+.dt .badge{padding:0 .45em;color:#fff;border:0}
+.dft a:focus-visible,.dt a:focus-visible{outline-offset:-3px}
+.hubc.soon>*{opacity:1}
+.ph .nav a,.ph .nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:700;color:var(--mu);position:relative;text-decoration:none;background:none;border:0}
+.ph .nav [aria-current]{color:var(--tx);text-decoration:underline;text-underline-offset:4px}
+.ph .nav .badge.hot{color:#fff;padding:0 .45em}
+.ph .nav :focus-visible{outline-offset:-4px}
+.ph .bd{gap:10px}
+.ph .back{padding:0;flex:none}
+.ph .nav{flex:none}
+.st-starve{--s:#99A9FF;--sd:#3D429D;--f:#99A9FF;--so:#0C1016}
+.st-lock{--s:#FFABE1;--sd:#832264;--f:#FFABE1;--so:#0C1016}
+.st-block{--pattern:repeating-linear-gradient(90deg,transparent 0 10px,#0C101633 10px 13px)}
+.st-starve{--pattern:radial-gradient(#0C10164d 1.5px,transparent 1.5px);background-size:8px 8px}
+.st-lock{--pattern:repeating-linear-gradient(45deg,transparent 0 9px,#0C10164d 9px 12px)}
+.fill:is(.st-block,.st-starve,.st-lock),.sw,.mt::before,.state-sample,.state-mark{
+    background-color:var(--f);background-image:var(--pattern);background-size:inherit
+}
+.fill.st-starve,.st-starve .sw,.st-starve::before,.st-starve.state-sample,.st-starve.state-mark{background-size:8px 8px}
+.state-mark{color:var(--so);padding:2px 4px;border-radius:4px}
+.st-plan{--f:#8492A5;--so:#0C1016;--pattern:repeating-linear-gradient(0deg,transparent 0 5px,#0C1016 5px 6px)}
+.barcode{display:block;width:100%;height:36px;fill:#000;background:#fff}
+.evidence{max-width:1440px;margin-top:26px}
+.evidence .tb td{white-space:normal}
+.evidence h2{margin-bottom:10px}
+.evidence summary{padding:9px 0;font-weight:700;cursor:pointer}
+.data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.op{text-decoration:none}.op .n,.op .m{display:block}
+.th .service{display:inline-flex;align-items:center;gap:5px;min-height:28px;min-width:56px;color:inherit}
+.th .sy{padding:4px 12px;position:relative}
+.th .sy>div:nth-child(1) .service,.th .sy>div:nth-child(2) .service{min-height:56px}
+.th .sy>div:nth-child(1){height:56px}
+.th .sy>div:nth-child(2){position:absolute;top:45px;left:12px}
+.th .sy>div:nth-child(3){position:absolute;bottom:2px;right:12px;font-size:12px}
+.th .sy>div:nth-child(3) .mu{display:none}
+.th .sy>div:nth-child(3){left:12px}
+.th .sy>div:nth-child(3) .term-scenario{display:inline;font-size:11px;text-align:left;line-height:1.05;margin-right:4px}
+.report-option{min-height:38px;border-top:1px solid var(--ln);align-items:center;cursor:pointer}
+.f-desk .report-option{grid-template-columns:24px 1fr;gap:10px}
+.report-option input{appearance:none;display:grid;place-content:center;width:22px;height:22px;margin:0;
+    border:2px solid var(--mu);border-radius:4px;background:var(--sf);cursor:pointer}
+.report-option input:checked{background:var(--tx);border-color:var(--tx);color:var(--bg)}
+.report-option input:checked::after{content:"✓";font-weight:800}
+.report-extras{padding-top:10px}
+@media print {
+  body:has(.sheetp) *{visibility:hidden}
+  body:has(.sheetp) .sheetp,body:has(.sheetp) .sheetp *{visibility:visible}
+  body:has(.sheetp) .sheetp{position:absolute;inset:0;margin:0}
+  body:has(.sheetp) .sheetp [hidden]{display:none}
+}
+.th .sy>div:nth-child(2) .service{height:56px;align-items:flex-start;padding-top:16px}
+.th .sy>div:nth-child(1) .service{align-items:flex-start;padding-top:10px}
+.terminal-body{height:100%}
+.f-term .btn.adjust{width:56px;padding:0}
+.f-term .action-grid .btn{justify-content:flex-start}
+.reason-choice{display:flex;justify-content:flex-start;width:100%;margin-top:7px}
+.f-term .btn.m[aria-pressed="true"]{background:var(--tx);color:var(--bg)}
+/* Fit 12 fixed tiles at 1920 × 1080; every state word has its own full-width line. */
+.wh{height:100px;gap:28px;padding:0 28px}
+.wall-heading{font-size:54px;font-weight:800;letter-spacing:-.025em}
+.wg{height:716px;gap:14px;padding:14px 24px}
+.wl{grid-template-columns:38px repeat(4,minmax(0,1fr));gap:14px}
+.wl>.ln{font-size:22px}
+.wt .bd{padding:13px 16px}
+.wt .nm{font-size:54px}
+.wt .tm{font-size:48px}
+.wt .sw2{font-size:60px;letter-spacing:-.045em}
+.wt .sub{font-size:35px;white-space:normal;overflow:visible}
+.wt .state-mark{font-size:34px;display:flex;align-items:center}
+.wt.st-run{border-color:var(--s)}
+.wt.st-run .state-mark,.wt.loud .state-mark{background:transparent;color:inherit}
+.wt.st-run .state-mark{color:var(--s)}
+.wf{height:136px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}
+.wf>div{padding:10px 22px}
+.wall-foot-title{font-size:25px;font-weight:800;line-height:1.1}
+.wall-output{font-size:45px;font-weight:800;line-height:1.1;letter-spacing:-.035em;white-space:nowrap}
+.wall-output .goal,.wall-output small{font-size:30px;color:var(--mu)}
+.wall-escalation{height:128px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;
+    padding:0 26px;gap:16px;color:#fff;background:#B0131D;font-size:92px;font-weight:800;line-height:1;
+    text-align:center;letter-spacing:-.045em}
+.stale .wh{background:#F6B73C;color:#0C1016}
+.stale .wh .mu{color:inherit}
+.stale .wall-escalation{background:var(--sf2)}
+.wall-exception-grid{display:grid;gap:12px;padding:14px 28px}
+.wall-exception{display:grid;grid-template-columns:.9fr 1.3fr .9fr .9fr .52fr;align-items:center;gap:18px;
+    height:218px;padding:8px 28px;background:var(--sf);border-inline-start:10px solid var(--s);
+    font-size:92px;font-weight:800;letter-spacing:-.045em;line-height:1}
+.wall-exception strong{font:inherit;line-height:.95}
+.wall-exception .num{font-size:76px}
+.ph .phone-tile{min-height:66px;padding:6px 12px;gap:3px}
+.ph .phone-tile .i{font-size:22px}
+.phone-print{min-height:49px;border-bottom:1px solid var(--ln)}
+.phone-print:last-child{border-bottom:0}
+.ph [data-reprint] label{display:grid;gap:5px}
+.ph [data-reprint] output:empty{display:none}
+.config-flow{margin-top:16px;padding:14px;border:1px solid var(--ln);border-radius:8px}
+.config-flow .config-op{grid-column:1/-1}
+.config-actions{margin:14px 0 10px}
+.config-preview p{margin:6px 0}
+
+</style></head>
+<body class="paper"><p style="padding:12px 24px;font-weight:700">R3 configuration replay · WO-2048 fixture · <a href="admin.html?view=master">Return to live master data</a></p>
+<div class="board"><header><span class="brand"><i></i>FIELD<b>/</b>MES</span><h1>MES admin: configure and debug</h1><span class="mu">1440 × 900 · paper theme · one hub, seven tools</span><span class="fx g8" style="margin-left:24px"><a class="btn sm ghost" href="hub.html"><i class="i i-home " aria-hidden="true"></i>Hub</a><a class="btn sm ghost" href="design-system.html"><i class="i i-grid " aria-hidden="true"></i>Design system</a></span></header><div class="cap"><b>A</b><strong>Overview</strong><span class="mu">The admin hub: six tools, system health, today's events and the unpublished draft, on one page.</span></div><div id="overview" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview" aria-current=page><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="db" style="height:768px"><div class="g g16" style="grid-template-columns:minmax(0,1fr) 420px;height:100%"><div class="fx col g12"><div class="fx ac g10"><span class="inp gr" style="font-weight:500;color:var(--mu)"><i class="i i-search " aria-hidden="true"></i> Search settings, terminals, messages, people…</span><span class="mu s13">Press / to search</span></div>
+<div class="g g12 gr" style="grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr"><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-db " aria-hidden="true"></i></span><span class="b s16 gr">Master data</span><span class="chip st-setup"><i class="i i-warn " aria-hidden="true"></i>Draft</span></div><div class="mu s13">Routings, HU sizes, label sets, reasons, shifts, tools</div><div class="gr"></div><div class="b s13 num">9 editor areas · draft v59 has 1 change</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-tv " aria-hidden="true"></i></span><span class="b s16 gr">Terminals</span><span class="badge hot">1</span></div><div class="mu s13">Heartbeat, version, offline queue, printer, scanner</div><div class="gr"></div><div class="b s13 num">11 online · Press 06 offline 0:11</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-mail " aria-hidden="true"></i></span><span class="b s16 gr">Messages</span><span class="badge hot">2</span></div><div class="mu s13">Inbound orders, outbound confirmations, retry</div><div class="gr"></div><div class="b s13 num">1 rejection · 1 acknowledgement unknown</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-history " aria-hidden="true"></i></span><span class="b s16 gr">Versions</span></div><div class="mu s13">Every publish, with a diff and a note</div><div class="gr"></div><div class="b s13 num">v58 live since 07:41</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-list " aria-hidden="true"></i></span><span class="b s16 gr">Audit log</span></div><div class="mu s13">Who changed what, old and new value</div><div class="gr"></div><div class="b s13 num">Reason, packing, tooling and scrap revisions</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-bolt " aria-hidden="true"></i></span><span class="b s16 gr">Simulator</span></div><div class="mu s13">Break things on purpose and watch the reaction</div><div class="gr"></div><div class="b s13 num">Demo only · injected replay</div></div></div>
+<div class="card"><h3>Today's events <span class="mu">· things an admin should know about</span></h3><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">10:38</span><span class="st-down sc"><i class="i i-down " aria-hidden="true"></i></span><span class="gr s13"><b>ERP partial confirmation rejected</b> · WO-2045 · "Order is technically complete"</span></div><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">10:36</span><span class="st-setup sc"><i class="i i-warn " aria-hidden="true"></i></span><span class="gr s13"><b>ERP acknowledgement unknown</b> · WO-2048 · through crate 24</span></div><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">10:31</span><span class="st-off sc"><i class="i i-off " aria-hidden="true"></i></span><span class="gr s13"><b>Press 06 terminal offline</b> · local queue unavailable</span></div><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">08:52</span><span class="st-lock sc"><i class="i i-lock " aria-hidden="true"></i></span><span class="gr s13"><b>Tool override</b> · D-05/L02 +500 strokes · Maya Okafor</span></div><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">07:41</span><span class="st-run sc"><i class="i i-check " aria-hidden="true"></i></span><span class="gr s13"><b>Config v58 published</b> · "Add scrap reason Burr" · Sara Lind</span></div><div class="fx g10" style="padding:7px 0;border-top:1px solid var(--ln)"><span class="num mu s13" style="width:44px">06:58</span><span class="st-setup sc"><i class="i i-printer " aria-hidden="true"></i></span><span class="gr s13"><b>Printer ZT-L1-B ribbon low</b> · cleared 07:10</span></div></div></div>
+<div class="fx col g12"><div class="card"><h3>System health</h3><div class="kv"><span>App server</span><span><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> up 41 days</span></span></div><div class="kv"><span>Database</span><span><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> 12 ms</span></span></div><div class="kv"><span>ERP link</span><span><span class="st-setup sc b nw"><i class="i i-warn " aria-hidden="true"></i> 1 rejected · 1 unknown</span></span></div><div class="kv"><span>Label printers</span><span><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> 5 of 5</span></span></div><div class="kv"><span>Machine signals</span><span><span class="st-setup sc b nw"><i class="i i-warn " aria-hidden="true"></i> 11 of 12</span></span></div><div class="kv"><span>Last backup</span><span><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> 02:00</span></span></div></div>
+<div class="card gr fx col"><h3>Draft v59 <span class="ml"><span class="chip st-setup"><i class="i i-warn " aria-hidden="true"></i>Not published</span></span></h3><div class="diff"><div class="mu">  WO-2048 · BRK-A v3 · 0020 Press</div><div class="d">- 50 pcs</div><div class="a">+ 48 pcs</div></div>
+<div class="mu s13" style="margin-top:10px">Takes effect on the next HU opened after publish. Open crates keep their size.</div><div class="gr"></div><div class="fx g8"><a class="btn sm pri" href="#packing-editor">Review packing rule</a><button type="button" class="btn sm ghost" >Discard</button></div></div></div></div></div>
+<div class="dft"><span>6 tools · live snapshot</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>B</b><strong>Master data</strong><span class="mu">The rules the floor runs on. Editing happens in a draft; the floor only sees it after publish.</span></div><div id="master-data" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data" aria-current=page><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="df"><span class="dd"><span class="mu">Plant</span>Northfield Plant</span><span class="dd"><span class="mu">Editing</span>Draft v59</span><span class="chip st-setup"><i class="i i-warn " aria-hidden="true"></i>1 unpublished change</span><span class="ml"><a class="btn sm pri" href="#packing-editor">Review packing rule</a></span></div><div class="db" style="height:724px"><div class="g g12" style="grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,1fr);height:100%"><div class="card fx col g12"><h3><i class="i i-list " aria-hidden="true"></i> Routings</h3><p class="mu gr">BRK-A v3 · four operations</p>
+    <a class="btn sm ghost" href="#routing-editor">Open routings</a></div><div class="card fx col g12"><h3><i class="i i-box " aria-hidden="true"></i> Operation packing</h3><p class="mu gr">WO-2048 · 0020 Press · v59 draft</p>
+    <a class="btn sm ghost" href="#packing-editor">Open operation packing</a></div><div class="card fx col g12"><h3><i class="i i-label " aria-hidden="true"></i> Label sets</h3><p class="mu gr">Versioned per operation and close event</p>
+    <a class="btn sm ghost" href="#label-set-editor">Open label sets</a></div><div class="card fx col g12"><h3><i class="i i-tv " aria-hidden="true"></i> Equipment and terminals</h3><p class="mu gr">Work centres, work units and terminal binding</p>
+    <a class="btn sm ghost" href="#equipment-editor">Open equipment and terminals</a></div><div class="card fx col g12"><h3><i class="i i-user " aria-hidden="true"></i> Qualifications</h3><p class="mu gr">Role, certification, work unit and expiry</p>
+    <a class="btn sm ghost" href="#qualification-editor">Open qualifications</a></div><div class="card fx col g12"><h3><i class="i i-warn " aria-hidden="true"></i> Reason tree</h3><p class="mu gr">Stop and scrap groups · OEE classification</p>
+    <a class="btn sm ghost" href="#reason-editor">Open reason tree</a></div><div class="card fx col g12"><h3><i class="i i-printer " aria-hidden="true"></i> Label templates</h3><p class="mu gr">Versioned field bindings, barcode and preview</p>
+    <a class="btn sm ghost" href="#template-editor">Open label templates</a></div><div class="card fx col g12"><h3><i class="i i-clock " aria-hidden="true"></i> Shifts and OEE</h3><p class="mu gr">Calendar and effective setup policy</p>
+    <a class="btn sm ghost" href="#rule-editor">Open shifts and oee</a></div><div class="card fx col g12"><h3><i class="i i-tool " aria-hidden="true"></i> Tools</h3><p class="mu gr">Usage unit, life, warning and override</p>
+    <a class="btn sm ghost" href="#tool-editor">Open tools</a></div></div></div>
+<div class="dft"><span>9 editor areas · draft v59</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>C</b><strong>Terminals</strong><span class="mu">Heartbeat, version, held postings, printer and scanner for every terminal. First stop when an operator calls.</span></div><div id="terminals" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals" aria-current=page><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="db" style="height:768px"><div class="g g16" style="grid-template-columns:minmax(0,1fr) 420px;height:100%"><div class="card">
+<h3>Terminals <span class="mu">· 12 · last 2 min of heartbeats</span></h3>
+<table class="tb"><thead><tr><th class="">Machine</th><th class="">Terminal</th><th class="">Status</th><th class="">Heartbeat</th><th class="">Last seen</th><th class="">App</th><th class="r">Local queue</th><th class="r">Server queue</th></tr></thead><tbody><tr class=""><td class=""><b>Press 01</b></td><td class="">T-PR01</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:00</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 02</b></td><td class="">T-PR02</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:01</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 03</b></td><td class="">T-PR03</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:02</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 04</b></td><td class="">T-PR04</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:03</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 05</b></td><td class="">T-PR05</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:04</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class="sel"><td class=""><b>Press 06</b></td><td class="">T-PR06</td><td class=""><span class="st-down sc b nw"><i class="i i-down " aria-hidden="true"></i> Offline</span></td><td class=""><span class="hb"><i></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i></span></td><td class="">10:31:02</td><td class="">1.4.2</td><td class="r">Unavailable</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 07</b></td><td class="">T-PR07</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:06</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Press 08</b></td><td class="">T-PR08</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:00</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Weld 01</b></td><td class="">T-WD01</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:01</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Weld 02</b></td><td class="">T-WD02</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:02</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Pack 01</b></td><td class="">T-PK01</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:03</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr><tr class=""><td class=""><b>Pack 02</b></td><td class="">T-PK02</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Online</span></td><td class=""><span class="hb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="">10:42:04</td><td class="">1.4.3</td><td class="r">0</td><td class="r">0</td></tr></tbody></table></div>
+<div class="fx col g12"><div class="card"><h3><i class="i i-off " aria-hidden="true"></i> Press 06 · T-PR06 <span class="ml"><span class="st-down sc b nw"><i class="i i-down " aria-hidden="true"></i> Offline</span></span></h3>
+<div class="kv"><span>Cached terminal heartbeat</span><span>10:31:02 · local queue 0 then</span></div><div class="kv"><span>Local queue now</span><span>Unavailable until reconnect</span></div><div class="kv"><span>Server acceptance log · 10:42</span><span>0 pending, no newer posts seen</span></div><div class="kv"><span>Server probe · 10:41:52</span><span>Switch SW-L2-03 port 14 · link down</span></div><div class="kv"><span>Printer · server probe 10:41:58</span><span>ZT-L2-B reachable from server</span></div><div class="kv"><span>Scanner · cached 10:29</span><span>Last test passed</span></div><div class="kv"><span>Recent server error</span><span>NET-01 · heartbeat timeout</span></div><div class="kv"><span>App / config at heartbeat</span><span>1.4.2 / v58</span></div>
+<div class="fx g8" style="margin-top:12px"><button type="button" class="btn sm" ><i class="i i-refresh " aria-hidden="true"></i>Ping</button><button type="button" class="btn sm" ><i class="i i-printer " aria-hidden="true"></i>Test print</button><button type="button" class="btn sm" ><i class="i i-list " aria-hidden="true"></i>Open log</button></div></div>
+<div class="card gr"><h3>Fault diagnosis and recovery</h3><p>Check port and device power. After heartbeat returns, reconcile local IDs against accepted server IDs, resync pending posts and show accepted, duplicate and rejected results.</p>
+<button type="button" class="btn sm pri" disabled ><i class="i i-refresh " aria-hidden="true"></i>Resync after reconnect</button>
+<p><a class="lnk" href="operator-terminal.html?view=diagnostics-p06">Open terminal-side diagnostic example</a></p></div></div></div></div>
+<div class="dft"><span>12 terminals · 1 offline</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>D</b><strong>Messages</strong><span class="mu">Everything in and out of ERP, with the payload, the answer in plain words, and retry.</span></div><div id="messages" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages" aria-current=page><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="df"><span class="dd"><span class="mu">Direction</span>All</span><span class="dd"><span class="mu">Status</span>All</span><span class="dd"><span class="mu">Period</span>Live snapshot</span><span class="ml"><a class="btn sm ghost" href="#message-evidence">Later confirmation and receipt</a></span></div><div class="db" style="height:724px"><div class="g g16" style="grid-template-columns:minmax(0,1fr) 420px;height:100%"><div class="card">
+<h3>Message monitor <span class="mu">· live snapshot · newest first</span></h3><table class="tb"><thead><tr><th class="">Time</th><th class="">Direction</th><th class="">Type</th><th class="">Execution</th><th class="">Business status</th><th class="">Message ID</th></tr></thead><tbody><tr class="sel"><td class="">10:38:12</td><td class="">Out</td><td class="">Partial confirmation</td><td class="">WO-2045 · 0030 Weld · +50 good</td><td class=""><span class="st-down sc b nw"><i class="i i-down " aria-hidden="true"></i> Rejected</span></td><td class="">CN-2045-0030-21</td></tr><tr class=""><td class="">10:36:40</td><td class="">Out</td><td class="">Partial confirmation</td><td class="">WO-2048 · 0020 Press · +1,200 good</td><td class=""><span class="st-setup sc b nw"><i class="i i-warn " aria-hidden="true"></i> Unknown</span></td><td class="">CN-2048-0020-24</td></tr><tr class=""><td class="">05:50:03</td><td class="">In</td><td class="">Order release</td><td class="">WO-2053 · Bracket A-L · 1,800 pcs</td><td class=""><span class="st-run sc b nw"><i class="i i-check " aria-hidden="true"></i> Applied</span></td><td class="">REL-2053</td></tr></tbody></table>
+<div class="why" style="margin-top:12px"><i class="i i-info " aria-hidden="true"></i> Terminal postings enter this outbox after server acceptance. A transport acknowledgement confirms delivery. ERP business status confirms application.</div>
+<p><a class="lnk" href="#message-evidence">Open recovery and later events</a></p></div>
+<div class="card fx col g12"><h3>Partial confirmation <span class="ml"><span class="st-down sc b nw"><i class="i i-down " aria-hidden="true"></i> Rejected</span></span></h3>
+<div class="st-down"><b class="sc">ERP order 45001245 is technically complete</b><p>Business rejection · ERP applied no goods, material or labour from this request.</p></div>
+<div class="kv"><span>Execution</span><span>WO-2045 · Hinge H1</span></div><div class="kv"><span>Operation / unit</span><span>0030 Weld / Weld 02</span></div><div class="kv"><span>Source closed HU</span><span>00005421</span></div><div class="kv"><span>Good delta / cumulative</span><span>+50 / 1,050</span></div><div class="kv"><span>Final</span><span>No · operation remains open</span></div><div class="kv"><span>Posting key</span><span>CN-2045-0030-21</span></div><div class="kv"><span>Activity / material</span><span>Separate posting group · no change</span></div>
+<p>After ERP reopens the order, retry the original payload with the same posting key.</p>
+<div class="fx g8"><button type="button" class="btn sm" ><i class="i i-search " aria-hidden="true"></i>Check ERP status</button><button type="button" class="btn sm pri" ><i class="i i-refresh " aria-hidden="true"></i>Retry original</button></div></div></div></div>
+<div class="dft"><span>3 messages shown · live snapshot</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>E</b><strong>Versions</strong><span class="mu">Each publish is a version with a diff and a note. Roll back is one click.</span></div><div id="versions" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions" aria-current=page><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="db" style="height:768px"><div class="g g16" style="grid-template-columns:minmax(0,1fr) 520px;height:100%"><div class="card"><h3>Config versions <span class="mu">· nothing changes on the floor until it is published</span></h3><table class="tb"><thead><tr><th class="">Version</th><th class="">Published</th><th class="">By</th><th class="">Note</th><th class="r">Changes</th></tr></thead><tbody><tr class=""><td class=""><span class="chip st-setup"><i class="i i-warn " aria-hidden="true"></i>Draft v59</span></td><td class="">—</td><td class="">Sara Lind</td><td class="">WO-2048 · 0020 Press · HU capacity 50 → 48</td><td class="r">1</td></tr><tr class="sel"><td class=""><b>v58</b> <span class="chip st-run"><i class="i i-check " aria-hidden="true"></i>Live</span></td><td class="">Today 07:41</td><td class="">Sara Lind</td><td class="">Add scrap reason Burr</td><td class="r">2</td></tr><tr class=""><td class="">v57</td><td class="">Mon 16:20</td><td class="">Sara Lind</td><td class="">Tool D-14 life 200k to 250k after regrind</td><td class="r">1</td></tr><tr class=""><td class="">v56</td><td class="">Mon 09:05</td><td class="">Jon Weiss</td><td class="">New part CLP-K1 + label set</td><td class="r">9</td></tr><tr class=""><td class="">v55</td><td class="">Fri 14:48</td><td class="">Sara Lind</td><td class="">Micro-stop limit 90 s to 120 s</td><td class="r">1</td></tr><tr class=""><td class="">v54</td><td class="">Thu 11:02</td><td class="">Sara Lind</td><td class="">Night shift break moved</td><td class="r">2</td></tr></tbody></table>
+<div class="why" style="margin-top:12px"><i class="i i-info " aria-hidden="true"></i> <b>Why versions:</b> every record keeps the config version it was made under. Yesterday's OEE is always recalculated with yesterday's rules, not today's.</div></div>
+<div class="card fx col"><h3>v57 to v58 <span class="mu">· 2 changes</span><span class="ml btn sm ghost"><i class="i i-history " aria-hidden="true"></i>Roll back to v57</span></h3>
+<div class="k" style="margin-bottom:6px">reasons / scrap</div><div class="diff"><div>  Deformation       active</div><div>  Surface marks     active</div><div class="a">+ Burr              active   group: Forming</div><div>  Setup scrap       active</div></div>
+<div class="k" style="margin:14px 0 6px">terminal / scrap screen</div><div class="diff"><div class="d">- tiles per row: 3</div><div class="a">+ tiles per row: 4</div></div>
+<div class="k" style="margin:14px 0 6px">Publish note</div><div style="border-left:3px solid var(--tx);padding:2px 0 2px 12px">"Add scrap reason Burr. Asked for by Maya Okafor after Press 07 burr scrap was being booked as Surface marks."<div class="mu s13" style="margin-top:4px">Sara Lind · today 07:41 · 12 terminals picked it up by 07:42</div></div>
+<div class="gr"></div><div class="kv"><span>Used by since publish</span><span>3 scrap entries · 9 pcs as Burr</span></div><div class="kv"><span>Terminals on v58</span><span>12 of 12 at last contact</span></div><p>Reason catalogue R02 applies from Tue 1 Dec 2026 · 07:41. R01 records retain their captured reason. <a class="lnk" href="manager.html#historical-scrap">W48 historical reason evidence</a>.</p></div></div></div>
+<div class="dft"><span>58 versions</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>F</b><strong>Audit log</strong><span class="mu">One table for every change to counts, times, labels and rules.</span></div><div id="audit-log" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log" aria-current=page><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator"><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="df"><span class="dd"><span class="mu">Who</span>Anyone</span><span class="dd"><span class="mu">Action</span>All</span><span class="dd"><span class="mu">Object</span>All</span><span class="dd"><span class="mu">Period</span>Today</span><span class="btn sm pri">Apply</span><span class="ml fx g8"><span class="btn sm ghost"><i class="i i-export " aria-hidden="true"></i>CSV</span></span></div><div class="db" style="height:724px"><div class="card" style="height:100%"><h3>Audit log <span class="mu">· 7 live entries and 1 later replay event · append-only, cannot be edited or deleted</span></h3><table class="tb"><thead><tr><th class="">Time</th><th class="">Who</th><th class="">Role</th><th class="">Action</th><th class="">Object</th><th class="">Old</th><th class="">New</th><th class="">Reason</th></tr></thead><tbody><tr class=""><td class="">10:38:40</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">Downtime backfill</td><td class="">K01-01</td><td class="">Unassigned</td><td class="">Machine · Sensor fault</td><td class="">Revision 1</td></tr><tr class=""><td class="">10:20:00</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">Downtime backfill</td><td class="">P07-01</td><td class="">Unassigned</td><td class="">Machine · Die jam</td><td class="">Revision 1</td></tr><tr class=""><td class="">09:58:31</td><td class="">Sara Lind</td><td class="">Admin</td><td class="">Draft order override</td><td class="">PK-2048-0020</td><td class="">50</td><td class="">48</td><td class="">Customer pack change</td></tr><tr class=""><td class="">08:52:10</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">Tool override</td><td class="">D-05/L02</td><td class="">Locked</td><td class="">+500 strokes</td><td class="">Finish order</td></tr><tr class=""><td class="">08:19:22</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">Scrap correction</td><td class=""><a class="lnk" href="manager.html#scrap-revision">S04-03</a></td><td class="">3</td><td class="">2</td><td class="">Counted one part twice</td></tr><tr class=""><td class="">07:41:00</td><td class="">Sara Lind</td><td class="">Admin</td><td class="">Publish config</td><td class="">Reasons</td><td class="">v57</td><td class="">v58</td><td class="">Add scrap reason Burr</td></tr><tr class=""><td class="">07:27:59</td><td class="">System</td><td class="">—</td><td class="">Tool warning</td><td class="">D-14/L04</td><td class="">Below 80%</td><td class="">80.0%</td><td class="">Shown to Alex Morgan</td></tr></tbody></table><h3 style="margin-top:18px">Later example · <a class="lnk" href="operator-terminal.html?view=reprint">reprint approval</a></h3><table class="tb"><thead><tr><th class="">Time</th><th class="">Who</th><th class="">Role</th><th class="">Action</th><th class="">Object</th><th class="">Old</th><th class="">New</th><th class="">Reason</th></tr></thead><tbody><tr class=""><td class="">11:32:20</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">Reprint approved</td><td class="">P3-SSCC-2</td><td class="">Failed · copy 2</td><td class="">P3-SSCC-2-R1</td><td class="">Printer jam</td></tr></tbody></table>
+<div class="why" style="margin-top:12px"><i class="i i-info " aria-hidden="true"></i> <b>Why:</b> anything that changes a count, a time, a label or a rule leaves a row here. The manager's "edit history" and the reprint counter read from this same table.</div></div></div>
+<div class="dft"><span>Shared event and revision ledger</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="cap"><b>G</b><strong>Simulator</strong><span class="mu">Injected replay · controls specify simulator behavior.</span></div><div id="simulator" class="frame f-desk paper"><div class="dh"><span class="ib"><i class="i i-home " aria-hidden="true"></i></span><span class="brand"><i></i>FIELD<b>/</b>MES</span><span class="ttl">Admin</span>
+<div class="kp"><span><b>11 / 12</b>terminals online</span><span><b>2</b>ERP messages need review</span><span><b>v58</b>live config</span><span><b>1.4.3</b>app version</span></div><span class="lang"><i class="i i-globe " aria-hidden="true"></i>EN</span><span class="ib"><i class="i i-gear " aria-hidden="true"></i></span><span class="ib"><i class="i i-moon " aria-hidden="true"></i></span></div>
+<div class="dt"><a href="#overview"><i class="i i-home " aria-hidden="true"></i>Overview</a><a href="#master-data"><i class="i i-db " aria-hidden="true"></i>Master data</a><a href="#terminals"><i class="i i-tv " aria-hidden="true"></i>Terminals <span class="badge hot">1</span></a><a href="#messages"><i class="i i-mail " aria-hidden="true"></i>Messages <span class="badge hot">2</span></a><a href="#versions"><i class="i i-history " aria-hidden="true"></i>Versions</a><a href="#audit-log"><i class="i i-list " aria-hidden="true"></i>Audit log</a><a href="#simulator" aria-current=page><i class="i i-bolt " aria-hidden="true"></i>Simulator</a></div><div class="df"><span class="chip st-setup"><i class="i i-warn " aria-hidden="true"></i>Demo only. This tab does not exist in a real plant install.</span><span class="ml s13 mu">Target</span><span class="dd"><span class="mu">Machine</span>Press 04</span></div><div class="db" style="height:724px"><div class="g g16" style="grid-template-columns:minmax(0,1fr) 400px;height:100%"><div class="g g12" style="grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr"><div class="card fx col g6" style="padding:14px 16px;border:2px solid var(--tx)"><div class="fx ac g10"><span class="s20"><i class="i i-wifi " aria-hidden="true"></i></span><span class="b s16 gr">Terminal offline</span><span class="sw3 on"></span></div><div class="mu s13">Cut the connection to one terminal and replay the queued events on reconnect.</div><div class="gr"></div><div class="s13 b">Injected replay · Press 04</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-printer " aria-hidden="true"></i></span><span class="b s16 gr">Printer jam</span><span class="sw3"></span></div><div class="mu s13">Fail the next label job on a line printer.</div><div class="gr"></div><div class="s13 b">Watch: print status, audited reprint</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-mail " aria-hidden="true"></i></span><span class="b s16 gr">ERP rejects a posting</span><span class="sw3"></span></div><div class="mu s13">Make the next confirmation fail with a business error.</div><div class="gr"></div><div class="s13 b">Watch: message monitor, retry</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-down " aria-hidden="true"></i></span><span class="b s16 gr">Machine stop, no reason</span><span class="sw3"></span></div><div class="mu s13">Stop the machine signal without an operator reason.</div><div class="gr"></div><div class="s13 b">Watch: wall andon, backfill queue</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-tool " aria-hidden="true"></i></span><span class="b s16 gr">Tool reaches 100%</span><span class="sw3"></span></div><div class="mu s13">Jump die D-14 to its life limit.</div><div class="gr"></div><div class="s13 b">Watch: terminal lock, override</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-history " aria-hidden="true"></i></span><span class="b s16 gr">Late postings</span><span class="sw3"></span></div><div class="mu s13">Deliver 20 postings stamped in the previous shift.</div><div class="gr"></div><div class="s13 b">Watch: OEE of the closed shift</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-scan " aria-hidden="true"></i></span><span class="b s16 gr">Wrong material scanned</span><span class="sw3"></span></div><div class="mu s13">Scan a lot that is not on the order.</div><div class="gr"></div><div class="s13 b">Watch: terminal block message</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-user " aria-hidden="true"></i></span><span class="b s16 gr">Crew below standard</span><span class="sw3"></span></div><div class="mu s13">Badge one operator off a two-person job.</div><div class="gr"></div><div class="s13 b">Watch: supervisor crew flag</div></div><div class="card fx col g6" style="padding:14px 16px"><div class="fx ac g10"><span class="s20"><i class="i i-clock " aria-hidden="true"></i></span><span class="b s16 gr">Clock drift</span><span class="sw3"></span></div><div class="mu s13">Set a terminal clock 4 minutes ahead.</div><div class="gr"></div><div class="s13 b">Watch: server corrects on sync</div></div></div>
+<div class="fx col g12"><div class="card"><h3><i class="i i-wifi " aria-hidden="true"></i> Terminal offline · Press 04 <span class="ml"><span class="chip st-run"><i class="i i-run " aria-hidden="true"></i>Running</span></span></h3>
+<div class="tl" style="margin-top:6px"><div><div class="b">10:31:00 · Link cut</div><div class="mu s13">Terminal shows the Offline banner, keeps counting</div></div><div><div class="b">10:31:09 · First posting held</div><div class="mu s13">Terminal count · first captured posting</div></div><div><div class="b">10:42:07 · Now</div><div class="mu s13">Local diagnostic shows 7 held · server sees missed heartbeats</div></div><div style="padding-bottom:0"><div class="b mu">10:43:30 · Link back</div><div class="mu s13">Expect: 7 postings accepted once, original times kept</div></div></div></div>
+<div class="card gr fx col"><h3>Why a simulator</h3><div class="mu s13">A demo that only shows the sunny day proves nothing. Each frame shows a scripted event from the shared fixture. Printer, machine and ERP responses are simulated.</div><div class="gr"></div>
+<div class="fx g8"><span class="btn sm ghost"><i class="i i-refresh " aria-hidden="true"></i>Reset demo data</span><span class="btn sm ghost">Stop all faults</span></div></div></div></div></div>
+<div class="dft"><span>9 faults · 1 running</span><span>Signed in: Sara Lind · MES admin</span><span class="ml">Updated 10:42:07</span><span>Next refresh 0:42<i class="cd"></i></span></div></div><div class="gloss"><div><b>Heartbeat</b><span class="mu">A small "I am alive" signal each terminal sends every 10 s.</span></div><div><b>Offline queue</b><span class="mu">Postings a terminal holds while it cannot reach the server.</span></div><div><b>Outbox</b><span class="mu">Messages saved first, then sent to ERP, so the floor never waits.</span></div><div><b>Draft / publish</b><span class="mu">Changes are collected in a draft and go live together, with a note.</span></div><div><b>Routing</b><span class="mu">The list of operations a part goes through, with ideal time, crew and tool.</span></div><div><b>HU size</b><span class="mu">How many parts fit one handling unit (crate, box, pallet).</span></div><div><b>Label set</b><span class="mu">Which labels print, how many, on which printer, for one event.</span></div><div><b>Audit log</b><span class="mu">A list of changes that can only grow.</span></div></div><section class="card evidence" id="routing-editor"><h2>Routing · BRK-A v3</h2><table class="tb"><thead><tr><th class="">Op</th><th class="">Operation</th><th class="">Work centre</th><th class="">Executing work unit</th><th class="r">Ideal s/pc</th><th class="r">Crew</th><th class="">Tool</th></tr></thead><tbody><tr class=""><td class="">0010</td><td class="">Cut</td><td class="">Cutting</td><td class="">Cut 01</td><td class="r">7</td><td class="r">1</td><td class="">Shear</td></tr><tr class=""><td class="">0020</td><td class="">Press</td><td class="">Pressing L1</td><td class="">Press 04</td><td class="r">9</td><td class="r">2</td><td class="">D-14</td></tr><tr class=""><td class="">0030</td><td class="">Weld</td><td class="">Welding</td><td class="">Weld 02</td><td class="r">45</td><td class="r">2</td><td class="">J-8</td></tr><tr class=""><td class="">0040</td><td class="">Pack</td><td class="">Packing</td><td class="">Pack 02</td><td class="r">12</td><td class="r">1</td><td class="">—</td></tr></tbody></table><p>0040 Pack currently reports finished output and triggers ERP receipt for WO-2048.</p><form class="config-flow" data-config="routing" data-version="BRK-A v4">
+    <p class="mu">Sara Lind · Editor replay · effective times in plant local time</p>
+    <div class="data-grid"><p class="config-op"><b>0040 Pack · Pack 02</b> · current ideal / planning 12 / 12 s · crew 1</p><label>Pack ideal s/pc<input class="field" type="number" value="11" name="ideal" min="1" required></label><label>Pack planning s/pc<input class="field" type="number" value="13" name="planning" min="1" required></label><label>Pack crew<input class="field" type="number" value="2" name="crew" min="1" max="8" required></label><label>Finished-output reporting operation<select class="field" name="reporting"><option>0040 Pack</option><option>0030 Weld</option><option>0020 Press</option></select></label><label>ERP finished receipt operation<select class="field" name="receipt"><option>0040 Pack</option><option>None · manual receipt</option></select></label>
+    <label>Effective from<input class="field" type="datetime-local" value="2026-12-02T06:00" name="effective" required min="2026-12-01T10:43"></label>
+    <label>Publish note<input class="field" type="text" value="" name="note" required placeholder="Reason for this change"></label></div>
+    <div class="fx g8 config-actions"><button class="btn" type="submit">Validate draft</button>
+    <button type="button" class="btn" disabled data-preview>Preview change</button>
+    <button type="button" class="btn pri" disabled data-publish>Publish example</button></div>
+    <p data-config-status role="status">Draft BRK-A v4 · edit fields, then validate.</p>
+    <div class="why config-preview" data-config-preview hidden></div>
+    </form></section><section class="card evidence" id="packing-editor"><h2>Operation packing · WO-2048 · 0020 Press</h2>
+    <p>BRK-A v3 operation default · 50 pieces per crate · 10 closed crates per pallet · 0030 Weld 02. Live configuration v58.</p>
+    <div class="data-grid"><label>Override scope<select class="field"><option>WO-2048 · 0020 only</option><option>Routing operation default · 0020</option></select></label>
+    <label>Pieces per new HU<input class="field" type="number" value="48" ></label><label>Closed HUs per pallet<input class="field" type="number" value="10" ></label>
+    <label>Partial close policy<select class="field"><option>Confirm quantity and reason · every partial</option></select></label><label>Change reason<input class="field" type="text" value="Customer pack change" ></label>
+    <label>Effective from<select class="field"><option>Next HU opening after publish</option></select></label></div>
+    <p>PK-2048-0020 · Draft v59 · 50 → 48 · Sara Lind · 09:58:31. Current HUs retain capacity at opening.</p>
+    <button type="button" class="btn pri" ><i class="i i-check " aria-hidden="true"></i>Review and publish</button> · <a class="lnk" href="#audit-log">Open audit log</a></section><section class="card evidence" id="label-set-editor"><h2>Print set · BRK-A v3 · 0020 Press</h2><table class="tb"><thead><tr><th class="">Trigger</th><th class="">Template</th><th class="">Copies / placement</th><th class="">Printer</th></tr></thead><tbody><tr class=""><td class="">HU closed</td><td class="">HU label</td><td class="">2 · Left, Right</td><td class="">ZT-L1-A</td></tr><tr class=""><td class="">Pallet closed</td><td class="">SSCC label</td><td class="">2 · Front, Side</td><td class="">ZT-L1-B</td></tr><tr class=""><td class="">Pallet closed</td><td class="">Pallet content list</td><td class="">1 · Document pouch</td><td class="">ZT-L1-B</td></tr><tr class=""><td class="">Pallet closed</td><td class="">Move ticket</td><td class="">1 · Document pouch</td><td class="">ZT-L1-B</td></tr></tbody></table>
+        <p>Each copy has a job ID. Include confirmed partial closes. Resolve Unknown jobs against spool evidence before trying again.</p>
+        <a class="lnk" href="operator-terminal.html?view=labels">Terminal print queue</a> · <a class="lnk" href="phone.html?view=prints">Phone print queue</a><form class="config-flow" data-config="labels" data-version="PS-0020 v2">
+    <p class="mu">Sara Lind · Editor replay · effective times in plant local time</p>
+    <div class="data-grid"><p class="config-op"><b>Pallet content list</b> · current pallet close trigger, 1 copy to ZT-L1-B</p><label>Trigger<select class="field" name="trigger"><option>Pallet received at Weld</option><option>Pallet closed</option></select></label><label>Number of copies<input class="field" type="number" value="2" name="copies" min="1" max="6" required></label><label>Printer<select class="field" name="printer"><option>ZT-W2-A</option><option>ZT-L1-B</option></select></label>
+    <label>Effective from<input class="field" type="datetime-local" value="2026-12-02T06:00" name="effective" required min="2026-12-01T10:43"></label>
+    <label>Publish note<input class="field" type="text" value="" name="note" required placeholder="Reason for this change"></label></div>
+    <div class="fx g8 config-actions"><button class="btn" type="submit">Validate draft</button>
+    <button type="button" class="btn" disabled data-preview>Preview change</button>
+    <button type="button" class="btn pri" disabled data-publish>Publish example</button></div>
+    <p data-config-status role="status">Draft PS-0020 v2 · edit fields, then validate.</p>
+    <div class="why config-preview" data-config-preview hidden></div>
+    </form></section><section class="card evidence" id="equipment-editor"><h2>Equipment hierarchy and terminal binding</h2>
+        <p>Enterprise → Northfield Plant → North Hall → Line 1 → Pressing L1 (work centre) → Press 04 (work unit) → T-PR04.</p>
+        <p>Cutting → Cut 01 · Welding → Weld 02 · Packing → Pack 02. Routing dispatch uses work centres. Terminal events carry the executing work unit.</p>
+        <div class="data-grid"><label>Parent work centre<select class="field"><option>Pressing L1</option></select></label><label>Work unit<select class="field"><option>Press 04</option></select></label>
+        <label>Terminal ID<input class="field" type="text" value="T-PR04" ></label><label>Signal source<input class="field" type="text" value="SIM-L1-PR04" ></label><label>HU printer<input class="field" type="text" value="ZT-L1-A" ></label><label>Pallet printer<input class="field" type="text" value="ZT-L1-B" ></label></div>
+        <p>Validate unique terminal binding and verify signal and printer before publish.</p><button type="button" class="btn" ><i class="i i-check " aria-hidden="true"></i>Validate binding</button></section><section class="card evidence" id="qualification-editor"><h2>User qualifications</h2>
+        <table class="tb"><thead><tr><th class="">Badge</th><th class="">Person</th><th class="">Role</th><th class="">Qualified for</th><th class="">Expires</th></tr></thead><tbody><tr class=""><td class="">OP-017</td><td class="">Alex Morgan</td><td class="">Operator</td><td class="">Press 04 production</td><td class="">2027-06-30</td></tr><tr class=""><td class="">ST-005</td><td class="">Priya Nair</td><td class="">Setter</td><td class="">Press 04 setup · D-14 install</td><td class="">2027-05-31</td></tr><tr class=""><td class="">SP-002</td><td class="">Maya Okafor</td><td class="">Supervisor</td><td class="">North Hall · override / reprint</td><td class="">2027-12-01</td></tr></tbody></table>
+        <div class="data-grid"><label>Badge<select class="field"><option>ST-005 · Priya Nair</option></select></label><label>Qualification<select class="field"><option>D-14 install and setup</option></select></label>
+        <label>Work unit<select class="field"><option>Press 04</option></select></label><label>Expiry<input class="field" type="date" value="2027-05-31" ></label></div>
+        <p>Badge-in and approval evaluate the active qualification and record the policy version.</p><button type="button" class="btn" ><i class="i i-check " aria-hidden="true"></i>Save draft qualification</button></section><section class="card evidence" id="reason-editor"><h2>Reason tree editor</h2>
+        <div class="data-grid"><div class="tree"><b>Machine</b><div>Die jam</div><div>Sensor fault</div>
+        <b>Material</b><div>Blanks not staged</div><div>Crates missing</div><b>Quality</b><div>Check failed, adjust</div>
+        <b>Scrap · Forming</b><div>Deformation</div><div>Surface marks</div><div>Burr</div><b>Scrap · Setup</b><div>Setup scrap</div><b>Scrap · Material</b><div>Material defect</div><b>Scrap · Inspection</b><div>Dimension</div></div>
+        <div class="fx col g12"><label>Parent<select class="field"><option>Machine</option><option>Material</option><option>Quality</option></select></label><label>Leaf label<input class="field" type="text" value="Sensor fault" ></label>
+        <label>OEE class<select class="field"><option>Availability loss</option><option>Performance loss</option><option>Quality loss</option><option>Planned exclusion</option></select></label>
+        <label>Reason code<input class="field" type="text" value="STOP-MACHINE-SENSOR" ></label><button type="button" class="btn" ><i class="i i-check " aria-hidden="true"></i>Save draft leaf</button></div></div></section><section class="card evidence" id="template-editor"><h2>Label template · pallet SSCC</h2>
+        <div class="data-grid"><div class="fx col g12"><label>Template name<input class="field" type="text" value="SSCC label · v3" ></label>
+        <label>Barcode format<select class="field"><option>GS1-128 · AI (00)</option></select></label><label>Barcode field<input class="field" type="text" value="pallet.sscc" ></label>
+        <label>Printed fields<input class="field" type="text" value="pallet.sscc · quantity · order · destination" ></label>
+        <label>Media<select class="field"><option>100 × 150 mm</option></select></label><button type="button" class="btn" ><i class="i i-printer " aria-hidden="true"></i>Run simulated test print</button></div>
+        <div class="lbl"><div class="k">Preview · fabricated GS1 company prefix 9990001</div><h3>Pallet 3 · 500 pcs · Weld 02</h3>
+        <svg class="barcode" role="img" aria-label="GS1-128 AI 00 SSCC 099900010000003128" viewBox="0 0 176 28" shape-rendering="crispEdges"><rect x="10" y="0" width="2" height="28"/><rect x="13" y="0" width="1" height="28"/><rect x="16" y="0" width="3" height="28"/><rect x="21" y="0" width="4" height="28"/><rect x="26" y="0" width="1" height="28"/><rect x="28" y="0" width="3" height="28"/><rect x="32" y="0" width="2" height="28"/><rect x="35" y="0" width="2" height="28"/><rect x="39" y="0" width="2" height="28"/><rect x="43" y="0" width="2" height="28"/><rect x="47" y="0" width="1" height="28"/><rect x="50" y="0" width="1" height="28"/><rect x="54" y="0" width="1" height="28"/><rect x="56" y="0" width="3" height="28"/><rect x="60" y="0" width="4" height="28"/><rect x="65" y="0" width="2" height="28"/><rect x="68" y="0" width="2" height="28"/><rect x="72" y="0" width="2" height="28"/><rect x="76" y="0" width="2" height="28"/><rect x="80" y="0" width="2" height="28"/><rect x="83" y="0" width="2" height="28"/><rect x="87" y="0" width="2" height="28"/><rect x="90" y="0" width="2" height="28"/><rect x="94" y="0" width="2" height="28"/><rect x="98" y="0" width="2" height="28"/><rect x="101" y="0" width="2" height="28"/><rect x="105" y="0" width="2" height="28"/><rect x="109" y="0" width="2" height="28"/><rect x="112" y="0" width="2" height="28"/><rect x="116" y="0" width="2" height="28"/><rect x="120" y="0" width="2" height="28"/><rect x="123" y="0" width="2" height="28"/><rect x="128" y="0" width="2" height="28"/><rect x="131" y="0" width="3" height="28"/><rect x="136" y="0" width="2" height="28"/><rect x="139" y="0" width="1" height="28"/><rect x="142" y="0" width="2" height="28"/><rect x="146" y="0" width="3" height="28"/><rect x="151" y="0" width="1" height="28"/><rect x="153" y="0" width="2" height="28"/><rect x="158" y="0" width="3" height="28"/><rect x="162" y="0" width="1" height="28"/><rect x="164" y="0" width="2" height="28"/></svg><p class="mono">(00) 0 9990001 000000312 8</p></div></div></section><section class="card evidence" id="rule-editor"><h2>Shift calendar and OEE policy</h2>
+        <p>Current calendar CAL-L1 v4 · Day 06:00–14:00, Evening 14:00–22:00, Night 22:00–06:00.
+        Line 1’s day break is 09:00:00–09:15:00. Line 3 runs through breaks.</p><form class="config-flow" data-config="calendar" data-version="CAL-L1 v5">
+    <p class="mu">Sara Lind · Editor replay · effective times in plant local time</p>
+    <div class="data-grid"><p class="config-op"><b>Line 1 · Day shift</b> · edit one shift and its scheduled break</p><label>Shift start<input class="field" type="time" value="06:00" name="start" required></label><label>Shift end<input class="field" type="time" value="14:00" name="end" required></label><label>Break start<input class="field" type="time" value="09:05" name="breakStart" required></label><label>Break end<input class="field" type="time" value="09:25" name="breakEnd" required></label>
+    <label>Effective from<input class="field" type="datetime-local" value="2026-12-02T06:00" name="effective" required min="2026-12-01T10:43"></label>
+    <label>Publish note<input class="field" type="text" value="" name="note" required placeholder="Reason for this change"></label></div>
+    <div class="fx g8 config-actions"><button class="btn" type="submit">Validate draft</button>
+    <button type="button" class="btn" disabled data-preview>Preview change</button>
+    <button type="button" class="btn pri" disabled data-publish>Publish example</button></div>
+    <p data-config-status role="status">Draft CAL-L1 v5 · edit fields, then validate.</p>
+    <div class="why config-preview" data-config-preview hidden></div>
+    </form><h3>Versioned OEE policy</h3><div class="data-grid">
+        <label>Setup treatment · v58<select class="field"><option>Availability loss</option><option>Exclude from planned busy time</option></select></label>
+        <label>Micro-stop threshold in seconds<input class="field" type="number" value="120" ></label></div>
+        <p>v57 before 07:41 and v58 from 07:41 both treat setup as an availability loss. Excluding setup reduces planned busy time by the setup interval and keeps actual running time.</p>
+        <button type="button" class="btn" ><i class="i i-check " aria-hidden="true"></i>Stage policy change</button></section><section class="card evidence" id="tool-editor"><h2>Tool policy · D-14</h2>
+        <div class="data-grid"><label>Tool life ID<input class="field" type="text" value="D-14/L04" ></label><label>Consumption unit<select class="field"><option>Strokes</option></select></label>
+        <label>Life limit<input class="field" type="number" value="250000" ></label><label>Warn at percent<input class="field" type="number" value="80" ></label></div>
+        <p>Interlock at 100%. A qualified supervisor can approve one grant against this life, up to +10% (25,000 strokes), with reason and PIN. Relock at zero remaining. Regrind creates a new life ID.</p>
+        <button type="button" class="btn" ><i class="i i-check " aria-hidden="true"></i>Save draft policy</button></section><section class="card evidence" id="message-evidence"><h2>ERP recovery · linked postings and acknowledgements</h2>
+    <h3>CN-2048-0020-24 · acknowledgement unknown at 10:42</h3>
+    <p>Through HU 00004124. Delta/cumulative good +1,200 / 1,200; scrap 0 / 0; material +1,200 / 1,200 blanks from STL-2411; activity deferred to close.</p>
+    <p>Query ERP by the external posting key before retry. At 10:43:09 ERP confirms application of the original key. Keep that acknowledgement on the original message.</p>
+    <button type="button" class="btn" ><i class="i i-search " aria-hidden="true"></i>Query original posting key</button> <button type="button" class="btn" disabled ><i class="i i-refresh " aria-hidden="true"></i>Retry same payload</button>
+    <h3>Later events · after 10:42 · simulated ERP</h3>
+    <table class="tb"><thead><tr><th class="">Time</th><th class="">Posting</th><th class="">Execution</th><th class="">Business outcome</th></tr></thead><tbody><tr class=""><td class="">14:02:05</td><td class="">CN-2048-0020-F</td><td class="">Final 0020 Press · +332 good / 1,532 cumulative · +9 scrap</td><td class="">Applied 14:02:06 · close OC-2048-0020</td></tr><tr class=""><td class="">14:02:07</td><td class="">MAT-2048-0020-F</td><td class="">+341 STL-2411 blanks / 1,541 cumulative</td><td class="">Applied 14:02:08</td></tr><tr class=""><td class="">14:02:09</td><td class="">ACT-2048-0020-F</td><td class="">411:22 machine min:sec · 915:17 labour min:sec</td><td class="">Applied 14:02:10</td></tr><tr class=""><td class="">19:41:04</td><td class="">GR-2048-3</td><td class="">0040 Pack completed 19:41:00 · FG-2048-0040-03 · 500 pcs · (00) 0 9990001 000000315 9</td><td class="">Applied 19:41:05</td></tr></tbody></table>
+    <p><a class="lnk" href="operator-terminal.html?view=complete">Operation close preview</a> · <a class="lnk" href="manager.html#transfer-0040">Trace pallet 3 through Pack</a></p>
+    <h3>Correction preview · applied posting</h3>
+    <p>Reverse the affected business posting under a new key linked to the original ERP document, then send the approved replacement under a new key.
+    Preview separate quantity, material and labour deltas. For a one-piece good-to-scrap correction, good −1, scrap +1, consumption 0 and activity time 0. Keep the original, reversal, replacement and all business acknowledgements.</p>
+    <div class="data-grid"><label>Original key<input class="field" type="text" value="CN-2048-0020-F" ></label><label>Correction reason<input class="field" type="text" value="One piece reclassified as scrap" ></label></div>
+    <button type="button" class="btn pri" ><i class="i i-history " aria-hidden="true"></i>Review reversal and replacement</button></section><script>const toMinutes = time => {
+    const [hours, minutes] = time.split(':').map(Number);
+    return hours * 60 + minutes;
+};
+
+function validateConfiguration(kind, values) {
+    if (kind === 'routing' && Number(values.planning) < Number(values.ideal)) {
+        return 'Planning time must be at least the ideal cycle.';
+    }
+    if (kind === 'calendar') {
+        const [start, end, breakStart, breakEnd] =
+            [values.start, values.end, values.breakStart, values.breakEnd].map(toMinutes);
+        if (start < 360 || end > 840 || !(start < breakStart && breakStart < breakEnd && breakEnd < end)) {
+            return 'Keep Day shift within 06:00–14:00. Schedule one positive break strictly inside the shift.';
+        }
+    }
+    if (kind === 'labels') {
+        const weldPrinter = values.printer === 'ZT-W2-A';
+        if (weldPrinter !== (values.trigger === 'Pallet received at Weld')) {
+            return 'Use the printer at the trigger location. Weld receives on ZT-W2-A and Press closes on ZT-L1-B.';
+        }
+    }
+    return '';
+}
+
+function previewConfiguration(kind, values) {
+    if (kind === 'routing') {
+        return [
+            `0040 Pack · ideal 12 → ${values.ideal} s, planning 12 → ${values.planning} s, crew 1 → ${values.crew}.`,
+            `New orders · finished output at ${values.reporting}, ERP receipt ${values.receipt}. At 60 planned minutes, the Pack target is ${Math.floor(3600 / Number(values.planning))} pieces (current 300).`,
+            'Open WO-2048 keeps BRK-A v3, including its Pack receipt role. Released orders keep the routing version recorded at release.'
+        ];
+    }
+    if (kind === 'calendar') {
+        const shift = toMinutes(values.end) - toMinutes(values.start);
+        const breakLength = toMinutes(values.breakEnd) - toMinutes(values.breakStart);
+        return [
+            `Line 1 Day · ${values.start}–${values.end}, break ${values.breakStart}–${values.breakEnd}. Planned busy time changes from 465 to ${shift - breakLength} min per scheduled unit.`,
+            'The current shift retains CAL-L1 v4. The next effective day shift uses the new version, including future allocations on open orders. Published history and earlier target allocations retain their calendar.'
+        ];
+    }
+    return [
+        `Pallet content list · ${values.trigger}, ${values.copies} copy job(s) on ${values.printer}. Current rule queues 1 job on ZT-L1-B at close.`,
+        'New pallets opened after the effective time use the new set, including new pallets on WO-2048. Existing pallets retain their print-set version. Queued jobs and reprints retain their original copy identities.'
+    ];
+}
+
+document.querySelectorAll('[data-config]').forEach(form => {
+    const kind = form.dataset.config;
+    const version = form.dataset.version;
+    const status = form.querySelector('[data-config-status]');
+    const preview = form.querySelector('[data-config-preview]');
+    const previewButton = form.querySelector('[data-preview]');
+    const publishButton = form.querySelector('[data-publish]');
+    let draft;
+
+    function invalidate() {
+        draft = undefined;
+        preview.hidden = true;
+        previewButton.disabled = true;
+        publishButton.disabled = true;
+        status.textContent = `Draft ${version} · validate after editing.`;
+    }
+
+    form.addEventListener('input', invalidate);
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+        invalidate();
+        const values = Object.fromEntries(new FormData(form));
+        const issue = validateConfiguration(kind, values);
+        if (issue || !values.note.trim()) {
+            status.textContent = issue || 'Enter a publish note.';
+            return;
+        }
+        draft = values;
+        previewButton.disabled = false;
+        status.textContent = `Draft ${version} validated. Preview the effective change.`;
+    });
+
+    previewButton.addEventListener('click', () => {
+        const summary = [`Version ${version} · effective ${draft.effective.replace('T', ' ')} · plant local.`,
+                         ...previewConfiguration(kind, draft), `Publish note · ${draft.note}`];
+        preview.replaceChildren(...summary.map(text => {
+            const paragraph = document.createElement('p');
+            paragraph.textContent = text;
+            return paragraph;
+        }));
+        preview.hidden = false;
+        publishButton.disabled = false;
+        status.textContent = 'Preview ready. Review the impact and publish the example.';
+    });
+
+    publishButton.addEventListener('click', () => {
+        status.textContent = `Example published · ${version} · Sara Lind · effective ${draft.effective.replace('T', ' ')}.`;
+        preview.querySelector('p').textContent = `Published in this preview · ${version} · effective ${draft.effective.replace('T', ' ')} plant local.`;
+        form.querySelectorAll('button, input, select').forEach(control => control.disabled = true);
+    });
+});
+</script></div>
+
+<script>
+const key = new URLSearchParams(location.search).get('view');
+const frame = document.getElementById(key);
+if (frame?.hasAttribute('data-device')) {
+    document.body.classList.add('device-preview');
+    document.body.replaceChildren(frame);
+    document.title = frame.dataset.title + ' · FIELD / MES';
+    frame.querySelector('dialog')?.querySelector('[data-close]')?.focus();
+}
+document.querySelectorAll('dialog').forEach(dialog => {
+    function dismiss() {
+        dialog.close();
+        const frame = dialog.closest('.frame');
+        frame.querySelectorAll('[inert]').forEach(section => section.inert = false);
+        frame.querySelector('.tba :is(button,a)')?.focus();
+    }
+    dialog.querySelector('[data-close]')?.addEventListener('click', dismiss);
+    dialog.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            dismiss();
+        }
+        if (event.key === 'Tab') {
+            const controls = [...dialog.querySelectorAll('button:not(:disabled), input, select, a[href]')];
+            const first = controls[0], last = controls.at(-1);
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last?.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first?.focus();
+            }
+        }
+    });
+});
+</script>
+</body></html>
