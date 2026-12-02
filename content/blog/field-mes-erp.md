@@ -7,6 +7,8 @@ order: 7
 summary: FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.
 ---
 
+**Try it:** [FIELD runs in your browser](/field/), no install. The code is on [GitHub](https://github.com/JasmanTan1/field).
+
 A dashboard is often the first thing someone notices in a manufacturing system. A wall of live machine states can make a factory's activity understandable in a few seconds. That is the wow factor I wanted for FIELD, a fictional plant that runs in a browser. But a good-looking number only earns its place if someone can explain where it came from.
 
 I work with MES, SQL Server and SAP by day. For this project I wanted to explore the whole path from a production event to the decision it supports: what an operator needs at a machine, what a supervisor needs across a line, and what a manager needs to investigate a shift. I also wanted to follow an order into inventory and cost, because a factory does not stop at the edge of an MES screen.
