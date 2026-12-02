@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A family home server, written for families — Jasman Tan</title>
+<meta name="description" content="Why I built a home for our media and photos, what broke along the way, and how another family can start small without building a second job.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/family-home-server/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="A family home server, written for families — Jasman Tan">
+<meta property="og:description" content="Why I built a home for our media and photos, what broke along the way, and how another family can start small without building a second job.">
+<meta property="og:url" content="https://jasmantan.com/blog/family-home-server/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/styles.css?v=6d930b02">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>A family home server, written for families</h1>
+        <p class="blog-lede">Why I built a home for our media and photos, what broke along the way, and how another family can start small without building a second job.</p>
+        <p class="blog-meta"><time datetime="2026-12-02">2 December 2026</time> · 10 min read · by Jasman Tan</p>
+        <img src="/img/blog/family-home-server/hero.webp" alt="" class="blog-hero-image" width="1536" height="1024">
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p>A family server sounds like something that belongs in an office cupboard. Mine began with a simpler question: could the things my family already owns be easier to find and enjoy together?</p>
+<p>I wanted music on a phone, films on the living-room TV, and a place for family photos. I also wanted some say in how those things are organised and protected. So I built jhub, a family media hub that runs on a computer at home.</p>
+<figure class="bp-figure bp-figure-portrait"><img src="/img/blog/family-home-server/phone-home.webp" alt="jhub Home videos on a phone with a Continue watching row" loading="lazy" width="390" height="844"><figcaption>The Video tab on a phone: home videos we filmed ourselves, with Continue watching. (Showcase sample content.)</figcaption></figure>
+<p>I designed the system and direct its development; AI coding agents write much of the code. I make the product decisions, read the reports, and verify and deploy changes. The result has grown well beyond what a first home server needs. This is the story of why I built it, what it cost in attention, and what I would tell a family starting with one small problem.</p>
+<h2 id="why-keep-a-server-at-home">Why keep a server at home?</h2>
+<p>A server is just a computer that provides something to other devices. A home server might hold a photo library or play music to a phone. It can be an old computer, a small dedicated box, or a ready-made storage appliance. Mine is a used desktop with extra storage.</p>
+<p>The appeal is having a shared home for things we already have: music I own, our media library, and family photos. Instead of passing files around, a person can open an app and find them. Each person can have their own experience while the household shares the same underlying machine.</p>
+<p>There is also a practical reason to care where the files live. A service can change its price or remove a feature. A home server gives me more control over the software and the files, though it also makes me responsible when a disk fails or an update goes wrong.</p>
+<p>Control is not the same as a guarantee of privacy. Family photos need access rules, updates and backups. A server at home still needs careful handling, especially if anyone can reach it from outside the house.</p>
+<h2 id="what-our-family-uses">What our family uses</h2>
+<p>The media library brings together films and shows the family can watch. The music side holds music I own, playlists and listening features. The phone app makes the library usable away from the computer; the TV app makes it usable with a remote from the sofa.</p>
+<figure class="bp-figure"><img src="/img/blog/family-home-server/web-library.webp" alt="The jhub Family album: a grid of eight everyday photos" loading="lazy" width="1280" height="800"><figcaption>Images: the family album in one grid, from corridor plants to hawker lunch. (Showcase sample content.)</figcaption></figure>
+<p>That last distinction matters. A remote is not a mouse. A button that is easy to tap on a phone can be awkward to reach on a television. A family member should be able to choose something and press play without knowing which service stores the file.</p>
+<figure class="bp-figure"><img src="/img/blog/family-home-server/web-playback.webp" alt="A home video playing in the browser" loading="lazy" width="1280" height="800"><figcaption>A home video playing in the browser, with the player right under the title. (Showcase sample content.)</figcaption></figure>
+<p>Photos have their own library. The server also runs scheduled backups for selected data, including photos and application data. Those copies need to be checked: a scheduled job can fail, and a copy is only useful if it can be restored.</p>
+<figure class="bp-figure"><img src="/img/blog/family-home-server/admin-overview.webp" alt="The jhub Admin overview with storage, backup, family accounts and health checks" loading="lazy" width="1280" height="800"><figcaption>Admin: storage, last backup, family accounts and health checks on one calm screen. (Showcase sample content.)</figcaption></figure>
+<p>There are some more experimental jobs on the same computer, including a small local AI model for limited tasks. It is an extra, not a requirement for a family server. It shares resources with the media system, so it has to wait when those resources are needed elsewhere. Movie night gets priority.</p>
+<p>For children, the important question is what a parent can actually see and control. Give children appropriate accounts and access only to suitable material; check the controls in the software you choose and test what a child can open. A shared device deserves particular care. Do not assume that a hidden playlist or a separate profile makes every underlying file private.</p>
+<h2 id="when-a-playlist-problem-hid-for-six-days">When a playlist problem hid for six days</h2>
+<figure class="bp-figure bp-figure-portrait"><img src="/img/blog/family-home-server/android-music.webp" alt="A music album page on a phone with its track list" loading="lazy" width="390" height="844"><figcaption>Music: an album page on a phone. Band and album names are made up for this showcase.</figcaption></figure>
+<p>One of the most useful lessons came from a system that appeared to work. Music still played, so nobody had a reason to complain. Meanwhile, a playlist synchronisation job was repeatedly deleting and recreating playlists. It ran for six days, used a full processor core and filled the logs with errors.</p>
+<p>The immediate problem was a bad assumption. When the software could not read a playlist's sharing state, a fallback produced an answer that made many playlists look shared. The next pass tried to make them private again. The same decision repeated, and temporary playlist folders accumulated until their names became too long.</p>
+<p>The fix came in two passes. The sync was changed to edit playlists in place where possible and to avoid treating a failed read as proof that something needed deleting. A limit was added to the remaining recreate operation. After the first deployment, the real worker log showed another compatibility issue, so that was corrected too. The cleanup reduced hundreds of extra folders, and the errors stopped in the observed check.</p>
+<p>The larger fix was visibility. A daily health check now looks for things such as unusual error volume, high idle processor use and repeated worker warnings. It is intended to alert the people responsible when something needs attention. A green screen in an app does not tell you that the work behind it is healthy.</p>
+<h2 id="backups-updates-and-a-way-back">Backups, updates and a way back</h2>
+<p>Another surprise was less dramatic: a nightly backup grew to around 40 GB and timed out. It included generated music-video files that would take roughly three days of computing to recreate. The change was to move those large outputs out of the nightly archive and use an incremental mirror on a hard disk instead. That copies new or changed files rather than packing the whole collection each night.</p>
+<p>There is a trade-off: a mirror that also copies deletions can faithfully remove a file from the copy after it is deleted from the source. It is not a substitute for keeping older versions when recovery from an accidental deletion matters. Check both the job result and the kind of mistake the backup can actually recover from.</p>
+<p>Updates deserve an escape route too. Before a jhub deployment, the process includes a data backup; the deployment notes record the previous working version and how to return to it. That is a rollback plan, not a promise that every change is automatically reversible. If an update changes stored data, the data backup and the app version both matter. The useful question before pressing update is: “If this goes wrong, what exactly will I restore, and how?”</p>
+<p>My own copies are in the same house. That helps with some disk failures and mistakes, but it does not protect against losing the whole house. Not every family member's photo library is included in the current backup arrangement, and media is not all backed up. Those are real limits, not details to hide behind the word “backup.” For irreplaceable photos, another family may decide that an encrypted copy kept elsewhere is worth the cost and effort.</p>
+<h2 id="what-does-it-cost">What does it cost?</h2>
+<p>There is no honest single price for a home server. Mine started with a used desktop and later gained a large hard drive and cooling; your family may already have a computer or may prefer a ready-made appliance. Storage usually becomes a meaningful purchase as a library grows. Buy space for the original files and the backup copies you actually plan to keep.</p>
+<p>Electricity is a recurring cost. A computer that runs all day uses energy even when nobody is watching. To estimate it, measure its average power in watts, multiply by 24 and by 30, divide by 1,000, then multiply by your electricity price per kilowatt-hour. For example, an average of 30 watts is about 21.6 kWh in a 30-day month; use your own measured figure and tariff for a bill estimate. Drives spinning up and heavier jobs change the average.</p>
+<p>Some software can be used without a subscription, but hardware, replacement disks and electricity are not free. Neither is time. Someone has to install updates, investigate alerts, check backups and answer “why won't it play?” A paid service may be the better choice for a family that does not want that responsibility. The value here is control and a setup shaped around our household, not a guaranteed saving.</p>
+<h2 id="a-small-way-to-begin">A small way to begin</h2>
+<p>You do not need custom apps or a rack of equipment. Pick one family need, choose a tool with a clear setup guide, and ask a technically confident friend or local professional for help if you want it. Agree who will maintain it before everyone depends on it.</p>
+<ol><li><strong>Pick one job and a device.</strong> For example, put a small collection of family photos on a spare computer or a suitable storage appliance. Check its condition, power use and available space first.</li><li><strong>Make a separate copy before moving anything.</strong> Keep the originals until you have checked the new library. Decide where a second copy will live and how often it will be updated; consider an encrypted copy away from home for things you cannot replace.</li><li><strong>Set up access for the people who need it.</strong> Use separate accounts where available, strong passwords and updates. Start on home Wi-Fi; get help with secure remote access if you need it, and avoid opening services to the internet without understanding the risks.</li><li><strong>Try a real family task.</strong> Find a photo on a phone, or play an owned song on the TV. Ask the person using it what was confusing. Check parental settings if children will use it.</li><li><strong>Practise recovery.</strong> Restore a test file from the backup and open it. Write down who to contact and the basic steps to recover. Only then consider adding another service.</li></ol>
+<figure class="bp-figure"><img src="/img/blog/family-home-server/start-small.svg" alt="Five home-server steps from picking one job and making a copy to testing family use and restoring a file" loading="lazy" width="600" height="440"><figcaption>Start with one job, a separate copy and a recovery test before adding another service.</figcaption></figure>
+<p>A week of ordinary use will teach you more than a long shopping list. If the first job creates more work than value, it is fine to stop there.</p>
+<h2 id="what-i-would-keep-in-mind">What I would keep in mind</h2>
+<p>Build for the people holding the remote, not the person looking at the server dashboard. Test the whole journey: find something, play it, pause it and return later. A successful installation does not prove that a family can use it comfortably.</p>
+<p>Make failures visible, but keep alerts useful. The playlist problem could run for days because playback still worked. On the other hand, a warning during a backup can be a false alarm. An alert should help someone decide what to do, not teach them to ignore their phone.</p>
+<p>Finally, keep a way back. A backup that has never been restored is an unanswered question; an update without a previous version and a data recovery plan is a gamble. The server is there to support family life. The better it works, the less anyone else should have to think about the computer behind it.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/building-mes-erp-browser/">Building an MES + ERP that runs in your browser</a> <span class="muted small">· 11 min</span></li>
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>

@@ -6,7 +6,21 @@
     <description>Build notes by Jasman Tan: engineering stories from jhub, a self-hosted family media hub built with AI coding agents. Debugging, testing, operations and working with agents.</description>
     <language>en</language>
     <atom:link href="https://jasmantan.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A family home server, written for families</title>
+      <link>https://jasmantan.com/blog/family-home-server/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/family-home-server/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Why I built a home for our media and photos, what broke along the way, and how another family can start small without building a second job.</description>
+    </item>
+    <item>
+      <title>Building an MES + ERP that runs in your browser</title>
+      <link>https://jasmantan.com/blog/building-mes-erp-browser/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/building-mes-erp-browser/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.</description>
+    </item>
     <item>
       <title>When an MES dashboard gets slower, start with the data design</title>
       <link>https://jasmantan.com/blog/mes-dashboard-data-design/</link>

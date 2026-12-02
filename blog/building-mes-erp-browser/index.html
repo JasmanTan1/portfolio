@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building an MES + ERP that runs in your browser — Jasman Tan</title>
+<meta name="description" content="FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/building-mes-erp-browser/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="Building an MES + ERP that runs in your browser — Jasman Tan">
+<meta property="og:description" content="FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.">
+<meta property="og:url" content="https://jasmantan.com/blog/building-mes-erp-browser/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/styles.css?v=6d930b02">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>Building an MES + ERP that runs in your browser</h1>
+        <p class="blog-lede">FIELD is a fictional factory in a browser: a TypeScript MES and ERP demo built around different plant roles, traceable dashboard numbers, and a worked order that tests the arithmetic behind the screens.</p>
+        <p class="blog-meta"><time datetime="2026-12-02">2 December 2026</time> · 11 min read · by Jasman Tan</p>
+        <img src="/img/blog/building-mes-erp-browser/hero.webp" alt="" class="blog-hero-image" width="1536" height="1024">
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p>A dashboard is often the first thing someone notices in a manufacturing system. A wall of live machine states can make a factory's activity understandable in a few seconds. That is the wow factor I wanted for FIELD, a fictional plant that runs in a browser. But a good-looking number only earns its place if someone can explain where it came from.</p>
+<p>I work with MES, SQL Server and SAP by day. For this project I wanted to explore the whole path from a production event to the decision it supports: what an operator needs at a machine, what a supervisor needs across a line, and what a manager needs to investigate a shift. I also wanted to follow an order into inventory and cost, because a factory does not stop at the edge of an MES screen.</p>
+<p>FIELD uses invented parts, people, orders and numbers. It is a portfolio demo, not a representation of a real plant or its data. Its MES records shop-floor activity; its ERP-lite side models enough planning, inventory, quality and finance to show what happens to that activity downstream. A simulator gives the screens a changing plant to observe.</p>
+<h2 id="start-with-the-person-not-the-chart">Start with the person, not the chart</h2>
+<p>The same production data can answer very different questions. An operator standing at a terminal needs to know what machine and order they are working on, whether the machine is running or stopped, and what action is needed next. A supervisor needs to see where the area is falling behind and where to send help. A manager needs to understand the losses behind a result and compare shifts without losing the context of each one.</p>
+<p>That distinction led to a deliberate omission: the operator terminal does not show cycle time or target versus actual. It shows machine and operator status, work instructions and the immediate production task. Operators can be part of a crew, rather than being treated as a single person attached to a screen. Handling units have a configured quantity for the operation, and partial units and label reprints need an explicit workflow. A reprint is a useful example of why a button is not the whole feature: the original label, the reason and the new print job need to stay connected.</p>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/operator-terminal-comparison.webp" alt="Two Press 04 terminal screens with a crate count, crew status and print history" loading="lazy" width="1280" height="1616"><figcaption>The r3 operator terminal mockup (top) and the built terminal (bottom) both put the running state and current crate count up front. The built screen shows a ten-part crate and a reprinted label.</figcaption></figure>
+<p>Target versus actual belongs on the supervisor's wall and area views, where it helps someone responsible for the whole line decide what to investigate. The wall has a different job from a desktop report: a person should be able to identify a machine and its state from across the floor. Status words and icons carry meaning alongside colour. The mockup includes a separate exception view so an active problem can be made prominent without making the normal machine grid disappear.</p>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/wall-andon.webp" alt="Twelve machine tiles with status icons and a red die-jam alert for Press 07" loading="lazy" width="1600" height="900"><figcaption>The built North Hall wall andon shows all twelve machines and calls out a simulated die jam at Press 07.</figcaption></figure>
+<p>The manager's question is different again: can I prove this OEE? Overall equipment effectiveness combines availability, performance and quality. A percentage alone is easy to dispute. FIELD's design exposes the planned time, running time and productive time behind it, then lets the user drill into stops, counts and corrections. Setup is treated as an availability loss under the example policy; a different policy needs an effective version, not a silent rewrite of history.</p>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/oee-proof.webp" alt="OEE factors and a waterfall chart from planned busy time to productive time" loading="lazy" width="1440" height="780"><figcaption>The built OEE proof for simulated Press 04 shows how setup, stops, speed loss and scrap account for the time between planned work and productive work.</figcaption></figure>
+<p>For mixed products, simply averaging percentages can give a misleading answer. The intended calculation adds durations first: productive time divided by planned busy time gives OEE for the combined window. The r3 design fixture, for example, specifies 267 minutes planned and 184 minutes 48 seconds productive, giving 69.2%. That is a storyboard example, not a measurement from a real line. Its value is that a reviewer can follow the arithmetic and ask which events made up those minutes.</p>
+<p>The dashboard gallery brings together ten views, from wall andon and OEE proof to genealogy and crew. Each starts with a question, and the views should tell a consistent story about the same event.</p>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/dashboard-gallery.webp" alt="FIELD dashboard gallery with ten tiles spanning floor, management, quality and admin views" loading="lazy" width="1440" height="790"><figcaption>The built dashboard gallery gives each role an entry point into the same fictional plant.</figcaption></figure>
+<h2 id="one-engine-several-places-to-run">One engine, several places to run</h2>
+<p>The application is written in TypeScript, using Kysely for database queries. The shared domain and repository code can run against SQL Server and PostgreSQL, with database-specific adapters where the engines differ. For the browser demo, PGlite runs PostgreSQL in WebAssembly inside a worker. The worker keeps database and simulation work away from the page's main thread, while the interface asks it for data and submits actions.</p>
+<p>This architecture serves two purposes. I can exercise the same business ideas against familiar server databases, and a visitor can explore a self-contained plant without setting up a database server. It does not mean that every operational property of SQL Server, PostgreSQL and an embedded browser database is identical. The code needs dialect-specific handling and tests on the actual engines, especially around transactions and concurrent writes.</p>
+<p>The simulator advances the fictional production story: machines change state, counts arrive and orders move through operations. A stop, incomplete handling unit or delayed posting becomes a repeatable scenario for people and tests.</p>
+<p>The core flow is simple:</p>
+<ol><li>An order and its routing define what should be made and where.</li><li>The simulated shop floor records machine states, counts, crew and handling units as work happens.</li><li>Accepted events feed the MES views and a posting queue for ERP updates.</li><li>ERP records material consumption, receipts and quality decisions, then relates production activity to inventory and cost.</li><li>A user follows the order or drills into a dashboard number to inspect the evidence.</li></ol>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/order-flow.svg" alt="Five steps from order and routing, through floor events and MES posting, to ERP movements and review" loading="lazy" width="600" height="440"><figcaption>The same order connects floor activity, ERP postings and the records behind each dashboard result.</figcaption></figure>
+<p>A disconnected terminal complicates step three. Store-and-forward means capturing work locally and sending it when the connection returns. The capture time must remain distinct from the time the receiving system accepts it; otherwise a late post can be assigned to the wrong shift or interpreted under the wrong rules. Retrying must also be safe: an acknowledgement can be lost even when the receiving side accepted a message. Stable posting keys and visible acknowledgements help prevent a retry from becoming a second receipt or confirmation.</p>
+<p>That is a model for a difficult integration problem, not a claim that a browser demo has solved every plant network failure. The design notes call for recovery and handover cases to be exercised across windows, including interruption between capture and acknowledgement. Real equipment, printers and ERP connections need their own adapters and operational testing.</p>
+<h2 id="an-order-as-a-test-oracle">An order as a test oracle</h2>
+<p>The ERP side could have been a collection of screens with plausible totals. Instead, I wrote an invented worked example before building the flow, then used its expected results as a test oracle: a known answer against which the implementation can be checked.</p>
+<p>The example makes Bracket A. Its standard cost is SGD 1.8857 per finished part, calculated for a costing lot of 500 from material, run time and setup. The production order plans 260 good parts. The fictional press makes 268 strokes: 260 good and eight rejects. Packing produces 26 cases of ten, arranged on 13 pallets. Steel comes from two lots, so the order also gives the trace view something concrete to follow.</p>
+<p>The cost test checks more than a final total. For the 260 good parts, target cost is SGD 490.27 and actual cost is SGD 572.06, leaving an unfavourable variance of SGD 81.79. In this example, SGD 32.80 is lot-size variance, SGD 4.42 is scrap and SGD 44.57 is activity variance; material quantity and price variances are zero. The categories sum to the total. Scrap is separated before the remaining activity calculation so the same loss is not counted twice.</p>
+<p>These numbers follow the fixture's rates, standards, rounding and accounting choices. A change to one layer has consequences elsewhere. If a confirmation loses the reject count, the scrap calculation should fail. A duplicate receipt should upset reconciliation. The test also checks that a later master-rate change does not silently reprice the historical order.</p>
+<p>The order links roles: planning, warehouse, quality and finance. The trace screen gives them a common reference from sales order through production, receipt and delivery.</p>
+<figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/trace-one-order.webp" alt="Eight order milestones arranged across sales, planning, MES, warehouse, quality and finance" loading="lazy" width="1440" height="784"><figcaption>The built Trace one order view follows the completed Bracket A order from sales to settlement. The SGD 81.84 on the settlement card is the posted balance. The worked example above uses the SGD 81.79 analytical variance.</figcaption></figure>
+<h2 id="how-ai-agents-built-it">How AI agents built it</h2>
+<p>I directed the project and made the product decisions. AI agents helped research, design, review and implement it. The useful unit of work was not “build an ERP” in one prompt. It was a sequence with an inspectable result at each step: research the roles, make mockups, ask another agent to attack the design, fix the findings, then build and test slices against the agreed example.</p>
+<p>The MES r3 mockups went through two recorded revision rounds after the initial design. The first revision addressed 19 review findings; the second addressed eight high and six medium findings. The fixes included separating blocked and starved states from a tool lock, limiting tool-life overrides, making OEE time-weighted, and clarifying handling-unit and correction flows. The ERP mockups also had two recorded revision passes: the first lists eight high and nine medium findings fixed, and the second lists five high findings. These are counts from the project history, not a measure of how many defects remained undiscovered.</p>
+<p>The review changed what got built. A tool-life warning needs rules for when production stops, who may override it, and whether another override is allowed. An OEE screen needs to explain how a late correction changes an earlier report. These questions are cheaper to raise in a storyboard than after screens have embedded inconsistent assumptions.</p>
+<p>Implementation was split into MES and ERP engine and screen slices, then brought together. The recorded integrated run after the first FIELD fixes passed 145 of 145 tests with SQL Server and PostgreSQL configured. A later integration run reported 153 of 154: one inbound lot-status test failed in the full suite but passed alone five out of five times in each of two reruns. The history identifies shared database state as the suspected flake and calls for a fix. A passing isolated retry is useful evidence for diagnosis; it is not a passing full suite. I have not rerun those historical builds for this draft.</p>
+<p>This process needs human judgment. An agent can explain an incorrect calculation convincingly or leave a related posting inconsistent. I check claims against the example, findings, test output and code. A valuable review question is “what happens when the normal sequence breaks?”</p>
+<h2 id="what-the-demo-does-and-does-not-establish">What the demo does and does not establish</h2>
+<p>FIELD demonstrates a way to connect plant events, role-specific screens, a browser database and an ERP-style order flow. It is useful for exploring data models and testing whether a story reconciles from the floor to finance. The fictional simulator is also useful precisely because its inputs are known: a person can inspect the cause of an exception without needing access to a plant.</p>
+<p>It is not validated GxP software. The project includes a pharma pack design and prototype mechanisms such as audit chains, electronic signatures and review by exception, but those features do not establish regulatory compliance. A real deployment would need site-specific requirements, validation, security controls, protected audit records, qualified infrastructure, procedures, device integration and evidence that the complete system works in its intended use.</p>
+<p>There is also a difference between a storyboard, a test passing in a controlled fixture and an operator using a physical terminal with gloves, a scanner and a real printer. The design notes explicitly leave device sign-off and some recovery acceptance work to be done. I would want those checks, realistic failure exercises and reconciliation with a real ERP before making operational claims.</p>
+<p>The project started with dashboards because they make the plant visible. The harder and more interesting work is making that visibility trustworthy: defining what each person needs, retaining the events behind the answer, and checking that the same order still makes sense when it reaches inventory and cost.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/family-home-server/">A family home server, written for families</a> <span class="muted small">· 10 min</span></li>
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>
