@@ -1,0 +1,62 @@
+/* Shared size and spacing for independent FIELD controls. */
+:root { --field-target: 44px; --field-target-gap: 8px }
+button, select, textarea, input:not([type=hidden],[type=checkbox],[type=radio]), summary,
+a[href], [role=button], [role=tab] { min-inline-size: var(--field-target); min-block-size: var(--field-target) }
+a[href] { display: inline-flex; align-items: center }
+.field-tabs { gap: var(--field-target-gap) }
+/* FIELD components shared by the live desks, ERP, pharma and factory console. */
+.field-icon { display: inline-block; width: 1.15em; height: 1.15em; vertical-align: -.2em; flex: none }
+.field-state-chip.chip { display: inline-flex; align-items: center; gap: .32em; width: fit-content; max-width: 100%;
+  border: 1px solid currentColor; border-radius: 999px; color: var(--chip-text, #294766);
+  padding: .2em .55em; font-size: 12px; font-weight: 780; line-height: 1.2; white-space: normal; vertical-align: middle }
+.field-state-chip:is(.state-RUN,.ok) { --chip-text: #155e3f; --chip-dark: #47c98b }
+.field-state-chip:is(.state-DOWN,.bad) { --chip-text: #a51d27; --chip-dark: #ff8a80 }
+.field-state-chip:is(.state-SETUP,.hold) { --chip-text: #704507; --chip-dark: #f6b73c }
+.field-state-chip.state-IDLE { --chip-dark: #6cb0ff }
+.field-state-chip.state-BLOCKED { --chip-text: #5c3683; --chip-dark: #bba7ff }
+.field-state-chip.state-TOOL_LOCK { --chip-text: #5c3683; --chip-dark: #ffabe1 }
+.field-state-chip.state-STARVED { --chip-text: #35478e; --chip-dark: #99a9ff }
+.field-state-chip:is(.state-OFFLINE,.state-PLANNED,.pending) { --chip-text: #4b5665; --chip-dark: #aeb7c4 }
+:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip { color: var(--chip-dark, #b9cbe0) }
+:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.ok { color: #78e4aa }
+:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.bad { color: #ffaca4 }
+:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.hold { color: #ffca73 }
+/* Brand and state controls put colour on their surfaces. Their chips inherit the foreground. */
+:is(.machine-banner,.phone-state,.wall-tile.state-DOWN,.wall-exception.state-DOWN) .field-state-chip { color: inherit }
+.field-info { display: inline-flex; flex: none; align-items: center }
+.field-info .field-info-button, .field-tabs > a, .field-tabs > button {
+  display: inline-flex; justify-content: center; align-items: center; gap: .35em; min-height: var(--field-target); min-width: var(--field-target) }
+.field-record-action { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px }
+.field-info .field-info-button { padding: 0 .35em; border: 1px solid transparent; border-radius: 8px;
+  background: transparent; color: inherit; cursor: pointer; font: inherit; font-size: 16px }
+.field-info-button:hover { border-color: currentColor }
+.field-popover { inset: auto 0 12px; margin: 0 auto; width: min(480px, calc(100% - 24px)); max-height: 66dvh;
+  overflow: auto; border: 1px solid var(--line, #a9b3c1); border-radius: 12px; padding: 14px; box-shadow: 0 12px 40px #0005;
+  background: var(--surface, #fffdf8); color: var(--ink, var(--text, #12161c)); font: 500 14px/1.45 system-ui; text-align: start;
+  letter-spacing: normal; text-transform: none }
+.field-popover:is(:popover-open,[data-fallback-open]) {
+  display: grid; align-content: start; gap: var(--field-target-gap) }
+.field-popover > span { display: block }
+.field-popover :is(a,button,input,select) { min-height: 44px }
+.field-popover a { display: inline-flex; align-items: center }
+.field-popover label { display: grid; gap: 4px }
+.field-popover[data-fallback-open] { position: fixed; z-index: 50 }
+@supports not selector(:popover-open) {
+  .field-popover:not([data-fallback-open]) { display: none }
+}
+.field-section { display: flex; align-items: center; gap: 6px; justify-content: space-between; min-width: 0 }
+.field-section > :is(h1,h2,h3,h4) { display: flex; align-items: center; gap: .4em; min-width: 0; margin: 0 }
+.field-section > :is(h1,h2,h3,h4):first-child { margin-inline-end: auto }
+.field-number { display: flex; align-items: center; gap: 7px; min-width: 0 }
+.field-number > .field-icon { font-size: 1.25em }
+.field-number > div { min-width: 0 }
+.field-number strong, .field-number span { display: block }
+.field-number strong { font-size: clamp(16px, 2.6vw, 32px); line-height: 1.08; font-variant-numeric: tabular-nums }
+.field-number span { font-size: 12px; line-height: 1.2 }
+.field-number .field-info { margin-inline-start: auto }
+.field-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap }
+[hidden] { display: none !important }
+.field-source { display: inline-flex; flex: none; align-items: center; vertical-align: middle }
+.field-source .field-state-chip.chip { white-space: nowrap; text-transform: none }
+:is(.top,.desk.paper > .desk-header) .field-source .field-state-chip { color: var(--chip-dark, #b9cbe0) }

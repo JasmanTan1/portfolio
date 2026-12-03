@@ -1,3 +1,4 @@
+@import url("field-components.css");
 :root {
   font: 14px/1.35 system-ui, sans-serif;
   color: #162f31;
@@ -38,7 +39,7 @@ p { margin: 8px 0; }
   padding: 0 32px; gap: clamp(12px, 3vw, 42px);
 }
 .brand { font-size: 19px; font-weight: 850; white-space: nowrap; }
-.bar nav { display: flex; gap: clamp(4px, 2vw, 26px); align-self: stretch; }
+.bar nav { display: flex; gap: clamp(var(--field-target-gap), 2vw, 26px); align-self: stretch; }
 .bar a, .bar button {
   color: white; background: none; border: 0; font-weight: 700; text-decoration: none;
   padding: 16px 8px; display: flex; align-items: center; white-space: nowrap;
@@ -53,7 +54,7 @@ p { margin: 8px 0; }
   margin-bottom: 18px;
 }
 .dash-header p { margin: 2px 0 0; }
-.field-gallery-link { display: inline-block; margin-top: 5px; }
+.field-gallery-link { display: inline-flex; margin-top: 5px; }
 .dash-controls { display: flex; gap: 8px; align-items: center; }
 .dash-controls label { font-weight: 650; }
 .dash-controls select { min-height: 44px; padding: 5px; border: 1px solid #64837e; border-radius: 6px; background: white; color: inherit; }
@@ -61,7 +62,9 @@ p { margin: 8px 0; }
   display: inline-block; border-radius: 99px; padding: 5px 10px;
   background: var(--mint); color: var(--mint-text); font-size: 12px; font-weight: 750;
 }
-.pill[data-state="offline"], .pill[data-state="error"] { background: #fff2d5; color: #604300; }
+.pill[data-state="error"] { background: #fff2d5; color: #604300; }
+#phone-status { font-size: 12px; font-weight: 750; color: var(--muted); }
+#phone-status[data-state="error"] { color: #604300; }
 .card { background: white; border: 1px solid #d0dedb; border-radius: 12px; padding: 16px; }
 .oee-grid, .lower, .columns, .charts { display: grid; gap: 14px; }
 .oee-grid, .columns, .charts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -75,10 +78,10 @@ p { margin: 8px 0; }
 .machine small { display: block; font-size: 12px; font-weight: 650; margin-top: 5px; }
 .machine.DOWN { border-left-color: #a04b24; background: #fff4eb; }
 .machine.IDLE { border-left-color: #725500; background: #fff8e5; }
-.machine.RUN small, .running { color: #075443; }
-.machine.DOWN small, .down { color: #843920; }
-.machine.IDLE small, .idle { color: #684d00; }
-.legend { display: flex; gap: 18px; margin-top: 14px; font-size: 12px; font-weight: 700; }
+.machine.RUN small { color: #075443; }
+.machine.DOWN small { color: #843920; }
+.machine.IDLE small { color: #684d00; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 #pareto svg { display: block; width: 100%; }
 #pareto svg { max-height: 190px; }
 #pareto text { fill: #183b39; font: 13px system-ui, sans-serif; }
@@ -96,8 +99,8 @@ p { margin: 8px 0; }
 .rule strong { color: var(--mint-text); text-align: right; white-space: nowrap; }
 .console { background: #143633; color: white; border-radius: 8px; padding: 12px; font: 13px/1.5 ui-monospace, monospace; }
 .console textarea { width: 100%; border: 1px solid #769991; border-radius: 4px; padding: 7px 8px; resize: vertical; min-height: 69px; background: #102c2a; color: white; }
-.query-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 5px; }
-.query-actions button { color: white; background: #254f49; border: 1px solid #769991; border-radius: 4px; min-height: 30px; padding: 3px 8px; }
+.query-actions { display: flex; flex-wrap: wrap; gap: var(--field-target-gap); margin-top: 5px; }
+.query-actions button { color: white; background: #254f49; border: 1px solid #769991; border-radius: 4px; min-height: var(--field-target); padding: 3px 8px; }
 .query-actions .run-query { color: #143633; background: #dceee7; font-weight: 750; }
 #query-status { margin: 9px 0 0; overflow-wrap: anywhere; }
 #query-results { max-height: 225px; margin-top: 6px; overflow: auto; }
@@ -125,7 +128,7 @@ p { margin: 8px 0; }
 #operator-dialog #close-operator { display: block; border: 0; background: none; color: #234742; padding: 5px 0; text-decoration: underline; }
 .phone-top {
   display: flex; justify-content: space-between; gap: 8px; align-items: center; background: white;
-  border-bottom: 1px solid #d5e2df; padding: 12px 20px 15px;
+  border-bottom: 1px solid #d5e2df; padding: 2px 20px 3px;
 }
 .phone-content { flex: 1; min-height: 0; overflow: auto; padding: 18px 20px 8px; }
 .operator h2 { font-size: 26px; line-height: 1.1; margin: 7px 0 8px; }
@@ -157,22 +160,23 @@ p { margin: 8px 0; }
   padding: 8px 4px; color: #173d39; font-weight: 700; text-align: center;
 }
 .reason[aria-pressed="true"] { background: var(--mint); border-color: var(--green); }
-#started-input { width: 100%; min-height: 42px; margin-top: 4px; color: inherit; }
+#started-input { width: 100%; min-height: var(--field-target); margin-top: 4px; color: inherit; }
 #started-label { display: block; margin-top: 4px; }
 .notice, .success { border: 1px solid; border-radius: 12px; padding: 10px 13px; }
 .operator .notice { background: #fff2d5; border-color: #ae852d; color: #604300; }
 .success { background: var(--mint); border-color: #86b9a7; color: var(--mint-text); }
 .offline-quantity { margin: 10px 0; }
+.phone-button.block + .work-actions { margin-block-start: var(--field-target-gap); }
 .work-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .text-button { border: 0; background: none; color: #075443; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: 4px 0; }
 .last-card p { overflow-wrap: anywhere; }
 .network-controls {
   flex: none; padding: 5px 20px; min-height: 44px; display: flex; align-items: center; cursor: pointer;
   justify-content: space-between; gap: 10px; color: #365253; font-size: 13px; font-weight: 750;
-  background: white; border-top: 1px solid #d5e2df;
+  background: white; border-top: 1px solid #d5e2df; margin-block-end: var(--field-target-gap);
 }
 .network-controls input { width: 21px; height: 21px; margin: 0 5px 0 0; accent-color: #075f55; }
-.bottom { flex: none; display: flex; justify-content: space-around; background: white; border-top: 1px solid #d5e2df; padding: 0 5px; }
+.bottom { flex: none; display: flex; gap: var(--field-target-gap); justify-content: space-around; background: white; border-top: 1px solid #d5e2df; padding: 0 5px; }
 .bottom button { flex: 1; border: 0; background: transparent; color: #365253; font-size: 13px; font-weight: 750; min-height: 45px; }
 .bottom button[aria-current] { color: var(--mint-text); }
 .bottom button[aria-current]::before { content: '● '; }
@@ -191,7 +195,7 @@ p { margin: 8px 0; }
     min-height: 44px; padding: 0 6px;
   }
   .bar, .dash-header, .dash-controls { flex-wrap: wrap; }
-  .bar { gap: 0 12px; padding: 6px 14px; }
+  .bar { gap: var(--field-target-gap) 12px; padding: 6px 14px; }
   .bar nav { order: 1; width: 100%; }
   .bar a, .bar button { min-height: 44px; padding: 6px; }
   .bar .right { display: none; }
@@ -206,7 +210,8 @@ p { margin: 8px 0; }
   button, .query-actions button { min-width: 44px; min-height: 44px; }
 }
 @media (max-height: 770px) {
-  .phone-content { padding-block: 8px 6px; }
+  .phone-content { padding-block: 4px; }
+  #confirm-reason { min-height: 48px; }
   .operator .card { margin-top: 9px; padding: 11px 13px; }
   .operator .card.compact { padding: 8px 11px; }
   .operator h2 { margin: 4px 0 6px; }
@@ -226,3 +231,12 @@ p { margin: 8px 0; }
 .erp-errors { display: grid; gap: 8px; overflow-wrap: anywhere; padding-inline-start: 24px; }
 .erp-errors button { margin-inline-start: 10px; }
 #erp-pallet-list { display: flex; flex-wrap: wrap; gap: 6px 24px; padding-inline-start: 24px; font-variant-numeric: tabular-nums; }
+.bar .field-icon, #erp-title .field-icon { margin-inline-end: .25em }
+.bar .field-source .field-state-chip { color: var(--chip-dark, #b9cbe0) }
+.machine .field-state-chip { display: flex; margin-top: 4px }
+.machine .field-info-button { min-height: 44px; min-width: 44px }
+.post .phone-button > .field-icon { display: inline-block; width: 1.2em; height: 1.2em }
+.bottom.field-tabs button { flex-direction: column; gap: 2px }
+.bottom.field-tabs .field-icon { font-size: 14px }
+.bottom.field-tabs button[aria-current] { background: var(--mint); border-radius: 6px }
+.bottom.field-tabs button[aria-current]::before { content: none }

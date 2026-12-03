@@ -13,10 +13,10 @@ try {
   // Copy only the tracked browser build inputs, taking their current worktree contents.
   const inputs = execFileSync('git', ['ls-files', '-z', '--',
     'package.json', 'tsconfig.json', 'LICENSE', 'THIRD_PARTY_NOTICES.md',
-    'scripts/build-web.ts', 'scripts/web-schema.ts', 'scripts/web-benchmarks.ts',
+    'scripts',
     'bench/results.md', 'bench/results-10m.md', 'bench/cores.md', 'bench/backlog.md',
-    'docs/mockups/r3/index.html', 'docs/mockups/r3/admin.html',
-    'docs/mockups/erp/_src/pallet-receipts.json', 'src', 'web',
+    'docs/mockups',
+    'src', 'web',
   ], { cwd: source, encoding: 'utf8' }).split('\0').filter(Boolean);
   for (const input of inputs) {
     const dest = join(scratch, input);
