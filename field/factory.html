@@ -7,6 +7,7 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <title>FIELD / MES</title>
+  <script type="application/json" id="factory-preview">{"at":1795600470000,"sampledAt":1796277165040.792,"speed":1,"updatedAt":1796277165048,"summaryAgeMs":56,"liveOrders":8,"liveRows":2880,"outboxPending":1,"lastTiming":null,"pareto":[{"reason":"JAM","minutes":140.77155},{"reason":"STARVED","minutes":16.9692},{"reason":"SENSOR","minutes":10.058349999999999},{"reason":"TOOL_CHANGE","minutes":9.839666666666666}],"lines":[{"lineId":1,"good":4923,"oee":{"availability":0.9153852990845258,"performance":0.7948587241479755,"quality":0.9750445632798574,"oee":0.7094443654919326}},{"lineId":2,"good":5630,"oee":{"availability":0.8950458062794627,"performance":0.9250919208983405,"quality":0.9811781108400139,"oee":0.8124151266949976}}],"machines":[{"machineId":1,"good":1257,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":2,"good":1205,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":3,"good":1147,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":4,"good":1314,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":5,"good":1398,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":6,"good":1428,"downtimeStartedAt":null,"state":"RUN","reason":null},{"machineId":7,"good":1323,"downtimeStartedAt":null,"state":"DOWN","reason":"JAM"},{"machineId":8,"good":1481,"downtimeStartedAt":null,"state":"RUN","reason":null}]}</script>
   <script type="module" src="app.js"></script>
 </head>
 <body>
@@ -25,7 +26,7 @@
         <button id="overview-tab" aria-pressed="true" aria-controls="overview">Factory overview</button>
         <button id="benchmarks-tab" aria-pressed="false" aria-controls="benchmarks">Benchmarks</button>
       </nav>
-      <button type="button" id="reset-demo">Reset demo</button>
+      <button type="button" id="reset-demo" disabled data-db-control>Reset demo</button>
       <span class="right" id="hall">North hall · Day shift</span>
       <a id="open-operator" href="#operator" aria-haspopup="dialog">Open operator view ↗</a>
     </header>
@@ -67,9 +68,7 @@
           <article class="card">
             <h2>Factory map <span class="muted">· machine status</span></h2>
             <div class="machine-grid" id="map"></div>
-            <div class="legend">
-              <span class="running">● Running</span><span class="down">■ Down</span><span class="idle">◆ Idle</span>
-            </div>
+            <div class="legend" id="map-legend" role="group" aria-label="Machine status legend"></div>
           </article>
         </div>
 
@@ -86,7 +85,7 @@
         </article>
 
         <div class="columns">
-          <article class="card sql-card">
+          <article class="card sql-card" id="sql-console">
             <h2>SQL console <span class="muted">· read-only snapshot</span></h2>
             <div class="console">
               <form id="query-form">
@@ -100,7 +99,7 @@ FROM "LineHour" GROUP BY "LineId" ORDER BY "LineId";</textarea>
                   <button type="button" data-example="plan">Query plan</button>
                 </div>
               </form>
-              <p id="query-status" role="status">Results will appear here.</p>
+              <p id="query-status" role="status">Loading browser database…</p>
               <div id="query-results" tabindex="0" aria-label="Query results" hidden></div>
             </div>
             <p class="note">One SELECT, WITH or EXPLAIN statement · up to 200 rows and 256 KiB. The snapshot refreshes about every five seconds and includes recent detail rows. Latest snapshot as of <time id="console-copy-time">—</time>.</p>
@@ -138,8 +137,8 @@ FROM "LineHour" GROUP BY "LineId" ORDER BY "LineId";</textarea>
         <span id="phone-clock">—</span><button id="open-supervisor" type="button">Supervisor view</button><button id="close-operator" type="button">Close operator view ×</button>
       </div>
       <header class="phone-top">
-        <a class="brand" href="field.html">◈ FIELD / MES</a>
-        <span class="pill" id="phone-status" role="status">Loading database…</span>
+        <a class="brand field-record-action" href="hub.html" aria-label="FIELD hub">◈ FIELD / MES</a>
+        <span id="phone-status" role="status" data-state="loading">Loading database…</span>
       </header>
 
       <div class="phone-content" id="phone-content" role="main">

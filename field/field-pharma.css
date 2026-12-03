@@ -50,10 +50,11 @@
   gap: 8px;
 }
 .ph-persona select { min-width: 0 }
+.ph-persona label { display: flex; align-items: center; gap: 6px; min-width: 0 }
 .ph-nav {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 7px;
+  gap: var(--field-target-gap);
   padding-block: 9px;
   border-bottom: 1px solid var(--line);
 }
@@ -224,7 +225,7 @@
   outline: 2px solid var(--surface);
 }
 .ph-limits { display: flex; justify-content: space-between; gap: 6px; width: 100%; font-size: 14px }
-.ph-audit-list { display: grid; gap: 6px; width: 100%; min-width: 0 }
+.ph-audit-list { display: grid; gap: var(--field-target-gap); width: 100%; min-width: 0 }
 .ph-audit-list .ph-audit-row {
   justify-content: space-between;
   text-align: start;
@@ -271,7 +272,7 @@
   border-radius: 7px;
   font-size: 13px;
 }
-.ph-record-tabs { display: flex; flex-wrap: wrap; gap: 6px }
+.ph-record-tabs { display: flex; flex-wrap: wrap; gap: var(--field-target-gap) }
 .ph-record-tabs [aria-pressed=true] { border-color: var(--ph-accent) }
 .ph-loading { grid-row: 2 / 4; padding: 20px 24px }
 .ph-shell > .ph-disclaimer { padding: 12px 24px }
@@ -283,7 +284,7 @@
   .ph-top, .ph-nav, .ph-footer, .ph-workspace { padding-inline: 12px }
   .ph-top {
     grid-template-columns: 1fr 1fr;
-    gap: 2px 8px;
+    gap: var(--field-target-gap);
     padding-bottom: 7px;
   }
   .ph-brand-button .brand { font-size: 13px }
@@ -293,13 +294,13 @@
   .ph-persona { grid-column: 1 / -1; justify-self: stretch; justify-content: space-between }
   .ph-persona select { flex: 1; font-size: 14px }
   .ph-persona .caption { font-size: 11px; flex: 0 0 auto }
-  .ph-nav { grid-template-columns: repeat(3, 1fr); gap: 4px; padding-block: 5px }
+  .ph-nav { grid-template-columns: repeat(3, 1fr); gap: var(--field-target-gap); padding-block: 5px }
   .ph-nav .button { padding-inline: 4px; font-size: 13px }
   .ph-workspace { gap: 9px; padding-block: 10px }
   .ph-title > .muted, .ph-panel > p { font-size: 13px }
   .ph-title > .muted { margin-top: 3px }
   .ph-layout { grid-template-columns: minmax(0, 1fr); gap: 8px }
-  .ph-panel { padding: 9px 11px; gap: 7px }
+  .ph-panel { padding: 9px 11px; gap: var(--field-target-gap) }
   .ph-panel h2, .ph-sheet h2 { font-size: 17px }
   .ph-panel .ph-stack { gap: 7px }
   .ph-panel .facts > div { padding: 4px 0; font-size: 13px }
@@ -314,7 +315,7 @@
   .ph-disclaimer { font-size: 11px }
   .ph-step-list li { grid-template-columns: 69px minmax(0, 1fr); gap: 5px; padding-block: 5px; font-size: 12px }
   .ph-step-list p { font-size: inherit }
-  .ph-form { gap: 5px }
+  .ph-form { gap: var(--field-target-gap) }
   .ph-form label { font-size: 13px }
   .ph-inline .button { padding-inline: 8px }
   .ph-filter select { flex: 1; font-size: 13px }
@@ -327,3 +328,7 @@
   .ph-sheet .ph-stack { gap: 8px }
   .ph-sheet .facts > div { font-size: 14px; padding: 5px 0 }
 }
+.pharma .ph-title .field-section { align-items: center }
+.pharma .ph-nav .field-icon { margin-inline-end: 3px }
+.pharma .ph-hold-badge { min-height: 44px; padding: 0 3px }
+.pharma .ph-chip.field-state-chip { border-color: currentColor }
