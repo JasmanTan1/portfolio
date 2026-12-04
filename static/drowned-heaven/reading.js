@@ -1,8 +1,9 @@
 import { inlineProse } from './inline.js';
-import { bookmarkPosition, readPosition, restorePosition, sceneAt } from './position.js';
+import { readPosition, restorePosition, sceneAt } from './position.js';
 import { artwork, backLink, button, el, icon } from './view.js';
 
 export const chapterHash = (entry) => '#ch' + entry.number;
+const SAVE_DELAY = 200;
 const progressBar = () => el('div', { class: 'bk-progress', role: 'progressbar', 'aria-label': 'Chapter progress',
   'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': 0 });
 
@@ -76,10 +77,9 @@ export function chapterView(host, chapter, initial, app) {
   const hairline = progressBar();
   const hairlineWrap = el('div', { class: 'bk-reader-hairline' }, hairline);
   const contents = button('Contents', {}, icon('contents'), 'Contents');
-  const bookmark = button('Add bookmark', {}, icon('bookmark'), 'Bookmark');
   const settings = button('Settings', {}, el('span', { class: 'bk-settings-icon', 'aria-hidden': true }, 'Aa'), 'Settings');
   const bottom = el('div', { class: 'bk-reader-bottom' }, el('div', { class: 'bk-reader-meter' }, meter, percentText),
-    el('nav', { 'aria-label': 'Reader tools' }, contents, bookmark, settings));
+    el('nav', { 'aria-label': 'Reader tools' }, contents, settings));
   const toggle = button('Hide reader controls', { class: 'bk-margin-toggle', 'aria-expanded': true }, icon('contents'));
 
   const cue = () => sceneAt(scroller, app.book.music.defaultCueId);
@@ -90,29 +90,11 @@ export function chapterView(host, chapter, initial, app) {
   settings.onclick = () => app.settings(hasMusic ? () => app.toggleMusic(cue()) : null);
 
   let anchor = initial;
-  let marked;
   let frame = 0;
   let measuredTop;
+  let saveTimer;
+  let needsSave = false;
   let disposed = false;
-
-  function syncBookmark() {
-    const position = bookmarkPosition(scroller, anchor);
-    const match = app.bookmarks.find((item) => item.chapterId === position.chapterId && item.blockId === position.blockId);
-    if (Boolean(match) !== marked) {
-      marked = Boolean(match);
-      bookmark.replaceChildren(icon(marked ? 'marked' : 'bookmark'), 'Bookmark');
-      bookmark.setAttribute('aria-label', marked ? 'Remove bookmark' : 'Add bookmark');
-      bookmark.setAttribute('aria-pressed', marked);
-    }
-    return { position, match };
-  }
-
-  bookmark.onclick = () => {
-    flush();
-    const { position, match } = syncBookmark();
-    app.changeBookmark(position, match);
-    syncBookmark();
-  };
 
   function measure() {
     measuredTop = scroller.scrollTop;
@@ -123,16 +105,24 @@ export function chapterView(host, chapter, initial, app) {
       bar.setAttribute('aria-valuenow', percent);
     }
     percentText.textContent = percent + '%';
-    syncBookmark();
     app.setCue(cue());
   }
 
-  function flush() {
-    cancelAnimationFrame(frame);
+  function updateScroll() {
     frame = 0;
     if (scroller.scrollTop !== measuredTop) {
       anchor = readPosition(scroller, chapter.id);
       measure();
+      needsSave = true;
+    }
+  }
+
+  function flush() {
+    clearTimeout(saveTimer);
+    cancelAnimationFrame(frame);
+    updateScroll();
+    if (needsSave) {
+      needsSave = false;
       app.record(anchor);
     }
   }
@@ -142,7 +132,12 @@ export function chapterView(host, chapter, initial, app) {
     measure();
   }
 
-  scroller.onscroll = () => { if (!frame) frame = requestAnimationFrame(flush); };
+  scroller.onscroll = () => {
+    if (scroller.scrollTop === measuredTop) return;
+    if (!frame) frame = requestAnimationFrame(updateScroll);
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(flush, SAVE_DELAY);
+  };
   const setControls = (shown) => {
     top.hidden = bottom.hidden = !shown;
     hairlineWrap.hidden = shown;
@@ -198,6 +193,7 @@ export function chapterView(host, chapter, initial, app) {
     dispose() {
       flush();
       disposed = true;
+      scroller.onscroll = null;
       window.removeEventListener('resize', restore);
     },
   };

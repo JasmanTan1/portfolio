@@ -51,16 +51,6 @@ export function readPosition(scroller, chapterId) {
   return block ? { chapterId, blockId: block.dataset.block, offset: intersectingOffset(block, line) } : chapterStart(chapterId);
 }
 
-export function bookmarkPosition(scroller, position) {
-  const blocks = [...scroller.querySelectorAll('[data-block]')];
-  const index = blocks.findIndex((item) => item.dataset.block === position.blockId);
-  const block = blocks[index];
-  if (block?.dataset.kind === 'prose') return position;
-  const prose = blocks.slice(index + 1).find((item) => item.dataset.kind === 'prose')
-    ?? blocks.reverse().find((item) => item.dataset.kind === 'prose');
-  return prose ? { ...position, blockId: prose.dataset.block, offset: 0 } : position;
-}
-
 export function restorePosition(scroller, position) {
   const block = [...scroller.querySelectorAll('[data-block]')].find((item) => item.dataset.block === position.blockId);
   if (!block) {

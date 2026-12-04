@@ -1,6 +1,5 @@
 // A saved arc consists of chapter JSON, all referenced art, and optionally music.
 export const CACHE_PREFIX = 'jt-drowned-heaven:public-1:';
-export const SHELL_CACHE = CACHE_PREFIX + 'shell';
 export const arcCacheName = (arcId) => CACHE_PREFIX + 'arc:' + arcId;
 export const savedMarker = new URL('./saved-arc', import.meta.url).href;
 

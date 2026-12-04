@@ -41,11 +41,9 @@ const isPosition = (value) => value && typeof value.chapterId === 'string' &&
 
 export function readState() {
   const progress = read('progress', null);
-  const bookmarks = read('bookmarks', []);
   const completed = read('completed', []);
   return {
     progress: isPosition(progress) ? progress : null,
-    bookmarks: Array.isArray(bookmarks) ? bookmarks.filter(isPosition) : [],
     completed: new Set(Array.isArray(completed) ? completed : []),
   };
 }

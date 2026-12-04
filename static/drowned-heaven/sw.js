@@ -1,5 +1,6 @@
-import { CACHE_PREFIX, SHELL_CACHE, savedMarker } from './offline.js';
+import { CACHE_PREFIX, savedMarker } from './offline.js';
 
+const SHELL_CACHE = CACHE_PREFIX + 'shell-v2';
 const scope = new URL(self.registration.scope);
 const shell = [
   'index.html', 'reader.css', 'reader.js', 'reading.js', 'view.js', 'storage.js', 'inline.js',
@@ -20,7 +21,10 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil((async () => {
+    await caches.delete(CACHE_PREFIX + 'shell');
+    await self.clients.claim();
+  })());
 });
 
 async function cachedResponse(request, navigation) {

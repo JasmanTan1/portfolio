@@ -91,12 +91,6 @@
 .bk-dialog-head { display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
 .bk-dialog-head h2 { font: 800 1.375rem/1.15 Bricolage, var(--font); }
 .bk-grab { width: 40px; height: 4px; margin: 0 auto 6px; border-radius: 4px; background: var(--bk-muted, var(--meta)); }
-.bk-bookmark-row { display: flex; align-items: center; gap: 4px; border-top: 1px solid var(--line); }
-.bk-bookmark-row a { min-width: 0; flex: 1; display: flex; align-items: flex-start; gap: 10px; padding-block: 12px; }
-.bk-bookmark-row a svg { width: 40px; height: 40px; padding: 10px; border-radius: 10px; background: var(--surface-3); flex: none; }
-.bk-bookmark-preview { -webkit-line-clamp: 2; font: 400 .9375rem/1.45 Literata, Georgia, serif; overflow-wrap: anywhere; }
-.bk-bookmark-row small { display: block; margin-top: 3px; color: var(--meta); }
-.bk-bookmark-row button svg { width: 18px; height: 18px; }
 
 .bk-reader {
   --bk-paper: #0a2129;
@@ -205,14 +199,13 @@
 .bk-reader-hairline .bk-progress { height: 3px; border-radius: 0; }
 .bk-reader-meter { display: flex; align-items: center; gap: 12px; max-width: 640px; margin-inline: auto; font-size: .875rem; }
 .bk-reader-meter .bk-progress { flex: 1; }
-.bk-reader-bottom nav { display: flex; justify-content: space-around; gap: 4px; max-width: 640px; margin: 4px auto 0; }
-.bk-reader-bottom nav :is(button, a) {
+.bk-reader-bottom nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; max-width: 640px; margin: 4px auto 0; }
+.bk-reader-bottom nav button {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 3px;
-  min-width: min(28vw, 96px);
   min-height: 56px;
   background: transparent;
   border: 0;
@@ -293,7 +286,6 @@
 @media (max-height: 700px) { .bk-setting-row { min-height: 50px; } }
 @media (min-width: 1000px) {
   .bk-reader-top { min-height: calc(64px + env(safe-area-inset-top)); padding-inline: 40px; }
-  .bk-reader-bottom nav { justify-content: center; gap: 40px; }
   .bk-reader .bk-painting-inline { margin-inline: calc((100% - 100vw) / 2); }
   .bk-painting-opening button, .bk-painting-inline button { height: 56dvh; }
   .bk-painting-opening .bk-painting-image, .bk-painting-inline .bk-painting-image { width: 100%; height: 100%; object-fit: contain; }
@@ -392,7 +384,6 @@ body { margin: 0; }
 }
 .bk-download-row small { display: block; color: var(--bk-muted); }
 .bk-download-status { min-height: 1.5em; color: var(--bk-muted); }
-.bk-bookmark-row { gap: 10px; }
 .bk-settings { margin-block: 0; }
 .bk-lightbox { max-height: none; }
 

@@ -73,7 +73,6 @@ function start(book) {
 
   const app = {
     book, entries, preferences, assetUrl,
-    bookmarks: state.bookmarks,
     completed: state.completed,
     controlsShown: true,
     musicOn: false,
@@ -85,11 +84,6 @@ function start(book) {
     markRead(id) {
       state.completed.add(id);
       save('completed', [...state.completed]);
-    },
-    changeBookmark(position, match) {
-      if (match) state.bookmarks.splice(state.bookmarks.indexOf(match), 1);
-      else state.bookmarks.unshift(position);
-      save('bookmarks', state.bookmarks);
     },
     zoom: (art) => lightbox(dialog, assetUrl, book, art),
     settings: (toggle) => settings(dialog, preferences, changePreferences, app.musicOn, toggle),
@@ -121,15 +115,14 @@ function start(book) {
     app.musicOn = false;
     const resume = entryById.get(state.progress?.chapterId);
     const open = el('a', { class: 'bk-primary', href: chapterHash(resume ?? entries.get(1)) },
-      resume ? 'Continue' : 'Read chapter 1');
+      resume ? `Continue · Chapter ${resume.number}` : 'Read chapter 1');
     const tools = el('div', { class: 'bk-pills' },
       menuButton('Chapters', 'contents', () => showContents(resume?.number)),
-      ...(state.bookmarks.length ? [menuButton('Bookmarks', 'bookmark', showBookmarks)] : []),
       menuButton('Download', 'download', showDownloads));
     const info = el('div', { class: 'bk-book-info' }, el('h1', {}, book.title),
       el('p', { class: 'bk-byline' }, `${book.author} · ${entries.size} chapters`),
       el('p', { class: 'bk-synopsis' }, book.synopsis), open,
-      ...(resume ? [el('p', { class: 'bk-byline' }, `Chapter ${resume.number} · ${resume.title}`)] : []), tools);
+      ...(resume ? [el('p', { class: 'bk-byline' }, resume.title)] : []), tools);
     const screen = el('div', { class: 'bk-book-screen' },
       el('header', { class: 'bk-book-top' }, backLink('/', 'Portfolio')),
       el('div', { class: 'bk-book' }, el('div', { class: 'bk-book-art' }, cover()), info));
@@ -138,6 +131,7 @@ function start(book) {
   }
 
   function showContents(from) {
+    reading?.flush();
     const resume = entryById.get(state.progress?.chapterId);
     let selected = book.arcs.findIndex((arc) => arc.chapters.some((entry) => entry.number === (from ?? resume?.number)));
     selected = Math.max(0, selected);
@@ -167,36 +161,11 @@ function start(book) {
     });
     choose(selected);
     const tools = el('div', { class: 'bk-pills' },
-      ...(state.bookmarks.length ? [menuButton('Bookmarks', 'bookmark', showBookmarks)] : []),
       menuButton('Download', 'download', showDownloads));
     dialogView(dialog, 'Contents', 'bk-contents-dialog',
       el('div', { class: 'bk-contents' },
         el('aside', {}, el('div', { class: 'bk-contents-cover' }, cover(), el('p', {}, book.title)), tabs, tools),
         chapters));
-  }
-
-  function showBookmarks() {
-    const list = el('div');
-    for (const position of state.bookmarks) {
-      const entry = entryById.get(position.chapterId);
-      if (!entry) continue;
-      const link = el('a', { href: chapterHash(entry) }, icon('bookmark'),
-        el('span', {}, entry.title, el('small', {}, 'Chapter ' + entry.number)));
-      link.onclick = (event) => {
-        if (event.metaKey || event.shiftKey || event.ctrlKey || event.altKey) return;
-        event.preventDefault();
-        if (location.hash !== link.hash) history.pushState(null, '', link.hash);
-        void route(position);
-      };
-      const remove = button('Remove bookmark in ' + entry.title, { class: 'bk-icon' }, icon('close'));
-      remove.onclick = () => {
-        app.changeBookmark(position, position);
-        showBookmarks();
-      };
-      list.append(el('div', { class: 'bk-bookmark-row' }, link, remove));
-    }
-    if (!list.childElementCount) list.append(el('p', {}, 'No bookmarks yet.'));
-    dialogView(dialog, 'Bookmarks', 'bk-bookmarks-dialog', list);
   }
 
   function showDownloads() {
@@ -258,11 +227,11 @@ function start(book) {
     return entryById.get(state.progress?.chapterId) ?? entries.get(1);
   }
 
-  async function route(bookmark) {
+  async function route() {
     if (dialog.open) dialog.close();
     const entry = chapterForHash();
     const toBook = location.hash === '#book';
-    if (!toBook && !bookmark && reading?.chapterId === entry.id) return;
+    if (!toBook && reading?.chapterId === entry.id) return;
     reading?.dispose();
     reading = undefined;
     request?.abort();
@@ -275,7 +244,7 @@ function start(book) {
 
     const controller = new AbortController();
     request = controller;
-    const initial = bookmark ?? (state.progress?.chapterId === entry.id ? state.progress : chapterStart(entry.id));
+    const initial = state.progress?.chapterId === entry.id ? state.progress : chapterStart(entry.id);
     host.replaceChildren(el('div', { class: 'bk-reader-wait' }, backLink('#book'),
       el('p', { role: 'status' }, 'Opening chapter ' + entry.number + '…')));
     try {
@@ -285,11 +254,14 @@ function start(book) {
       reading = chapterView(host, chapter, initial, app);
     } catch {
       if (!controller.signal.aborted) showError(navigator.onLine ? 'Could not open this chapter.' :
-        'This chapter is not saved for offline reading.', () => void route(bookmark));
+        'This chapter is not saved for offline reading.', route);
     }
   }
 
-  window.addEventListener('hashchange', () => void route());
+  window.addEventListener('hashchange', route);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) reading?.flush();
+  });
   window.addEventListener('pagehide', (event) => {
     reading?.flush();
     if (event.persisted) player.stop();
