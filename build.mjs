@@ -177,7 +177,7 @@ function smallCard(p) {
     ? `<img class="card-img" src="${esc(p.image.src)}" alt="${esc(p.image.alt)}" loading="lazy" width="${p.image.width}" height="${p.image.height}">`
     : art(...(ARTS[p.id] || [3, 187]));
   const action = p.link && !p.link.pending
-    ? `<a class="card-link" href="${p.link.href}" rel="noopener">${esc(p.link.label)} <span aria-hidden="true">↗</span></a>`
+    ? `<a class="card-link" href="${p.link.href}" rel="noopener">${esc(p.link.label)} <span aria-hidden="true">${p.link.arrow ?? '↗'}</span></a>`
     : p.private ? '<span class="badge">Private · self-hosted</span>' : '';
   const study = p.caseStudy ? `<a class="card-link" href="${p.caseStudy}">Read the case study <span aria-hidden="true">→</span></a>` : '';
   return `
@@ -189,7 +189,7 @@ function smallCard(p) {
         ${p.awards ? `<p class="award-line"><span aria-hidden="true">★</span> ${esc(p.awards.main)} · ${esc(p.awards.heading)}</p>` : ''}
         ${tags(p.stack, `${p.name} stack`)}
         <div class="card-foot">${study}${study && action ? ' ' : ''}${action}</div>
-        ${details(p)}
+        ${p.problem ? details(p) : ''}
       </div>
     </article>`;
 }

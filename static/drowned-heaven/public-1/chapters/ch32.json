@@ -1,0 +1,436 @@
+{
+  "blocks": [
+    {
+      "alt": "At the starting post Bao slings Wu’s spoon-studded pagoda across his chest while Xiaoqing watches him make room for his helmet.",
+      "assetId": "520c5f8887adb0010b53800c667cdf198272071e95e80378f2c94d30e738f41b",
+      "id": "ch32-image-9c6ed0f3c4c1ec86",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch32-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch32-prose-95ea93442b93091e",
+      "markdown": "Bao tied the Captain's hat on by the grey band. A spoon came loose as he tightened it, scraped him on the ear, and stuck back in the same place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-8dabc54d2c863eea",
+      "markdown": "\"You could leave it,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-d8fdc2d2f9a8bc56",
+      "markdown": "\"It's for luck.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-55efa0938f9f52fb",
+      "markdown": "\"Whose?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-389f962408fb3632",
+      "markdown": "He took it off his head and slung it across his chest where it would not have to compete for room with the helmet. She watched him do it, then scraped the butt of her sword clean against the stone of the south post. Seventy cuts ran along the living stem. The last three still had sharp edges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-590e123031aaad7b",
+      "markdown": "At the post the steward hung three little red lines to tie the bells to when they came in. Bao had the south side, Xiaoqing the middle, and Pei and Deng the north. From all three places the same broad kelp stalk led up to the Bell Yard, at nine hundred zhang. At the top of it the kelp did a turn and went back on itself over the lowest piece of the Cathedrals' reef. In the shadow of that turn a field of drowned bells stood up on their chains, mouth to the deep. The prize bells were the ones in the open part of the field. They had to be brought down the kelp stalk and hung here, on their lines. First two crews back with a bell fought for the title. The third kept its dive-leave.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-124e888c4e8cf5f5",
+      "markdown": "Bao could see a flash up there where something had walked between two of the bells and set the chains moving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-f4408fad0614d656",
+      "markdown": "The steward brushed one of the lines with a finger. \"A bell touching the post counts. A piece of a bell doesn't.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-1fc6071e9ddc2ec9",
+      "markdown": "\"Do they have to be in tune?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-1008bc9461e770cc",
+      "markdown": "The steward looked at him long enough to see whether there was another question coming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-c9cfe4829be89c31",
+      "markdown": "Then he dropped his flag.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-5c63e22ea023e603",
+      "markdown": "Mantou went up in a loop. Bao had to hold the streamer with both hands to stay on its back. He got a mouthful of kelp, a cold streak across his face where the water came through a notch in the trunk, and a look at Pei and Deng already moving into the open field with a sling between them. Xiaoqing went in on the other side, braid tucked into the neck of her breastplate so it would not foul the sword.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-c8d9592c38d69ad1",
+      "markdown": "At the high end of the yard the reef burned cobalt and red in its crevices. The bells were green bronze, with small black fish going in and out of the clapper holes. Beyond the first three bells a cathedral crab the size of an oxcart took a step sideways. It wore a very fine bell on its back, with a band of silver on it, and around that bell were smaller bells nested in one another like a stack of bowls gone wrong. It held one edge in a claw whenever the pile went too far over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-612cf87f5778acd5",
+      "markdown": "Deng threw a loop. Pei put his spear inside it so it went out straight. The crab looked at the loop, put both claws round its best bell, and sank on its knees. Its back fitted into a hollow in the reef with the bells still standing over it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-6de2b3297ce2a927",
+      "markdown": "Xiaoqing went under its right claw, hacked the chain of a bell beside the hollow, and had the new bell under her arm for half a breath before the claw came down. The stroke stopped on her shoulder-plate. She pulled the bell away and fought it down by the clapper.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-4f988f4c44933ed9",
+      "markdown": "Bao took the Captain's hat off its band. One spoon remained on the outer rim. Three more were on the lid. He pulled the clapper toward him and held it there with his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-1037696ef4c77665",
+      "markdown": "He tapped the bell gently with the back of the spoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-02f7102fbbcd3b60",
+      "markdown": "It made a small clear note. The crab lifted one eye over the rim of the silver band.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-11ce92ea4320bfe6",
+      "markdown": "Bao tapped it again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-00d1ed987fad12b5",
+      "markdown": "One claw came out. The other held the collection in place. A leg with coral growing on the joint went into the hole between the three loose bells. Bao pushed on Mantou's head to start it back along the kelp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-854f9b6c5d5c0c3a",
+      "markdown": "The crab came out of its hollow. As it came, it took the three bells under it and fitted the small ones into the big ones, and took another off a chain with a pinch of one claw. Bao went down to the first bend, just about as fast as a moderate crab could go. At the bend he rang a third time. The crab's eyes went up side by side until they looked like two little men on a wall seeing something they liked.",
+      "type": "prose"
+    },
+    {
+      "alt": "In cobalt water beneath a reef, an oxcart-sized crab with a heap of nested bronze bells on its back follows a whale calf down a kelp stalk, while a small diver taps a bell with a spoon.",
+      "assetId": "dd5d090b5cdf19c996235d775be8eacece8eee04a3f53a4442ec9edcc8d57e1f",
+      "id": "ch32-image-f8f7569de3dcbe06",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch32-prose-85a20eadc5a61b08",
+      "markdown": "The post came up through the kelp. Bao pitched the hat over his shoulder by the band. Mantou put its chin against the post and the crab drew up behind it. The silver-rimmed bell touched first. A smaller bell touched next and set four of the others ringing backward along the shell. The steward stood very still with a line in his hand. Bao took the line, hung it round the silver bell's crown, and let the crab keep the bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-46a4bd9c879cb662",
+      "markdown": "\"Eleven,\" said the man with the chalk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-4c9e9ec0d2cd4889",
+      "markdown": "\"And a crab,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-deeef5845ade3f34",
+      "markdown": "\"One is sufficient.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-11706aa3e4bd2de0",
+      "markdown": "Xiaoqing came down out of the kelp with her sword across her knees and a claw mark all the way through her shoulder-plate. She touched the post with her bell. Behind her Pei and Deng came swimming in their straight line with a clean blue bell between them. Pei looked at the two red lines already drawn across the board. He slowed the spear down until its tip touched the stones near his foot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-334b2c42726779b4",
+      "markdown": "Bao had once put a permanent stain on his knee. Pei had looked less put out then.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch32-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch32-prose-763de7b8f7925205",
+      "markdown": "\"Before you go in,\" Xiaoqing said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-d5177da9246ab881",
+      "markdown": "Bao was tying Ruan's scarf low enough that he could turn his head. The post was on his left now, where the steward had set two white bars for the finalists. The water had cleared all the way up to the roof. He could see the Grand Elder on the judges' ledge and, behind him, both bearers with the tree.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-e83e5bb5a33dd6e6",
+      "markdown": "\"Duel me,\" she said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-178ce1ea6adbf6af",
+      "markdown": "He knotted the scarf. \"All right.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-0f1db3e818db0b08",
+      "markdown": "She turned the sword in her hands so the longest branch pointed at him. The steward had driven fresh pegs beside the near and far post. One was for a piece of red cloth if either wanted to give up. In the final a touch on a post counted for nothing. You stood until you yielded.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-8cac0a1ddb5d8f68",
+      "markdown": "Bao put Wu's hat down on his white bar with the lid on top. The steward looked at him. He took the lid and left the bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-9cfb7fba89b330d2",
+      "markdown": "She came in on the drop of the hand. Her first cut rang on his pry-bar and put it straight back against his arm. She took two short steps. Her shoulder cleared the long branch of the sword on the second one. The speed of it pleased him. There was nobody left in the stands he had to make think he was slow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-90ba6c0ade2bb281",
+      "markdown": "He went round her left side in three strokes. The pry-bar reached her ribs. She caught it under the armoured edge and rolled the weight of the breastplate against him. He pulled it free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-3a33a2fe29f06705",
+      "markdown": "At the first turn he could have taken the sword. The grip was open where the big gauntlet held it. Bao got a belt hook up to the open seam and slipped it past. The blade came back with a twig broken. It tore a thread out of his scarf but left the knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-c51ee198687b0cd4",
+      "markdown": "The next turn she went high. Bao ducked, took a knee to the chin, got a hook round the shank of the sword, and felt her wrist give. If he had pulled then he could have put the point where he wanted it. He pushed instead. She took the sword back in one hand. Her smile came all at once and he saw it even with the helmet crooked a little from the knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-32edebbdda40fef4",
+      "markdown": "On the third turn she planted a greave against the paving and came round hard. He blocked with the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-cbbb2b6494987144",
+      "markdown": "*Tang.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-e8ae39d94785ff60",
+      "markdown": "The lid came against the skirt of her armour. Both of them hung there shivering from it. One of the spoons drew out of the surface like a hooked tooth and went up past her ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-e7c5f6c945042625",
+      "markdown": "He had an opening between the greave and the plate. He could do it softly with the pry-bar. It might be worth hearing her laugh when he did it. There were four hundred starlit pebbles on a woman who could not take her hand off them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-6b9cce98ca59ac0e",
+      "markdown": "Bao planted his heel against the near corner of a paving stone. It was the one that moved when he put enough weight on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b09dcdcdd822d0d6",
+      "markdown": "She turned a fourth time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-1a72611a1c5bd3f8",
+      "markdown": "He shifted his heel.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-4a20c7e61b1be03f",
+      "markdown": "The paving gave. The lid left his hand. His legs went out under him in the same direction. He found he could still make the wet cough through the helmet, even with a branch of coral at his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-c0b37a59078f3bfb",
+      "markdown": "\"This junior is beaten.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-f2a86ae6a89db50f",
+      "markdown": "The red stand came to its feet. Somewhere in the first tier a man began the cheer half a breath before the steward had Xiaoqing's arm up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-8a3cab9d899e7248",
+      "markdown": "She stood over Bao. A little blue blood showed where a coral bud had pricked him through the jacket. She looked at it and then at his face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b161a525168bb4e2",
+      "markdown": "\"You *let* me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-880eea0dd5aec497",
+      "markdown": "\"Senior Sister is so strong.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b60177046296ce77",
+      "markdown": "\"Get up. Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-a6e4e033f401e563",
+      "markdown": "The steward raised her arm. He had to use both hands. She took a knife from her belt and drew it once across the stem, next to the others. Seventy-one. A bud at the point swelled where it had taken one drop of Bao's blood, and opened. She looked at it as though it had spoken to her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b2079d796e729b59",
+      "markdown": "Bao got to his feet. Her eyes were still on the bud when the two bearers brought Ten Thousand Victories forward on the yoke. They tipped it until the far end came down. A twig touched the unmarked shoulder. The Elder's hand did not come off the hilt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-0c2377d1c26552a1",
+      "markdown": "\"Yun Xiaoqing,\" he said. \"At the Dark Noon, you go up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-c5c9adfbfa6cab62",
+      "markdown": "She bowed. At the back of her neck the armour gaped. Bao could see the red braid through the space.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch32-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch32-prose-a1acc68c16eb57d0",
+      "markdown": "Hu had warped the boat down to the weighted landing below the Slack to take on water. Auntie In and Auntie Out came down the mooring stage holding hands. They had started at the gate in that order and had not once let go. At the edge of the deck Old Shen stood back. Auntie In stepped over the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-01b993595c399f67",
+      "markdown": "A thousand starlit pebbles came off her all at once. They sounded like barnacles coming off a hull. One pocket of stones caught in a pleat and fell in a sheet into Old Hu's lap. He sat where he was, with his pipe in his teeth, and waited for the last of them to get there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-1edecfe8516c4034",
+      "markdown": "\"Ten moon-eggs,\" said Shen. She had the settlement slip held out ready. \"Have you a weight for a thousand?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-4b487d4151e87f67",
+      "markdown": "\"I have hands,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-a1c31da89b0fdf6d",
+      "markdown": "\"Then lend me both of them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-a58c1612f9431660",
+      "markdown": "He counted it with her right there on the deck. The stones ran in streams of a hundred through his fingers. Behind him Wu had set the runner-up's purse on the rail beside a dive-leaf. Mu had stamped it for nine days at the same table where he'd sealed the tally of bells. It was the first thing Bao had won that morning by accident. He had forgotten until then that he could have taken the purse without the bet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-2ed2d6f2ad5bcc88",
+      "markdown": "Shen swept the thousand into her own basket. She marked the bone pledge-tag redeemed where he set it on the deck, and bit through the thread with which a square of old indigo had been fixed inside her coat.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch32-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch32-prose-11bfe859a322296e",
+      "markdown": "The knot-chart came out from behind it, smelling of tar. The climb-cord was as thick as Bao's finger. It had been wound one way, unwound the other way, and forever wanted to kink near the end where the winding had started.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-93cde84116f27371",
+      "markdown": "A bowline for Ladder Town. The Kelpwood was a set of uneven turns, a strand through each one so they would not come apart in weed. Farther up came a bell knot. After that, a honey-coloured bone bead worn flat on one side. He ran his thumb across the flat. That was Amberfall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-f078ff274885af7e",
+      "markdown": "He stopped at a red coral bead, one end rounded and the other sticking out above the hitch. He had not seen this one before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-545c6ba1abf64bc1",
+      "markdown": "Xiaoqing was behind him. He knew it by the sound of the gauntlet on the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-2a55f54a0ed33110",
+      "markdown": "\"That's the Minister's nose,\" she said, to Hu. \"Somebody's been up the Minister's nose.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b7be5c95b9d4b407",
+      "markdown": "The cord went on much farther. Its last knot had been tied in the bight, and drawn so there were no loose ends. He gave it to Old Hu. The old man ran the knot between both hands, turning it at the same place Bao had turned it. He gave it back without lifting his head.",
+      "type": "prose"
+    },
+    {
+      "alt": "Two brown hands holding a tarred climb-cord with a flat-sided honey-bone bead and a red coral bead shaped like a nose, the far end gathered into a dense knot with no loose tails.",
+      "assetId": "3c7bd160253f5bad36fe32d3cf5e147f8a3f7eb07b5c39bdb17fb3d4ddab371c",
+      "id": "ch32-image-c24a3bd65f505838",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch32-prose-e9d48a9985ab3f3a",
+      "markdown": "The place the cord had been folded first fitted across the palm when Bao made a fist. He tried it twice, then put the cord in the pocket between his shoulders in place of the old tag. He thought he could feel the knot through the jacket when he drew his shoulders back.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch32-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch32-prose-a4d13df0aef960ac",
+      "markdown": "The dive-leaf caught the lamp from the rail. He could go where there was a shell to be found. He could go where his father had been. The purse on the rail chimed each time the boat pulled on her rope. For one whole breath Bao held both the cord and the leaf in his hands, and had more than he had ever had in his life.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-a6a80ff2fb386417",
+      "markdown": "He brought the cord back out to do it. He put it away more slowly the second time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-6956af212eece1aa",
+      "markdown": "He took his ledger out and opened it to the short page. The broken arm was still there, and Ruo, and the forty lanterns with their mark for paid. He put the brush below the Minister of Bridges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-f7118aa08f0e73fa",
+      "markdown": "*Yun Xiaoqing. One final, thrown.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-b172231dfdccdbc9",
+      "markdown": "There was room at the side to put the price. His hand waited there with the brush. Under the yard the gold light went red and the shadows of the mast rings disappeared. Bao set the brush down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch32-prose-4f3320a96622ba29",
+      "markdown": "The water stayed red for a long time.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch32",
+  "number": 32,
+  "title": "The Bell Run"
+}

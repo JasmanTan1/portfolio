@@ -1,0 +1,728 @@
+{
+  "blocks": [
+    {
+      "alt": "On a white ship, Young Master Pei thrusts his spear through a globe of floating ink.",
+      "assetId": "a00a0fb2eb241331168fc66f49afb9670df4bbace989b9225ac09edc047e20da",
+      "id": "ch03-image-3870188e56771fbb",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch03-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-a69f9966b315681e",
+      "markdown": "\"Little Scoop,\" said Captain Wu, laying a hand on Bao's shoulder with the gravity of a man about to reveal the secret of immortality, \"this time it's foolproof.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-48fc5284e418f4ca",
+      "markdown": "\"*This* time? I've been here one night.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-251409e90d33ccdc",
+      "markdown": "Wu opened his fist. On his palm sat three round pearls of extraordinary lustre, and a small smear of white paint, which was also on his thumb, his sleeve, and the tip of his magnificent moustache.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b6d945b55ea14852",
+      "markdown": "\"Genuine moon pearls,\" he whispered. \"Coughed up by Hollow Pearl herself.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-734345107f820ef5",
+      "markdown": "One of them drifted off his palm, bumped the mast, and went *tick*.",
+      "type": "prose"
+    },
+    {
+      "alt": "A pearl taps the Turtle’s mast while two more sit on Captain Wu’s palm. A dab of the same pearly white shines on the tip of his hooked moustache.",
+      "assetId": "ce3d69236f53bdf638d7c1dbf1979166636633a795872306f6984c96998afebe",
+      "id": "ch03-image-04ac367340c46964",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch03-prose-2780b8eef998d6ea",
+      "markdown": "\"Captain—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-19164d19a17d7834",
+      "markdown": "\"Young Master Pei Lingxu of the Pearl Vault Palace. Golden disciple. Twenty years old and rich as a moon. His ship put in last night to take on water.\" Wu caught the stray pearl and blew on it tenderly. \"A boy of that age will buy anything, provided you tell him he can't afford it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-840b7483d1000f41",
+      "markdown": "\"Moon pearls are illegal to own.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-968f1152ba7d01a9",
+      "markdown": "\"Which is why he'll pay double.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-222eb104ed22687a",
+      "markdown": "\"He's Pearl Vault. Hollow Pearl is the moon-whale *his* sect serves. He's probably seen a real one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-d3d579146df6b49c",
+      "markdown": "\"Then he'll know quality.\" Wu drew a package from inside his robe, unwrapped a layer of oilcloth, and revealed a small, fat, much-thumbed book. He opened it at a ribbon, read for a moment with his lips moving, and nodded deeply. \"The *Thirty-Six Stratagems*. A secret manual of war. I am on a very advanced page.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a03bcd96ca84f8b5",
+      "markdown": "He snapped it shut. Bao caught a glimpse of a painted monkey.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e47a6d1996a4357b",
+      "markdown": "*This is the worst plan I have ever heard,* Bao thought, and reached for his coat. A Pearl Vault ship would have things lying about on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-1535ee31e2dc1ff9",
+      "markdown": "\"Wear the pot,\" said Wu. \"It gives you mystery.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-6eea54db97d3923a",
+      "markdown": "Bao screwed the helmet on. By daylight the Emperor's voice was thin and far away, like a gnat in a bottle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-9886400d9da7aa90",
+      "markdown": "\"Why is the light so *loud*?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e8a6f17fd67802b3",
+      "markdown": "\"It's morning, Your Unsinking Majesty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-accca2c5100ea5f2",
+      "markdown": "\"Abolish it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch03-prose-860e10cb45b1b5d5",
+      "markdown": "They did not get far. Widow Tang's noodle stall sat across the Long Rope like a toll gate, red awning and all, and Widow Tang hung in front of it with a ladle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-c433409017722e85",
+      "markdown": "\"Wu Gao!\" said Widow Tang. \"Forty-one bowls!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-f572b3da339e1702",
+      "markdown": "\"Madam,\" said Wu, \"by the next full moons, on my honour as a Deep Master—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-5a56aca9a5212de7",
+      "markdown": "\"And forty more for this one's feet.\" The ladle swung to Bao. \"I know that coat. Putting a pot on your head doesn't change your coat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e4a98377f27175fd",
+      "markdown": "\"He's my apprentice,\" said Wu. \"Put it on his account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a21ae58a141b47a1",
+      "markdown": "\"He doesn't *have* an—\" She hit the rope with the ladle instead. The ladle was dented all down one side. \"You know what you should do, you great purple fraud? Run for the Barrens. Nobody collects debts out there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-c0e82f6c0c862b09",
+      "markdown": "Wu's eyebrows stopped moving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-20e04260d3fa3aed",
+      "markdown": "\"Not there,\" he said. There was no boom in it at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-3057e73fd6cf1887",
+      "markdown": "Then the boom came back, and he was promising her a jade ladle and a place in his memoirs, and towing Bao on along the rope by the sleeve. Bao looked back once. He filed away Wu's \"Not there,\" with no price next to it yet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch03-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-666bffdb1e384d58",
+      "markdown": "The *Immaculate Tide* was moored at the Post Rock end, well apart from everything else, on ropes of white silk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-116c6a0b22e85ef8",
+      "markdown": "She was long and narrow and lacquered like the inside of a shell, and she glowed. Nine pearl lamps hung along her side, lit in broad day. At her bow and stern stood servants with sweeps of white silk on long poles, and they did nothing all day but brush the hanging rain away from the hull, so that the ship sat in a clear hollow of air like a pearl in a box.",
+      "type": "prose"
+    },
+    {
+      "alt": "A long narrow shell-white lacquered ship moored on white silk ropes in a perfectly clear hollow carved out of the hanging rain; nine pearl lamps lit in daylight; white-clad servants at bow and stern brushing raindrops away with silk sweeps on poles",
+      "assetId": "0b02e0cd6a1f239963f207c6f326af58928000d491086dac18c1619d95902974",
+      "id": "ch03-image-578fb1d929a24acf",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch03-prose-b794d2037538f247",
+      "markdown": "\"Vulgar,\" said Wu, with longing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-db0e669adcb1b171",
+      "markdown": "A guard laid his spear across the silk rope. He was white from hood to gloves, with one pearl button at his throat. He looked at the tureen lid. He looked at the helmet. He began to say something short.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-c5f4f3f7db72f39a",
+      "markdown": "Wu opened his fist a little, the way a man lets you see one card.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-5c58a09d45013f5a",
+      "markdown": "The guard was Pearl Vault to his bones. He had been taught what comes out of a moon, and what happens to people found holding it. He went a poor colour, and stood aside, and sent a boy ahead of them, hand over hand along the silk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-05feae0eaa0a8702",
+      "markdown": "The deck was as bare as a plate. One white silk rope ran down the middle of it at waist height, for holding on to. At the far end of the rope stood a canopy, and under the canopy a table of white wood, and at each corner of the table a guard with a spear. Two more guards stood behind the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-16d8c5073482c43e",
+      "markdown": "At the table sat Young Master Pei, straight as a brush in a pot, writing.",
+      "type": "prose"
+    },
+    {
+      "alt": "Young Master Pei Lingxu",
+      "assetId": "e723df9eed8d2088dcb4de8e2215ac4a6668243cfd4e1c10ac5e3ff9a5d8a468",
+      "id": "ch03-plate-1e09d92109e2153f",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch03-prose-fb9a157aa1ae0410",
+      "markdown": "He was beautiful the way a new blade is. White robes, fastened with nine pearl buttons. A silver hairpin shaped like a fish hook. A hook-spear tipped with pearl stood in a rack at his elbow. When he breathed in, a string of pale flecks lit along his throat, one after another, and went out again. Pearl-Lung. He could have walked up into the Kelpwood and stayed a week.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b99714c6b8d1f1df",
+      "markdown": "There was not a mark on him anywhere. Not a crease, not a raindrop. Bao felt a strong and immediate wish to see him fall in something.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-adaed3a99c4d26da",
+      "markdown": "\"When We commanded the Celestial Legions,\" said the Emperor, \"We did not *bargain* with merchants' sons. We had the Third Legion surround the house, and the Fourth sit upon the roof until the family reconsidered.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-3c75c04147f88ab0",
+      "markdown": "\"There is no Third Legion,\" Bao said through his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0a96e6c2cd9a1550",
+      "markdown": "\"Then the Fourth alone,\" said the Emperor. \"And observe his table, boy. That rack of charts is for show. A commander keeps his true chart beneath the inkstone, where his hand rests. The rack is for spies.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b92b059c72581733",
+      "markdown": "Bao observed the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0454d4fb042d03ff",
+      "markdown": "There was a rack of charts. There was a black inkstone, and from under it, just barely, peeped a corner of oiled silk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-8412afd012a0e714",
+      "markdown": "Beside the inkstone lay a slip of paper, folded small and sealed with red wax. It was so new that the gull which had brought it still stood on the rail in a harness of white silk, getting its breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-3d4980d69a0158d4",
+      "markdown": "Wu's shadow fell across the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-c2ecb22860433735",
+      "markdown": "Pei did not glance at the rack. He slid the sealed slip under the inkstone, on top of the silk, to be read when the nuisance was over. He left his hand lying there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-25db364e2e8cf328",
+      "markdown": "*So the dead man is right about something,* thought Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-ecf9776f3b54f38a",
+      "markdown": "Wu swept off the tureen lid and bowed until his tokens rang. \"Young Master! Captain Wu, Ninth-Generation Deep Master of the Ninefold Tide Fist. I bring an opportunity I would offer to no other man on this coast.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-9ac681ac0e0f389c",
+      "markdown": "Pei finished his line of writing. He looked at the three pearls on Wu's palm for about one breath. Then he looked at Wu's shins.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-d94a69eceae21e76",
+      "markdown": "Then at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0cbbc0fcdcf17bf3",
+      "markdown": "\"And what is that?\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-918d72e350175163",
+      "markdown": "\"My apprentice,\" said Wu. \"Hideously disfigured. The pot is a kindness to us all.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fdc67ec880da4a9f",
+      "markdown": "\"It has one sandal.\" Pei's gaze went down the patched indigo coat, the rope belt of hooks and the purple rag on the left hand, the way a gaze goes down a drain. It came to rest on Bao's chest, where a real cultivator's first pearl-flecks would have shown. He smiled faintly. \"Breath-Holding. The first step of it. How shallow. I have washed my hands in deeper.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-2779f7fb50ee1367",
+      "markdown": "Bao coughed. It was a wet, rattling, pitiful cough and he had practised it for years. Then he lost his grip on the deck rope and drifted, arms flailing, straight toward the table.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch03-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-dfc958bff42b23ee",
+      "markdown": "\"Please don't hit me, senior! I bruise!\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-23e2c33023c524d3",
+      "markdown": "A guard put a spear butt in his stomach and pushed him back like a man fending off a jellyfish.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-46b3dc7dc9ee6122",
+      "markdown": "\"Do not be deceived by my humble bearing either,\" said Wu. He lowered his voice. \"I conceal my true realm. Peak Lantern-Heart. I mention it only for your safety.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-6e67f7faf2cdcefd",
+      "markdown": "The nearest guard looked at Wu's belly. He looked at Wu's bare feet. He looked at the seven tokens of seven sects.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-47f506924ccdde6b",
+      "markdown": "He caught the deck rope and pulled himself back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-3140ff5b1b516db1",
+      "markdown": "Four spears swung round to point at Wu. Not one stayed on Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch03-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-b0213ea0b438cea1",
+      "markdown": "\"Captain,\" said Pei pleasantly. \"A moon pearl may be owned by no one but a moon. So. If these are false, you are a fraud. If they are real, you are dead. Which is it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-79253ed84d5f5009",
+      "markdown": "Wu's eyebrows went up. They came down. They met in the middle and stayed there. \"Is there a third one?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e8f02046440b4f7b",
+      "markdown": "Pei lifted two fingers from the inkstone. \"Take him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-dd2be33446651613",
+      "markdown": "Wu's voice went up a full octave.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-91dcc9378826c628",
+      "markdown": "\"NINEFOLD TIDE FIST! FIRST TIDE!\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch03-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-29e738791b773c9c",
+      "markdown": "His arms went round like a windmill in a gale. The three pearls flew off his palm and sailed out across the deck, slow and shining.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-168fe00eda8fd12e",
+      "markdown": "\"Careful!\" he shrieked. \"The sacred relics of Hollow Pearl!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fcc346e53688cd0c",
+      "markdown": "Five disciples of the Pearl Vault Palace dropped their spears and dived, hands cupped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e41de3d18977332d",
+      "markdown": "The sixth did not. He stood at the corner of the table, where he had plainly been told to stand whatever happened, and watched his brothers go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-3b351b1edc7de142",
+      "markdown": "Bao lost his grip on the rope again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-40821c894dacb34b",
+      "markdown": "He came in low under the canopy, wailing, and fetched up clinging to the table leg. The guard did what had worked before: spear butt, stomach, push.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-57506bdbd17c3fe5",
+      "markdown": "But he took a step to do it. In the Slack a push goes both ways, and the one who is holding on to something is not the one who moves. The guard went backward into the canopy with great dignity, spear and all.",
+      "type": "prose"
+    },
+    {
+      "alt": "Bao hugs a white table leg as a hooded guard floats backward, still gripping his spear, with the silk canopy folding around his shoulders.",
+      "assetId": "cf073095dfb8464f23edcbcbbb4df1a04ad9a6040448d9012962824828fce92d",
+      "id": "ch03-image-c65a565139144aaf",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch03-prose-dae045bde542dfd1",
+      "markdown": "Bao pulled himself up by the inkstone. The oiled silk came out from under it as smoothly as a fish from a net. The folded slip came with it. Bao tucked both into the third pocket on the left, which did not officially exist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-cfd864ec5d7818f0",
+      "markdown": "The inkstone tilted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-858fbac1c9bac5c1",
+      "markdown": "In the Slack, ink has no reason to stay in a dish. It rose out of the stone in one piece: a black, trembling globe the size of a plum, perfectly round, turning gently, with the whole white ship reflected in it. It wobbled across the table toward nine pearl buttons.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fc8a28e545aaf689",
+      "markdown": "Pei saw it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-4155784b7f38e062",
+      "markdown": "Bao did not see the spear leave the rack. There was a white line in the air, and the pearl tip was through the dead centre of the globe before the globe had travelled a hand's width. It was the fastest thing Bao had ever watched a person do. He noted that, carefully, for later.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-30169bf60b79c0a8",
+      "markdown": "The globe burst into a hundred droplets, and the hundred droplets went everywhere. Ninety-nine sailed past Young Master Pei on either side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-033704fc8ae8030e",
+      "markdown": "One settled on his left cuff.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-2aa41fe926f7710a",
+      "markdown": "Everything on the deck stopped. A guard floated with his hands still cupped. He opened them reverently. Both palms were white. In the middle of the white sat a small grey marble.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-9446fa0084045b1b",
+      "markdown": "Pei looked at the dot on his cuff. He looked at it for a long time. It was very small, and very black, and it was not going anywhere.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-10f41044e5e1bd3f",
+      "markdown": "\"Throw them off my ship,\" he said softly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch03-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-96bf6277b64a8810",
+      "markdown": "They sailed out over the harbour side by side, turning slowly, for the second time in two days.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b3e2422840c3a488",
+      "markdown": "\"He was moments from buying,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fd82031fc71aa834",
+      "markdown": "Bao took the oiled silk out of his pocket and unrolled it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-2b36d784c2b27e58",
+      "markdown": "Wu looked at it. Bao could hear the sea dripping.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-2098f7d924558931",
+      "markdown": "\"...Exactly as I planned,\" said Wu. \"The pearls were a feint. To draw the eye. It's all in here.\" He fumbled the fat little book open at its ribbon and tapped the page. On it, a chain of monkeys hung from a branch by each other's tails, and the lowest one reached for a moon in a pond. There were nine monkeys on the page, and four words.",
+      "type": "prose"
+    },
+    {
+      "alt": "Close on Wu's thick paint-smudged thumb holding open a fat, much-thumbed little book at a red ribbon: a bright children's picture of nine monkeys hanging in a chain by their tails from a branch, the lowest reaching for a moon in a pond",
+      "assetId": "c1503d11b0e7d18a4b70eb802592eabd51548dffc14635f51fcac37676be792b",
+      "id": "ch03-image-293482eaa2bab68a",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch03-prose-4cc39a3ac602b488",
+      "markdown": "\"What does it say?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a97996fecfd509cc",
+      "markdown": "\"It's a deep text. You wouldn't follow it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-bd87f6f3c53bb6ca",
+      "markdown": "They caught the *Turtle*'s rail and pulled themselves in. Bao spread the chart on the deck and wedged its corners under the rims of four jars. Old Hu had roped all eleven back to the heap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-af3bb25d638d0d9c",
+      "markdown": "It was the Kelpwood. Somebody with a fine brush had drawn the kelp as thousands of hanging lines, and among the lines, at their heights, each drowned thing that Pearl Vault had found and claimed: a pavilion, a library, a bathhouse, every one with a little silver seal. Depths were written beside them in zhang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-4bd02653ac3db074",
+      "markdown": "One was ringed twice.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch03-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch03-prose-411cc527770338d4",
+      "markdown": "*Palace of Seventeen Bells. 380 zhang. Unopened. Claim to take effect at first light on the ninth of the month.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0114505a79f53d87",
+      "markdown": "\"That's three days from now,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e83f9f1bd2b830eb",
+      "markdown": "*Estimated yield: two thousand starlit pebbles.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-4cf18b99fc21b6b8",
+      "markdown": "Wu sat down. There was nothing under him, so he did it in the air, slowly, and stayed there.",
+      "type": "prose"
+    },
+    {
+      "alt": "Captain Wu sits on empty air above the Turtle’s deck, bare toes dangling as he stares at the chart wedged under four jars.",
+      "assetId": "8cc9541fd85a506f6a5715f653da4829726899ea58a74a3f68f11ececa8aca03",
+      "id": "ch03-image-4510db3cdbfa6aae",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch03-prose-fc750d25fad51f6b",
+      "markdown": "\"Two thousand,\" he said, in a small voice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a7d21bbe26500240",
+      "markdown": "\"Not for us.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-1518c0b4c902e3c3",
+      "markdown": "It hurt Bao to say it. But sixteen hundred of that was bells and bronze, and a bell is not a chopstick. A back-alley man will take one chopstick and ask nothing. Nobody on the Floor would touch seventeen bells off a claim with Pearl Vault's name on it. The only buyers who never asked kept shop up in the Lantern Reach, where the water would fold him like a letter.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b49f457b0c209f77",
+      "markdown": "He ran his finger down the clerk's column instead, to the line Pearl Vault had found least interesting.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-2708e16d9094e9cc",
+      "markdown": "*Stone alone: four hundred starlit pebbles. Starlight crust in the foundation cellars, unswept.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-e2a56fd21274b23c",
+      "markdown": "Starlight dripped. Bao pressed his collar, where nine glints were sewn in that nobody knew about. Every one had begun as a drip. Where it fell on rock and was left alone it set hard, blue and chiming, and what it set into needed no seal, because it was money already.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-67d377a1966b034b",
+      "markdown": "Nobody had swept that palace in five thousand years.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-9a626aa4bfc31a70",
+      "markdown": "\"Four hundred in stone,\" said Bao. \"Three hundred to the Hall. A hundred over.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-56116449469104bb",
+      "markdown": "\"Little Scoop. Three hundred and eighty zhang. That's Pearl-Lung water. The Shallows stop at three hundred, and so does a Breath-Holder, and we are both Breath-H—\" The eyebrows jumped. \"That is, *you* are. I, of course, conceal my—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-19e240f3698d3fd5",
+      "markdown": "\"Of course.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-366f85f2b1522e04",
+      "markdown": "Bao was not listening. He was doing sums.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a1e17e084aeb4c4f",
+      "markdown": "Air was no longer a problem; air was sitting on his head complaining about the daylight. That left eighty zhang past the line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-899dd796c8367d0a",
+      "markdown": "A man at the very peak of Breath-Holding might last a few hours up there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-50ea4487f08a8921",
+      "markdown": "Bao had been at the very peak of it for a year and a half. He had told nobody. It was the most valuable thing he owned, and you do not show people your purse.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-967fab32f42a90da",
+      "markdown": "He laid a finger on the palace and thought about where it hung. North of the peak. Low in the kelp. He had looked at that exact piece of sea last night with his sandal falling away below him. Something there had glowed like a heartbeat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-9d16c09918a84ce9",
+      "markdown": "\"Your Unsinking Majesty. You've gone quiet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-1611aff595823fc0",
+      "markdown": "The Emperor had complained about the sun, the smell of noodles, Wu's grammar and the condition of the roads. For some time now he had said nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b02a62e2add42116",
+      "markdown": "\"Read Us the name again,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-f55b81383887a1f8",
+      "markdown": "\"The Palace of Seventeen Bells.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0f6737689cc9b03a",
+      "markdown": "The gnat in the bottle did not answer at once. When it did, there were no legions in it, and no titles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-f4284e04bbb87c4a",
+      "markdown": "\"We left something there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-5169fbe33c0b930d",
+      "markdown": "\"What? Is it worth more than four hundred?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-018cd820f59814b9",
+      "markdown": "\"It was—\" The Emperor stopped. He began again, slower, like a man going back along a corridor for a door he has just walked past. \"We left— it is a—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-1d4bd95f5870bb41",
+      "markdown": "Bao waited. Rain hung. The bladders creaked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-a4dfbdb70a62f3de",
+      "markdown": "\"We had the word a moment ago,\" said the Emperor. He did not sound angry. He sounded puzzled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fa8f34524f4e039c",
+      "markdown": "Wu, still seated on nothing, was counting to four hundred on his fingers and losing his place. Bao began to roll up the silk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-b6e01c802ee1a48b",
+      "markdown": "Something came away from the back of it: a slip of paper, folded small, stuck there by a corner of its own red wax. The seal was whole. Whatever it said, Young Master Pei had not read it yet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-fcfe753f98f6882d",
+      "markdown": "Bao broke it with his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-62ce7d9312de8cd3",
+      "markdown": "It was one line, from a surveyor of the Kelpwood party, in red ink. He had written it quickly, and pressed hard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch03-prose-0984bea811a3bc01",
+      "markdown": "*Do not touch the seventeenth bell.*",
+      "type": "prose"
+    }
+  ],
+  "id": "ch03",
+  "number": 3,
+  "title": "This Time It's Foolproof"
+}

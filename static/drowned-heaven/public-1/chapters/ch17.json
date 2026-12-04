@@ -1,0 +1,479 @@
+{
+  "blocks": [
+    {
+      "alt": "From across Spine Lane, a veiled broker dips a borrowed brush into his white teacup without looking up.",
+      "assetId": "2199b7741b5aa210b046c71229e872835040b7ebb55dec78826a701125e595e6",
+      "id": "ch17-image-5c3329d48935f6e9",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch17-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch17-prose-11625fed9906fea4",
+      "markdown": "A black flipper print appeared in the middle of the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-84317e16f40c0456",
+      "markdown": "Then another. The prints went straight from the rail to Captain Wu's bare foot. Something round laid its head across his toes and sighed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-2b9517bd318ae490",
+      "markdown": "Bao sat up. On his sixth morning in the Market he was beginning to know which prints belonged on the deck. Yesterday Mantou had been the colour of a boiled copper. This thing was black from nose to fluke and glossy as wet lacquer. It had Mantou's purple bow, with one new blot that had spread from the tail of the ribbon to the knot. Its eyes vanished in it until it blinked. It had left prints on both sides of itself on the way in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0851cddabecad2fc",
+      "markdown": "\"Why is the bun black?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-12186bef940a3ef7",
+      "markdown": "Bao picked it up. The underside had dried. The warm upper part smelled faintly of a brush rack. He turned the calf over and it went back to sleep with both flippers folded on its belly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-c442b1d76232aa0b",
+      "markdown": "\"I could ask down the Lane.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-6340a655cc1b0bf5",
+      "markdown": "\"Ask politely. We have the stall paid a day ahead.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "A glossy black calf in a purple bow dozes among dark flipper prints on a junk's deck, with a wiry boy and a large man in purple staring down at it.",
+      "assetId": "9e69db44be5ffdf36a02d0204afa79d3221c317ef19a703de1826a1fbbd34ad4",
+      "id": "ch17-image-d18510fc71cdace7",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch17-prose-6d8185d521dde3b4",
+      "markdown": "Nobody on Spine Lane had lost an inkstone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-b213b9f4a759f327",
+      "markdown": "A woman who copied leases brought out hers to show Bao. It bore a thumbprint in the middle that she said she had put there herself. The man at the notice post produced one out of a box, looked at a crack in the side he had not remembered, and put it back. A boy who made labels had two. He let Bao smell one of them if Bao promised to tell him what he meant by it afterward.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-229dc6a4e6b4779f",
+      "markdown": "Bao set all four at the edge of Wu's door, took a sniff at each, and set Mantou among them. The calf rolled over and polished the soles of Wu's feet black with its nose. The stones smelled variously of pine soot, glue and the sleeves they had come out of. None quite matched the blot. Bao went back to the lease woman to ask if she was certain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-3d78074ec0be9743",
+      "markdown": "She came out and took her inkstone home. She did not say another word to him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-4e0c8066e8b6e20f",
+      "markdown": "Across the lane, a narrow man in a black veil sat at a folding stand with a piece of paper in front of him. He borrowed a brush from the label boy. He dipped it in the bottom of his teacup and went on writing without looking up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-2ff9001aa19ef6b6",
+      "markdown": "Bao took Mantou under his arm and went along Spine Lane to the Jaw. He had a place in mind where information was kept, which was to say it was on a hook with a price hung beside it. Xiaoqing stopped to look at an iron skewer one stall behind him. Her red braid hung down between it and her nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-a5b01493d753e910",
+      "markdown": "He turned round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0d405ae073383749",
+      "markdown": "\"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-9390298f3fb0c5b1",
+      "markdown": "\"No.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-6414ccf56b494674",
+      "markdown": "\"I was only asking.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0a092621e2608e36",
+      "markdown": "\"You'll wear your mouth out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-5bd0e0c9f011599c",
+      "markdown": "She bought nothing at the skewer stall. When he moved on she moved too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-820df5475a2bc1d8",
+      "markdown": "In the Jaw a chart-seller had unrolled a square of blue cloth and hung the corners on four very small brass teeth. The ink was gold. Some of the stars were little round pricks and others had shapes. Bao found the wine cup, followed the curve round to the little peach, and put a fingernail where the humpbacked bridge was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-75668095ad8dabd0",
+      "markdown": "\"Three hundred years old,\" said the chart-seller. \"Very fine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-93ffad06a9689393",
+      "markdown": "Bao started at the seam and counted the dots by tens. He made three hundred and forty, including two she had drawn on the bit turned under the top hook. Last night there had been fewer than three hundred before he came to the dark row. A lot fewer if he stopped counting the shapes he could make out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-454ed634252fbc80",
+      "markdown": "\"They're gone,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-1b4bbc2751578541",
+      "markdown": "\"They fade, young sir.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-09d4661b226847cc",
+      "markdown": "\"Where do they go?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-c72572d3cae15265",
+      "markdown": "\"They're stars.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0a4d72d72788263f",
+      "markdown": "She folded the cloth over his fingernail. To show him its quality she pulled it through an ivory ring, and all three hundred and forty went in at once and came out in her fist. She set it beside a chart with a newer date and fewer dots. The old one cost more.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-f63d1df290bf251f",
+      "markdown": "Bao went one stall over. He could still see the back of the chart. The gold showed through the blue. There was light in the shape of a little bridge for as long as he looked.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch17-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch17-prose-22bcb06a2fdca970",
+      "markdown": "A tooth as long as a boat lay on trestles in the next stall. The stalls round it had teeth as roofs. This one had a tooth for sale, and it lay low enough that Bao could put his hand against its surface.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-184b5881f72058e9",
+      "markdown": "\"A moon's tooth,\" said the relic man. \"Taken straight out of a pillar of Heaven's own gate.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-7708c4ea3dba1e42",
+      "markdown": "Where the point curved back on itself a splinter of white jade stuck out. The jade was cut flat on one side, and at the broken edge the cut continued into a fine line of cloud carving. Bao went round to the back of the trestle so he could look down along it. He had seen two parallel grooves big enough for a boy to lie down in. One of them had had the same slight turn at the end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-bf6d64526e0b0829",
+      "markdown": "\"Why would a moon bite Heaven?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0e6190d795b0a0a4",
+      "markdown": "\"Teething.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-1197be5190a75006",
+      "markdown": "The relic man had put a tuft of red silk between the two to show how firmly the jade was wedged. He gave the silk a perfunctory tug. It did not come out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-1ffc6b40eb60170b",
+      "markdown": "Bao took his hand away from the tooth. He tried the price of the fragment of pillar in his head and let the rest of the thought go with it for now.",
+      "type": "prose"
+    },
+    {
+      "alt": "Between the towering teeth of the Jaw, a curved tooth the length of a boat rests on trestles with a splinter of carved white jade still wedged at its point.",
+      "assetId": "9feb9ea4054fa4ceab7c2e94f5461a6ca13198300d1199e2f6420b62bd7cb5b7",
+      "id": "ch17-image-06a26710a5c5630d",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch17-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch17-prose-c5963f7a189ce05d",
+      "markdown": "He turned at the next stall. Xiaoqing was pointing out the red armour on a painted sign to the man behind the counter.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-3333f16657030e81",
+      "markdown": "\"Sword Saint Hou Joined the Moon at midsummer. Coral Wrath has never looked so well.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-3a313814420a03c3",
+      "markdown": "\"You've a fine set of plates yourself, young miss,\" said the man.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-5cc672d49e7d092a",
+      "markdown": "\"My mother's.\" She held her elbow up while he looked. \"She went up to glory when I was nine. They sent the armour home.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-8cdd7a5989f3e1cc",
+      "markdown": "The man's hand went toward the plates, stopped, and went to the cuff instead. He would have sold her a new strap for the gauntlet, but she shook her arm and said she had one. The purple tie had drawn tight under the rim.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-851d6f619c312554",
+      "markdown": "She saw Bao watching.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0d405ae073383749-2",
+      "markdown": "\"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-9390298f3fb0c5b1-2",
+      "markdown": "\"No.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-20332be619a8689e",
+      "markdown": "\"Then find the man who did it. I want his name.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-ea0ccb91a81046b2",
+      "markdown": "Bao had meant to ask her if there was anything else they sent home. The stallholder had made three little bows already. Bao made one to get out of the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-8f58e95c65e9fe19",
+      "markdown": "Old Shen was buying oil. Yao stood on one side of the vertebra with a basket of jade thimbles. Old Shen pointed to them in groups of twelve. Yao took a thimble from one of the groups, tipped a gold drop into Shen's shell and turned it upside down. The drop was hardly bigger than the light that came in through the hole at the needle-maker's stall, but when it fell onto the others in the shell it put a gold stripe on the tooth above them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-668369ec4f26f4dc",
+      "markdown": "\"How many lamps is that?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-5a0288273634e5fb",
+      "markdown": "\"With a good wick? A rib,\" said Yao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-9db4ecf2ce79da1d",
+      "markdown": "Bao watched Old Shen slide a string of thimbles toward the boy who took the shell and fitted a stopper in it. He had seen that same boy delivering oil at half the stalls on Spine Lane. \"The Market would need ten thousand, Madam.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-386ef68e8efda1f5",
+      "markdown": "\"It does.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-dcc5beb2bb645a51",
+      "markdown": "\"And you always buy from the catchers.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-881607aff49fcbde",
+      "markdown": "\"Leaks,\" she said. \"I buy leaks.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-9f68898b08b0a784",
+      "markdown": "Yao stretched a hand out for her money. Old Shen divided it into two heaps and waited for her to count both. Bao could see why a woman would rather have a lantern of her own than pay once per rib. He could also see the gold on Yao's thumb where she had touched the lip of the shell. A woman who handled that much oil would not have to explain a mark on her skirt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-ffad70c4d16a86f5",
+      "markdown": "The black veil from across the lane appeared behind the sleeve of a man selling knives. Bao followed it ten steps to an empty niche in the bone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-f82fe46b7c837126",
+      "markdown": "He had seen the same veil outside the Lip every night he had gone out with Yao. Once it had gone by so close to a light that Bao could see the stitch down its middle. Mo carried a lamp to cross the open water and covered it with his hand whenever he stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-6277a00ad1bcc3c0",
+      "markdown": "The man put his cup down on the edge of the niche. His fingertips were perfectly clean. Bao looked because two other Inkshadow men had gone by with their fingertips showing black against a case they were carrying between them. A shop girl had told him one stain meant a secret sold. He had counted six stains between the two of them. The man with the cup turned a slip of paper over with a thumbnail that could have belonged to a child just washed for dinner.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-caf0a0a3f6eae284",
+      "markdown": "\"Broker Mo,\" he said. \"Let me save you a little going about.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-ba750a2a07fe325f",
+      "markdown": "\"Does that cost?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-12b908201303fd65",
+      "markdown": "\"Going about always costs.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-ca95ad8f166e55b2",
+      "markdown": "Bao rested his bare elbow on the bone. Nobody by the knife stall appeared to be listening. The stallkeeper was turning over one blade with the back of another, a thin sound high up in the tooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-04191d205c353967",
+      "markdown": "\"I know who's doing it,\" said Mo. \"I'll sell you the name.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-6b6d33f066acb212",
+      "markdown": "\"How much?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-ea0ec37f93ce3651",
+      "markdown": "\"The warm thing in your fist.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-55a7c794d6629dbd",
+      "markdown": "Bao had his right hand out. The left was under his coat, holding the pearl against the lining. It had been holding it from the first stall onward. He moved neither.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-a4633f65abf6f165",
+      "markdown": "\"You'd have to show me it was the right name.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-a293fea1b2245a12",
+      "markdown": "\"You'd have to show me the thing in your fist.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-18177955fea44f0f",
+      "markdown": "Mantou put its head out from under Bao's arm. Mo picked up his cup, slightly ahead of the calf's nose, and set it down on the farther side. He left with it when Bao did not move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-1f44cd06d8c91640",
+      "markdown": "At the last stall Bao turned before he felt Xiaoqing stop. She looked pleased that this time he had seen her coming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0d405ae073383749-3",
+      "markdown": "\"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-694b05803c557504",
+      "markdown": "\"No. I haven't got time.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-0d5267839f498322",
+      "markdown": "\"Then say that first and save me the breath.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-6662ec3e601b29da",
+      "markdown": "She kept pace next to him for a little way, down toward the Gate Rib. She wanted to know what the man in the veil had said. Bao told her how much he'd asked. She offered to stand beside Bao while he asked again. He looked up the stair toward Auntie Out. Xiaoqing put her hand off the sword and asked how far out of the bones he thought Mo ever went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch17-prose-34f01e976da9e5f8",
+      "markdown": "Captain Wu put a letter and a tied pouch into a glass float and bent to put a bird in after them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-d8183bfedea90f72",
+      "markdown": "The bird was a bottle-gull, smaller than a common gull and with a bill shaped for getting into things. It took three bites at the edge of the glass and another two at Wu. He had already shortened his hem by a strip to tie round its leg. The little ends of purple were the only two parts of the operation that had gone quiet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-2a5f56a2a57f68fc",
+      "markdown": "\"My earnings,\" said Wu. He let Bao see the letter before it went in. \"To my aunt.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-b1ce8324151ccad6",
+      "markdown": "He corked the glass. The bird glared through it and stood on the letter with both feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-d9072cc3287c1822",
+      "markdown": "\"Air falls home,\" Wu told it. \"Let it carry you down to the Slack. Then you peck out the cork. There's a good gull.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-1423c591376179be",
+      "markdown": "From the top of the Lip he let the float go over the outside edge. It fell straight toward the Floor, picking up speed, with the gull inside standing in the direction of travel and looking furious. There was a shallow line cut around the cork, just where the gull would reach it when the float got as far as it could fall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-d4da431131f06788",
+      "markdown": "Bao had read the address when Wu held the letter up. A bearing from a point of land and the shape of a rock. There was no house on it at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-b67f21d126c4f336",
+      "markdown": "\"What if your aunt isn't at the rock?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-4d05578e51782d03",
+      "markdown": "\"She moves about,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-bfaf49730bd2b474",
+      "markdown": "The black calf took a short run at him and hit the bottom of the pagoda. Wu caught it under his chin. Something thin and black went into the crease of the grey band.",
+      "type": "prose"
+    },
+    {
+      "alt": "A corked glass float falls straight into the blue beneath a honey rib, carrying a folded letter and a furious little gull with a purple strip tied to one leg.",
+      "assetId": "3d64700f0dfaf45584aebc9389ab1d88a08332eec803bbb4c165dc7028e0559a",
+      "id": "ch17-image-75b37056d685074b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch17-prose-244be259b32375e9",
+      "markdown": "He held the hat there a while before he set it straight. \"I heard what that man wanted.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-25394a5fc8deb045",
+      "markdown": "Bao looked over at him. Wu got out the *Book of Thirty-Six Stratagems* and set it on the deck. On the open page a bird tried to pull its bill from between the shells of a clam. The clam hung on. Behind both stood a very small fisherman with a very wide net.",
+      "type": "prose"
+    },
+    {
+      "id": "ch17-prose-04d3f287d9fcfd91",
+      "markdown": "\"Little Scoop,\" said Wu. \"This time it's foolproof.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch17",
+  "number": 17,
+  "title": "The Ink Bun"
+}

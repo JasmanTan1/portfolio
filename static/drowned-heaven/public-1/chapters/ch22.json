@@ -1,0 +1,392 @@
+{
+  "blocks": [
+    {
+      "alt": "At a wick seller’s table, Bao’s little clam knife lies beside Xiaoqing’s branching red sword as they consider the kitchen door.",
+      "assetId": "2cedf38b09fddc7c8cba29fceb94ec6162db77150e66ff6d5cac59e334978320",
+      "id": "ch22-image-c3a63bf1cf24b19a",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch22-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch22-prose-2a5e4dc8c6fc0435",
+      "markdown": "Bao set the clam knife on the table. Xiaoqing put the length of her red sword next to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-115e4bb37195155e",
+      "markdown": "\"Which one of us are you sending?\" she said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-6a1196fc24a7e71d",
+      "markdown": "He put the knife back in his pocket. The sword stayed where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-0577b157c89f88d4",
+      "markdown": "From their table at the wick stall they could see the door of the Second Helping. They could also see a line that ran from one of the posts on the Gate Rib clear to the ceiling over the town. A white shift hung against that post. Auntie Out had been standing there since the first lamp and would still be there when the lamp went out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-4c0f268a0f583d5b",
+      "markdown": "\"Inside the bones,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-4f6730a1ece26559",
+      "markdown": "\"Wouldn't take me long.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-07ad92dd6f641efc",
+      "markdown": "\"Elder Fen carried a pot with a hundred bowls of soup in it down to his boat on one hand. Did you see him?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-a7bd68e1009ae657",
+      "markdown": "She took back the sword. \"I could make it take longer.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-a3004daf5c5e8603",
+      "markdown": "Bao had put a loop of line on the end of the pry-bar in case he needed to lift the pot down from the shelf without touching it. He tried the cookhouse at the hour when the monks went to their beds. Elder Fen had arranged a length of board across two stools along the shelf and was asleep on it. His knees hung over one end. His left hand lay flat across the lid of the tureen, under the knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-66d626c782569e79",
+      "markdown": "Bao went to the Lip. The Inspector had put his skiff in the place where it could just be reached from the landing. He had the open ledger on his knee and a patch of white light across it from a lamp of his own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-ceef60b4b882a117",
+      "markdown": "\"Inside the bones is not the Hall's,\" said Mu. He set the brush down in the middle of the page. \"Bring him and the light to my skiff together and I will write it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-62f14c7978a2c7f4",
+      "markdown": "He moved the little table in the boat an arm's length closer to the landing. Bao looked at the top of it. It was big enough for the tureen. Mu folded a clean cloth over it, ready to take the weight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-8324a6f8f53a378c",
+      "markdown": "Mo met Bao at the foot of Spine Lane. He had the cup in one hand and the other hand clean and empty against his coat. Bao did not have to ask him what a buyer might do with a name once he had it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-696ac6f5b7640cb7",
+      "markdown": "\"You know it now,\" Mo said. He took one hand off the cup to bow as far as a man could without spilling his tea. \"I withdraw the offer.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-d5db72424f78be20",
+      "markdown": "He went up one of the ribs, keeping his tea level all the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-adaed3a99c4d26da",
+      "markdown": "\"When We commanded the Celestial Legions,\" said the Emperor, \"We would send for the Third. They were particularly fine at getting people out of kitchens.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-d880ad1e7a5daef6",
+      "markdown": "\"Did they pay for their supper, Majesty?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-189675ed23db495b",
+      "markdown": "\"To the last copper. We had to give the captain the money first. He was hopeless at sums.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-15ff335e7ded164c",
+      "markdown": "Bao went back to the table where Xiaoqing had left a mark with the point of her scabbard. He took out the pearl. He had to lay the other hand down flat first because it wanted to go straight back inside the coat with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-4e5277228001e741",
+      "markdown": "He worked the sum. A warm moon pearl held more light than forty lanterns. He had seen the light in the tureen. It made a rim on everything it touched. The light in the pearl went right through his fingers, even when he closed them down. Elder Fen could have had a bigger pot and put more in it and Bao still had the dearer thing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-2d712dc29e539f7d",
+      "markdown": "It was the licence. Enough left over to begin on the knot-chart, and possibly a great deal more if he found the right man and the right hour to sell it. He counted the things he'd buy with the rest. A place to sleep in where a man could stand up even as tall as the Captain. A coat with a sleeve he could have put a hand through. A place to put the old coat when he took it off at night. He found he could do the numbers without thinking of quite a lot of other things.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-f9606c189634b007",
+      "markdown": "He turned his fist over. It slid once on the wood when he tried to lift it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-6b99a50867a607d1",
+      "markdown": "There were forty people in the pot. There was one person worth so much more to Elder Fen that he had gone out night after night and left a little round dint behind. Bao could put an offer to him in two sentences. He had put very many better offers than that to men who wanted something of him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-17f150984ec0f8b8",
+      "markdown": "*The worst trade I've ever made.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-bcf962864e3adbd5",
+      "markdown": "He stood up with the pearl.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch22-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch22-prose-1d6b404defda5bef",
+      "markdown": "The long table at the Second Helping had been wiped dry. Elder Fen had left one place set at the end nearest the shelf. He was beside it when Bao walked in with Wu and the boy with the Bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-32f47228fda1315e",
+      "markdown": "\"Elder,\" said Bao. \"I'm buying your soup.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-13e274bbd2269749",
+      "markdown": "He opened his fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-c7204b3bd49c40b5",
+      "markdown": "Fen looked at the pearl for a long time. In the dark at the back of the room the warm curve put a little arc on his chin. He bent until his eyes were at its height. Bao could see the pale reflection of it in both, before Fen straightened enough that the reflections went away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-45d9362f1397185d",
+      "markdown": "\"That is a month of nights,\" Fen said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-1e0ff610b1080a95",
+      "markdown": "Bao slid the Bowl across the table to him. \"For the pot. And you go home, Elder.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-075493369f631988",
+      "markdown": "Fen looked first at the cord round the lid, then at the child collecting worn chopsticks beside the door for the next morning. He put a thumb on the brass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-95981efce781b90a",
+      "markdown": "\"You walk the goods through yourself,\" said the bowl-boy. His words had the steadiness of something he had said all day since he was old enough to carry the brass. \"Take them where you go. Gate's bound to pass a buyer with his goods.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-05b128f0dae6ac8d",
+      "markdown": "Fen looked at the light again. He lifted the Bowl with both hands. The two of them spat, Fen first, Bao just afterward. The boy rang the brass and the note went down over the wood, all the way to the stick that lay across the fire.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-21627bcba64837bf",
+      "markdown": "Bao held out the pearl over Fen's palm. In the breach between his fingers and the heel of his hand he could feel it go warm. Then his fingers caught themselves on it and stayed shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-7bbe1cb538bfe2e7",
+      "markdown": "Fen waited.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-3870d79a1999d114",
+      "markdown": "Wu got a broad thumb under Bao's little finger. He peeled it back as he would a little leg on a steamed crab, and went on to the next.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-e92a18f3aa280000",
+      "markdown": "\"On the account,\" he said. He took the middle finger and pressed on the last joint. \"On the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-072912f5c1831d46",
+      "markdown": "The light fell the last little way. Fen closed his hand over it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-919a16e5dd3ba9c2",
+      "markdown": "Wu went to the shelf. He tore a narrow strip from the back of his hem, wrapped it round the two hot handles of the tureen and caught the lid under it with a knot. Elder Fen gave Bao a long wooden spoon to go with the pot. The jade ladle stayed at his belt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-9b79062fdf6a1466",
+      "markdown": "The bowl-boy went ahead ringing for the gate to open. Bao had watched money leave at last. It had fallen less than the width of a fingernail.",
+      "type": "prose"
+    },
+    {
+      "alt": "At a long kitchen table, a brass bowl stands near two open hands, the larger purple sleeve pulled back as a warm pearl rests in the abbot's palm.",
+      "assetId": "a06d0c3cd48c7a818bc043b56053a443f2e705d12de16b6a14c19bd2aaa3c021",
+      "id": "ch22-image-1df25bf66874120f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch22-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch22-prose-51f02151a3c84575",
+      "markdown": "Old Shen was waiting on a stool at the notch. Her first lens was down. She held a little tally board and wrote the price of the pot into it while Bao set the pot on the step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-e7d948d1375709a2",
+      "markdown": "\"Market's tenth,\" she said. \"Four of them, then. I've lamps to keep.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-22411c97114b7e61",
+      "markdown": "\"They're not oil.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-bdf256bd5f428092",
+      "markdown": "\"Everything's oil, boy. Fair price.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-ff59fe38e461417c",
+      "markdown": "Auntie In held out her hand palm up. The buttons all gathered along the seam of her shoulder were the shape of Bao's coat buttons. He closed his hand on the green cord.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-6d5485dc46b352ca",
+      "markdown": "\"No,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-d77b26d0e9375625",
+      "markdown": "\"Then it doesn't leave.\" Old Shen set the board by her feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-41a3a5d9c422b51c",
+      "markdown": "The twins stood up. Bao could see the Lip beyond them, and above the Lip one of the husks that had caught at the turn where the lowest rib bent outward. At the change of hour the wash there always reversed. He had seen other husks rise out of it, one or two at a time, once the current no longer held them down. Tonight they were coming up together, grey shapes of paper and bone. One passed in front of a Kite Stall lamp and put it in shadow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-540eab5976986ded",
+      "markdown": "Xiaoqing slid out of the place she had taken on the stair below the gate. Bao could see one of her feet on a step he had already measured with his own. He could see Auntie Out's hand slipping off a post that would not let her hold it. The bowl-boy stood with the Bowl tucked up under his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-d606880af81bb1c3",
+      "markdown": "Bao put his thigh against the wall. From the stair post up to the notch was three paces, then three more to the piece of rib on the far side. Auntie In on the left, Auntie Out on the right. Between them, a pace of nothing. He had seen it take the apprentice off his feet. It was the place from which you could not take a step. But you could get there from the place where you could still give one push.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-0afbdfe8d8062721",
+      "markdown": "He looked up at the stair behind the gate. The *Turtle* was moored at the landing with her stern turned in to the foot of a little loading run.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-7d0275a6e8e37b2b",
+      "markdown": "He could see Wu's bare heels on the deck.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch22-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch22-prose-3d861831fdd05ba7",
+      "markdown": "At the head of the stair, Old Hu slit the cargo net on the port side. Captain Wu put his knife through the starboard lashing. Half a lion slid down the run head first. The door came on its hinge behind the lion, flapping on the steps. Ten jars began to roll. The anchor took the one-winged crane by the hole where its wing had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-4ff4bdbcdeff4878",
+      "markdown": "Auntie In put up a hand. The door came straight to it, one corner first. The lion went up along the door and stuck half a pace above her head. The jars rose and found places, three at a time. A man walking up below them lost a spoon out of his sleeve. Below that man, five more spoons came out of five more sleeves. From all the way down Spine Lane came the sound of people touching their pockets.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-b397572a432b53f4",
+      "markdown": "Wu went in with his arms spread and the book in one hand. His tokens jumped off his belt. The book flattened itself against two of the jars. His bell hat came off. A spoon and then another got under the dented lid. A hairpin and three buttons attached themselves to one side of the bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-40e541ec2d9f87c6",
+      "markdown": "Auntie In was the size of a stall. Two furious eyes showed under the edge of the door. Bao picked up the tureen. There was a breath of pull against its wooden spoon, and a row of new spoons came to a stop in the air beside the gate. They could get no farther in. They just hung there with the bowls all pointing the same way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-eb90153417f6733e",
+      "markdown": "On the other side, Xiaoqing set a foot down and swung. The blade slid past Auntie Out, whose white shift did not stir. Xiaoqing went across the lane flat on her back and got up laughing. Auntie Out stepped forward. Xiaoqing went past her again on her back and came up on the other side. On the ninth go the girl put her sword down so it would not break under her and came on with both empty hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-63595c89c8ab6bb1",
+      "markdown": "\"She's wonderful,\" she shouted from the edge of the stair. \"Duel me again.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-40f8d961677db012",
+      "markdown": "The next flight took her clear onto the stair below Bao. She got to her feet with the purple strip standing out from her wrist. He had room to put one heel against the stair post.",
+      "type": "prose"
+    },
+    {
+      "alt": "A notch between two gate posts with a blue-robed woman almost hidden in a mound of jars and spoons on the left, her twin in white turning a girl in red aside on the right, and a narrow strip of clear stair between.",
+      "assetId": "dd2c918239f10357502053ff9e2baa595830638ef6646af7ae70d629b4f13bf0",
+      "id": "ch22-image-c997f6f522e971d3",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch22-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch22-prose-35da7d5c2d15aaeb",
+      "markdown": "Bao hugged the tureen where the warm handles stuck out. The crescent of the lid pressed under his chin. From that place he could see the *Turtle*'s short mast between the twins, and a dark step just past them dead on the line to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-0c4a3f7cd8d126e0",
+      "markdown": "He pushed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-79f5a3ae09872de0",
+      "markdown": "The post struck his heel and was gone. The first pace took the weight out of the pot. Past Auntie In his coat-tail streamed toward her until the fishing line cut into his chest. Past Auntie Out the hair pulled off his forehead, streaming the other way. He could hear the wooden spoon rattling against the jade. He pulled one elbow in to pin it and for half a pace he thought the movement would send him to the left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-3a0d6b50a40b72d9",
+      "markdown": "It did not. He had put his heel where he had meant to put it. There was no way to change his mind. Six paces from the post he still hadn't touched the ground.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-6d68a75379124b86",
+      "markdown": "Three little clicks came from behind him. All the lenses, one after the other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-9804f04eeeb74d7d",
+      "markdown": "\"Nobody's walked that since a man in that coat,\" said Old Shen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-2244830e622fa5fc",
+      "markdown": "He put a hand out. It touched the rib on the far side, stiff and warm where boats had rubbed it. Ahead of him was the Lip. Three hundred paces out there was dark where the end of the Necklace should have been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch22-prose-bc8968d85446060a",
+      "markdown": "Above the dark, forty grey shapes were going up.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch22",
+  "number": 22,
+  "title": "Spit in the Bowl"
+}

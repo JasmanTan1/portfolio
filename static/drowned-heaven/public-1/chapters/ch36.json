@@ -1,0 +1,381 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao catches two coral branches on the Steamer lid, shaking the last spoon loose while the Elder’s sword is still strapped to its yoke.",
+      "assetId": "30196c3a9a42672fcb7ece6b97e9a55102ea17c43930df6de3ee14b75161095a",
+      "id": "ch36-image-0d9a646f76622e29",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch36-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch36-prose-66d9efa7883eb59b",
+      "markdown": "The Grand Elder closed his hand round the hilt and the two bearers came down on their knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-cd6a629c9b91d031",
+      "markdown": "For half a breath Bao thought the old man had lifted the sword. Then he saw each bearer get a foot down and put his shoulder into the yoke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-8a0ec1e34a1bfd86",
+      "markdown": "The tree was on the third step. On the first stood the coral woman, with her armour set out at her feet. Bao and Xiaoqing were close to the open door of the Hall, a stroke down from the step. The *Turtle* lay thirty paces out, tied at the spur with her bladders pulling down. The cord the Captain had thrown went from the door to his hatch. Bao knew what lay at that end of it. The Steamer had been on Wu's head when the hatch came down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-39a5007b6f6b0ef1",
+      "markdown": "\"Hatch,\" Bao called to Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-648e77ba16bdf90e",
+      "markdown": "The yoke moved. The sword came round like a boom and every bud had an edge. Xiaoqing put the heel of her sword against it. Her coral was a sapling next to it. The point went straight up and took her with it, as far as the side of the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-c8e415beaacbc989",
+      "markdown": "Bao let the cord take him toward the boat. Nowadays he had to kick that way even with something to pull him. From the deck he could see the peg start to move. Hu lifted the hatch just far enough to take the lid Wu pushed up through the gap. The bell itself he kept tipped against his knee, mouth up, and there was something the size of a bun well down inside with its tail drawn round its nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-c66e6c9612a80945",
+      "markdown": "\"Stay low,\" Bao told it. A little eye opened at the bottom of the bell and closed again. None of its light reached above the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-584d3c794fca83c8",
+      "markdown": "Hu threw him the lid. It was one circle of bronze, with a new thick rim, and one last spoon stuck crossways at the edge of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b0b7487e2d88c375",
+      "markdown": "Bao took it in his left hand and let himself sink up just far enough to catch the end of the next swing. Two branches came down together. He put the lid between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-c13efb85320bc2b0",
+      "markdown": "It rang. The spoon shot off, turning end over end. Water from the blow struck Bao in the ear and down the collarless coat. He hung on to the lid. One inch of bronze had folded over and the new rim, where it mattered, had held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-0ebde7abcc9856e5",
+      "markdown": "The bearers brought the tree back as far as the yoke would let them. Hong did not have to lift the blade at any part of the stroke. He turned the hilt to let the bearers vary the height. One scratched his own shoulder because he didn't duck far enough.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-7e77256e67dcab77",
+      "markdown": "Bao had looked twice at that yoke at the feast. The strap next to the hilt took all the strain when the tree swung out, and the strap at the branches took it coming home. Both had a crossing just where they passed through the wood. There wasn't one nail in either, because the bearers had to be able to feed a bit more strap through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-0d7ea15a86cb756c",
+      "markdown": "He sent the lid back along the cord to Hu with its handle hooked over the line. Then he got two belt hooks into his hand. He showed the old man his empty left palm and started very politely, \"Please don't—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-c2312aa54e55c4a6",
+      "markdown": "The tree came straight across.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-42a6bfe1b6053cd8",
+      "markdown": "He went low. A red bud went through the cloth over his left ribs and scored the old tooth-rake beneath it. There was a quick warmth there. He had time to see his blood, blue at the edges, come into the water before the yoke swung back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-a730ebddc63e64fb",
+      "markdown": "He caught the far strap with one belt hook. In the same stroke he got the other over the near strap and pulled the crossed ends into the gap at the wood. The leather lifted tight against those edges. All it wanted now was room to go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-e9614f6e30ba1a88",
+      "markdown": "Bao let go. He fell home as far as the cord would let him. It was the first time since the Stair that falling home had happened without an argument from his bones. The blow had sent him on the right path and he did nothing to stop it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch36-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch36-prose-3910db6890651c5a",
+      "markdown": "The far strap parted first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-9f03c36b5d9e2fa9",
+      "markdown": "The branches rose half a pace. The bearer on that side took a short step after them and grabbed for the leather, but it came out of the yoke with a gleam where the belt hook had been. The other strap went. The tree swung straight up. It was as though the child at the Dust Harbour had let go of her little sword again and this time there was no string to stop it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-be4dbc5022e4dd89",
+      "markdown": "Grand Elder Hong had not let go of his hilt since he took it. He rose after the tree with his feet together. One foot caught on the third step and came free. He rose upright, his beard flat against his breast and his robe streaming below.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-363032eab45ad7e0",
+      "markdown": "\"One blade!\" he called. \"One red tide! One ascent!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-8503ce7ddd440d56",
+      "markdown": "At the height of the first reef spire Bao could still see his face. He looked furious. Then there was a red tree in the dark, as small as the child's play sword would have been from the other end of the moorings, and a red speck hanging from its hilt.",
+      "type": "prose"
+    },
+    {
+      "alt": "An oak-sized red coral sword rising through black water, a furious grey-bearded elder gripping its hilt with robes streaming below him, and two red disciples far underneath with an empty shoulder yoke.",
+      "assetId": "32d0ca5e65b27d0ea3b3a670218f33420f919aa1080b7219e669f2291bb382b8",
+      "id": "ch36-image-9aae37da265da0ff",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch36-prose-060fd26daea3b035",
+      "markdown": "The two bearers looked at the yoke. One lifted the end of it experimentally. It came up very far on his shoulder and knocked against the back of the other's neck. They looked at Xiaoqing. She had one hand on the edge of the Hall's door, with the gauntlet bright against the bronze. Each bearer took his hand off the wood to salute her, and they went up the Stair under the empty yoke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b13b2dc3d689dad6",
+      "markdown": "Bao caught the boat's rail. There were red buds in the water, knocked off where Hong's sword had brushed the side of the door. One came up between the bars of the rail. Another had stuck to the rim of the new lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-dc3a22b3129a09af",
+      "markdown": "Hu brought the Captain up the hatch, with one hand around his ribs and the other holding the closed Steamer on his head. At the rail Hu took the lid off. A head with pearl freckles came out and reached round to the stuck bud. It took the bud, found two more under the black cord, and came out of the hat rose-pink with a mouthful. The whole lee came back as the bun grew. Bao's fingers warmed one at a time. Wu got a breath at last and turned his right ear to the water. The left had a dark run of blood below it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-82ec800921f459ff",
+      "markdown": "\"Shall I get it?\" asked Bao. He had put his hand up toward the Captain's ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-749ab2c0d06c42ae",
+      "markdown": "\"What?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-ae54a71fde545e91",
+      "markdown": "Bao moved round to the other side. \"Your ear.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-66c40399946ade07",
+      "markdown": "Wu pressed the loose end of his sash to it and looked past him. He saw the empty yoke going up the stairs, and the marks on the moulding beside the door. Far above, the last of the red tree was taking a very long time to disappear. Wu got *The Book of Thirty-Six Stratagems* out of the front of his robe and opened it at the back, far past the fox and the tiger. He took the stub of ink he kept tucked in there out with his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b2d25191c9695d82",
+      "markdown": "\"Slayer of the Tree,\" he said. He wrote it down, larger than the title above it. Then he folded the book back at the fox and put it away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-4fcda179ec8f1493",
+      "markdown": "Mantou came in under the Steamer. The hat went thirty paces in a straight line, the feather first. Bao went after it, overshot, and had to kick down to catch the cord at the Hall door. He brought it back with his right hand. He had his left elbow tight over his ribs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch36-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch36-prose-01a0e9618717483d",
+      "markdown": "A conch sounded from below. It came through the water like a low call through a wall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b0e7aa6f14c8a017",
+      "markdown": "At the lower edge of the reef the *Immaculate Tide* came out of a fold in white coral. Her lamps were still in a row. She was straight across the gap between the *Turtle* and the barges coming up the east face. The first barge ran a red flag out and coasted close below her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-9c111ce919b42a32",
+      "markdown": "Bao hung for a breath off the back rail, at the far end of Mantou's lee. The water between him and the two vessels was clear again. Pei stood at the prow of the white ship in a nine-button robe, spear ready in one hand. When the lamp beside him turned, the stain at his right knee showed grey as the light on fish skin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-9546ef06b56f4f03",
+      "markdown": "\"Seen the thief boat?\" a man called up from the barge. He had a conch held to his mouth. \"They took our disciple. Their leave is forfeit. Which way?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b091fb5d0c0172ee",
+      "markdown": "Pei looked up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-b6c1f69f2dabb53d",
+      "markdown": "Bao's coat was dark against the indigo shadow at the top of the reef. Behind it Mantou's glow was a pink stain the size of the *Turtle*. Pei looked directly at Bao where he hung on the rail. Then he looked down at the barge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-4d2c5dd99095dc03",
+      "markdown": "\"Down the east face.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-1e9c6bb9d8b31d27",
+      "markdown": "One of the little points of light on his throat went out. He set the spear down against the prow and straightened the cuff with the seam. The first barge turned. Two more followed it on the same line, down with the lamps skewing across the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-0f68e6920f8dfcd2",
+      "markdown": "From the rail Bao took out the long page. The pencil would write wet if he pressed with the side. *Pei Lingxu. One collar.* Directly underneath, where the column ran out, he put *one lie for this boat* and set it against the collar. He put the book away before the current could take the page.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch36-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch36-prose-2fa26f260ca446e1",
+      "markdown": "Xiaoqing came aboard with one bare arm over the rail. Water carried a little blood off the hem of her undershirt, where somebody else's hand had touched it. She laid her sword flat under the bench. The only red thing left below her braid was the fitted gauntlet, with the purple strip trailing from its strap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-5dbdf1a9e0c23d39",
+      "markdown": "Hu looked at her, went down the hatch, and came back with a quilt. He had folded it tight enough to hold down in the water with one hand under the crease. The other side had one stitching of purple cloth, to keep the corner from coming loose. Bao remembered it spread on this deck two years ago, with one shoulder asleep under it and the sword sticking out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-e8e77daba10b720c",
+      "markdown": "He ducked his head down into the air of the hold long enough to bind his ribs. He had dried his hair by rubbing it with a sleeve. It lifted off his neck again in the dry air, a strand at a time. In the little cabin mirror it looked as if somebody had let out the copper twist when his back was turned. He took a turn through it and it rose all the same.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-22116bb75fd333b2",
+      "markdown": "He came back up. Xiaoqing had both hands on the quilt now. Mantou nosed out from under it. She put her hand flat against its brow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-55635957709dbf89",
+      "markdown": "\"You're something moons want,\" said Wu to the bun. He said it without the boom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-6480f0a57903dccb",
+      "markdown": "\"Wages are a bunk,\" Wu said. He was sitting far enough over that his good ear faced the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-79ea1db37d71cac7",
+      "markdown": "\"It's on the left,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-55cf25ca25b5ce48",
+      "markdown": "She looked down at the strap. Her thumb ran along the faded end, and once back the other way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-93e309abae2e8b15",
+      "markdown": "\"Duel me,\" she said. It came out a very small demand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-ced7fa0ad070ad21",
+      "markdown": "Bao made space on the bench beside him. She sat and put the quilt next to his thigh.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch36-prose-7304dd6927cccba4",
+      "markdown": "The barges Pei sent down the east face were less than half the lamps below them. The rest were coming up by other roads, red lines rounding every shoulder of the peak. Each time the nearest came to a ledge it left two lights abreast of one another. The next boat couldn't pass between them without being seen from one side or the other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-3e1db76f00e74c1d",
+      "markdown": "\"There's a Hall man at the harbour,\" Wu said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-d77f7a6bf586015b",
+      "markdown": "Bao could see the tide-plate on the mast. A licensed boat was weighed every time it came home. The first question on the ledge would be why their boat had a champion and her sword and the *Turtle*'s dive-leaf in the same place, if the champion wanted none of the people who had stamped the leaf. Below the peak the lines of light had come all the way round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-bc707ca19d3a01bd",
+      "markdown": "Bao got the cord out of the fifteenth pocket. He went past the knot for Ladder Town and the curls for the kelp, past the bell and the honey bead, and one thumb past the coral. There was still a long piece of the cord to go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-61fefa6ee2669850",
+      "markdown": "He showed the Captain the last knot. Wu worked his thumbnail round it, as if there ought to be a place to start. Then he took his hand away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-ced54b1874eef4d4",
+      "markdown": "Old Hu cast off. He put two pulls of drowned weight into the ballast net. She went up before Hu could lift his hand off it. Bao took the handle of the valve where he was shown, held it for a count, and let a little air go. The bladders dipped and rose. Now there was only one way the boat meant to go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-61b8acb6968c3a64",
+      "markdown": "A drum sounded through the water from the Fortress. Bao had not heard it from so far away before. The stroke came up the hull and along his arm. A smaller drum answered, and then three of them together. The captain of the farthest barge drew in his red flag, turned it, and raised it with one circle up and a second circle below. A call came from barge to barge. In the spring, it said. The Dark Noon. Coral Wrath was to meet another moon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-42058eb55db137e3",
+      "markdown": "\"Which?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-d0c20662a07fd434",
+      "markdown": "Nobody on the nearest barge asked it. Wu put a hand behind his good ear and waited until the last long stroke was done.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch36-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch36-prose-13f16f2730dcfe11",
+      "markdown": "At about five deep-li the last coral branch of the Cathedrals slid down past the rail. It was all the blue that was left. Indigo spread between the boat and the red lamps. Far down below them a string of white lights left the edge of the reef and began to rise.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-cb7678644fbd9088",
+      "markdown": "Bao set the lid back in place on the Steamer. It shut all the way round. He opened it again and left it on its hinge. Mantou swam at the height of the masthead, casting a pink light on Xiaoqing and the quilt as Hu found a dry place for it under the awning.",
+      "type": "prose"
+    },
+    {
+      "alt": "On a patched junk rising into indigo water, an old man in a hemp vest passes a folded quilt to a red-braided young woman in a diver's undershirt and one red gauntlet, with the first white flakes beyond the mast.",
+      "assetId": "e05b521b1f22d72d9ba50362de0eff7ed6b0f78f6a4218c7fcaf68134f554ac0",
+      "id": "ch36-image-38de402b0eeea4d6",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch36-prose-dc228e2ffb0267d3",
+      "markdown": "The hull had been ticking since the top of the reef. It stopped between two ticks. Wu opened his mouth to give the next order. The moustache moved without a sound. Bao knocked on the mast. Nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-1978c43bd2911d8d",
+      "markdown": "Something soft and white fell home past the tide-plate. He caught a flake on the purple wrap. It kept its shape on the wet cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch36-prose-237d0be38572e3c2",
+      "markdown": "\"Marrow snow,\" said Lan, in the hollow behind Bao's teeth. His was the only voice left in the world. \"We are under the Hush.\" There was a pause. \"Mind what you find standing in it, boy.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch36",
+  "number": 36,
+  "title": "One Gauntlet"
+}

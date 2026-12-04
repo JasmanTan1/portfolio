@@ -1,0 +1,408 @@
+{
+  "blocks": [
+    {
+      "alt": "Wu climbs the hidden steps behind a huge tooth with a gold-daubed conch between his teeth.",
+      "assetId": "9ea68fa0d985152b2bd3763a16edcb3a79949f7ef827cc329d10d5b37ccf84ee",
+      "id": "ch19-image-9ebd8c7824d8dde1",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch19-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch19-prose-c80fa2413d87d452",
+      "markdown": "Captain Wu climbed a tooth with a conch horn between his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-6a6a7099f7cf8471",
+      "markdown": "He took the steps on the back where nobody could see him. His bare toes came over the point. Then his head came over, with the pagoda straight on it, and at last he stood up and raised both arms. A fold of purple hung off one leg where he had torn a strip for the gull. The six gold letters he had painted on the horn were still wet. He had got three of them on his moustache getting up the tooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-6c412faa93a2f178",
+      "markdown": "\"People of the Ribcage,\" he said through the horn.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-08bd4e255e2af8f8",
+      "markdown": "In the Socket above him, a diver in a hammock put a bare foot over each ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-eec4ee9ba4a5bb0b",
+      "markdown": "Bao stood on the lowest step of the tooth with the pearl in his fist. There was a red cushion on the step on his right. To his left a bowl-boy had set the Bowl on a small stool and was swinging one heel against the other. Bao had the pearl on a loop of thread so it could never get more than a hand away from his left knuckle. Nobody had been asked to pay yet. He had insisted they agree on that much before Wu started.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e1472df0308df627",
+      "markdown": "An auction had not been the whole plan when Wu first opened the book. There had been a bit about inviting the Inspector to certify that the pearl had not been stolen. Bao had vetoed that and made a point of carrying the grey coat past Wu on the way to the Jaw. Old Hu had it now, and was splicing three lengths of line together to get it up to where it was needed. Even from the Jaw Bao could see a small grey thing hanging from the sword lantern.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-5fab0ffc634513a8",
+      "markdown": "\"The last pearl of the Amber Moon,\" said Wu. \"Found in her own skull.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-0a32d60fb13578b8",
+      "markdown": "A Kite Stall man raised a hand without stopping the work he was doing joining the strings of two kettles. He put fourteen starlit pebbles on a slip of bone with a piece of chalk and held it over his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e45f9e04351d662c",
+      "markdown": "\"She's been dead four thousand years,\" said the woman next to him. She wore silver and blue, with a bell in each fold of her sleeves. The bells rang once when she took out her brush. \"I'll have twenty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e8da22de927ee43d",
+      "markdown": "Bao took the pearl out of his fist and laid it on the cushion. The light in it slipped round the curve as he set it down. A little gold glint stayed on the underside and shone through the cloth till he could see the line of stitches.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-60312fcfd8f926a5",
+      "markdown": "\"Found in the skull,\" Wu repeated, \"by a deep master.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-ae11da5d7c2adfe3",
+      "markdown": "Another Kite Stall dealer put down thirty on his slip. He pointed up at the word with his own brush. He had put his brush in his mouth to free his fingers and drawn a stripe along one cheek.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-78af250a7bfbc684",
+      "markdown": "Bao had meant to sell it for much more. Three hundred or four hundred would buy the plate outright and give him a start on the pledge. The step from twenty to thirty looked small even with ten starlit pebbles in it. The two men from the Kite Stalls were looking down at each other's slips as if they had already paid that much.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-65071b149b6b7a02",
+      "markdown": "Old Shen had her second lens down. Bao followed the blue circle of it. It went over the woman with bells, the kettle man and the man beside him. It went past the pearl without stopping. Broker Mo stood at the edge of the Jaw in his veil, hands folded over a teacup. He had no slip of his own. He could read other people's from where he was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-8d482b7d3ed66df5",
+      "markdown": "A child with a spare slip took it to the back. Elder Fen stood there in green with flour on both sleeves, halfway through unwinding a bread bag from around his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-5001ef1034bc140a",
+      "markdown": "\"All in the poor-box,\" said Fen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-063581144565f4d2",
+      "markdown": "Nobody quite took it for a bid. The child held still. Fen put his hand out for the slip, and wrote carefully with the little brush between fingers that still had dough on them. He showed it to the child and sent it up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-2d448cc3e9a20302",
+      "markdown": "\"Thirty-two starlit pebbles and a few glints,\" read the bowl-boy.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-30db577924cc224d",
+      "markdown": "The woman in silver raised her hand. Her sleeve sang softly. \"Fifty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-78a98391d34ab740",
+      "markdown": "The child went back with another slip, and this time Fen did not wait for the brush.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-a69b7927ebb06705",
+      "markdown": "\"And the kitchen,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-0edd5e2bba6f1e49",
+      "markdown": "A bowl slipped in somebody's hands. Fen put both palms up at once, as if to catch it from across the lane. Then he looked at his hands. His cheeks went pink in the places the steam had coloured them the night Bao first saw him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-a18d224d5c601ce9",
+      "markdown": "\"Forgive me. I must finish the bread.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-71f71dca1d2dfda7",
+      "markdown": "He had two steps clear to the door. He stayed where he was with the empty flour sack twisted tight at the mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-1de5110cb2a18dfa",
+      "markdown": "\"Found,\" said Captain Wu, with his conch horn at an angle that carried all the way across the bowl, \"by Captain Wu, Lantern-Warden of the Reach.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-8d9ac6f69f68c227",
+      "markdown": "Across the lane, Auntie In's heels had left her post. Bao could see the legs of it scraping the steps. She was still sitting on it with her arms crossed while it moved toward the tooth a finger at a time. Auntie Out took hold of a rail and pulled them both back to the notch.",
+      "type": "prose"
+    },
+    {
+      "alt": "A large man in purple and a bell-shaped hat calls bids from the top of an enormous tooth, with a pearl on a red cushion below and a crowd of veiled, belled, and green-robed bidders around it.",
+      "assetId": "b387fd5960465bf5dca84c2020f0da8d53c7cebc0257054bbd62e1007e213008",
+      "id": "ch19-image-55608b15d7406c6f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch19-prose-16808686b480c207",
+      "markdown": "The woman in bells went to sixty. Then neither of the Kite Stall men wrote anything. Bao could hear the horn taking Wu's breath in before every word. No one else moved except the bowl-boy, who set the Bowl well out of the reach of a little girl who had brought a pine nut she meant to put in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-b130f7ee11dccd03",
+      "markdown": "\"Going once,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e103cddb409d68f6",
+      "markdown": "Mo set down his cup.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch19-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch19-prose-e787e37fff58d5f4",
+      "markdown": "\"It is warm,\" he said. \"Amber has been cold four thousand years.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-c203af940a263093",
+      "markdown": "The horn stayed up to the Captain's mouth. The call did not come.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-50c9d2ab4b4219fd",
+      "markdown": "The woman with the bells took a step closer and held her hand over the cushion, in the very small space Bao's hand let her have. She pulled it back, took another look, and pulled it back farther.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e9ec2e2276fb0238",
+      "markdown": "\"Still warm,\" she said. One sleeve gave a sound like a cup splitting in hot water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-b78bbda6b76702e8",
+      "markdown": "The old teeth had the warmth of lanterns when you put a palm against them. The warmth in the pearl came from within, as steady as skin. Bao could have let a dozen people put a finger over it and all of them would have said the same thing. A warm pearl had come out of a living moon. That was why the Bellsong woman looked up first at the bone and then right out past it into the sea.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-c0e54779b79f6f49",
+      "markdown": "Nothing living with that much light had come near Amberfall since she died. The whole reason Bao was here was that none of them would.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-cd9654a5cf684b55",
+      "markdown": "Broker Mo left his cup on the niche till he had folded both clean hands into his sleeves. A boy brought the cup after him and he stopped to take it. He did not ask Bao again about the pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-cdd93f7ab2f53e5c",
+      "markdown": "Bao put it back in his fist and wound the thread about his fingers. The tip of the thread was as warm as the place it lay across.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch19-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch19-prose-20af08a7ddb266b7",
+      "markdown": "The Bellsong woman left the Jaw at a run. At the first turn she stopped to tell three people. By the time she reached the Gate Rib there were six sleeves ringing that had none of her bells on them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-5f286d539771fa39",
+      "markdown": "Captain Wu climbed down the tooth. He came down the front this time, sitting on the bone and letting his heels take him to the next step. The horn followed in his lap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-2fa574998394bc44",
+      "markdown": "\"No sale,\" said the bowl-boy, and picked up the untouched Bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-918fce904b096cec",
+      "markdown": "\"One stall-day,\" said Old Shen. She flipped up the second lens. \"For selling fish as fowl.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-f1e84bcb66ce8dc7",
+      "markdown": "\"In all the time I have traded—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-5f0fbeaae5b486e4",
+      "markdown": "She held out a finger. He put his stall receipt on it and she cut a notch in the edge with her thumbnail. She had it back on his cord before he got his next breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-a271d81eb045de13",
+      "markdown": "The child who had been running the bids put the bundle of slips into Wu's hand. Each had a mark and a name, even the ones for an offering in coppers. He looked down. The horn slid into the crook of his elbow. He spread the slips just far enough to see the names.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-b4e71ade68ad530b",
+      "markdown": "\"Exactly as I planned.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-8a593a9a42922d57",
+      "markdown": "Mantou came down off the highest step. It was still black, and its nose went into the underside of the pagoda so neatly that the hat went up and came down on Wu's forearms without turning. A wet flipper print showed on the inside of the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-c85afd1852304b5b",
+      "markdown": "Fen came back from the Chine carrying a bowl wrapped in a thick wet rag so it would stay hot. He sat down on the step below Wu and gave it to him. Bao could smell the ginger with his hands still closed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-3fbdc43efba2b668",
+      "markdown": "\"Your bread, Elder,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-dd7faac9f3f9399c",
+      "markdown": "\"They can turn it with a peel as well as I can.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-701e56e4b4437586",
+      "markdown": "Wu drank half the bowl without stopping. Fen waited with the rag on his knee for the bowl to come back to him. Wu told him about Mo and the price of a name, the net in the book, and the inspector who had at one time been supposed to vouch for the pearl. He showed him how he had planned to fold the bid-slips in his hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-8117f56695cbe038",
+      "markdown": "Fen took the bowl when Wu had done and set the heel of a loaf down on the Captain's knee. He said the fold would have been hard to make with the horn in one arm. Wu took another look at the horn as if this had not occurred to him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-942a5734eb459c9a",
+      "markdown": "Somebody at the window called to ask if Fen wanted the oars brought down. He looked south to judge the hour. In the light from the window his eyes went pale green. He handed the rag to Wu and went to see about the oars himself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-b6a4919f2c11f1f6",
+      "markdown": "Bao took the slips to the far end of the step and laid them out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-cfa00d37e7293266",
+      "markdown": "Mo had never raised a hand. Shen had only watched. Yao and two of the other drop catchers had put down a bid in coppers, a small one. Bao put those together. There were the two men from the outside stalls and the Bellsong woman, who had been willing to go highest in starlit pebbles. Old Shen had written her name on a slip herself, in case the boy could not hear it above the sleeves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-80876a17093e3bae",
+      "markdown": "One man had put down a poor-box and then a kitchen. The corner of the slip had gone soft where flour and sweat met. Bao held it by that corner. He found that if he stacked it under the slips for coppers he could see everybody's name but that one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-a5a15e3ce570e47f",
+      "markdown": "He stacked it there.",
+      "type": "prose"
+    },
+    {
+      "alt": "A boy with one purple-bound hand sorts signed slips along the foot of a moon tooth, with a brass auction horn and a half-finished bowl of soup on the step above.",
+      "assetId": "5283b025168279b7f5013069a0a6d02e94b3584c166c35bd49370017ea703aae",
+      "id": "ch19-image-ffd2f20c4a76e884",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch19-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch19-prose-e09bc9894950698c",
+      "markdown": "At night he went back to the masthead. He had brought one slip with him after all. He folded it along an old fold and pushed it into his collar pocket, where the corner would stop rubbing the underside of his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-e21a7343912e374d",
+      "markdown": "The edge of the water was only an arm's length above the mast. Beyond it the Necklace curved from the pale tips of the Jaw to the dark at the Chine. There were places where Bao could draw a line from one light straight to the next and know without counting that three had gone in between. Yao had counted fifty husks rise clear of the wash under the rib. She'd never seen one of them come down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-c1b9ecdd7184dfc2",
+      "markdown": "From down by the Chine came the voices of children jumping over a stick.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-51b3b9522bf9c016",
+      "markdown": "*Ten is who? Ten is you.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-127f2999ae367e6f",
+      "markdown": "Bao set a finger to the glass. In the faceplate the Emperor looked down on the little boats as he always did, chin raised and beard streaming toward the deck. Bao could see the separate edges of his pearl crown against the dark. He counted by moving his finger a little each time. At the top he went back and counted again from the other side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-f925e6569c945c0b",
+      "markdown": "Ten. They were not very thick tiers near the top, but somebody had made sure there were ten.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-8698a089fd6fc452",
+      "markdown": "\"Majesty. How many moons are there?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-7b6a93166b9d7625",
+      "markdown": "\"Nine. Every child knows it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-5c1aea70d4a7b635",
+      "markdown": "Bao held his finger against the highest tier. \"And how many tiers is that?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-bfa58ffa27c4623a",
+      "markdown": "The Emperor's hand found its hilt. He stood there a long time, very straight, until Bao thought he might have meant to let the question go by like the noise of the children.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-a333654fd1a561df",
+      "markdown": "\"It is a tall crown,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-49401abd0bc31945",
+      "markdown": "Bao took his finger off the glass. The crooked one outside the helmet had one tier, and he knew what had put it there because he had put it there himself. He could not put much of a price on it without the man inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-b547c6ea8302985b",
+      "markdown": "Far south, a little pale green came into the water. Mantou was up in the rigging, hanging over a cross rope to look at Bao. As the green spread it got small enough to fall between the threads. Bao caught it under his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-dd222494a8f85de0",
+      "markdown": "From the Chine, a soup-skiff with one lamp slid out through the Lip. There was a pot amidships with its lid laid over it. The round man at the oar bent without a sound. As he went past the last of the covered stalls he lifted the oar blade to let the skiff drift, and light showed on his wet sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-795b16bac51240fd",
+      "markdown": "Bao had seen the children carry a pot that size down to the boat. Everyone knew the skiff. Elder Fen took broth out to the drip-catchers every night.",
+      "type": "prose"
+    },
+    {
+      "id": "ch19-prose-69c035c4b55dcec2",
+      "markdown": "It turned toward the dark stretch of the Necklace.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch19",
+  "number": 19,
+  "title": "Going Once"
+}
