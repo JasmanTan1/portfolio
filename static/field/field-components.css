@@ -1,5 +1,14 @@
 /* Shared size and spacing for independent FIELD controls. */
-:root { --field-target: 44px; --field-target-gap: 8px }
+:root {
+  --field-target: 44px;
+  --field-target-gap: 8px;
+  --field-paper: #f2eee6;
+  --field-surface: #fffdf8;
+  --field-raised: #e9e3d6;
+  --field-line: #cdc5b4;
+  --field-ink: #12161c;
+  --field-muted: #525c69;
+}
 button, select, textarea, input:not([type=hidden],[type=checkbox],[type=radio]), summary,
 a[href], [role=button], [role=tab] { min-inline-size: var(--field-target); min-block-size: var(--field-target) }
 a[href] { display: inline-flex; align-items: center }
@@ -17,12 +26,12 @@ a[href] { display: inline-flex; align-items: center }
 .field-state-chip.state-TOOL_LOCK { --chip-text: #5c3683; --chip-dark: #ffabe1 }
 .field-state-chip.state-STARVED { --chip-text: #35478e; --chip-dark: #99a9ff }
 .field-state-chip:is(.state-OFFLINE,.state-PLANNED,.pending) { --chip-text: #4b5665; --chip-dark: #aeb7c4 }
-:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip { color: var(--chip-dark, #b9cbe0) }
-:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.ok { color: #78e4aa }
-:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.bad { color: #ffaca4 }
-:is(.dark,.wall,.terminal,.scan-mode) .field-state-chip.hold { color: #ffca73 }
+:is(.dark,.terminal) .field-state-chip { color: var(--chip-dark, #b9cbe0) }
+:is(.dark,.terminal) .field-state-chip.ok { color: #78e4aa }
+:is(.dark,.terminal) .field-state-chip.bad { color: #ffaca4 }
+:is(.dark,.terminal) .field-state-chip.hold { color: #ffca73 }
 /* Brand and state controls put colour on their surfaces. Their chips inherit the foreground. */
-:is(.machine-banner,.phone-state,.wall-tile.state-DOWN,.wall-exception.state-DOWN) .field-state-chip { color: inherit }
+:is(.phone-state,.wall-tile.state-DOWN,.wall-exception.state-DOWN) .field-state-chip { color: inherit }
 .field-info { display: inline-flex; flex: none; align-items: center }
 .field-info .field-info-button, .field-tabs > a, .field-tabs > button {
   display: inline-flex; justify-content: center; align-items: center; gap: .35em; min-height: var(--field-target); min-width: var(--field-target) }
@@ -59,4 +68,24 @@ a[href] { display: inline-flex; align-items: center }
 [hidden] { display: none !important }
 .field-source { display: inline-flex; flex: none; align-items: center; vertical-align: middle }
 .field-source .field-state-chip.chip { white-space: nowrap; text-transform: none }
-:is(.top,.desk.paper > .desk-header) .field-source .field-state-chip { color: var(--chip-dark, #b9cbe0) }
+[data-role-hidden] { display: none !important }
+.field-role-chip { display: inline-flex; flex: none; align-items: center; margin-inline-start: auto;
+  padding-inline-start: 8px; gap: 4px; border: 1px solid var(--line, var(--field-line)); border-radius: 99px;
+  background: var(--surface, var(--field-surface)); color: var(--ink, var(--text, var(--field-ink))); font-size: 13px; font-weight: 700 }
+.field-role-chip > span { display: inline-flex }
+.field-role-chip > select[aria-label] { min-block-size: var(--field-target); min-inline-size: calc(var(--field-target) + 1px); border: 0; background: transparent; color: inherit; padding: 0 5px 0 0;
+  font: inherit; field-sizing: content; cursor: pointer }
+.field-role-chip option { background: var(--surface, var(--field-surface)) }
+.field-role-chip:focus-within { outline: 2px solid currentColor; outline-offset: 2px }
+.field-role-chip select:focus-visible { outline: none }
+.field-role-note { flex: 0 0 100%; grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: var(--field-target-gap); padding-inline: 8px; font: 600 13px/1.35 system-ui;
+  border: 1px solid var(--line, var(--field-line)); border-radius: 6px; background: var(--raised, var(--field-raised));
+  color: var(--ink, var(--text, var(--field-ink))) }
+.field-role-note button { border: 0; padding-inline: 8px; background: transparent; color: inherit; font: inherit;
+  text-decoration: underline; cursor: pointer }
+.field-tooltip { position: fixed; z-index: 60; inset: auto; margin: 0; padding: 7px 10px;
+  max-width: min(30ch, calc(100vw - 12px)); border: 1px solid var(--field-line); border-radius: 6px;
+  background: var(--field-surface); color: var(--field-ink); box-shadow: 0 4px 16px #0005;
+  font: 650 13px/1.35 system-ui; text-align: start; overflow-wrap: anywhere }
+@media print { .field-role-chip, .field-role-note { display: none } }
