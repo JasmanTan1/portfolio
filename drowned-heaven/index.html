@@ -2107,8 +2107,38 @@ h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(
     if (!Audio) return;
 
     const fadeTime = 3.5;
-    // Recorded moods (music/compose.py): loop at the end of the last full bar, before the reverb tail.
-    const LOOPS = { calm: 24 * 4 * 60 / 66, whimsy: 24 * 4 * 60 / 112, chase: 32 * 4 * 60 / 138, boss: 32 * 4 * 60 / 96 };
+    // Recorded moods (ACE-Step, music/ace/): each track crossfades into its own start, so a loop never jumps.
+    const LOOPS = { calm: true, whimsy: true, chase: true, boss: true };
+    const loopFade = 4;
+    function createLooper(buffer, bus, start) {
+        const voices = [];
+        const span = Math.max(loopFade * 2, buffer.duration - loopFade);
+        let next = start;
+        function voice(at, first) {
+            const gain = context.createGain();
+            const source = context.createBufferSource();
+            source.buffer = buffer;
+            source.connect(gain);
+            gain.connect(bus);
+            gain.gain.setValueAtTime(first ? 1 : 0, at);
+            if (!first) gain.gain.linearRampToValueAtTime(1, at + loopFade);
+            gain.gain.setValueAtTime(1, at + span);
+            gain.gain.linearRampToValueAtTime(0, at + span + loopFade);
+            source.start(at);
+            source.stop(at + span + loopFade + .05);
+            voices.push({ source, gain, end: at + span + loopFade });
+        }
+        return {
+            schedule(until) {
+                while (next < until + 1) { voice(next, next === start); next += span; }
+                while (voices.length && voices[0].end < context.currentTime - 1) voices.shift().gain.disconnect();
+            },
+            stop() {
+                for (const v of voices) { try { v.source.stop(); } catch { /* already stopped */ } v.gain.disconnect(); }
+                voices.length = 0;
+            },
+        };
+    }
     const buffers = new Map();
     function loadTrack(mood) {
         if (!buffers.has(mood)) {
@@ -2159,15 +2189,12 @@ h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(
             const bus = context.createGain();
             bus.gain.value = 0;
             bus.connect(master);
-            const track = { bus, schedule: () => {}, from: 0, to: 0, changed: now };
+            const track = { bus, schedule: () => {}, stop: () => {}, from: 0, to: 0, changed: now };
             if (buffer) {
-                const source = context.createBufferSource();
-                source.buffer = buffer;
-                source.loop = true;
-                source.loopEnd = Math.min(buffer.duration, LOOPS[mood]);
-                source.connect(bus);
-                source.start();
-                track.source = source;
+                const looper = createLooper(buffer, bus, now + .05);
+                track.schedule = looper.schedule;
+                track.stop = looper.stop;
+                looper.schedule(now + .22);
             } else {
                 track.schedule = createScore(context, bus, mood, now + .05);
             }
@@ -2217,7 +2244,7 @@ h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(
         const now = context.currentTime;
         for (const [mood, track] of tracks) {
             if (track.to === 0 && now >= track.changed + fadeTime) {
-                try { track.source?.stop(); } catch { /* already stopped */ }
+                track.stop();
                 track.bus.disconnect();
                 tracks.delete(mood);
             } else {
@@ -2253,7 +2280,7 @@ h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(
         master.gain.value = enabled ? Number(volume.value) / 100 : 0;
         if (!enabled) {
             for (const track of tracks.values()) {
-                try { track.source?.stop(); } catch { /* already stopped */ }
+                track.stop();
                 track.bus.disconnect();
             }
             tracks.clear();
