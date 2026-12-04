@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Drowned Heaven Salvage Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet storybook for reading at night, the paintings do the talking.
+   IDEA: a salvaged illustrated serial - each chapter opens on a full-bleed painting like a plate in an old book.
+   PICTURE: the cover and one scene painting per chapter, full width; character plates after their first chapter.
+   COLOUR and TYPE: deep sky-sea teal with lantern gold (dark), parchment and ink (light); Marcellus titles, Literata body.
+   LAYOUT: one reading column (66ch), paintings break out to the screen edges, contents list up top. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e6,#0a2129);--ink:light-dark(#1f1a14,#e9e4d6);--soft:light-dark(#6b5f4e,#9fb6b4);--gold:light-dark(#8a5a00,#e6b450);--line:light-dark(#ddd3bf,#1d3c45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 Literata,Georgia,serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+.top{max-width:66ch;margin:0 auto;padding:0 20px}
+.cover{margin:0;max-width:720px;margin-inline:auto}
+h1{font:400 clamp(32px,7vw,52px)/1.05 Marcellus,serif;text-align:center;margin:28px 0 6px;text-wrap:balance;color:var(--gold)}
+.sub{text-align:center;color:var(--soft);font-size:15px;margin:0 0 24px}
+.toc{list-style:none;padding:0;margin:0 0 40px;border-top:1px solid var(--line)}
+.toc a{display:flex;gap:14px;align-items:baseline;padding:12px 4px;min-height:44px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.toc span{font-family:Marcellus,serif;color:var(--gold);width:1.6em}
+.chapter{padding-bottom:48px;border-top:1px solid var(--line)}
+.scene{margin:0 0 8px}.scene img{max-height:80vh;object-fit:cover}
+header{max-width:66ch;margin:0 auto;padding:24px 20px 4px}
+.num{margin:0;color:var(--soft);font-size:14px;letter-spacing:.02em}
+h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(--gold);text-wrap:balance}
+.text{max-width:66ch;margin:0 auto;padding:0 20px}
+.text p{margin:0 0 1.05em}
+.brk{text-align:center;color:var(--soft);letter-spacing:.4em}
+.inline{margin:28px calc(50% - 50vw);width:100vw;max-width:none}.inline img{max-height:75vh;object-fit:cover}
+.plate{max-width:520px;margin:32px auto 0;padding:0 20px}.plate img{border-radius:6px}
+.foot{max-width:66ch;margin:28px auto 0;padding:0 20px;display:flex;justify-content:space-between;gap:12px}
+.foot a{color:var(--gold);min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-family:Marcellus,serif;font-size:18px}
+.end{font-family:Marcellus,serif;color:var(--gold);margin:0}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<div id="top"><figure class="cover"><img src="img/style-v2-b.webp" width="1536" height="1024" alt="Ladder Town in the Slack" loading="lazy" decoding="async"></figure>
+<div class="top"><h1>The Drowned Heaven Salvage Company</h1>
+<p class="sub">Chapters 1&ndash;5 &middot; about 14k words</p>
+<ol class="toc"><li><a href="#ch1"><span>1</span>Corpses Don&#x27;t Sweat</a></li><li><a href="#ch2"><span>2</span>His Unsinking Majesty</a></li><li><a href="#ch3"><span>3</span>This Time It&#x27;s Foolproof</a></li><li><a href="#ch4"><span>4</span>The Upside-down Forest</a></li><li><a href="#ch5"><span>5</span>Seventeen Bells</a></li></ol></div></div>
+<section class="chapter" id="ch1">
+<figure class="scene"><img src="img/ch01-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
+<header><p class="num">Chapter 1</p><h2>Corpses Don&#x27;t Sweat</h2></header>
+<div class="text"><p>Jin Bao stood on one foot on top of a mooring post, with his head inside the sky.</p>
+<p>From the neck down he was in the Slack, in the cool dawn air above Ladder Town: a short, wiry nineteen-year-old in a patched indigo coat, cut for a taller man, that hung to his knees and was mostly pockets, balanced on one straw sandal tied on with fishing line.</p>
+<p>Around him the rain did not fall. It hung. Ten thousand drops waited like glass beads on threads nobody could see, and every bead held a tiny upside-down harbour.</p>
+<p>From the neck up he was in the sea.</p>
+<p>It lay over the world like a ceiling of green-gold light, and he had pushed his face up through it the way you push through a curtain. On the far side the water was warm and bright. Sunlight came down in long slanting shafts.</p>
+<p>Through the shafts drifted everything Heaven had dropped on the day it drowned: roof tiles turning end over end, a bronze bell hanging mouth-up on nothing at all, a whole pavilion roof sailing past as slowly as a leaf on a pond, with a school of glassfin minnows nesting under its eaves.</p>
+<p>The minnows were clear as water. He could see their hearts, each one a red dot, beating.</p>
+<p><em>Roof tile, two cash,</em> thought Bao. <em>Bell, forty pebbles, and sixty zhang higher than my arm. Pavilion roof, priceless, and somebody lives in it.</em></p>
+<p>Then, a hand's width beyond his fingertips: <em>one month's rice.</em></p>
+<p>It was a chopstick. Pale green jade, a cloud pattern carved down its length, wedged in the crack of a broken tile that turned lazily in the current. Five thousand years ago some immortal had eaten dinner with it. This morning it was going to buy dinner for Jin Bao. Thirty dinners. With pickles.</p>
+<p>He stretched. The hooks on his rope belt clinked. The post wobbled under his sandal. A bubble slipped out of his nose, fell down past his lip, and popped at his collar.</p>
+<p>His fingers closed on the jade. Something at the other end pulled back.</p>
+<p>A nibble-crab the size of his palm sat on the tile with both claws locked around the chopstick, glaring at him on stalks. It had been stripping the copper nails out of the tile.</p>
+<p>Bao tugged. The crab tugged. The post swayed.</p>
+<p>His mouth was full of held breath. He reached into the fourth pocket on the left, took out one copper cash with a hole in it, and held it up.</p>
+<p>The crab looked at the coin. It looked at the chopstick. It took the coin in one claw, bit the edge, and let go. Then it held out the other claw.</p>
+<p>Bao paid it a second coin.</p>
+<p>He pulled his head back down into the air. Water ran <em>up</em> out of his black hair, past the twist of copper wire that tied it, and rejoined the sea.</p>
+<p>On the nearest junk a woman gutting fish had looked up.</p>
+<p>Bao gasped. He hugged the post and heaved, like a boy who has held his breath to a slow count of three hundred and nearly died of it. The woman went back to her knife.</p>
+<p>He stopped gasping. He could hold his breath for most of a day, and nobody on the Dripping Coast knew it.</p>
+<p>Then he looked down.</p>
+<p>Dripstone Peak fell away under his sandal, grey and wet, and Ladder Town went down it in rings, one stacked on the next like bowls in a kitchen. Every ring was a street of stilt-houses roofed with upturned boat hulls. Rope ladders ran from each roof to the roof above, hundreds of them, so that the whole mountain looked laced up. Breakfast fires glowed orange under the dripping eaves.</p>
+<p>Up here the mountain ended in two horns of bare rock. Bao stood on the taller one, the Post Rock, where the mooring posts grew as thick as a bamboo grove. Three hundred paces east stood the short one, the Thumb.</p>
+<p>Between the two ran the Long Rope, as thick as a man's waist. It was the high street of the harbour. Up here the pull of the ground and the pull of the sea cancelled out, and nothing weighed anything, so the drift-junks hung off the Long Rope on every side like fruit on a branch, with rope bridges slung between them. A boy leapt from one deck to the next in a slow arc, a basket of shrimp trailing behind him on a string.</p>
+<p>Halfway along, Widow Tang's noodle stall sat on the rope itself, under a red awning, steaming. The sea dripped on the awning and not under it, so beneath the red cloth there was a neat dry room of empty air.</p>
+<p>The good berths were at this end. The cheap ones were out by the Thumb, and past the Thumb there was nothing but air, and a drop that started slowly.</p>
+<p>Over all of it, low enough to touch from the top of a post, hung the sea.</p>
+<figure class="inline"><img src="img/ladder-town.webp" width="1536" height="1024" alt="Ladder Town: Post Rock, the Long Rope, the red awning halfway, the Thumb" loading="lazy" decoding="async"></figure>
+<p>A grey roof showed on the last ledge below the Post Rock. That was the Tide Ledger Hall.</p>
+<p>A grey skiff with a brass seal on its prow had just left it.</p>
+<p>Two clerks hauled it up a guide rope toward the posts. A third figure stood in the bow, holding on to nothing, a long grey sharkskin coat hanging still around his ankles.</p>
+<p>Bao slid the chopstick up his sleeve and into a pocket that did not officially exist.</p>
+<p>He could run. But the skiff had left a hole behind it. All the way down to the Hall its path stood open in the hanging rain, a round dark tunnel as plain as footprints in mud, and it would stand there until the sea dripped it full again. A running man would bore one just like it. The man in the bow had followed tunnels like that for thirty years.</p>
+<p>So Bao did the other thing. He let all his breath out, let his eyes roll back, let go of the post, and drifted.</p>
+<p>Drowned divers came down out of the sea every month or so. They floated in the Slack with the rain until somebody hooked them and carried them down to their mothers. Nobody looked at them twice. Bao let his mouth fall open and his tongue loll, and began to turn, slowly, feet over head.</p>
+<p>The scrape of the skiff's rope came closer. Stopped.</p>
+<p>Something hard tapped him on the ribs. <em>Tok.</em></p>
+<p>"Corpses don't sweat, Jin Bao."</p>
+<p>Bao opened one eye.</p>
+<p>Above his forehead, a small constellation of sweat beads had lifted off his skin and hung there shining, with more rising to join it as he watched. Each bead held a small salt-brown face with one grey-green eye open.</p>
+<p>Behind the sweat stood Inspector Mu Hanshi of the Tide Ledger Hall, tall and gaunt, looking down a hooked nose as if along a ruler. His iron-grey hair was scraped into a topknot and pinned with a fish bone. A brass-bound ledger hung from a chain on his left wrist. His right leg, the one that had done the tapping, was dark drowned wood from the knee down, carved all the way round with tide-marks.</p>
+<p>"Good morning, Inspector," said Bao, very politely, and gave him the grin with the chipped front tooth.</p>
+<p>The Inspector looked at the grin the way a moneychanger looks at a lead coin.</p>
+<p>"I was resting," said Bao.</p>
+<p>"In the shipping lane."</p>
+<p>"It's where the best resting is."</p>
+<p>Mu opened the ledger without looking at it. "You had your head through the Tideline."</p>
+<p>"To look. Looking is free. It's in the Writ."</p>
+<p>"It is not in the Writ."</p>
+<p>"It should be. I'd sign something."</p>
+<p>"Turn out your pockets."</p>
+<p>"Which ones?"</p>
+<p>One grey eyebrow rose by the width of a hair. The Inspector's eyes moved over the patched indigo coat, pocket by pocket, the way a cook looks over a fish for bones.</p>
+<p>Unlicensed salvage. Bao knew the price to the grit. Confiscation, a fine, and a hot iron on the back of the left hand.</p>
+<p>He looked past the grey coat, along the Long Rope. Red awning in the middle. The Thumb at the end. Somewhere out there, something with a roof on it.</p>
+<p>He put both feet against the skiff's prow and kicked.</p>
+<p>In the Slack a kick goes both ways. Bao shot backward through the rain. The skiff shot the other way, spinning, and both clerks went over the side with their brushes still in their hands and hung there, paddling at nothing.</p>
+<p>Mu was no longer on it. He had stepped off onto the Long Rope as calmly as a man stepping onto a stair.</p>
+<p>Bao caught a mooring line, swung, let go, and flew.</p>
+<p>The rule of the Slack was simple: you went where you pushed, and you could not change your mind on the way. So he did not follow the Long Rope. He went back and forth across it, hull to hull, bridge to bridge, east, always east. Behind him his trail stood open in the air, a dark crooked tunnel through a million shining beads.</p>
+<p>"Bao's running!"</p>
+<p>Children popped up along the rails like gulls on a ridge. A small girl with no front teeth pulled off her hat and held it out in her left hand.</p>
+<p>"Bets! On the Inspector, in the hat! On Bao..." She held out her right hand, flat.</p>
+<p>Coins flew into the hat from every deck.</p>
+<p>The hand stayed empty. She looked at it. She wiped it on her trousers.</p>
+<p>"I'll have Bao!" Bao yelled, and flicked a copper cash at her as he went past. It hung turning in the air. She picked it like a berry and put it in the hand.</p>
+<p>He went through a line of drying kelp, and wore most of it out the other side. He went over a hull that was being caulked by an old man standing on the keel, upside down, who said good morning.</p>
+<p>Then the red awning came up, exactly halfway, and there was no way round it. He went through Widow Tang's noodle stall feet first, apologising. The morning's broth came loose from its pot and wobbled away over the harbour in one great golden globe, with the noodles still inside it.</p>
+<p>"Jin Bao! That's forty bowls!"</p>
+<p>"Put it on my account!"</p>
+<p>"You don't have an account!"</p>
+<p>He caught a bridge rope and risked a look back.</p>
+<p>The Inspector was not swinging. The Inspector was not flying. He was walking down the middle of the Long Rope with his hands behind his back. Where a hull lay across his way he pushed off once with the wooden leg and crossed thirty paces of empty air in a straight grey line, coat-tails stiff, to land on the rope beyond. <em>Tok.</em> He never hurried. He never looked for a handhold. He did not chase so much as arrive.</p>
+<p>Bao's tunnel went back and forth across the harbour like the stitching on a sack. The Inspector's ran straight down the middle of it.</p>
+<p>He came to the globe of broth. He went through it without slowing, and came out the other side with one noodle on his shoulder.</p>
+<p>The children went absolutely silent. The girl with the hat looked at the single coin in her right hand, and closed her fingers on it.</p>
+<p><em>Tok.</em></p>
+<p>Bao ran out of harbour.</p>
+<p>The Thumb went by on his left, black and dripping. Here were the cheap moorings, where the hulls were more patch than plank. Past them was the open air, and the drop that started slowly and ended in somebody's vegetable garden. Above was the sea, and Mu could follow him there, and would.</p>
+<p>There was one boat left.</p>
+<p>It was a drift-junk shaped like a bowl that someone had sat on. It hung at a tilt under four enormous puffer-fish bladders, which creaked. Its mooring line was hung from end to end with creditors' tally-sticks, and they clacked together like a wind chime.</p>
+<p>On its hull somebody had painted, in green, one large round lump. It had four small lumps at the corners and a fifth at the front, with a dot in it. Beside this, in gold letters as tall as Bao, was written: <em>THE AUSPICIOUS ASCENDING TURTLE.</em></p>
+<figure class="inline"><img src="img/the-auspicious-turtle.webp" width="1536" height="1024" alt="The Auspicious Ascending Turtle" loading="lazy" decoding="async"></figure>
+<p>A gull landed on the rail. It looked at the painting, and then it pecked it, to see if it was food.</p>
+<p>Everyone in Ladder Town knew Captain Wu's boat.</p>
+<p>It had an awning. It was patched, and it sagged, but under it there was not one bead of rain. A man could lie in there all day and leave no tunnel.</p>
+<p>Bao hit the deck, rolled, and came up nose to nose with Old Hu.</p>
+<p>He was Captain Wu's winch-man: bald and bent and brown as a nut, in a hemp vest worn thin as paper, with forearms like mooring posts and eyes gone milky blue. A small turtle was tattooed on his scalp, with a shell, a head, a tail, and the right number of legs. He sat on a stool beside a great winch with a pipe in his teeth, and the smoke from it stayed where he put it, in a ball around his head.</p>
+<p>Old Hu looked at Bao. He looked past Bao, at the dark crooked tunnel through the rain that ended at his boat.</p>
+<p>He picked up his stool, turned it round, and sat down again with his back to all of it.</p>
+<p>Bao cupped his fist in his palm and bowed to the back of the old man's head.</p>
+<p>"This junior thanks Old Uncle," he whispered. "This junior was never here."</p>
+<p>The tattooed turtle looked at him. The old man smoked.</p>
+<p>The back half of the deck was a heap. It was the stuff between rubbish and treasure that a hopeful man keeps because one day it might be either: a bronze crane with one wing, a door, eleven cracked jars, an anchor, a stack of roof tiles, a broken lute, half a stone lion. He burrowed into it like a crab into sand.</p>
+<p>The crane fell over. It hit the anchor like a temple gong. Eleven jars rang, one after another, all the way up the scale.</p>
+<p>Bao froze, with his eyes shut.</p>
+<p>When he opened them, the ball of smoke had not moved. The old man's shoulders had not moved. Old Hu reached up, scratched the turtle on his scalp, and went on smoking.</p>
+<p>Bao pulled the door over his legs and the lute over his chest, and found that his head still stuck out of the top.</p>
+<p><em>Tok</em>, on the next boat over.</p>
+<p>He groped. His hand found something round and cold, about the size of a melon.</p>
+<p>It was a diving helmet, and it was older than anything he had ever touched. He knew that the way a baker knows bread. Bronze gone sea-green. A band of white pearl inlaid around the collar. Seven rivets shaped like dragon scales around a glass faceplate, or rather six, since the one at the bottom right was missing. A curved hook on the back, for hanging it up, he supposed. And across the glass, from upper left to lower right, ran a single crack that split at its lower end into three lines as fine as hairs.</p>
+<p><em>Heavenware. Cracked. Eight pebbles to a fool, three to anyone else,</em> said the part of his mind that never stopped. <em>Why is this in a rubbish heap?</em></p>
+<p><em>Tok.</em> On the <em>Turtle</em>'s rail.</p>
+<p>Bao jammed the helmet over his head.</p>
+<p>It was dark inside, and it smelled of old bronze and something like blown-out candles. The crack cut the world into pieces: a slice of awning, a slice of grey coat, a slice of wooden leg crossing the deck toward him, unhurried.</p>
+<p>He held his breath. He held perfectly still. He was a heap of rubbish with a helmet on top. He had never been anything else.</p>
+<p>Then the bronze began to ring.</p>
+<p>It was faint at first, the last of a gong that somebody had struck a long time ago in another room. It grew until his back teeth hummed with it, and the breath he was holding shivered in his chest like water in a struck bowl.</p>
+<p>The ringing turned into a voice.</p>
+<p>It did not come in at his ears. It came out of the metal, close as his own teeth: a man's voice, deep and grand and very old, with an echo on every word, as if it were speaking from the far end of a great bronze hall. It was cold and dry. It was the voice of a man who had never once had to say a thing twice.</p>
+<p>"You will kneel."</p></div>
+<figure class="plate"><img src="img/char-lao.webp" width="900" height="1350" alt="Jin Bao" loading="lazy" decoding="async"></figure><figure class="plate"><img src="img/char-mu.webp" width="900" height="1350" alt="Inspector Mu Hanshi" loading="lazy" decoding="async"></figure>
+<nav class="foot"><a class="next" href="#ch2">Chapter 2 &rarr;</a><a href="#top">Contents</a></nav>
+</section><section class="chapter" id="ch2">
+<figure class="scene"><img src="img/ch02-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
+<header><p class="num">Chapter 2</p><h2>His Unsinking Majesty</h2></header>
+<div class="text"><p>Bao knelt.</p>
+<p>Not at once. First he jumped. The helmet rang on the anchor. The heap shifted, and the one-winged crane came down across the backs of his knees. The door slid off him. Eleven jars wandered away in eleven directions. He was left kneeling on the open deck with a helmet on, in front of a wooden leg.</p>
+<p>"Better," said the voice. "Now. Who are you, to wear the helm of His Unsinking Majesty, Lan, Sovereign of the Ten Tides, Lord of the Floating Court?"</p>
+<p>"Who said that?" said Bao.</p>
+<p>"I have not said anything yet," said Inspector Mu.</p>
+<p>"Not you."</p>
+<p>Mu looked around the deck. An old man on a stool, with his back turned. A bronze crane. The chain on his left wrist clinked, and he made a short note in the ledger on the end of it.</p>
+<p>"Take it off."</p>
+<p>Bao pulled. The helmet came up as far as his ears and stopped. He pulled harder.</p>
+<p>"It's stuck."</p>
+<p>Mu took hold of it in both hands, set the wooden leg against Bao's shoulder, and heaved. Bao's neck grew a little longer. The helmet stayed where it was.</p>
+<p>"Unhand Us," said the voice. "Guards!"</p>
+<p>Nothing happened.</p>
+<p>"...Guards?"</p>
+<p>Mu let go. He considered the helmet, and the hook on the back of it. He put one finger through the hook and stepped off the boat, and Bao went with him, towed back along the Long Rope through the hanging rain like a festival balloon.</p>
+<p>They passed the children. The small girl with no front teeth was going along the rail with her hat, handing every coin back to the hand it had come from. That left one. She held it up as Bao was towed by, so that he could see whose it was, and put it in her own pocket.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>The Tide Ledger Hall sat on the last ledge of Dripstone Peak where a thing still had weight. Grey stone, deep eaves, a brass seal over the door. Inside it was dim, and smelled of ink and wet sharkskin.</p>
+<p>A clerk searched Bao's coat. He found seven pockets, counted them again with his finger, and wrote <em>seven</em> with a flourish. Their contents went onto the table: a hook, a coil of fishing line, eight copper cash, half a rice cake, and one jade chopstick.</p>
+<p>"One chopstick," the clerk wrote. "Jade, cloud pattern. Heavenware. Grade: dregs."</p>
+<p>"Dregs? That's forty grit of—"</p>
+<p>"He is correct," said the voice. "That is servants' green. From the kitchens of the Outer Gardens. We ate with white."</p>
+<p>"Nobody asked you," said Bao.</p>
+<p>The clerk stared at him. Mu made another note.</p>
+<p>Then the Inspector leaned down, close to the indigo coat, and breathed in through his long nose.</p>
+<p>"Bronze," he said. "Reheated."</p>
+<p>In the ninth pocket, the one sewn into the lining under Bao's left arm, lay a drowned immortal's tea strainer that was no longer exactly a tea strainer. Bao stopped breathing. This time it was not for show.</p>
+<p>Mu put two long fingers inside the coat, under the left arm, and found the ninth pocket without troubling the eighth.</p>
+<p>He held the strainer up to the window. It was a tea strainer: green bronze, a fine mesh, a cloud on the handle, and beside the cloud a small silver moon seal. The seal was real. This very Hall had stamped it <em>dregs</em> and sold it off four winters ago for six grit.</p>
+<p>It was a little deeper in the bowl than strainers usually are. The rim would have sat nicely over a nose and mouth, if a man thought of it.</p>
+<p>Mu ran a thumbnail around the rim, where a join would be. There was no join. He turned it over and tried the other side.</p>
+<p>"It's for tea," said Bao.</p>
+<p>Mu opened the ledger and drew the strainer in it, front and back, with the patience of a man who expects to need the drawing. Then he put it back in the ninth pocket himself.</p>
+<p>"Another day," he said, and Bao understood that it was a promise. "Marks."</p>
+<p>"Three notches, left ear," said the clerk. He was copying it off last year's page, this year's ear being inside a helmet. "A veteran diver."</p>
+<p>"One notch. The other two were cut with a fish knife. The angle is wrong. He did it himself, at about fourteen."</p>
+<p>"It was a clam knife," said Bao, before he could stop himself.</p>
+<p>There was a brazier in the corner. In the brazier was an iron, and the end of the iron was shaped like a fish hook.</p>
+<p>"Left hand," said Mu.</p>
+<p>"What is that man doing?" said the voice. Then, rising: "He means to mark Our bearer like a crate of mackerel. We forbid it. Inspector! We pardon this diver, fully and in perpetuity. Let it be recorded."</p>
+<p>"His Majesty pardons me," Bao said.</p>
+<p>"Which majesty?"</p>
+<p>"...Lan. Sovereign of the Ten Tides, Lord of... there was more."</p>
+<p>"The Hall recognises nine moons," said Mu, "and no majesties."</p>
+<p>The iron came down.</p>
+<p>It lasted three breaths. Bao counted them, because counting was better than the other thing. When it was over there was a pale hook on the back of his left hand, and it would be there when he was eighty.</p>
+<p>"Thank you, Inspector," he said, very quietly.</p>
+<p>There was a ledger behind Jin Bao's eyes as well. He opened it now. <em>Mu Hanshi. One chopstick, forty grit. One hand, price to be decided. Interest daily.</em></p>
+<p>The voice in the helmet was silent for a while.</p>
+<p>"You did not cry out," it said at last, stiffly.</p>
+<p>"It costs extra."</p>
+<p>"When We return to the Surface, that man will be flogged."</p>
+<p>"When you <em>what</em>?"</p>
+<p>"Return. One does not <em>stay</em> down here."</p>
+<p>"The fine," said Mu, "is eight pebbles."</p>
+<p>Bao looked at his eight copper cash on the table.</p>
+<p>"Or eighty days on the Hall's kelp racks."</p>
+<p>The door slammed open.</p>
+<p>"UNHAND MY APPRENTICE!"</p>
+<p>The man in the doorway filled it. He was tall and broad and purple, with a belly as round as a temple drum and a black moustache waxed into two upward hooks.</p>
+<p>On his head, at a proud angle, with a gull feather tucked into a band of grey silk, sat the lid of a bronze soup tureen.</p>
+<figure class="inline"><img src="img/wu-at-the-door.webp" width="1536" height="1024" alt="Captain Wu in the Ledger Hall doorway" loading="lazy" decoding="async"></figure>
+<p>Mu did not look up. "Wu Gao."</p>
+<p>The man bowed to the room in general. Seven jade tokens rang on his belt, from seven different sects, and went on ringing for some time.</p>
+<p>"<em>Captain</em> Wu, of the <em>Auspicious Ascending Turtle</em>! Ninth-Generation Deep Master of the Ninefold Tide Fist!"</p>
+<p>"Wu Gao," said Mu, writing it.</p>
+<p>"That boy dives under my licence. That is my helmet on his head. Therefore, by law, that is my apprentice inside it."</p>
+<p>Bao had never spoken to the man in his life. He had been caught in the man's rubbish with the man's helmet on. He looked at the purple back in front of him, and at the Inspector, and kept his mouth shut.</p>
+<p>"Your licence lapsed in the spring," said Mu.</p>
+<p>"Renewed!" Wu drew a paper from his sleeve and snapped it open. At the bottom shone a round silver stamp.</p>
+<p>Mu looked at it for some time.</p>
+<p>"The moon is smiling."</p>
+<p>"Hollow Pearl is known for her kindly nature."</p>
+<p>"This was cut from a turnip."</p>
+<p>"A radish," said Wu, wounded. "A turnip won't hold the detail."</p>
+<p>Mu turned to the clerk. "The Writ takes a man's head for forging a moon seal. In your judgment, is this a forged moon seal?"</p>
+<p>The clerk studied it, with his head on one side.</p>
+<p>"In my judgment, Inspector, it isn't a moon."</p>
+<p>"Wasting the Hall's time. One pebble."</p>
+<p>Wu's eyebrows, which were large, went through several positions.</p>
+<p>"And since the captain has declared before witnesses that the boy is his crew, the captain answers for his crew's fines." Mu held out his hand, and the clerk put an abacus in it. "Two hundred and ninety-one, outstanding. Eight. One." The last bead clicked. "Three hundred pebbles against the <em>Turtle</em>. You have ten days, Wu Gao. On the eleventh, the Hall takes the boat."</p>
+<p>"Now, Inspector, between old friends—"</p>
+<p>"I have arrested you eleven times. I keep a separate ledger for it. Do not make me begin a second volume."</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>Two clerks threw them out. The door was one stride below the Slack, so they did not land. They sailed up into the rain side by side, turning slowly, with the tureen lid tumbling along behind.</p>
+<p>Wu reached out and caught it without looking, and set it back on his head.</p>
+<p>"That," he said, "went perfectly."</p>
+<p>"Captain. You owe nine pebbles more than you did this morning."</p>
+<p>"<em>You</em> owe eight of them. To me. The ninth was the cost of doing business. You may work it off. You're hired, Little Scoop. Wages are a bunk."</p>
+<p>"My name is Jin Bao."</p>
+<p>"That's what I said."</p>
+<p>Then he saw the hand.</p>
+<p>The eyebrows came down. Wu said nothing at all. Even the seven tokens stopped ringing. He took hold of the hem of his purple robe, tore off a strip the width of two fingers, and wound it around the burn, and his big hands were careful.</p>
+<p>"That's brocade," he said gruffly. "Two grit a thumb-width. It's going on your account."</p>
+<p>Bao looked at the robe properly for the first time. Gold clouds ran along the hem, and the hem stopped well short of a pair of hairy shins and two bare feet.</p>
+<p>It was ragged all the way around.</p>
+<p>Back on the <em>Turtle</em>, Wu took the helmet in both hands and turned it a quarter-turn to the left. The pearl collar clicked. It came off like the lid of a jar.</p>
+<p>"It unscrews," said Bao.</p>
+<p>"Naturally it unscrews. What sort of fool pulls?" Wu tossed it to him. "Won it at dice. Tried to sell it eleven times. Every man who puts it on hears a ringing like a struck gong and takes it straight off again. What did you hear?"</p>
+<p>Under Bao's arm, small and muffled as a bee in a jar, a voice was demanding to know who had put out the sun.</p>
+<p>"Nothing," said Bao.</p>
+<p>"Then it likes you. Keep it. That's five pebbles of Heavenware I'm giving away. Don't thank me. I'll put it on the account."</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>Bao's bunk was a hammock in the hold, among the overflow of the heap. He lay in it with the helmet on his chest and his hand throbbing, and the helmet talked, like a man shouting in a cupboard.</p>
+<p>It was louder in the dark.</p>
+<p>"...and furthermore, the helm of an emperor bears an emperor's mark. Some thief has pried Our crest from the crown of it. You will restore it. We shall not be silent until you do. We have had five thousand years to practise not being silent."</p>
+<p>"What kind of crest?"</p>
+<p>"A crown. Bronze. Small, but of dignity."</p>
+<p>Bao sat up and looked around the hold. He had fishing line. He had half a rice cake. What he did not have was a small bronze crown of dignity.</p>
+<p>The hatch creaked.</p>
+<p>"Can't sleep?" said Captain Wu, upside down, in a nightshirt and the hat. "Nor can I. I happened to be passing with this."</p>
+<p>On his palm stood a chess piece from some drowned immortal's set: an emperor the height of a thumb, green with age, in a tiny, perfect crown.</p>
+<p>"Three grit."</p>
+<p>"I have eight cash."</p>
+<p>"On the account."</p>
+<p>When the hatch had closed, Bao sawed the crown off the emperor with a loop of fishing line and a pinch of sand. Then he pulled the blanket over his head, set the crown on top of the helmet, pinched the join between finger and thumb, and pushed his qi into it.</p>
+<p>Drowned bronze remembers the fire. That was all the secret there was. You only had to remind it, gently, the way you would wake someone you liked, and for a few breaths it would glow and soften and take hold of whatever you gave it.</p>
+<p>The Writ called this wreck-forging. The price was exile to the Barrens. Bao had been doing it under blankets since he was eleven.</p>
+<p>"What is that scraping?" said the voice. "Are there rats? Boy. Something is warm. Something is warm <em>upon Our head</em>."</p>
+<p>"Hold still."</p>
+<p>"We have been still for five thousand years. You have the hands of a ploughman. We can tell by the sound."</p>
+<p>The glow faded. Bao lifted the blanket and looked.</p>
+<p>It was crooked, quite badly.</p>
+<p>"Well? Is it straight? One sees nothing whatever from in here."</p>
+<p>"Perfectly straight."</p>
+<p>"Put Us on. We shall inspect it."</p>
+<p>Bao screwed the collar shut. In the glass, laid over his own reflection, the brown face and the chipped tooth, another face looked back: a man of thirty or so, thin and stern and handsome in the way of an expensive vase, with a long beard that drifted as if he stood in a slow current, and a crown of ten tiers of pearl.</p>
+<p>The only bright thing in the hold was Wu's second-best ladle, on a nail. Bao held it up. A small bent helmet looked out of the bowl at the pair of them.</p>
+<p>"It is crooked," said the Emperor.</p>
+<p>"It's rakish. All the emperors on the Dripping Coast wear them like that."</p>
+<p>There was a pause.</p>
+<p>"...Do they?"</p>
+<p>"Every one."</p>
+<p>"Then We shall allow it." And, after a while, in a different tone: "Take Us up, boy. We have not seen the sky in a long time."</p>
+<p>Bao climbed the mast. The Tideline hung just above the <em>Turtle</em>'s bladders, black now and breathing gently. He pushed his head up through it.</p>
+<p>Night in the sea was dark blue, and it was full of stars. They hung at every height, gold and steady, far up where the lanterns of the drowned immortals still burned. He had looked at them all his life through a mile of water and a held breath.</p>
+<p>"Why are you doing that with your face?" said His Unsinking Majesty.</p>
+<p>Bao pointed at his puffed cheeks.</p>
+<p>"In <em>Our</em> helm? Breathe, you clod."</p>
+<p>Bao breathed.</p>
+<p>The sea came in like air. It was cool, and tasted faintly of bronze and rain. He breathed out; a thread of silver bubbles slid from the crack in the glass and fell away below him. He breathed in again.</p>
+<p>No breath beads. No counting. No limit. Every wreck in the Sky-Sea, for as long as he liked.</p>
+<p>He tried to put a price on it, and the number would not stop.</p>
+<p>Then it did. Bao never cheated himself on a sum. A helmet was not a set of ribs. Air was only half of what the sea charged; the other half was weight, and up where the great wrecks hung the water would fold him flat with his lungs full.</p>
+<p>Every wreck his bones could stand, then. All day, with both hands free.</p>
+<p>He laughed anyway. He laughed until his foot slipped on the masthead and his left sandal came off, and a long while later, far down in the dark, he heard it land on somebody's roof.</p>
+<p>"Ten thousand pebbles," he said. "No. A hundred thousand."</p>
+<p>"Be quiet," said the Emperor.</p>
+<p>He was no longer in the glass. He stood beside Bao in the black water, tall and blue-white, with the stars showing faintly through him and his long beard streaming straight up, his robes of blue and gold fraying into water below the knee, one hand closed on the hilt of a sword that was not there. He was looking up.</p>
+<p>Bao looked too.</p>
+<p>Above them, lower than the lowest star, where the first dark strands of the Kelpwood hung down, higher than any tidepicker climbed who meant to come home, something glowed. It was pale and soft. It swelled and faded, swelled and faded, as slowly as the heart of someone asleep.</p>
+<p>"That," said Lan, very quietly, "is Ours."</p></div>
+<figure class="plate"><img src="img/char-lan.webp" width="900" height="1350" alt="His Unsinking Majesty" loading="lazy" decoding="async"></figure>
+<nav class="foot"><a class="next" href="#ch3">Chapter 3 &rarr;</a><a href="#top">Contents</a></nav>
+</section><section class="chapter" id="ch3">
+<figure class="scene"><img src="img/ch03-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
+<header><p class="num">Chapter 3</p><h2>This Time It&#x27;s Foolproof</h2></header>
+<div class="text"><p>"Little Scoop," said Captain Wu, laying a hand on Bao's shoulder with the gravity of a man about to reveal the secret of immortality, "this time it's foolproof."</p>
+<p>"<em>This</em> time? I've been here one night."</p>
+<p>Wu opened his fist. On his palm sat three round pearls of extraordinary lustre, and a small smear of white paint, which was also on his thumb, his sleeve, and the tip of his magnificent moustache.</p>
+<p>"Genuine moon pearls," he whispered. "Coughed up by Hollow Pearl herself."</p>
+<p>One of them drifted off his palm, bumped the mast, and went <em>tick</em>.</p>
+<p>"Captain—"</p>
+<p>"Young Master Pei Lingxu of the Pearl Vault Palace. Golden disciple. Twenty years old and rich as a moon. His ship put in last night to take on water." Wu caught the stray pearl and blew on it tenderly. "A boy of that age will buy anything, provided you tell him he can't afford it."</p>
+<p>"Moon pearls are illegal to own."</p>
+<p>"Which is why he'll pay double."</p>
+<p>"He's Pearl Vault. Hollow Pearl is <em>his</em> moon. He's probably seen a real one."</p>
+<p>"Then he'll know quality." Wu drew a package from inside his robe, unwrapped a layer of oilcloth, and revealed a small, fat, much-thumbed book. He opened it at a ribbon, read for a moment with his lips moving, and nodded deeply. "The <em>Thirty-Six Stratagems</em>. A secret manual of war. I am on a very advanced page."</p>
+<p>He snapped it shut. Bao caught a glimpse of a painted monkey.</p>
+<p><em>This is the worst plan I have ever heard,</em> Bao thought, and reached for his coat. A Pearl Vault ship would have things lying about on it.</p>
+<p>"Wear the pot," said Wu. "It gives you mystery."</p>
+<p>Bao screwed the helmet on. By daylight the Emperor's voice was thin and far away, like a gnat in a bottle.</p>
+<p>"Why is the light so <em>loud</em>?"</p>
+<p>"It's morning, Your Unsinking Majesty."</p>
+<p>"Abolish it."</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>They did not get far. Widow Tang's noodle stall sat across the Long Rope like a toll gate, red awning and all, and Widow Tang hung in front of it with a ladle.</p>
+<p>"Wu Gao! Forty-one bowls!"</p>
+<p>"Madam, by the next full moons, on my honour as a Deep Master—"</p>
+<p>"And forty more for this one's feet." The ladle swung to Bao. "I know that coat. Putting a pot on your head doesn't change your coat."</p>
+<p>"He's my apprentice. Put it on his account."</p>
+<p>"He doesn't <em>have</em> an—" She hit the rope with the ladle instead. The ladle was dented all down one side. "You know what you should do, you great purple fraud? Run for the Barrens. Nobody collects debts out there."</p>
+<p>Wu's eyebrows stopped moving.</p>
+<p>"Not there," he said. There was no boom in it at all.</p>
+<p>Then the boom came back, and he was promising her a jade ladle and a place in his memoirs, and towing Bao on along the rope by the sleeve. Bao looked back once. He filed it away, with no price next to it yet.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>The <em>Immaculate Tide</em> was moored at the Post Rock end, well apart from everything else, on ropes of white silk.</p>
+<p>She was long and narrow and lacquered like the inside of a shell, and she glowed. Nine pearl lamps hung along her side, lit in broad day. At her bow and stern stood servants with sweeps of white silk on long poles, and they did nothing all day but brush the hanging rain away from the hull, so that the ship sat in a clear hollow of air like a pearl in a box.</p>
+<figure class="inline"><img src="img/the-immaculate-tide.webp" width="1536" height="1024" alt="The Immaculate Tide in its hollow in the rain" loading="lazy" decoding="async"></figure>
+<p>"Vulgar," said Wu, with longing.</p>
+<p>A guard laid his spear across the silk rope. He was white from hood to gloves, with one pearl button at his throat. He looked at the tureen lid. He looked at the helmet. He began to say something short.</p>
+<p>Wu opened his fist a little, the way a man lets you see one card.</p>
+<p>The guard was Pearl Vault to his bones. He had been taught what comes out of a moon, and what happens to people found holding it. He went a poor colour, and stood aside, and sent a boy running ahead of them.</p>
+<p>The deck was as bare as a plate. One white silk rope ran down the middle of it at waist height, for holding on to. At the far end of the rope stood a canopy, and under the canopy a table of white wood, and at each corner of the table a guard with a spear. Two more stood behind.</p>
+<p>At the table sat Young Master Pei, straight as a brush in a pot, writing.</p>
+<p>He was beautiful the way a new blade is. White robes, fastened with nine pearl buttons. A silver hairpin shaped like a fish hook. A hook-spear tipped with pearl stood in a rack at his elbow. When he breathed in, a string of pale flecks lit along his throat, one after another, and went out again. Pearl-Lung. He could have walked up into the Kelpwood and stayed a week.</p>
+<p>There was not a mark on him anywhere. Not a crease, not a raindrop. Bao felt a strong and immediate wish to see him fall in something.</p>
+<p>"When We commanded the Celestial Legions," said the gnat in the bottle, "We did not <em>bargain</em> with merchants' sons. We had the Third Legion surround the house, and the Fourth sit upon the roof until the family reconsidered."</p>
+<p>"There is no Third Legion," Bao said through his teeth.</p>
+<p>"Then the Fourth alone. And observe his table, boy. That rack of charts is for show. A commander keeps his true chart beneath the inkstone, where his hand rests. The rack is for spies."</p>
+<p>Bao observed the table.</p>
+<p>There was a rack of charts. There was a black inkstone, and from under it, just barely, peeped a corner of oiled silk.</p>
+<p>Beside the inkstone lay a slip of paper, folded small and sealed with red wax. It was so new that the gull which had brought it still stood on the rail in a harness of white silk, getting its breath.</p>
+<p>Wu's shadow fell across the table.</p>
+<p>Pei did not glance at the rack. He slid the sealed slip under the inkstone, on top of the silk, to be read when the nuisance was over. He left his hand lying there.</p>
+<p><em>So the dead man is right about something,</em> thought Bao.</p>
+<p>Wu swept off the tureen lid and bowed until his tokens rang.</p>
+<p>"Young Master! Captain Wu, Ninth-Generation Deep Master of the Ninefold Tide Fist. I bring an opportunity I would offer to no other man on this coast."</p>
+<p>Pei finished his line of writing. He looked at the three pearls on Wu's palm for about one breath. Then he looked at Wu's shins.</p>
+<p>Then at Bao.</p>
+<p>"And what is that?"</p>
+<p>"My apprentice. Hideously disfigured. The pot is a kindness to us all."</p>
+<p>"It has one sandal." Pei's gaze went down the patched indigo coat, the rope belt of hooks and the purple rag on the left hand, the way a gaze goes down a drain. It came to rest on Bao's chest, where a real cultivator's first pearl-flecks would have shown. He smiled faintly. "Breath-Holding. The first step of it. How shallow. I have washed my hands in deeper."</p>
+<p>Bao coughed. It was a wet, rattling, pitiful cough and he had practised it for years. Then he lost his grip on the deck rope and drifted, arms flailing, straight toward the table.</p>
+<p>"Please don't hit me, senior! I bruise!"</p>
+<p>A guard put a spear butt in his stomach and pushed him back like a man fending off a jellyfish.</p>
+<p>"Do not be deceived by my humble bearing either," said Wu. He lowered his voice. "I conceal my true realm. Peak Lantern-Heart. I mention it only for your safety."</p>
+<p>The nearest guard looked at Wu's belly. He looked at Wu's bare feet. He looked at the seven tokens of seven sects.</p>
+<p>He took a step back.</p>
+<p>Four spears swung round to point at Wu. Not one stayed on Bao.</p>
+<p>"Captain," said Pei pleasantly. "A moon pearl may be owned by no one but a moon. So. If these are false, you are a fraud. If they are real, you are dead. Which is it?"</p>
+<p>Wu's eyebrows went up. They came down. They met in the middle and stayed there.</p>
+<p>"Is there a third one?"</p>
+<p>Pei lifted two fingers from the inkstone.</p>
+<p>"Take him."</p>
+<p>Wu's voice went up a full octave.</p>
+<p>"NINEFOLD TIDE FIST! FIRST TIDE!"</p>
+<p>His arms went round like a windmill in a gale. The three pearls flew off his palm and sailed out across the deck, slow and shining.</p>
+<p>"Careful!" he shrieked. "The sacred relics of Hollow Pearl!"</p>
+<p>Five disciples of the Pearl Vault Palace dropped their spears and dived, hands cupped.</p>
+<p>The sixth did not. He stood at the corner of the table, where he had plainly been told to stand whatever happened, and watched his brothers go.</p>
+<p>Bao lost his grip on the rope again.</p>
+<p>He came in low under the canopy, wailing, and fetched up clinging to the table leg. The guard did what had worked before: spear butt, stomach, push.</p>
+<p>But he took a step to do it. In the Slack a push goes both ways, and the one who is holding on to something is not the one who moves. The guard went backward into the canopy with great dignity, spear and all.</p>
+<p>Bao pulled himself up by the inkstone. The oiled silk came out from under it as smoothly as a fish from a net, and whatever lay on top of it came too, and all of it went into the third pocket on the left, which did not officially exist.</p>
+<p>The inkstone tilted.</p>
+<p>In the Slack, ink has no reason to stay in a dish. It rose out of the stone in one piece: a black, trembling globe the size of a plum, perfectly round, turning gently, with the whole white ship reflected in it. It wobbled across the table toward nine pearl buttons.</p>
+<p>Pei saw it.</p>
+<p>Bao did not see the spear leave the rack. There was a white line in the air, and the pearl tip was through the dead centre of the globe before the globe had travelled a hand's width. It was the fastest thing Bao had ever watched a person do. He noted that, carefully, for later.</p>
+<p>The globe burst into a hundred droplets, and the hundred droplets went everywhere. Ninety-nine sailed past Young Master Pei on either side.</p>
+<p>One settled on his left cuff.</p>
+<p>Everything on the deck stopped. A guard floated with his hands still cupped. He opened them reverently. Both palms were white. In the middle of the white sat a small grey marble.</p>
+<p>Pei looked at the dot on his cuff. He looked at it for a long time. It was very small, and very black, and it was not going anywhere.</p>
+<p>"Throw them off my ship," he said softly.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>They sailed out over the harbour side by side, turning slowly, for the second time in two days.</p>
+<p>"He was moments from buying," said Wu.</p>
+<p>Bao took the oiled silk out of his pocket and unrolled it.</p>
+<p>Wu looked at it. Bao could hear the sea dripping.</p>
+<p>"...Exactly as I planned," said Wu. "The pearls were a feint. To draw the eye. It's all in here." He fumbled the fat little book open at its ribbon and tapped the page. On it, a chain of monkeys hung from a branch by each other's tails, and the lowest one reached for a moon in a pond. There were nine monkeys on the page, and four words.</p>
+<figure class="inline"><img src="img/the-thirty-six-stratagems.webp" width="1536" height="1024" alt="The monkey page" loading="lazy" decoding="async"></figure>
+<p>"What does it say?"</p>
+<p>"It's a deep text. You wouldn't follow it."</p>
+<p>They caught the <em>Turtle</em>'s rail and pulled themselves in. Bao spread the chart on the deck and pinned its corners with four of the eleven jars.</p>
+<p>It was the Kelpwood. Somebody with a fine brush had drawn the kelp as thousands of hanging lines, and among the lines, at their heights, each drowned thing that Pearl Vault had found and claimed: a pavilion, a library, a bathhouse, every one with a little silver seal. Depths were written beside them in zhang.</p>
+<p>One was ringed twice.</p>
+<p><em>Palace of Seventeen Bells. 380 zhang. Unopened. Claim to be exercised on the ninth of the month.</em></p>
+<p>"That's three days," said Bao.</p>
+<p><em>Estimated yield: two thousand pebbles.</em></p>
+<p>Wu sat down. There was nothing under him, so he did it in the air, slowly, and stayed there.</p>
+<p>"Two thousand," he said, in a small voice.</p>
+<p>"Not for us."</p>
+<p>It hurt Bao to say it. But sixteen hundred of that was bells and bronze, and a bell is not a chopstick. A back-alley man will take one chopstick and ask nothing. Nobody on the Floor would touch seventeen bells off a claim with Pearl Vault's name on it. The only buyers who never asked kept shop up in the Lantern Reach, where the water would fold him like a letter.</p>
+<p>He ran his finger down the clerk's column instead, to the line Pearl Vault had found least interesting.</p>
+<p><em>Of which, stone: starlight crust in the foundation cellars, unswept. Four hundred.</em></p>
+<p>Starlight dripped. Everybody knew that. Where it fell on rock and was left alone it set hard, blue and chiming, and what it set into needed no seal, because it was money already.</p>
+<p>Nobody had swept that palace in five thousand years.</p>
+<p>"Four hundred in stone," said Bao. "Three hundred to the Hall. A hundred over."</p>
+<p>"Little Scoop. Three hundred and eighty zhang. That's Pearl-Lung water. The Shallows stop at three hundred, and so does a Breath-Holder, and we are both Breath-H—" The eyebrows jumped. "That is, <em>you</em> are. I, of course, conceal my—"</p>
+<p>"Of course."</p>
+<p>Bao was not listening. He was doing sums.</p>
+<p>Air was no longer a problem; air was sitting on his head complaining about the daylight. That left eighty zhang past the line.</p>
+<p>A man at the very peak of Breath-Holding might last a few hours up there.</p>
+<p>Bao had been at the very peak of it for a year and a half. He had told nobody. It was the most valuable thing he owned, and you do not show people your purse.</p>
+<p>He laid a finger on the palace and thought about where it hung. North of the peak. Low in the kelp. He had looked at that exact piece of sea last night with his sandal falling away below him. Something there had glowed like a heartbeat.</p>
+<p>"Majesty. You've gone quiet."</p>
+<p>The Emperor had complained about the sun, the smell of noodles, Wu's grammar and the condition of the roads. For some time now he had said nothing.</p>
+<p>"Read Us the name again."</p>
+<p>"The Palace of Seventeen Bells."</p>
+<p>The gnat in the bottle did not answer at once. When it did, there were no legions in it, and no titles.</p>
+<p>"We left something there."</p>
+<p>"What? Is it worth more than four hundred?"</p>
+<p>"It was—" The Emperor stopped. He began again, slower, like a man going back along a corridor for a door he has just walked past. "We left— it is a—"</p>
+<p>Bao waited. Rain hung. The bladders creaked.</p>
+<p>"We had the word a moment ago," said His Unsinking Majesty. He did not sound angry. He sounded puzzled.</p>
+<p>Wu, still seated on nothing, was counting to four hundred on his fingers and losing his place. Bao began to roll up the silk.</p>
+<p>Something came away from the back of it: a slip of paper, folded small, stuck there by a corner of its own red wax. The seal was whole. Whatever it said, Young Master Pei had not read it yet.</p>
+<p>Bao broke it with his thumb.</p>
+<p>It was one line, from a surveyor of the Kelpwood party, in red ink. He had written it quickly, and pressed hard.</p>
+<p><em>Do not touch the seventeenth bell.</em></p></div>
+<figure class="plate"><img src="img/char-wu.webp" width="900" height="1350" alt="Captain Wu" loading="lazy" decoding="async"></figure><figure class="plate"><img src="img/char-pei.webp" width="900" height="1350" alt="Young Master Pei Lingxu" loading="lazy" decoding="async"></figure>
+<nav class="foot"><a class="next" href="#ch4">Chapter 4 &rarr;</a><a href="#top">Contents</a></nav>
+</section><section class="chapter" id="ch4">
+<figure class="scene"><img src="img/ch04-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
+<header><p class="num">Chapter 4</p><h2>The Upside-down Forest</h2></header>
+<div class="text"><p>On the morning of the dive, Bao stood on the <em>Turtle</em>'s rail and looked at his feet.</p>
+<p>There were two of them, brown and hard as rope. There was one sandal.</p>
+<p>You climb kelp with your toes, both sets. He needed a left sandal, of straw, in his size, before the boat cast off.</p>
+<p>Somewhere behind him, seven jade tokens jingled.</p>
+<p>"Little Scoop!"</p>
+<p>Captain Wu came sailing along the deck belly first, purple and gold, with one hand behind his back and the face of a man carrying good news to a widow.</p>
+<p>"I was passing through the third ring," he said, "and what should I see on a tanner's roof?"</p>
+<p>He brought the hand round. On his palm lay a straw sandal. It was a left one. It was tied with fishing line, and it had a hole worn through by a left big toe.</p>
+<p>"Five grit, and I'm robbing myself."</p>
+<p>"That's my sandal."</p>
+<p>"It's <em>a</em> sandal. Recovered at great personal risk. There was a dog."</p>
+<p>"The crown was three."</p>
+<p>"Crowns are common. Where will you find a left sandal, this exact size, at this hour?"</p>
+<p>Bao looked at the sea overhead, and the four hundred pebbles somewhere in it.</p>
+<p>"On the account," he said.</p>
+<p>"Naturally on the account."</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>It had taken two days to make the <em>Turtle</em> fit to leave the Slack. Old Hu spent them under the hull with a caulking mallet. Captain Wu spent them on deck, pointing.</p>
+<p>A drift-junk in the sea is a tug-of-war. Her ballast is drowned stone and bronze, which wants to sink up. Her bladders are full of air, which wants to fall home. Let out breath and she climbs; throw out ballast and she comes back.</p>
+<p>Wu called the <em>Turtle</em>'s ballast his stock. It was the heap on the afterdeck.</p>
+<p>Old Hu threw a cargo net over the heap and cinched it down, crane, door and all, under one knot that a single pull would open. Wu watched that knot the way a man watches a dog near his dinner.</p>
+<p>Then Hu set a boathook against the mooring post and leaned. The bowl of a boat lifted her blunt nose, and pressed it against the sky.</p>
+<p>The Tideline dimpled. Then it gave, and a ring spread out from the prow across the whole bright ceiling, and the sea came down over the deck like a slow green curtain. As it reached the heap, the heap began to pull. The four bladders, which had ridden above her in the Slack, swung round underneath the hull and hung there, straining for home. Hu opened a vent with his thumb. They sighed, and she climbed.</p>
+<p>Bao breathed it in.</p>
+<p>Wu, beside him, had taken a breath big enough for three men and now stood with his cheeks blown out and his moustache floating, one hook up and one hook sideways. Old Hu had simply closed his mouth. His pipe had gone out. He kept it where it was.</p>
+<p>The <em>Turtle</em> rose through the Shallows all that day, and she leaked from every seam. Now she leaked air, and it streamed away from her in silver strings that fell toward the Floor, so that the boat climbed through the afternoon with a rain of her own bubbles hanging below.</p>
+<p>They passed a drifting pavilion roof, close enough to touch, and the glassfins under its eaves turned, all together, to look at the painting on her hull. Then they looked at each other.</p>
+<p>At two hundred and fifty zhang the hull began to tick like a cooling kettle. A stone gate hung there, leading from nowhere to nowhere. It had been sinking toward the deep for five thousand years, and had snagged here on a dark rope like a ring on a knotted string. Old Hu tied her off to it.</p>
+<p>Then he went under the hull hand over hand, the small turtle on his scalp passing the large one on the planks, and thumped each bladder like a man choosing a melon. The hold could leak as it pleased. Those four were the road home. He came back up and nodded.</p>
+<p>That was as high as the <em>Turtle</em> went. The rest was Bao's.</p>
+<p>Hu handed him a net bag of roof tiles, and tapped the slip-knot at its neck. Lift-stones. Everything that drowned sank up; anything with breath in it bobbed back down. A diver went up the way an anchor goes down, hanging on to something heavy, and came home by letting go.</p>
+<p>It also meant that every piece of treasure a man picked up dragged him a little deeper. Bao's father used to say the sea was built that way on purpose.</p>
+<p>Wu tapped him on the helmet.</p>
+<p>His cheeks were full of breath. He took off the tureen lid and held it up in both hands, as if showing it to Heaven. He pointed at Bao. He pressed the lid to his own heart, and closed his eyes, and remained that way long enough for a small fish to investigate his ear. Then he held up six fingers, pointed at the lid again, and drew his thumb slowly across his throat.</p>
+<p>He pulled a string of glass beads out of his collar: breath beads, five of them. He put one under his tongue then and there, and his cheeks filled out again. He counted the other four under Bao's nose. Three he laid in a row on his palm. The fourth he closed in his fist, and pointed at the Floor.</p>
+<p>Then he rubbed his finger and thumb together, and pointed at Bao.</p>
+<p>"What is the fat one saying?" said the Emperor.</p>
+<p>"He's lending me his hat. For luck. Up here a bead is a quarter of the night to him: one in his mouth, three to wait on. The last is for the ride down. He bites it at first light, and every bead before it is on my account."</p>
+<p>"He said all that with his eyebrows?"</p>
+<p>"Mostly the eyebrows."</p>
+<p>"It is the lid of a soup dish."</p>
+<p>"He paid six pebbles for it."</p>
+<p>"For the <em>lid</em>?"</p>
+<p>Wu hung the hat on Bao's belt by its grey silk band and tied the knot himself, twice. Then he gripped Bao's shoulder hard and did not let go for a moment, and his eyebrows said something that he would not have said out loud.</p>
+<p>Bao slipped the bag's tether off the rail, and the tiles took him up.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>The light changed first.</p>
+<p>The gold went out of it. The shafts of sun broke up into bars, and the bars turned green, and the dark rope that had snagged the gate, which he had been rising along without a thought, turned out not to be a rope. It was the tip of a single strand of kelp, hanging down out of the sky.</p>
+<p>Here it was as thick as his body. At three hundred zhang it was as thick as the Ledger Hall, and there were thousands more behind it, on every side, as far as he could see.</p>
+<p>The forest hung from the sky. Its roots were somewhere far overhead, in islands that had been drowned for five thousand years, and its crowns pointed at the ground. It swayed, all of it together, as slowly as breathing. The green light came down between the trunks in long bars that slid over his hands like warm water. Ribbon-eels wound through the strands in red and gold, loose and bright, like streamers left over from a festival that nobody remembered.</p>
+<figure class="inline"><img src="img/the-hanging-kelpwood.webp" width="1536" height="1024" alt="The Hanging Kelpwood" loading="lazy" decoding="async"></figure>
+<p>It made no sound at all. A forest that size, and the only noise in the world was the creak of his own helmet.</p>
+<p>It creaked because the water had begun to lean on him.</p>
+<p>At three hundred zhang his ears popped. At three hundred and twenty his teeth ached, and then the long bones of his legs, as if he were being slowly wrung out. Something warm ran from his nose.</p>
+<p>Every diver on the Dripping Coast learned one rule before he learned to swim. <em>Watch your thumbnails. Pink, you're a fool. Grey, you're a fool who is leaving.</em></p>
+<p>Bao looked. Pink.</p>
+<p>"You bear it better than you should," said the Emperor. He was strong again in the green dusk; his voice filled the helmet. "You let the boy with the pearl buttons call you first-step."</p>
+<p>"I'm thin. There's less of me to squash."</p>
+<p>"Hm," said the Emperor.</p>
+<p>Bao's father had gone up into this green six years ago, with a net bag and a joke about what he'd bring back for dinner. The green had kept him. Bao did not look for him among the trunks.</p>
+<p>He looked a little.</p>
+<p>Then something came between him and the light, and he forgot to ache.</p>
+<p>It was a tortoise. It was the size of a house, and it paddled along with the patience of something that had never once been late. Its shell had been collecting silt since before there were sects, and the silt had become soil, and on the soil grew an orchard.</p>
+<p>It swam belly to the deep and shell to the ground. So the orchard hung. Forty trees, perhaps, crowns pointing at the Floor like the kelp, every leaf, every branch, and on every branch, round and pink and heavy, standing straight up on its stalk the wrong way—</p>
+<p>"Peaches," said Bao.</p>
+<p>"Do not," said the Emperor.</p>
+<p>"Peaches that have been soaking in spirit-light for five thousand years. Do you know what an alchemist would pay for <em>one</em>—"</p>
+<p>"That beast was old when We were crowned. It bites."</p>
+<p>Bao watched the orchard paddle away between the trunks. He marked the place on the chart in his head, and put a price beside it, and underlined the price.</p>
+<figure class="inline"><img src="img/the-orchard-tortoise.webp" width="1536" height="1024" alt="The orchard tortoise" loading="lazy" decoding="async"></figure>
+<p>"What did you leave in the palace, Your Unsinking?"</p>
+<p>"A trifle. A matter of the court."</p>
+<p>It came out grand, and a shade too quick. Bao had sold a great many things he could not have described, and he knew the sound.</p>
+<p>"Trifles don't glow."</p>
+<p>"You will address Us properly."</p>
+<p>"That <em>was</em> properly. I used half of it."</p>
+<p>The bars of light were going. Down on the Floor the day was ending, and the green drained out of the forest from the top, until the kelp was black pillars against deep blue.</p>
+<p>Then the stars came out. They kindled one at a time in the gaps between the trunks, far above, small and gold and steady. They were closer here than he had ever seen them. One or two had shapes.</p>
+<p>"Lady Qiu," said the Emperor suddenly.</p>
+<p>"Where?"</p>
+<p>"There. Left of the great trunk. The one shaped like a wine cup." His voice had changed. "She cheated at chess. She would look you full in the face while she did it, and move the piece with her sleeve. She is looking at Us now."</p>
+<p>"You can see her face? From here?"</p>
+<p>"We can see all of them. Beside her is the Minister of Bridges. A dull man. Above him, the three Sisters Bai, who sang. That small one is a kitchen boy; We do not recall his name. He burned the rice at Our coronation."</p>
+<p>"And you remember it."</p>
+<p>"It was <em>very</em> burned."</p>
+<p>He had come out of the glass to do it. He rose at Bao's shoulder, blue-white, a kelp trunk showing through his chest and his long beard adrift, pointing with the hand that was not on his sword.</p>
+<p>Bao rose through the dark beside a dead emperor quietly counting his court, and found that he did not want to interrupt.</p>
+<p>Then something crossed the stars.</p>
+<p>It passed high above the kelp, between him and the lights. It was pale, and it had no edges that he could find. It went slowly from one side of the sky to the other, the way a hand passes over a candle. It took a long time, because there was a great deal of it.</p>
+<p>One of the moons, going about its rounds. Children on the Dripping Coast were taught to bow.</p>
+<p>Its wake reached the forest some while after it had gone. The kelp leaned, all of it together, and came slowly back, and the stars returned a few at a time between the moving trunks. The wine cup. The three who sang.</p>
+<p>"You were telling me about the rice," said Bao.</p>
+<p>The Emperor did not name any more names.</p>
+<p>Bao let two tiles slide out of the bag to slow his climb, and went on up in silence.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>They saw the light before they saw the palace.</p>
+<p>It came through the black trunks ahead, pale and soft, swelling and fading. Bao hooked a foot around the last strand, both sandals, and eased himself around it.</p>
+<p>The kelp stopped. Beyond it was a well of open water a hundred paces across, walled all round with black trunks, and he was looking over the rim.</p>
+<p>In the middle of it hung the Palace of Seventeen Bells, upside down.</p>
+<p>Its roof ridge pointed at the Floor. Its curved eaves swept the wrong way, like cupped hands. Its gate faced him across the open water, with nine steps leading up to it from nothing.</p>
+<p>Kelp had grown in through the bronze lattices of the round windows and out through the roof, and glassfins had nested in the tiles by the thousand.</p>
+<p>And from every window at once came that slow pearl-coloured light, brightening and dimming, so that the palace looked like a great paper lantern with something alive inside it.</p>
+<p>Along the eave to the left of the gate, in one long row, hung the bells. They did not hang down. Each one stood straight up on the end of its rope like a flower on a stalk, mouth to the deep, green bronze. The one beside the gate was twice Bao's height. They got smaller all the way along, and the last, at the far corner, was no bigger than a teapot.</p>
+<p>From the palace's foundations a root went up into the dark, toward whatever island it had once been part of. It was as thick as a watchtower, wrapped in kelp, and stiff as a temple pillar.</p>
+<p>The palace did not hang from that root. The root was holding it down.</p>
+<p>Starlight had been running down that root for five thousand years, like rain down a drainpipe. Where it met the foundations there was a seam of pale blue no wider than his hand, like frost in the crack under a door.</p>
+<p>That was only what had spilled. The rest had gone through into the cellars, behind dressed stone as thick as a harbour wall. The way to four hundred pebbles was through the house.</p>
+<p>A piece of the root was missing.</p>
+<p>It was a single curved scoop, clean as a bite out of a pear, and you could have driven two carts through it side by side. The edges were worn smooth.</p>
+<p>"Big fish," said Bao. He put it on the list of things to stay away from.</p>
+<p>The Emperor said nothing.</p>
+<p>Bao looked at his thumbnails. Pink, with a rim of something he decided not to call grey yet.</p>
+<p>Then he saw the lamps.</p>
+<p>There were seven of them, white and hard, strung in a line before the gate. Six divers hung beneath them, white from hood to gloves, a pearl button at each throat and silver weights at each belt. In front of them, hook-spear in hand, nine buttons shining, without a wisp of weed on him anywhere, floated Young Master Pei.</p>
+<p>"He's a day early," Bao breathed.</p>
+<p>A man who has lost a chart assumes a rival is reading it, and goes and stands on his claim.</p>
+<p>Pei's flat palm held his line where it hung: <em>look, measure, touch nothing.</em></p>
+<p>The one thing that would have made him more careful still was in the third pocket on Bao's left, in red ink.</p>
+<p>Pei turned to say something to the man beside him. Behind his back, the diver at the far end of the line peeled away.</p>
+<p>He was young, and quick, and eager to be noticed. He kicked along the eave, past the great bells that no man could carry, toward the little one at the far corner. It was Heavenware, and it would fit in a net bag.</p>
+<p>Bao started at the gate and counted along the eave.</p>
+<p>The bells swayed in the current, each on its stalk, gently, like reeds. Four. Nine. Fourteen. Sixteen of them swayed.</p>
+<p>The last one stood perfectly still.</p>
+<p>"Boy," said the Emperor. "That is the—"</p>
+<p>Bao had already filled his chest.</p>
+<p>"NOT THAT ONE!"</p>
+<p>It went across the clearing like a thrown plate. Seven lamps swung round. Pei's head came up.</p>
+<p>The young diver started, and looked back over his shoulder.</p>
+<p>His white glove was already on the rope.</p>
+<p>The seventeenth bell, which had not moved in five thousand years, nodded once.</p></div>
+
+<nav class="foot"><a class="next" href="#ch5">Chapter 5 &rarr;</a><a href="#top">Contents</a></nav>
+</section><section class="chapter" id="ch5">
+<figure class="scene"><img src="img/ch05-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
+<header><p class="num">Chapter 5</p><h2>Seventeen Bells</h2></header>
+<div class="text"><p>All seventeen bells rang at once.</p>
+<p>It was less a sound than a blow. It came through the water like a wall. It went through Bao's helmet and his teeth and the long aching bones of his legs, and for a li in every direction the kelp shivered from root to tip. Every glassfin on the roof left it in the same instant, ten thousand red hearts going up like sparks from a kicked fire.</p>
+<p>The young diver hung at the end of the eave with his glove still on the rope, quite still, like a boy who has broken a cup in a rich man's house.</p>
+<p>Bao hung at the rim of the kelp. A hundred paces of open water lay between him and the gate, and Pei's seven lamps hung in the middle of it.</p>
+<p>Then the gate moved.</p>
+<p>The doors stayed shut. It was the lintel that moved, the great green lump above them, crusted with five thousand years of barnacle, that Bao had taken for carving. It uncurled. A paw came down, and it was bronze. A head came up, with a mane of bronze curls, each curl the size of a millstone, and two amber eyes that lit from behind as he watched.</p>
+<p>It was a lion-dog. They sat in pairs outside every temple on the Floor, in stone, about as big as a pig.</p>
+<p>This one was as big as the Ledger Hall. It shook itself, and the barnacles came off in a cloud.</p>
+<figure class="inline"><img src="img/the-gatekeeper.webp" width="1536" height="1024" alt="The Gatekeeper wakes" loading="lazy" decoding="async"></figure>
+<p>"The Gatekeeper," said the Emperor. "We had forgotten it was so large."</p>
+<p>"Can you tell it to stop?"</p>
+<p>"It does not answer to Us. It answered to the lord of this house. He was a stubborn man, and he built stubborn things."</p>
+<p>The Gatekeeper opened its mouth. Its lower jaw swung down like the door of a vault, slow and square and heavy, and behind it was nothing but dark.</p>
+<p>Then it went through Young Master Pei's crew like a temple falling on a picnic.</p>
+<p>The line of lamps vanished in one bite, and four of the seven lights went out. A paw swept sideways and a diver went spinning into the kelp with his arm bent where arms do not bend. A spear snapped. Somebody's silver weights went sailing up into the deep, and their owner dropped away toward the Floor, lighter than he wanted to be and yelling bubbles.</p>
+<p>There was a page in Bao's ledger for what he owed. It did not get many entries. He wrote the arm on it.</p>
+<p>Pei did not run.</p>
+<p>"Close on me! <em>Close!</em>" The words left his mouth in strings of silver and fell away below him.</p>
+<p>Nobody closed. One man had dived after the falling one. Another was towing the broken arm clear. That left their young master two spears and himself.</p>
+<p>It did not seem to occur to him that this was not enough. The flecks on his throat blazed. He went in under the paw, a white line in the dark, and the pearl tip of his spear scored a long bright scratch across the bronze muzzle.</p>
+<p>It was the first new mark on that face in five thousand years.</p>
+<p>The Gatekeeper flinched. Its hind paw, planted flat on the palace wall beside the gate, lifted for the space of a breath.</p>
+<p>Under it was a window.</p>
+<p>Every other window in that house was latticed in bronze as thick as Bao's wrist. This one had had a paw on it since the day Heaven drowned. That first stamp had burst the lattice off its pins and folded it back against the sill like a turned-down page. Behind it was a round hole, wide open, full of pearl-coloured light.</p>
+<p>The paw came down again.</p>
+<p><em>He's good,</em> Bao thought. <em>He's very good. That's useful.</em></p>
+<p>Because the gate was shut, and four hundred pebbles sat behind a wall as thick as a harbour's, and the only door Bao was going to get had a bronze foot in it. The foot would have to be somewhere else. Preferably busy.</p>
+<p>He pushed off from the kelp and swam straight for the beast.</p>
+<p>"What are you doing?" said the Emperor.</p>
+<p>"Asking for help."</p>
+<p>He passed under the great bronze chin. The first bell stood on its rope right beside that paw, a monster twice his height. He hit it with the pry-bar as hard as he could.</p>
+<p>It rang. The amber eyes came round.</p>
+<p>"HELP!" Bao shrieked. "SENIOR BROTHER PEI! IT'S AFTER ME! HELP!"</p>
+<p>He flailed. He thrashed. He swam like a man who had learned yesterday, and he swam directly at nine pearl buttons.</p>
+<p>Pei turned his head. Even in the bad light, Bao saw him recognise the crooked little crown.</p>
+<p>"The <em>pot</em> boy?"</p>
+<p>Bao arrived. He wrapped both arms around Young Master Pei's left leg and held on like a barnacle.</p>
+<p>"Senior Brother is so strong! Save me! I bruise!"</p>
+<p>"Get off. Get—<em>off</em>—"</p>
+<p>The Gatekeeper came away from the wall, all four feet, and the water above them went dark. The vault door was coming down.</p>
+<p>Pei could have got clear by himself. He could not get clear with a salvage diver attached to his knee. He snarled something that fell away in bubbles, swung the hook-spear up over his head in both hands, and jammed it crosswise between the closing jaws.</p>
+<p>Bronze met pearl. The spear bent like a bow. It held.</p>
+<p>For one breath the three of them hung there: the Gatekeeper straining down, the golden disciple of the Pearl Vault Palace straining up with his teeth bared, and Jin Bao in between, hugging a leg.</p>
+<p>"Thank you, senior," said Bao, and let go, and pulled the slip-knot.</p>
+<p>The roof tiles left the bag all together. They were heavy, and heavy things sink up. They went up into the open mouth like a flight of startled pigeons and rattled around behind its teeth.</p>
+<p>And Bao, with nothing heavy on him but a soup lid, dropped out from under the jaws like a cork out of a bottle.</p>
+<p>A tooth caught him on the way. It took the left sleeve off his coat, and two pockets with it, and drew a line of fire down his ribs. Half a rice cake drifted away into the dark.</p>
+<p>Then he was falling, down past the walls, down past the windows, with the whole wrong-way-up palace sliding by and three hundred and eighty zhang of empty sea under his feet.</p>
+<p>He snatched a hook from his rope belt, line and all, and threw it.</p>
+<p>It went round the rope of the first bell and bit. The bell stood firm on its stalk, wanting only to rise. Bao swung in a long arc on the end of his line and hit the palace wall with his knees. He hauled himself up the line hand over hand, against his own breath, to the bell, and beside the bell was a round hole with its lattice folded back, and no paw in it.</p>
+<p>He pressed his elbow to his side. Oiled silk crackle, third pocket. A strainer's rim against his ribs, ninth. Still his.</p>
+<p>He looked back once.</p>
+<p>Pei had torn the spear free. It would never be straight again. He was backing away with it across the clearing, shouting to the two men he had left. One of them was the boy from the end of the eave, holding his spear like an apology. The Gatekeeper was shaking its head and coughing out roof tiles.</p>
+<p>A great deal of barnacle had come off that muzzle. It had to settle somewhere. Young Master Pei was grey from his collar to his hem.</p>
+<p>Bao regretted very much that he could not stay and watch.</p>
+<p>He wormed in over the folded bronze.</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>Inside, the light was everywhere. It came along the corridor in slow pearl-coloured waves, and between the waves it was almost dark.</p>
+<p>Bao drifted down and landed on his feet. He was standing on the ceiling.</p>
+<p>Rafters crossed in front of his shins, carved and lacquered, and he had to step over them. Above his head was the floor. A low table sat on it, the right way up for itself, with four cups and a teapot still laid out, and four cushions round it, and a fan somebody had put down. None of it had stirred in five thousand years. Everything that had drowned here still sank toward the deep. Only Bao, with his chest full of breath, fell the other way.</p>
+<p>He walked along the ceiling of Heaven with a tea party hanging over him like a bat.</p>
+<figure class="inline"><img src="img/the-ceiling-walk.webp" width="1536" height="1024" alt="Walking on the ceiling" loading="lazy" decoding="async"></figure>
+<p>"Left," said the Emperor. "Then the long gallery."</p>
+<p>"The cellars are up."</p>
+<p>"So is the cellar stair, and it lies beyond the gallery. Left."</p>
+<p>"You know this house."</p>
+<p>"We dined here." And then, stiffly: "Once."</p>
+<p>Something hit the palace from outside. Dust came out of the rafters. Bao's ribs told him about it.</p>
+<p>The gallery ended at a pair of doors.</p>
+<p>They were bronze, three times his height, and they had no handles. Silver clouds were worked across them, rank above rank, fine as frost on a window. Cast deep into each leaf was a bell: the crest of the house.</p>
+<p>Across the place where the two leaves met, covering half of each bell, somebody had set a disc of white jade the size of a cartwheel. It sat there like wax on a letter.</p>
+<p>He set the pry-bar in the crack and leaned on it. Something bit back. The bar jumped out of his hands, and his right arm went dead to the elbow.</p>
+<p>"There is a ward," said the Emperor.</p>
+<p>"I noticed."</p>
+<p>The Emperor was looking at the jade. Cut into the middle of it, small and exact, was a crown of ten tiers.</p>
+<p>"The doors were his," he said slowly. "The seal is Ours."</p>
+<p>"You sealed this room?"</p>
+<p>"...It would appear so."</p>
+<p>"Then tell it to let us in."</p>
+<p>"Put the iron away. Stand before them. Stand <em>straight</em>, boy. You are wearing Us."</p>
+<p>Bao stood straight. He was upside down, on a ceiling, in a torn coat with one sleeve, with a soup lid on his belt and blood in his nose.</p>
+<p>The Emperor stepped out of the glass.</p>
+<p>He stood at Bao's shoulder in the pulsing light, tall and pale, crowned in ten tiers of pearl, and for once the drifting beard and the ruined hems did not look foolish at all. He did not shout. He spoke as a man speaks in his own house.</p>
+<p>"Open. Your Emperor is at the door."</p>
+<p>For a breath, nothing.</p>
+<p>Then the silver clouds lit, rank after rank, from the edges inward, until the light reached the seal. The jade parted down the middle without a sound. The doors that no pry-bar had shifted in five thousand years swung apart as lightly as a pair of kitchen shutters.</p>
+<p><em>Tick.</em></p>
+<p>It was a tiny sound, right in front of Bao's eye. It was the sound that ice makes on a pond.</p>
+<p>The crack in the faceplate had grown. The middle one of the three fine lines at its foot was longer than it had been, by the width of a fingernail. It pointed at the empty rivet hole. The thread of silver bubbles leaking from it ran thick for a moment, then thinned.</p>
+<p>"Majesty. The glass."</p>
+<p>The Emperor did not answer. He was humming.</p>
+<p>It was four or five notes, over and over, rising and falling. It was the sort of tune you sing to something small to make it sleep.</p>
+<p>"What's that song?"</p>
+<p>"What song?"</p>
+<p>"You were humming."</p>
+<p>"We do not hum." A silence. Then, lower: "We do not know it. We never learned it."</p>
+<p>"Did you know the doors would open?"</p>
+<p>"Naturally."</p>
+<p>Bao waited.</p>
+<p>"...It has been some time," said the Emperor, "since anything did as We said."</p>
+<p class="brk" aria-hidden="true">~ ~ ~</p>
+<p>The inner hall was round, under a dome, and Bao walked down into the bowl of the dome as if into a dry pond.</p>
+<p>There was almost nothing in the room. Overhead on the floor stood a clerk's low desk, with a jade abacus on it, its beads pushed halfway across in some sum nobody had finished. Beside the desk, on a stand, was a small bronze bell with a black cord. It was the kind you ring once, for the dead.</p>
+<p>Somebody had sat here and kept count of something. And somebody had rung for it.</p>
+<p>Bao looked at the Emperor. The Emperor was not looking at the bell. He was not looking at it with great care.</p>
+<p>In the middle of the hall, held in the air by six chains, hung a pearl.</p>
+<p>It was the size of the rice cauldron in a temple kitchen. The light came out of it, swelling and fading, slow as sleep. And the water around it was warm. It was the first warm water Bao had felt since the Shallows. The pearl steamed. White threads curled off it and came sinking down across his faceplate, and Bao, with nothing in him since morning, could have sworn he smelled buns.</p>
+<p><em>Two thousand pebbles,</em> the chart had said.</p>
+<p>Pearl Vault's clerks had no idea. This was twenty thousand. This was two hundred thousand. This was the number that did not stop.</p>
+<p>He pushed off from the dome and rose toward it, and laid his branded hand on the shell.</p>
+<p>It was warm as skin. Inside, something turned over.</p>
+<p>"Boy," said the Emperor. "Do not bring Us any closer to—"</p>
+<p>The glass of the faceplate touched the pearl.</p>
+<p>A line of light ran across the shell, from the upper left to the lower right. It was the same line that ran across the helmet. Bao had just time to notice that.</p>
+<p>The pearl opened like an egg.</p>
+<p>Steam rolled down over him in a cloud. The chains went slack. When the cloud thinned, there was something floating in the broken halves.</p>
+<p>It was round. It was white, and soft-looking, like dough that has risen overnight. It had two stubby flippers, and a tail like a new moon lying on its side, and skin of no colour at all, over which faint rainbows slid and vanished, the way they do on the inside of a shell. It was about the size of a well-fed piglet, and it steamed gently.</p>
+<p>It opened its eyes.</p>
+<p>They were enormous and perfectly black. Far down inside each one there was a glint of gold, like a lantern at the end of a very long hall.</p>
+<p>It did not look at Bao. It looked at the helmet. At the pearl band, and the crack, and the crooked crown.</p>
+<p>It made a sound: one low, round note, like a bowl struck with a soft stick. Then it paddled forward, clumsily, overshot, looped once toward the deep to get back, and bumped its nose against the glass.</p>
+<p>The glass fogged.</p>
+<p>It wriggled under Bao's chin and into the crook of his right arm, the one that still had a sleeve, and settled there, heavy and warm as fresh bread. Under it, his dead forearm began to prickle awake.</p>
+<p>Bao looked down at it.</p>
+<p>He tried to put a price on it.</p>
+<p>Nothing came.</p>
+<p>The Emperor had taken his hand off the sword that was not there. It was held out, a little, toward the creature, as if he had forgotten that it could not touch anything.</p>
+<p>"You," he whispered.</p>
+<p>"You know what this is?"</p>
+<p>The hand dropped. The stern face shut like a gate.</p>
+<p>"Put it back."</p>
+<p>"What?"</p>
+<p>"Put it back. Put it back right now, boy—before <em>they</em> smell it."</p>
+<p>Bao looked at the two halves of the pearl, swinging empty in their chains.</p>
+<p>The calf yawned. It had no teeth at all. It found the end of the purple brocade on his left hand, took it in its mouth, and held on.</p>
+<p>Bao closed that hand over its back, brand and all.</p>
+<p>"With the greatest respect, Majesty," he said, very politely. "No."</p>
+<p>Behind them, the wall exploded inward.</p>
+<p>Through the silt came a bronze muzzle with one long bright scratch across it.</p></div>
+<figure class="plate"><img src="img/char-mantou.webp" width="900" height="1350" alt="The calf" loading="lazy" decoding="async"></figure><figure class="plate"><img src="img/cover.webp" width="900" height="1350" alt="Cover" loading="lazy" decoding="async"></figure>
+<nav class="foot"><p class="end">To be continued.</p><a href="#top">Contents</a></nav>
+</section>
+</body></html>
