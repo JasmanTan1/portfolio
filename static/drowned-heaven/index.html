@@ -12,7 +12,14 @@
 :root{color-scheme:light dark;--bg:light-dark(#f6f1e6,#0a2129);--ink:light-dark(#1f1a14,#e9e4d6);--soft:light-dark(#6b5f4e,#9fb6b4);--gold:light-dark(#8a5a00,#e6b450);--line:light-dark(#ddd3bf,#1d3c45)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:44px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 Literata,Georgia,serif;overflow-x:clip}
+.music-bar{position:sticky;top:0;z-index:1;background:var(--bg);box-shadow:0 1px var(--line)}
+.music-controls{display:flex;align-items:center;justify-content:flex-end;gap:10px;max-width:66ch;margin:auto;padding:0 20px}
+#music-toggle{width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--soft);font:24px/1 Georgia,serif;cursor:pointer}
+#music-toggle[aria-pressed=true]{color:var(--gold);border-color:var(--line)}
+#music-volume{width:84px;height:44px;margin:0;accent-color:var(--gold)}
+[data-music]{display:block;height:0;visibility:hidden}
 img{display:block;width:100%;height:auto}
 .top{max-width:66ch;margin:0 auto;padding:0 20px}
 .cover{margin:0;max-width:720px;margin-inline:auto}
@@ -34,9 +41,13 @@ h2{font:400 clamp(28px,5.5vw,40px)/1.1 Marcellus,serif;margin:4px 0 0;color:var(
 .foot{max-width:66ch;margin:28px auto 0;padding:0 20px;display:flex;justify-content:space-between;gap:12px}
 .foot a{color:var(--gold);min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-family:Marcellus,serif;font-size:18px}
 .end{font-family:Marcellus,serif;color:var(--gold);margin:0}
-a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+:is(a,button,input):focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
+<div class="music-bar" hidden><div class="music-controls">
+<input id="music-volume" type="range" min="5" max="65" value="24" aria-label="Music volume" hidden>
+<button id="music-toggle" type="button" aria-label="Scene music" title="Scene music" aria-pressed="false">&#9835;</button>
+</div></div>
 <div id="top"><figure class="cover"><img src="img/style-v2-b.webp" width="1536" height="1024" alt="Ladder Town in the Slack" loading="lazy" decoding="async"></figure>
 <div class="top"><h1>The Drowned Heaven Salvage Company</h1>
 <p class="sub">Chapters 1&ndash;12 &middot; about 32k words</p>
@@ -44,20 +55,22 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <section class="chapter" id="ch1">
 <figure class="scene"><img src="img/ch01-scene.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></figure>
 <header><p class="num">Chapter 1</p><h2>Corpses Don&#x27;t Sweat</h2></header>
-<div class="text"><p>Jin Bao stood on one foot on top of a mooring post, gripping it with his toes, and let go of a coin.</p>
+<div class="text"><span data-music="calm" aria-hidden="true"></span>
+<p>Jin Bao stood on one foot on top of a mooring post, gripping it with his toes, and let go of a coin.</p>
 <p>It did not fall. It hung in front of his nose, one copper coin on a fishing line, turning.</p>
 <p>That was the Slack. The ground pulled down and the sea pulled up, and here at the top of the mountain the two pulls cancelled out. Nothing weighed anything. Even the rain did not fall. It hung, ten thousand drops waiting like glass beads on threads nobody could see, and every bead held a tiny upside-down harbour.</p>
 <p>He put a finger under the coin and lifted it as high as he could reach.</p>
 <p>There the sea began. It lay over the world like a ceiling of green-gold light. The coin went into it with a small <em>plip</em>, and then it fell: straight up, the way a coin sinks in a well, until the line drew tight in his fist.</p>
-<p>That was the sea's pull. Whatever went into the water fell up. Five thousand years ago, Heaven had.</p>
+<p>That was the sea's pull. Whatever went into the water fell up. Five thousand years ago, the whole of Heaven had fallen into the sea, and it had been falling up ever since.</p>
 <p>Bao hauled his coin back down. He was a short, wiry nineteen-year-old in a patched indigo coat, cut for a taller man, that hung to his knees and was mostly pockets. He filled his chest and pushed his head up through the ceiling, the way you push through a curtain.</p>
 <p>On the far side the water was warm and bright, and through its long slanting shafts of sun drifted everything Heaven had dropped on the day it drowned, still sinking: roof tiles turning end over end, a bronze bell standing on its snagged rope like a flower on a stalk, a whole pavilion roof sailing past, with glassfin minnows nesting under its eaves, each as clear as water around one red dot of a heart.</p>
 <p><em>Roof tile, two coppers,</em> thought Bao. <em>Bell, forty pebbles, and sixty zhang higher than my arm. Pavilion roof, priceless, and somebody lives in it.</em></p>
 <p>Then, a hand's width beyond his fingertips: <em>one month's rice.</em></p>
 <p>It was a chopstick. Pale green jade, a cloud pattern carved down its length, wedged in the crack of a broken tile. Some immortal had eaten dinner with it. This morning it was going to buy dinner for Jin Bao. Thirty dinners. With pickles.</p>
-<p>Forty grit. A hundred grit made a pebble, and ten thousand pebbles was the price of never being poor again; he had worked it out at thirteen. Twenty-five thousand chopsticks to go.</p>
+<p>Forty grit. Grit was the smallest spirit stone: a rice grain of starlight gone hard as glass, pale blue, that chimed when you shook a purse of it. Mortals counted coppers; cultivators counted grit, and a thousand coppers made one. A hundred grit made a pebble, and ten thousand pebbles was the price of never being poor again; he had worked it out at thirteen. Twenty-five thousand chopsticks to go.</p>
 <p>He stretched. The hooks on his rope belt clinked. A bubble slipped out of his nose, fell down past his lip, and popped at his collar. Breath was the one thing the sea would not keep. It sent every bubble home.</p>
 <p>His fingers closed on the jade. Something at the other end pulled back.</p>
+<span data-music="whimsy" aria-hidden="true"></span>
 <p>A nibble-crab the size of his palm sat on the tile with both claws locked around the chopstick, glaring at him on stalks.</p>
 <p>He reached into the fourth pocket on the left, took out a copper coin, and held it up.</p>
 <p>The crab looked at the coin. It looked at the chopstick. It took the coin in one claw, bit the edge, and let go. Then it held out the other claw.</p>
@@ -74,6 +87,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <p>Halfway along, Widow Tang's noodle stall sat on the rope itself, under a red awning, steaming. The sea dripped on the awning and not under it, so beneath the red cloth there was a neat dry room of empty air.</p>
 <p>The cheap berths were out by the Thumb, and past the Thumb there was nothing but air, and a drop that started slowly, as your weight came back.</p>
 <figure class="inline"><img src="img/ladder-town.webp" width="1536" height="1024" alt="Ladder Town: Post Rock, the Long Rope, the red awning halfway, the Thumb" loading="lazy" decoding="async"></figure>
+<span data-music="silence" aria-hidden="true"></span>
 <p>On the last ledge below the Post Rock showed the grey roof of the Tide Ledger Hall. A grey skiff with a brass seal on its prow had just left it.</p>
 <p>Two clerks hauled it up a guide rope toward the posts. A third figure stood in the bow, holding on to nothing, a long grey sharkskin coat hanging still around his ankles.</p>
 <p>Bao slid the chopstick up his sleeve and into a pocket that did not officially exist.</p>
@@ -98,6 +112,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <p>Unlicensed salvage. Bao knew the price to the grit. Confiscation, a fine, and a hot iron on the back of the left hand.</p>
 <p>But the Hall could brand only what it could write down: the goods on the table, and the diver beside them. An inspector with no chopstick in his hand had only a boy, and the Writ set no price on a boy.</p>
 <p>He looked past the grey coat, along the Long Rope. Red awning in the middle. The Thumb at the end. Somewhere out there, something with a roof on it.</p>
+<span data-music="chase" aria-hidden="true"></span>
 <p>He put both feet against the skiff's prow and kicked.</p>
 <p>A grey hand was at his collar before his knees had straightened. Fine scales glittered across the back of it: Scale-Skin, two whole realms deeper than a boy who held his breath. Those fingers could have shut on him like a gate.</p>
 <p>They did not shut.</p>
@@ -123,6 +138,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <p><em>Tok.</em></p>
 <p>Bao ran out of harbour.</p>
 <p>The Thumb went by on his left, and the cheap moorings, more patch than plank. Past them was open air.</p>
+<span data-music="whimsy" aria-hidden="true"></span>
 <p>There was one boat left.</p>
 <p>It was a drift-junk shaped like a bowl that someone had sat on. It hung at a tilt under four enormous puffer-fish bladders, creaking, full of air: the one thing the sea would not keep, and so a junk's whole road home.</p>
 <p>On its hull somebody had painted, in green, one large round lump. It had four small lumps at the corners and a fifth at the front, with a dot in it. Beside this, in gold letters as tall as Bao, was written: <em>THE AUSPICIOUS ASCENDING TURTLE.</em></p>
@@ -140,6 +156,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <p>Bao froze.</p>
 <p>The ball of smoke did not move. Old Hu scratched the turtle on his scalp and went on smoking.</p>
 <p>Bao pulled the door over his legs and the lute over his chest, and found that his head still stuck out of the top.</p>
+<span data-music="silence" aria-hidden="true"></span>
 <p><em>Tok</em>, on the next boat over.</p>
 <p>He groped. His hand found something round and cold, about the size of a melon.</p>
 <p>It was a diving helmet, and it was older than anything he had ever touched. Bronze gone sea-green. A band of white pearl inlaid around the collar. Seven rivets shaped like dragon scales around a glass faceplate, or rather six, since the one at the bottom right was missing. A curved hook on the back, for hanging it up. And across the glass, from upper left to lower right, ran a single crack that split at its lower end into three lines as fine as hairs.</p>
@@ -148,6 +165,7 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 <p>Bao jammed the helmet over his head.</p>
 <p>It was dark inside, and it smelled of old bronze and something like blown-out candles. The crack cut the world into pieces: a slice of awning, a slice of grey coat, a slice of wooden leg crossing the deck toward him, unhurried.</p>
 <p>He held his breath. He held perfectly still. He was a heap of rubbish with a helmet on top.</p>
+<span data-music="boss" aria-hidden="true"></span>
 <p>Then the bronze began to ring.</p>
 <p>It was faint at first, the last of a gong that somebody had struck a long time ago in another room. It grew until his back teeth hummed with it, and the breath he was holding shivered in his chest like water in a struck bowl.</p>
 <p>The ringing turned into a voice.</p>
@@ -1801,4 +1819,381 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
 <nav class="foot"><p class="end">To be continued.</p><a href="#top">Contents</a></nav>
 </section>
+<script>
+(() => {
+    'use strict';
+
+    const scores = {
+        calm: {
+            bpm: 60, seed: 131,
+            lead: [[0, , , 2, , 4], [3, , , , 1, , 2], [-1, , , 1, , 3], [2, , , 1, , , 0]],
+            bass: [-10, -7, -8, -10]
+        },
+        whimsy: {
+            bpm: 106, seed: 257,
+            lead: [[0, , 2, 3, , 2, , 1], [2, , 4, , 5, 4, 3], [3, , 5, 6, , 5, 4, 2], [1, 2, , 1, 0, , -1, 0]]
+        },
+        chase: {
+            bpm: 144, seed: 401,
+            lead: [[-5, -5, , -2, -5, -5, -3, -2], [-5, -5, , 0, -5, -3, -2, -1],
+                [-6, -6, , -3, -6, -6, -4, -2], [-5, -5, -2, -3, -2, 0, -2, -5]]
+        },
+        boss: {
+            bpm: 80, seed: 809,
+            lead: [[-6, , , , -5], [-6, , , -3, , , -4], [-6, , -5, -4, , -2, -3], [-1, , -2, -3, -4, , -5, -6]],
+            bass: [-11, -11, -8, -11]
+        }
+    };
+
+    function seeded(seed) {
+        return () => {
+            seed = (Math.imul(1664525, seed) + 1013904223) >>> 0;
+            return seed / 4294967296;
+        };
+    }
+
+    // D is gong. Centering the same five pitches on B (yu) gives the boss its minor color.
+    const pentatonic = [0, 2, 4, 7, 9];
+    function pitch(degree) {
+        const octave = Math.floor(degree / pentatonic.length);
+        return 293.6648 * 2 ** (octave + pentatonic[degree - octave * pentatonic.length] / 12);
+    }
+
+    function createScore(context, output, mood, start) {
+        const score = scores[mood];
+        const random = seeded(score.seed);
+        const step = 30 / score.bpm;
+        const strings = context.createPeriodicWave(new Float32Array(8),
+            Float32Array.of(0, 1, .65, .46, .29, .21, .14, .08));
+        let tick = 0;
+        let variation = 0;
+        let struckWood;
+        let reflection;
+
+        if (mood === 'calm' || mood === 'boss') {
+            reflection = context.createDelay(.5);
+            const returnGain = context.createGain();
+            const pan = context.createStereoPanner();
+            reflection.delayTime.value = mood === 'calm' ? .31 : .39;
+            returnGain.gain.value = .24;
+            pan.pan.value = .55;
+            reflection.connect(returnGain).connect(pan).connect(output);
+        }
+
+        function voice(source, signal, time, duration, level, attack, send = false) {
+            const amp = context.createGain();
+            signal.connect(amp).connect(output);
+            if (send && reflection) amp.connect(reflection);
+            amp.gain.setValueAtTime(0, time);
+            amp.gain.linearRampToValueAtTime(level, time + attack);
+            amp.gain.exponentialRampToValueAtTime(level * .035, time + duration * .85);
+            amp.gain.linearRampToValueAtTime(0, time + duration);
+            source.start(time);
+            source.stop(time + duration);
+        }
+
+        function tone(frequency, time, duration, level, attack, type = 'sine', send = false) {
+            const osc = context.createOscillator();
+            osc.type = type;
+            osc.frequency.value = frequency;
+            voice(osc, osc, time, duration, level, attack, send);
+        }
+
+        function pluck(degree, time, duration, level, brightness) {
+            const osc = context.createOscillator();
+            const filter = context.createBiquadFilter();
+            const hz = pitch(degree);
+            osc.setPeriodicWave(strings);
+            osc.frequency.value = hz;
+            osc.detune.setValueAtTime(8, time);
+            osc.detune.exponentialRampToValueAtTime(.1, time + .09);
+            filter.Q.value = .4;
+            filter.frequency.setValueAtTime(Math.min(hz * brightness, 7800), time);
+            filter.frequency.exponentialRampToValueAtTime(hz * 1.35, time + duration * .6);
+            osc.connect(filter);
+            voice(osc, filter, time, duration, level, .006, true);
+        }
+
+        function drum(degree, time, level, deep = false) {
+            const osc = context.createOscillator();
+            const hz = pitch(degree);
+            osc.type = deep ? 'sine' : 'triangle';
+            osc.frequency.setValueAtTime(hz * (deep ? 2.5 : 2.2), time);
+            osc.frequency.exponentialRampToValueAtTime(hz, time + (deep ? .18 : .071));
+            voice(osc, osc, time, deep ? .82 : .32, level, .009);
+            tone(hz * 2.7, time, .075, level * .23, .003, 'triangle');
+        }
+
+        function block(time, level) {
+            if (!struckWood) {
+                struckWood = context.createBuffer(1, Math.round(context.sampleRate * .065), context.sampleRate);
+                const noise = seeded(61);
+                const samples = struckWood.getChannelData(0);
+                for (let i = 0; i < samples.length; i++) samples[i] = noise() * 2 - 1;
+            }
+            const tap = context.createBufferSource();
+            const body = context.createBiquadFilter();
+            tap.buffer = struckWood;
+            body.type = 'bandpass';
+            body.frequency.value = 1050;
+            body.Q.value = 8;
+            tap.connect(body);
+            voice(tap, body, time, .065, level, .002);
+            tone(780, time, .045, level * .45, .002, 'triangle');
+        }
+
+        function drone(degree, time, duration, level) {
+            tone(pitch(degree), time, duration, level, 1.05);
+            tone(pitch(degree + 5) * 1.003, time + .22, duration, level * .26, 1.44, 'sine', true);
+        }
+
+        function gong(time, level) {
+            const hz = pitch(-11);
+            [1, 2.02, 2.82, 4.17, 6.14].forEach((partial, i) => {
+                tone(hz * partial, time + i * .06, 6 - i * .62, level / (1 + i * .85),
+                    .38 + i * .12, 'sine', true);
+            });
+        }
+
+        function play(time) {
+            const beat = tick % 8;
+            const bar = Math.floor(tick / 8) % 4;
+            if (bar === 0 && beat === 0) variation = random();
+            let note = score.lead[bar][beat];
+            const accent = .84 + random() * .3;
+            if (note !== undefined && beat >= 4 && bar !== 3 && random() < variation * .45) {
+                note += variation < .5 ? -1 : 1;
+            }
+
+            switch (mood) {
+                case 'calm':
+                    if (beat === 0) {
+                        drone(score.bass[bar], time, step * 15, .065);
+                        tone(pitch(bar === 2 ? 8 : 7), time + .3, 4.1, .014, 1.2, 'sine', true);
+                    }
+                    if (note !== undefined) pluck(note, time, 2.15, .085 * accent, 5);
+                    if (beat === 6 && (bar === 1 || random() < .17)) {
+                        const chime = 9 + Math.floor(random() * 4);
+                        tone(pitch(chime), time, 2.5, .034, .019, 'sine', true);
+                        tone(pitch(chime + 5) * 1.007, time, 1.45, .011, .031, 'sine', true);
+                    }
+                    break;
+                case 'whimsy':
+                    if (beat === 0 || beat === 4) pluck(bar === 2 ? -7 : -5, time, .68, .08, 5);
+                    if (beat === 2 || beat === 6 || (bar === 3 && beat === 7)) block(time, .1 * accent);
+                    if (note !== undefined) {
+                        const swung = time + (beat % 2) * .035;
+                        if (beat === 4 && variation > .38) pluck(note - 1, swung, .18, .05, 12);
+                        pluck(note + 2, swung + .053, .54, .14 * accent, 11);
+                    }
+                    break;
+                case 'chase':
+                    if (beat === 0 || beat === 3 || beat === 6 || (bar === 3 && beat === 7)) {
+                        drum(bar === 2 ? -11 : -10, time, (beat === 0 ? .26 : .16) * accent);
+                    }
+                    if (beat === 2 || beat === 5) block(time, .068);
+                    if (note !== undefined) pluck(note + (variation > .58 && beat >= 6 ? 5 : 0), time, .42, .12 * accent, 14);
+                    break;
+                case 'boss':
+                    if (beat === 0) drone(score.bass[bar], time, step * 13, .07 + bar * .012);
+                    if (beat === 0 && (bar === 0 || bar === 3)) gong(time, bar === 0 ? .12 : .17);
+                    if (beat === 0 || (bar > 0 && beat === 4) || (bar > 1 && beat === 6) || (bar === 3 && beat === 7)) {
+                        drum(-16, time, (.15 + bar * .04) * accent, true);
+                    }
+                    if (note !== undefined) pluck(note, time + .058, 1.35, (.064 + bar * .019) * accent, 7);
+                    break;
+            }
+        }
+
+        return function schedule(until) {
+            // Keep the beat grid when a delayed browser timer misses its lookahead window.
+            tick = Math.max(tick, Math.ceil((context.currentTime - start) / step));
+            for (let time = start + tick * step; time < until; time = start + ++tick * step) play(time);
+        };
+    }
+
+    const test = window.__sceneMusicTest;
+    if (test) test.createScore = createScore;
+
+    const Audio = window.AudioContext || window.webkitAudioContext;
+    const button = document.querySelector('#music-toggle');
+    const volume = document.querySelector('#music-volume');
+    const chapters = new Map();
+    for (const marker of document.querySelectorAll('[data-music]')) {
+        const chapter = marker.closest('.chapter');
+        if (!chapters.has(chapter)) chapters.set(chapter, []);
+        chapters.get(chapter).push(marker);
+    }
+    if (!Audio || !chapters.size) return;
+
+    const fadeTime = 3.5;
+    // Recorded moods (music/compose.py): loop at the end of the last full bar, before the reverb tail.
+    const LOOPS = { calm: 24 * 4 * 60 / 66, whimsy: 24 * 4 * 60 / 112, chase: 32 * 4 * 60 / 138, boss: 32 * 4 * 60 / 96 };
+    const buffers = new Map();
+    function loadTrack(mood) {
+        if (!buffers.has(mood)) {
+            buffers.set(mood, fetch(`music/${mood}.mp3`).then((r) => {
+                if (!r.ok) throw new Error(r.status);
+                return r.arrayBuffer();
+            }).then((data) => new Promise((ok, fail) => context.decodeAudioData(data, ok, fail))));
+            buffers.get(mood).catch(() => buffers.delete(mood));
+        }
+        return buffers.get(mood);
+    }
+    const tracks = new Map();
+    let context, master, timer, observer, line, frame, currentMood;
+    let enabled = false;
+    let remembered = read('reader-music') === 'on';
+    const savedVolume = Number(read('reader-music-volume'));
+    if (savedVolume >= Number(volume.min) && savedVolume <= Number(volume.max)) volume.value = savedVolume;
+
+    function read(key) {
+        try { return localStorage.getItem(key); } catch { return null; }
+    }
+
+    function save(key, value) {
+        try { localStorage.setItem(key, value); } catch { /* Storage may be disabled. */ }
+    }
+
+    function updateControls() {
+        button.setAttribute('aria-pressed', String(enabled));
+        button.setAttribute('aria-label', remembered && !enabled ? 'Resume scene music' : 'Scene music');
+        button.title = enabled ? 'Turn off scene music' : remembered ? 'Resume scene music' : 'Turn on scene music';
+        volume.hidden = !enabled;
+    }
+
+    function fade(track, target, now) {
+        const progress = Math.min(1, (now - track.changed) / fadeTime);
+        track.from += (track.to - track.from) * progress;
+        track.to = target;
+        track.changed = now;
+        track.bus.gain.cancelScheduledValues(now);
+        track.bus.gain.setValueAtTime(track.from, now);
+        track.bus.gain.linearRampToValueAtTime(target, now + fadeTime);
+    }
+
+    function setMood(mood) {
+        if (mood === currentMood) return;
+        currentMood = mood;
+        const now = context.currentTime;
+        if (mood !== 'silence' && !tracks.has(mood)) {
+            const bus = context.createGain();
+            bus.gain.value = 0;
+            bus.connect(master);
+            const track = { bus, schedule: () => {}, from: 0, to: 0, changed: now };
+            tracks.set(mood, track);
+            loadTrack(mood).then((buffer) => {
+                if (tracks.get(mood) !== track) return;
+                const source = context.createBufferSource();
+                source.buffer = buffer;
+                source.loop = true;
+                source.loopEnd = Math.min(buffer.duration, LOOPS[mood] || buffer.duration);
+                source.connect(bus);
+                source.start();
+                track.source = source;
+            }).catch(() => {
+                if (tracks.get(mood) === track) track.schedule = createScore(context, bus, mood, context.currentTime + .05);
+            });
+        }
+        for (const [name, track] of tracks) {
+            const target = name === mood ? 1 : 0;
+            if (target !== track.to) fade(track, target, now);
+        }
+        test?.onMood?.(mood);
+    }
+
+    function readScene() {
+        if (!enabled || document.hidden) return;
+        let mood = 'silence';
+        for (const [chapter, markers] of chapters) {
+            const bounds = chapter.getBoundingClientRect();
+            if (line < bounds.top || line >= bounds.bottom) continue;
+            for (const marker of markers) {
+                if (marker.getBoundingClientRect().top > line) break;
+                mood = marker.dataset.music;
+            }
+            break;
+        }
+        setMood(mood);
+    }
+
+    function queueRead() {
+        if (!enabled || document.hidden || frame) return;
+        frame = requestAnimationFrame(() => {
+            frame = null;
+            readScene();
+        });
+    }
+
+    function observeLine() {
+        line = Math.round(window.innerHeight * .32);
+        observer?.disconnect();
+        observer = new IntersectionObserver(queueRead, { rootMargin: `0px 0px ${line - window.innerHeight}px 0px` });
+        for (const markers of chapters.values()) for (const marker of markers) observer.observe(marker);
+        queueRead();
+    }
+
+    function tick() {
+        const now = context.currentTime;
+        for (const [mood, track] of tracks) {
+            if (track.to === 0 && now >= track.changed + fadeTime) {
+                try { track.source?.stop(); } catch { /* already stopped */ }
+                track.bus.disconnect();
+                tracks.delete(mood);
+            } else {
+                track.schedule(now + .22);
+            }
+        }
+    }
+
+    function updatePlayback() {
+        if (!context) return;
+        if (enabled && !document.hidden) {
+            context.resume().catch(() => {});
+            readScene();
+            tick();
+            timer ??= setInterval(tick, 90);
+        } else {
+            clearInterval(timer);
+            timer = null;
+            context.suspend().catch(() => {});
+        }
+    }
+
+    button.addEventListener('click', () => {
+        if (!context) {
+            context = new Audio();
+            master = context.createGain();
+            master.connect(context.destination);
+        }
+        enabled = !enabled;
+        remembered = enabled;
+        save('reader-music', enabled ? 'on' : 'off');
+        master.gain.cancelScheduledValues(context.currentTime);
+        master.gain.value = enabled ? Number(volume.value) / 100 : 0;
+        if (!enabled) {
+            for (const track of tracks.values()) {
+                try { track.source?.stop(); } catch { /* already stopped */ }
+                track.bus.disconnect();
+            }
+            tracks.clear();
+            currentMood = null;
+        }
+        updateControls();
+        updatePlayback();
+    });
+    volume.addEventListener('input', () => {
+        save('reader-music-volume', volume.value);
+        if (enabled) master.gain.setTargetAtTime(Number(volume.value) / 100, context.currentTime, .04);
+    });
+    document.addEventListener('visibilitychange', updatePlayback);
+    window.addEventListener('resize', observeLine);
+    // Fast jumps can skip the observer's root entirely.
+    window.addEventListener('scroll', queueRead, { passive: true });
+    observeLine();
+    updateControls();
+    button.closest('.music-bar').hidden = false;
+})();
+
+</script>
 </body></html>
