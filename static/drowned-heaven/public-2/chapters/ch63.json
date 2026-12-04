@@ -1,0 +1,375 @@
+{
+  "blocks": [
+    {
+      "alt": "A hill-sized whale clears two broken gateposts by a thumb’s breadth, leaving gold light on their ends.",
+      "assetId": "1c0bbf80b02f4630e8a3a31abb508c41a29fa81718df40ca58af88db624cf015",
+      "id": "ch63-image-ebb5a4f6b27caa73",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch63-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-638e86481f3dd4ac",
+      "markdown": "The bun came through the gate where no gate was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-c26d25616e3b9006",
+      "markdown": "There were two gateposts in the Saddle Court and there had once been a beam across the top. Between them Bao had room to turn the *Turtle* sideways. The bun put its nose between the posts, rose, and came in over the top. Its belly passed a thumb's width from each broken end. Damp gold light ran along the place it had touched.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-b64907124497d31a",
+      "markdown": "Bao stood on the flat jade stones with Xiaoqing, at the east side of a ring of posts to tie things to. Across the open court to the west stood the saddle-house. It had a long, low roof and a side door. Opposite it the East Terrace stuck out from the throne hall. It had a rail of plain stone and, in the middle of the rail, a bronze frame with nothing in it. There was a short rope ladder from the court to the bottom of the rail. Wu stood under the edge of the saddle-house roof and looked up into the court. His slippers hung in their strap against his belly. The bun's mist ran right around him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-ef4e413f1b2f526c",
+      "markdown": "It was the third afternoon of the Chamberlain's work on the book. The great doors of the Hall of Ten Tides were shut. The crew could wait in the court, they had been told. No one had said they could bring anything larger than a dog.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-e612935e766542fa",
+      "markdown": "The bun went around the posts, slowly. Each had a ring big enough to drive a full wagon through. Under each ring was a tile: white, red, green, black, silver, honey-gold, grey, blue, coral. Where the white light from the east touched the tiles they shone in their own colours. The gate was on one side of the ring. On the other, where the terrace ladder met the stones, there was one more post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-d35d13f7cd28c791",
+      "markdown": "It was the only one Bao could have put both hands around. Its tile was clear glass. A hand had worn the stone beside the tile smooth. He put his own there and found the dip ran the length of his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-b40d186284fe7a4a",
+      "markdown": "The bun passed the ninth post. It stopped over the tenth and lowered its chin. It could just about have put its chin on the entire ring. Its jaw came gently against the little post and slid off again. A flipper moved once in the dark. Bao felt the quick shake it sent through the bottom of the post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-3617218187da7985",
+      "markdown": "Then it began to shrink. He had seen it do that under his own coat, to fit a pocket the size of a fist. He had never seen anything that had weather on its back do it. The places the rain had been fell away from it in silver threads. It came down to the size of a ship, then a boat. It brought its flippers in close. By the time its chin fitted the post it was a calf.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-7016dc0610172a66",
+      "markdown": "The mist drew back with it. There was still a hundred paces or so of lee. You could go all the way from the saddle-house to the terrace inside the lee if you stayed inside the ring. Bao looked over. Wu had moved a little closer along the edge of the roof. The bells on the General were quiet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-1773f0b45925a742",
+      "markdown": "The bun shut its eyes and hummed.",
+      "type": "prose"
+    },
+    {
+      "alt": "Nine great tether-posts and one small polished post with a clear glass tile in an open jade court, with a translucent, colourless whale calf resting its chin on the small post and a short, raggedly dressed diver standing beside it",
+      "assetId": "c26b65e6518aced63a8cffd54c8fe5ea567b1f1405932c85664621e677bc899b",
+      "id": "ch63-image-5d2bfdc4557b1b7c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch63-prose-8cf5c9c534da9146",
+      "markdown": "In Bao's glass, the beard ran toward it. The Emperor kept his face turned the other way. Bao looked down at the Emperor's hand. It shook against the sword handle. Nothing in that glass had any weight, and Bao had never seen a reflection's hand do that.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-647c642235a2d2f7",
+      "markdown": "\"Do you want to see the rest of the court?\" Bao asked the bun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-ce85348b0ce3d61a",
+      "markdown": "The calf's flippers drew closer to its sides. Bao took his hand off the post.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch63-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-ff6fe2e79f083dba",
+      "markdown": "There were saddles in the saddle-house. Soft yellow lamps ran down the middle. When Bao took his helmet off to slip through the door, the smell of old leather grew stronger. He put it back on. He and Xiaoqing stood on a floor with drains in it and looked across at Wu on a beam under the roof. A tallyman stood farther along the floor. Nine saddles, each the size of a barge, hung low on racks. On the ceiling side of them the leather was pale where nothing had rubbed it. On the floor side big stretches of leather had been worn black.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-ac3e474f0cd5f720",
+      "markdown": "\"See the saddle on the end, Little Scoop?\" said Wu, stretching his neck from the beam. \"Three awnings for our ship in that, and new bottoms for everybody's shoes on the Long Rope.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-cb124084ba0ee3a1",
+      "markdown": "\"Do you want to begin with yourself, Captain?\" Xiaoqing looked at his bare feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-6979cc8d155c8111",
+      "markdown": "Wu moved his big toe until it covered a notch in the beam. \"There's no need for that,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-2853b1fd914414cc",
+      "markdown": "The tallyman put a plate on the nearest rack. *SADDLES, NINE.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-a48c081e1b80458f",
+      "markdown": "\"Nine?\" said Bao. He had walked a little way in. The bottoms of the saddles made a row toward the side door. Once you got a foot on the first, you could step from one to the next. There was an empty rack at the end. It had the sort of peg he might ask a carpenter to put up in the *Turtle* for the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-aaef695d67e9cc6d",
+      "markdown": "\"THE TENTH WAS WORN,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-90c3d14fdd7d44fb",
+      "markdown": "\"Worn out?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-27ab0d3ecd556032",
+      "markdown": "\"WORN,\" said the tallyman. It turned its lamps up till they shone on the crooked top of the helmet. \"ON A HEAD.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-7ffb5b6b4de4edcb",
+      "markdown": "Bao got two fingers behind the curved hook at the back of his neck. The tallyman's eyes followed them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-da2382987b1b0d21",
+      "markdown": "\"Pot boy,\" said Xiaoqing. \"Your hat's a saddle.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch63-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-63a28e01c18b5ca5",
+      "markdown": "The East Terrace smelled of stone in rain. Light here came from the court below the rail and from the windows among the hanging houses off to the west. Bao hooked both feet in the ladder and looked through the empty bell frame. He could see straight past the tenth post to the calf's nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-f10cfcb904bb2c3a",
+      "markdown": "He had brought the funeral bell from the junk, and a line for it. He unrolled the rope. He held the cracked bronze tightly. With his elbow under its widest part, he could take its full weight. It wanted to rise. He let it rise a little.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-b0bf761ac8eecf56",
+      "markdown": "The tabs on the bell fitted the empty frame.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-38b0aa59070a3f5f",
+      "markdown": "When the bell settled into place he could see where its rope had worn a line into the stone. He took it out again without letting the lip touch the rail. He had one ring left in it. He wound the line back on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-896cb796dbb46a25",
+      "markdown": "\"It hung there,\" said the Emperor. \"We rang it once.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-4380cc64a80c1a08",
+      "markdown": "\"For who?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-3b8efc1c6a5f60a9",
+      "markdown": "The calf had begun the tune again. Bao could hear the gap at the end of it. He looked into the piece of glass where the Emperor's face had been and found it in another piece, beyond the crack. The Emperor had both eyes on the empty bell frame.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-1f337bd47ef80996",
+      "markdown": "\"Fix the glass, boy,\" said the Emperor. \"Then ask Us. We want to be whole when We say it.\" He looked across the crack at Bao. \"We want there to be no crack to hide in.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "At an upside-down stone balcony, a short diver on a rope ladder lifts a cracked funeral bell into its empty bronze yoke, with distant golden windows beyond the rail",
+      "assetId": "9aadd42b4f906f9c65177cd0f0cc7fbda9b1a38a4393f64b20bf1df4e4c0eee1",
+      "id": "ch63-image-e42df356bc39d3c7",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch63-prose-f50dac5125f00816",
+      "markdown": "Bao pulled the knot hard. From where he was he could see the window with the catch on the outside. There was a corner in which a boy could have put a foot to get up to it. He let his eyes rest there a little while.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch63-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-ba610537b167cfb2",
+      "markdown": "Elder Wan bowed up toward Wu across the saddle-house. Bao stood on the floor by the side door with Xiaoqing. Elder Wan and two white hoods stood on the floor farther in, below the beam under the roof where Wu waited. The tallyman had moved back to the floor beside the empty rack. Through the door Bao could see the bun's tail trailing off the court beside the tenth post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-e7687a154b7e1319",
+      "markdown": "There were eleven buttons on Elder Wan's robe. The last two touched when he bowed, very lightly. In the yellow light his hands looked as smooth as the inside of the gloves that covered them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-63c0f813925fa9d1",
+      "markdown": "\"Any fair price will do,\" said Elder Wan. \"Your Excellency may name one for the helmet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-540e4f134946d2d5",
+      "markdown": "Wu took in a breath. \"What's fair, Elder?\" he asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-b365058803183cd1",
+      "markdown": "\"Forty moon-eggs,\" said Elder Wan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-284a12ac51d97422",
+      "markdown": "A moon-egg was a fist of hard starlight. Forty would fill the pickles basket and leave room for four fingers to get into the handle. Bao could have worked the rest of his life and never had a chance to lift anything quite so heavy.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-555034c40fb81424",
+      "markdown": "\"It's not mine to sell,\" said Wu. He rubbed one of his tokens between a finger and thumb. The sound of it stopped. \"How many moon-eggs?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-e737e4bac67426f1",
+      "markdown": "The bun came in at the side door, a white forehead and two big eyes. It swam up to the edge of the roof and dipped its head under the brim of the General. Both feathers went straight back against the beam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-e3ff4e6c1ab7be25",
+      "markdown": "Wu set the hat straight. The bun stayed there till he took his fingers off the token.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-a7238d91e8091dcf",
+      "markdown": "\"Duel me,\" said Xiaoqing, directly in front of Elder Wan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-fb801c6886cf13c8",
+      "markdown": "Elder Wan went round her. One of the white hoods made a little room so they could both get through the door. The other followed it. Xiaoqing stood in the same place until they were out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-0c7af1bdc7a1958d",
+      "markdown": "\"Pot boy,\" Xiaoqing told Bao, \"Wan’s bottom two buttons clicked when he went round me. Like a man who doesn't want you to see him limp.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-4f5b7ee5a88c95b9",
+      "markdown": "Bao was looking at the empty rack. \"Will you get a cooking pot?\" he asked her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-728b021c14025132",
+      "markdown": "\"To limp in?\" Xiaoqing asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-1395bc0f2979601d",
+      "markdown": "\"The little one from the kitchen,\" said Bao. \"And a deep spoon we can put through a handle.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch63-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-1758d0b1b7e216c1",
+      "markdown": "The following night the white hoods came back after the lamps had been turned low. Bao had the Emperor on his head and a cooking pot on the peg where they had watched him put the helmet that afternoon. He stood at the edge of the floor just inside the saddle-house, where the end of the first saddle stuck out over a gap in the floor. His left foot was against the leather. Both hoods came in on the floor by the wide door, one to either side of the empty rack. The tallyman folded its legs under it beside the peg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-d1890d4b00b2c03f",
+      "markdown": "\"THE GUESTS OF HIGH RANK ARE WELCOME,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-46e6aa30cc6d8145",
+      "markdown": "The first hood set a glove on the peg. Bao pulled the bit of string he'd left through the pot handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-59ea32ebf4cfe736",
+      "markdown": "The pot came off. Its spoon knocked once on the rack. Bao kicked sideways into the gap and let the sea take him up until his sandals hit the underside of the first saddle. He ran. One hood went after the sound of his feet on leather. The other, smaller, went straight for the side door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-699f8b5f92d8c105",
+      "markdown": "Bao took the next saddle in one step. The third one sagged and he had to push hard for the fourth. An arm shot up out of the gap and missed his foot. He let go of the string.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-0e93a07c998c7992",
+      "markdown": "The pot hit the floor by the last saddle, spoon first. The smaller hood bent over it. Bao had his feet on the side of the doorway, slipping out by the wall, when he saw the tip of the hood turn. In the gap was an eye. Then there was another, and above them the mark where a boy's hood rubbed his forehead because he wore it pulled down too far.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-96acf436dd9ef8f3",
+      "markdown": "Deng looked at the Emperor on Bao's head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-556856ab6fa7b9a5",
+      "markdown": "Bao held still. He could hear the bubbles fall from his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-a72d080f7722d9ec",
+      "markdown": "\"Got it,\" Deng told the other hood. He lifted the pot close to his chest, hiding the spoon with his arm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-ca373dff5b60f16b",
+      "markdown": "The other man dropped off the saddle and the two of them went out toward the ring. Bao went through the side door after them, but he went a different way. He went round the rings to the calf at the foot of the terrace ladder. Deng did not look his way again. He carried the pot in both hands, like something with water already up to the brim.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch63-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch63-prose-312df4e95e94d898",
+      "markdown": "Bao got a foot on the ladder and looked out past the last island. White-gold light filled the east. A curve of it went farther than he could turn his head in the helmet, and its light showed in the knots of the little calf's ribbon. A slow change in the light showed Bao where the eye was looking. It was following something on the highest edge, far above the terrace.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-4d4e5cf0c85b99e1",
+      "markdown": "There was a white hall there, open at the top. A line of figures moved between its pillars, lifting one lamp and then another onto stands. Bao went back along the line with his eyes. He counted twelve small flames.",
+      "type": "prose"
+    },
+    {
+      "id": "ch63-prose-b69159ab7f8e4f2e",
+      "markdown": "The calf held still until the eye passed. Then its side rose past the terrace rail. Across the court, mist rolled over the roof of the saddle-house again.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch63",
+  "number": 63,
+  "title": "The Saddle Court"
+}

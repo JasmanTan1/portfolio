@@ -1,0 +1,397 @@
+{
+  "blocks": [
+    {
+      "alt": "A kite-ray grazes the paving of the Silt Lanes and lifts a curtain of grey between the two red posts.",
+      "assetId": "3d2261b65de59dad44c60768f45a83c653706c459d4fd5d1558c70a61e54f922",
+      "id": "ch30-image-e67a67975f61a4b9",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch30-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch30-prose-c7e63d21d77ad237",
+      "markdown": "Captain Wu held *The Book of Thirty-Six Stratagems* up next to Mantou's face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-5c7b6403b515e593",
+      "markdown": "\"Could be twins,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-c5fcbeae5c0ca161",
+      "markdown": "Bao looked from the tiger on the page to the year-old whale. Its nose was round, its body long and green, and the feet it hadn't got were tucked under it. It had come up the practice kelp with the cover of the book in its mouth. The tiger had all its teeth showing and had never tried to eat the cover.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-0ac7b66aac3d1a88",
+      "markdown": "\"You have to be thirty paces ahead of it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-59c75d2461021424",
+      "markdown": "\"Exactly,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-0b682a6ae4c56a18",
+      "markdown": "\"Thirty is a lot,\" said Bao. \"Try twenty-seven.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-78f6d31b151e740f",
+      "markdown": "Wu shut the book and handed it to Old Hu to put away. \"I need room to do the whole opening move.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-49cab4eae10b8969",
+      "markdown": "The Silt Lanes lay six hundred zhang above the peak. It was an old stone road, a hundred paces long, with a red post at either end and kelp growing in walls on each side. Above the road the long kelp leaves had tangled together to make a roof. The stands were three rows cut into the wall on the west side. Red-armoured disciples hung in them, each row holding on with the toes to leave both hands free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-db21b67946e716e0",
+      "markdown": "The water was clear. Bao could make out the crack in a road stone at the north end from where he stood at the south post. The crack ran under it. Under his heel at the south post another stone rocked in its place. A thin coat of grey dust rose from the gap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-cb0b42d0d13e3448",
+      "markdown": "A goat-sized kite-ray came across the road. It had to dip under a loop of kelp, and the edge of one wing swept the stones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-dcc8bec10d312f5f",
+      "markdown": "Where it passed, the road was gone. The water turned blind grey in a strip that kept getting wider.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-9bfc535433a251fb",
+      "markdown": "Bao counted sixty breaths before he could see the crack again. Silt was drowned dust. It took that long to lift enough to see through, and longer still to settle all the way up against the kelp roof. It left a pale mark up there like the bottom of a dirty blanket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-400b7ec54a092188",
+      "markdown": "\"Fighters carry no weights,\" said the steward. \"No beasts beyond the post. Win by touching the far post or by making the other fighter give up. Stand a finger off it in practice if you like. Here you have to touch.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-5eb665ad0b102319",
+      "markdown": "He told Bao to tie Mantou at the south post. Bao tied a loose line to its streamer and put the other end round the post without a knot. Wu stood just inside the lane in bare feet, with his grey trousers rolled up to the knee. Thirty paces from the bun put him beside the first row of judges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-b911e532aabb43de-2",
+      "markdown": "\"Duel me,\" Xiaoqing said as she passed Bao. There was a fresh scratch on her left shoulder plate where a Bellsong blade had caught it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-73ed8cd0d0f878a0",
+      "markdown": "\"You just had a duel,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-88740864a18e71d0",
+      "markdown": "\"Fourteen,\" said Xiaoqing, and went to have another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-e5eade565ca634b9",
+      "markdown": "A bell jerked against its rope. Wu moved forward three paces, belly first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-db8b0a503ab85ce6",
+      "markdown": "\"Wu Gao,\" he said. \"Lantern-Heart. First of three opening forms.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-c2387c802e260c52",
+      "markdown": "The Red Coral fighter across from him went to set his feet. He looked at the Captain's toes, then over the Captain's shoulder at the great green light swelling above the south post. Mantou put its chin on the top of the post and opened its mouth for another yawn.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-675e55639ee54efc",
+      "markdown": "\"I give up,\" said the fighter.",
+      "type": "prose"
+    },
+    {
+      "alt": "A kelp-walled drowned causeway, a broad barefoot man in a little purple robe and bell hat advancing with one finger raised, the red-armoured bruiser backing away as an enormous green whale calf yawns at the far post.",
+      "assetId": "7eadfe3b2501d06eb12de9ce20f922cd268396df0985974896cae3b3cf9bfe0a",
+      "id": "ch30-image-8c5263697a9837df",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch30-prose-5e05eccc9f8edfbd",
+      "markdown": "The next man had three hooks on a stick and knew enough to watch the feet. He lasted two breaths longer than the first. Then he got a good look at the pearl freckles above the green thing's eyes and gave up right where he'd started. Neither man had touched a stone north of the judges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-71caa2691d328f26",
+      "markdown": "By the third match people had started to treat Wu as one of the real fighters. A clerk wiped the show-match mark off the edge of the board and put his score beside the others. Wu moved forward to the line with his eyes half shut and his arms wide.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-57e5d5f1b8834dc2",
+      "markdown": "\"Watch,\" he said, \"how even the sea has to obey the Ninefold Tide Fist.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-cd31673a2050d233",
+      "markdown": "Beside the south post a seller lifted the lid of a jar and took out a stick of sugar-coated kelp in little red coral crumbs. Mantou let go of the post. The streamer slipped through its loop. The year-old whale went around the back of the stands with its nose up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-898527de057d9ffb",
+      "markdown": "\"At the depth I've reached,\" said Wu, \"a man could breathe through his *eyebrows*.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-514491bc6bbb69c2",
+      "markdown": "The last word came out in a squeak. He put both hands over his ears, remembered where he was, brought one hand down, and offered it palm out to the man in front of him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-149c508226c2e574",
+      "markdown": "\"I give up,\" he said, through a very thin space in his moustache. \"To spare you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-a33d26227bc9ac63",
+      "markdown": "Hu pulled in a line he had tied round Wu's waist under the purple belt ever since the first match. One leg went up, the Captain went out backward, and the hatch of the *Turtle* shut before the first blood could come out of his nose. The other fighter still had both hands at his sides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-924f1f5146bed8f2",
+      "markdown": "Bao looked at the board. Half the slips on that side had changed places since breakfast. One man who had gave up wanted his match back. The clerk held the slip in the air and let him read the line through it. Then he called for Pei Lingxu and Jin Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-d5c3d1b6596476e8",
+      "markdown": "\"Little Scoop,\" said Wu through the hatch. \"I've left you fewer men to fight.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch30-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch30-prose-f38d9165c4759c44-2",
+      "markdown": "Pei stood at the north post. He had a new hook-spear with a pearl tip and a white line around the hole that held the hook. There was a piece of black kelp between them. Pei moved forward along the stone road. There was hardly room for a man's foot between the weed and the edge, but his robe never touched it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-2f6bf8a1b61adf94-2",
+      "markdown": "The art needed one clear line. Bao had watched Pei make it through a hole in the old palace, past a beast with a paw bigger than this whole end of the lane. One straight jab, and someone else could have all the space to either side. Bao had paid for the lesson with a sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-28836bdddae0ffe2",
+      "markdown": "Pei raised his spear in greeting. He came close enough for Bao to hear him over the noise from the stands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-175deff851cb1e04",
+      "markdown": "\"Your realm is yours to name,\" said Pei. \"I would like to fight the man who has it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-46e8a54d118935ee-2",
+      "markdown": "Bao coughed. It was the wet one. He put the heel of one sandal sideways on the loose stone he'd tried at the south end. He leaned on it just enough to look as if he might fall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-f83296178488d96a",
+      "markdown": "\"Please don't hit me,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-95e864dfd7e27360",
+      "markdown": "Pei waited. The spear did not lower at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-15be76992f1a0b63",
+      "markdown": "Xiaoqing had waited the same way, once, while Bao used up three good coughs. It had made his eyes water for nothing then too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-6413c7b2b97eb290",
+      "markdown": "The steward raised his hand. Bao was still at the south mark. He had a hundred paces to go to touch the far post and Pei had the same distance the other way. On the kelp wall, one disciple held a cup above his head so he could lean farther out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-6db8ffe0634ff0ad",
+      "markdown": "\"Begin,\" said the steward.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch30-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch30-prose-656e4afad4526d24",
+      "markdown": "Bao kicked the road stones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-546c902f45ceef8a",
+      "markdown": "Five thousand years came up grey. It rose past his nose, past the roof of the far stand, and kept rising. The spear made a short, sharp sound in the place where his floating sleeve had been a moment earlier. Pei did not jab a second time. He had lost his line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-bfae55745396aa98",
+      "markdown": "Bao got close to the road stones. He put one hand down and found the edge of a stone with his fingers. The stones lay in pairs across the lane. He'd counted twenty as he walked and gotten a good look at the gaps. Pei would have crossed five by now, perhaps six if the first jab had been made without a step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-288ccc8762289ea6",
+      "markdown": "He went up one gap at a time, moving when the kelp rubbed against the roof. The white spearhead came out of the grey cloud, passed him, and was gone again. It was pointed south. Pei's right knee must be just beyond it, between the spear handle and the wall. Bao put out a hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-130a1cfd2e47a708",
+      "markdown": "It was the same knee. It bent.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch30-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch30-prose-5fdbd1d8615ff2e4",
+      "markdown": "He hugged it with both arms and tucked his nose against it. The heel in the white sandal went flat on the stones. Pei tried to bring the point between the top of his leg and Bao's ear. The angle would give him only a choice of knees, and both knees were his.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-2ccbd8feaeab2f25",
+      "markdown": "\"Senior Brother,\" said Bao, into the fold, \"this junior prefers it if you stay there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-35e8d1170acfc9ec",
+      "markdown": "Pei hopped north once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-90f3461120325dd1-2",
+      "markdown": "Bao kept his arms locked. His own heels bumped the stones. On the next hop Pei turned sideways at the top. It was as if he thought he could find the right way to shake a diver off his robe. He came down on the same foot. Someone up by the roof dropped a cup. It went on up, filling with silt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-1954c7739ef55535",
+      "markdown": "Another hop. Whenever Bao's legs stuck out of the silt, all three rows of disciples could see a boy stuck to Pei's leg. They started shouting to tell Pei what to do. About half wanted Pei to run and the other half wanted him to kick. Pei took one hand off the spear and tried to get it under Bao's arm. Bao let go with the arm farther from the post. Pei's hand went through, and Bao grabbed him above the knee again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-b3576b19ae9c9065-2",
+      "markdown": "He had driven the fight even farther north than he had meant to. The red post showed through the silt. Pei pressed his shoulder against his own post and lifted the spear clear of his hip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-deb3fbee743ab8ab",
+      "markdown": "Bao could touch the post first. His finger almost did when the silt thinned enough to see it. He stopped with a finger's width to go. Pei could still hit him, standing like that. The steward held up one hand to show he hadn't called a touch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-4fcfd5883f94003f",
+      "markdown": "Pei looked down at his robe. Grey at the knee, grey at the bottom, grey along the white buttons and right up to the collar. In the fold that Bao had his arms round there was a dark mark in the shape of Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-ac72925c5a7b5e3b",
+      "markdown": "One breath came out of Pei's nose. Bao felt it in the water before he understood what it was. Pei was laughing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-e2ba617a1497e004",
+      "markdown": "\"Take it,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-949520633130f94d",
+      "markdown": "Bao tapped the post. The steward struck the little round bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-716ab9423447b664",
+      "markdown": "Pei lowered the spear. The new hook slid under Bao's turned collar from behind. A few stitches went in a row, like air bubbles squeezed one at a time. The whole deep blue collar came off on the hook. There was an empty pocket sewn into it, just big enough for one spare hook. Auntie Ruan's scarf came loose with it and drifted below Pei's elbow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-412c352e22a78d36",
+      "markdown": "The light came through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-d66e2c9a94b90d1a",
+      "markdown": "The spots on Bao's bare throat lit up. Eleven lights in a string of thirteen, with two dark places together. The glow found the fine scales along his collarbones and under his jaw. He got his hands up too late to cover them. His sleeve slid to the elbow. In all three rows, hands tightened on the kelp rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-dc58227a884b0c58",
+      "markdown": "\"Scale-Skin!\" shouted a disciple in the front row.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-66e3ac26be691ca6",
+      "markdown": "\"As I taught him,\" said Wu through the *Turtle*'s hatch.",
+      "type": "prose"
+    },
+    {
+      "alt": "Grey silt lifting to the kelp roof, a young man in a silt-grey robe with an indigo collar on the hook of his spear, a boy at the red post showing pearl lights with two dark gaps and scales bright up to his jaw.",
+      "assetId": "640385bd678e264cf97eceba6b334119c3dba3bee71c05de43817eabb7a56e09",
+      "id": "ch30-image-3617365e2acc200b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch30-prose-d551bfabdbe23f81-2",
+      "markdown": "Inspector Mu was at the judge's post with his coat hanging level. He opened his thin book at a page with a date in 4,981 and held it flat with two fingers. Bao could just make out *Breath-Holding, first step*. Mu drew a line through that. The line went right to the edge of the page.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch30-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch30-prose-75855c10c6498c7c",
+      "markdown": "Mu sealed the slate. The steward named the two divers who'd made it into the Bell Run. Yun Xiaoqing, three matches won. Jin Bao, on the north post. Brother Tie and Pei Lingxu would fight for the third place at the next show match. The voices around the board were still saying *Scale-Skin* and turning it into two or three words beginning with *always*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-6c662efdc425e4da",
+      "markdown": "Pei took the collar off the hook by one corner. The scarf he had caught between his wrist and the spear handle. He held both out to Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-5c7fd0b0c74226fc",
+      "markdown": "\"Now they'll ask what else you hide,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-6c31a296d9a29ce9-2",
+      "markdown": "Bao wound the grey scarf up to his chin. Across the lane Mantou came round the post and the pressure let up. Wu rose through the hatch. \"One move was enough,\" he told the two men. The bun got under the brim. The pagoda went thirty paces. Mantou was the colour of red dust, with the bare end of a sugar-coated stick in its mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch30-prose-e16efd049683245a",
+      "markdown": "Hu went to get the hat. Half the stand was looking past him at the bun.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch30",
+  "number": 30,
+  "title": "Silt"
+}

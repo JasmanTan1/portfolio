@@ -1,0 +1,330 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao catches the bending awning as Mantou climbs the silver current, streaks of grey washing from the whale’s back.",
+      "assetId": "c034ffca4d3a8225fe9fdb3f90a889eb803863afa9dcc27d48206c3d22146f0e",
+      "id": "ch58-image-d14f1a8f69c37bf4",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch58-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch58-prose-e08e81e0b64b385a",
+      "markdown": "Bao caught the end of the awning before it could go after the supper pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-214601195596d525",
+      "markdown": "The thin strip of wood in the awning bent all the way round his wrist. Above it the Bell Road ran steeply up. Near the top, where the silver looked narrow enough to hold between his hands, was a little round hole. Beyond that the Road ran on, dark and crooked, toward something like gold cloud. He had never seen weather that high.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-4c48a6d156ac51f4",
+      "markdown": "Behind them, both dawns were open. The Deep Stage hung a long way down the Road with her back end low. Song Yuelin stood at the broken rail and waved them on. She had a true lantern over her head. It caught the bells on each of her raised sleeves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-fb3a6e3abee020a6",
+      "markdown": "\"First Voice, can you get out?\" Bao called into the water. He put the words on the last note of the tune. He felt them leave him, though his hands still held the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-fee5855e62a113f8",
+      "markdown": "\"Staying out of the fight will keep us busy,\" came Song Yuelin's answer. The rail hummed against Bao's knuckles. \"If you can shut that door, it will take her a season to go round. Go.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-126da6aebfcbeed9",
+      "markdown": "Below the junk, bells went by, ringing wildly. The tide-horse Xiaoqing had let go followed the sound for six strokes before it seemed to remember where it belonged and swam after the others.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-6d181d83ba3038a8",
+      "markdown": "The *Turtle* was tied to the bun's back. The black had washed to grey, and when a drop of rain crossed the little white patch of Bao's coat, it left no mark. Mantou lowered its head between two streams of silver. It took the far bend so fast that the grey ran off it in long sheets. Rainbows slid out into the dark. The sea leaned. The awning went sideways with it. The feathers on the General's helmet leaned so far Wu had to hold them out of his mouth. Bao felt like he'd caught someone's eye. Someone who'd decided to like him very much and wanted him to come in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-1739af20ae5d90d2",
+      "markdown": "Bao planted his feet and rolled the wet awning around its own strip of wood. By the time he got it into the boat, the pull had caught the nearest knot of roadlight. The light stretched into a long gold line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-cf14a66d281f6a4d",
+      "markdown": "On the inside of the bend the silver brightened. A moon hung with her head facing the current and her tail lost in the purple dark behind her. The sight of her eye was enough to make the bun's flippers go still. Bao had his hand on the slip-knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-4f96b01790ddd08d",
+      "markdown": "*I will not fight her,* said Silver Bell. *I never have.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-ce0dc4a1521567d0",
+      "markdown": "Silver Bell turned her head. Her note went through the cold in Bao's ribs and right out the back of him. Her light made a little dip in the gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-cb99a0fb4dcdba95",
+      "markdown": "*I can sing,* said Silver Bell. *Go where I sing.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-bdaa2f196b2fd420",
+      "markdown": "She held a note. Every speck of light between the two bends lined up along it. They were as straight as metal dust swept across a wet board. Mantou found the front of it and pulled hard. The three ends of the purple ribbon snapped against each other. Bao reached down as the thinnest came free and tied it back to the long one. Under his knees the boards sang their separate little songs over Silver Bell's one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-8b6a108298a8794a",
+      "markdown": "Down the Road, the white one came closer. She had kept to the same pace. Everything else was hurrying.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch58-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch58-prose-1d14413288b743c9",
+      "markdown": "The ring grew. By the time the bun came to a stop, Bao could see snow falling straight down inside it. Outside, the specks beat against the edge in a bright silver curl and drifted back. Inside, each flake fell straight down, like a stone on a string. The circle was as wide as the space between the Post Rock and the Thumb. That had seemed like a long way to Bao when he was trying to cross it ahead of an inspector. He looked towards Silver Bell's tail, still showing in the dark water below. She could not have put it through sideways.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-09931aacde8475ae",
+      "markdown": "A speck of light broke out of the curve and drifted into the ring. It stopped dead. Bao had only to lift a hand to find which place in the air it reminded him of. Back home he had put a copper on a string and watched it hang like this.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-dee0c932f188eace",
+      "markdown": "Old Hu stepped off the *Turtle*'s rail and set one foot on the bun's head. When he reached out into the ring, the dark water came up to his wrist. The speck moved a finger's width.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-42acac94b863014b",
+      "markdown": "He took his hand out. The speck hung where it was.",
+      "type": "prose"
+    },
+    {
+      "alt": "A bright silver current climbing to a round door of perfectly still water, snow falling only inside the ring, a bald winch-man reaching in from the brow of a hill-sized whale",
+      "assetId": "533400209ae81bcaa15f85e5a6d46358646e1bc2097d21648eb6fe71b94c50e1",
+      "id": "ch58-image-d84a7196a3aec101",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch58-prose-c025f8ab12b34400",
+      "markdown": "Bao had put the helmet on when he called down to the First Voice. It had stayed quiet. As Hu took hold of the rail again, the bronze rang once in his back teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-187c627e37eb0ca0",
+      "markdown": "\"The deep companies kept such doors,\" said the Emperor. \"A man sat in each. A season at a time, with his heart put into the water.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-39cfd20d600b3d1d",
+      "markdown": "Bao tried taking his own hand past the ring. It met water with no push left in it. All the pull of the Road stopped at the loose thread on the end of his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-1e3ce7fde863201b",
+      "markdown": "\"The road ran because he let it run through him,\" said the Emperor. \"When he stood, it shut. There is no opening it from the far side.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-a759f888ef3cd361",
+      "markdown": "\"How did he get out?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-afb0cf6b4e306b08",
+      "markdown": "\"We lost...\" said the Emperor. His beard moved towards the bun. His hand stayed on the sword handle. \"We do not know how many We lost. One did not count them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-a37d5f11c95e87a9",
+      "markdown": "Bao could see the place where the Road picked up again above the ring. It was wide enough to take the bun with a little water to spare. Where the snow fell there was no way to make it take a boat. Every speck that went in hung as if somebody, a long time ago, had told it to wait.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-e473c182b0a9e4ea",
+      "markdown": "He picked up a loose knot of line and pushed it toward the ring. The knot turned once. At the edge the silver caught hold of the loose end and took it backwards, down towards the impatient bells. Bao got it back by the tail. He tried throwing a hook beyond the ring to take hold on the far side. It settled into the first few inches of snow and hung there. He drew it in slowly. He would have liked to try all the other hooks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-4c0da6833e26ae09",
+      "markdown": "Captain Wu came forward. He planted his bare feet. He puffed out what was left of his shirt and pointed firmly at his heart. He held one hand way up high. That was where a peak Lantern-Heart stood. Then he pointed at the ring. He left the finger pointing there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-275e87f2a489ce93",
+      "markdown": "Hu put a flat hand on Wu's chest and moved him out of the way like a jar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-dbca67ff350969fc",
+      "markdown": "From behind the Captain's knee Hu picked up his stool.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch58-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch58-prose-5bb42be5eb0a47ab",
+      "markdown": "\"No,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-ffcfbc17c63c490b",
+      "markdown": "She was standing beside the winch. There was a ridge on her forehead where road grit had stuck in the wet. She wiped it off with the back of her good hand and went to put that hand on the stool.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-0d1b5ca72d241ae2",
+      "markdown": "\"Old man,\" Xiaoqing said to Hu. \"I can sit. You taught me to *sit*.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-7400ce2bf0a8993e",
+      "markdown": "Hu looked at her. For a long breath the only thing that moved was the end of her braid, leaning down the Road at the gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-e4b5a87ce54d43b3",
+      "markdown": "He got the clay pipe out of the pocket of his vest. Bao knew the chip in the bowl. He had seen it come back to Hu in a long brown hand, carefully, as if they had been apart only since yesterday. Hu laid it in Xiaoqing's hand and closed her fingers on it. Then he pointed at the winch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-2801fcece13e26c2",
+      "markdown": "She began to shake her head. The old man put his thumb on the back of her hand and held it there, in the little dip next to the knuckle. He had been showing her where to put that hand for months. Bao had seen her give him an angry look for it the second time. She stood with her hand open now, keeping the pipe where he had put it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-d665d64d30d9ffb4",
+      "markdown": "A loose turn of line ran across the winch drum. Xiaoqing set the pipe between her teeth and put a hand on the drum. It stopped knocking. She looked down at her hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-6f77dc0551eb57ec",
+      "markdown": "\"Old Uncle,\" said Bao. \"There's another way. There's always—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-4a21fdf23287ab78",
+      "markdown": "Hu took his own pipe out of his mouth. The bowl was deep and nearly black inside. Once there had been a starlit pebble in it, right down where his finger was now. He cupped both hands and lit it. Under thirty deep-li of sea there was a little orange flame. It sat in the bowl where he put it. The orange along the edge stayed even after he took both his hands away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-3eb39a4466b01b12",
+      "markdown": "He put the pipe in Bao's fingers. It was as warm as if it had just come off the fire.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-57819a462e34ef5f",
+      "markdown": "Hu nodded back at the hull. The current had eased one side of the *Turtle* out from under the mist that covered it. Bao could see the green backside of the animal they had sailed with all this time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-e8fe3c178c00b280",
+      "markdown": "\"Tell him the turtle's eye goes on the left,\" said Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-6c33dab72b04ec4f",
+      "markdown": "Wu opened his mouth. It shut again. He went over to the rail, got down on one knee and hung his head out. He took a long look at the painting, like a boy checking both hands to see which one is left. The dot was over to the right. He reached for the slate. He held it up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-3633e5b4ea9fc729",
+      "markdown": "It was blank.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-9dfbd77cb7b2ad70",
+      "markdown": "Hu stepped off with his stool under his arm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-19cf8aa5dde95818",
+      "markdown": "He put it down in the mouth of the ring. There was nothing under the feet of it that Bao could see. All four settled into the snow at the same height. Hu sat. He fished another pipe out of his vest and tucked it into his cheek. He lit that one too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-b92826b5a3c6d446",
+      "markdown": "The first speck had stopped an arm's length from his knee. He laid two fingers on his own wrist. The speck began to move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-25b0e7e912eb72f7",
+      "markdown": "All the specks moved. The silver streamed straight through the mouth of the ring, past his shoulder and his wrists and his feet. It ran through him as smoothly as a rope over a wheel. The ring filled with light from the bottom up. The snow lifted. Mantou put its two front flippers into the current and let it take the hill and the junk up after them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-8eabf7a28a37ccdd",
+      "markdown": "Bao stood with the old man's pipe in his hand, trying to hold two lines with one hand. Xiaoqing took one of them. Wu took the other. The water stayed clear while they passed over the edge. One of the puffer-fish bladders dragged a silver line into the snow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-11c29bd72312cbbb",
+      "markdown": "A diver coming up with anything worth a lot learned to look ahead. You lost the line if you looked back. Bao looked back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-ad5a8fbf0e45bef9",
+      "markdown": "A small bald man on a stool sat in the round door. Snow had settled on the tattoo. The smoke stayed where he put it. Under the smoke the orange showed in the bowl. His head was down. Bao lifted one hand from the line. Hu had both of his busy. Bao put his hand back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-fa75fbd2fd659878",
+      "markdown": "As the last knot of the purple ribbon cleared the ring, Hu took his fingers off his wrist.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch58-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch58-prose-bf2fdb8b526f97d0",
+      "markdown": "The river stopped. A turn of silver folded up against the lower edge. The water above it ran on without them for a little way. It grew thin enough for Bao to see that both banks were darker than the sea. They put another length of rope through the slip-knot. He had to set the pipe down to hold the wet end firmly. It went out on the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-fa901632ac28d70f",
+      "markdown": "Far below, the white-gold came to the door. It lit the snow all the way to the top. She waited there so quietly the specks began to drift back toward the middle of the Road.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-b9a82f9b604ad040",
+      "markdown": "Then she turned. The light went away down the long bend that led to her own Road. It was the road a moon had to take to get up to the Wreck. Standing at the back rail, Bao could see it take its first turn and not the second.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-b0cc7cce16f33968",
+      "markdown": "The ring was dark. The little silver line on the bladder was gone. He could no longer make out the four feet of the stool, or the shoulder, or the turtle with the snow on it. One glowing orange coal stayed where the bowl had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-4d1cfff6bacac2c3",
+      "markdown": "Bao had seen faces in lanterns since the Hush. A lantern was paper and bone. This was only a bit of hot coal.",
+      "type": "prose"
+    },
+    {
+      "id": "ch58-prose-ace99f33fc2170a1",
+      "markdown": "In the orange Bao could still make out Hu's bent head. Even now the old man was watching his hands.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch58",
+  "number": 58,
+  "title": "The Still Gate"
+}

@@ -1,0 +1,400 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao takes a first breath of open air as a bucket swings down against the Turtle’s planks.",
+      "assetId": "615cee2e13145a6873af4943c6072d9bade62df0ccb312081b035da79d6381ef",
+      "id": "ch90-image-661123ffc4c67ab9",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch90-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch90-prose-08dcd534240ec4a8",
+      "markdown": "Bao came up out of the sea with his mouth open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-642c7effd1c3cfa7",
+      "markdown": "Air went in. For the first few breaths it felt like air out of a bead. It tasted a little of salt and was cold on his teeth. Then the wind came the length of the brow and he could fill his lungs over and over without taking even a piece of it away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-2ae60c3fc4da94e8",
+      "markdown": "It went up. He put his head right back. There was darkness well past the place any lantern could have lit, and after that there was more. He had used to think that a big roof made a hall look very large. He tried to find the place you would begin to build one over this much air.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-2b703e6524b36788",
+      "markdown": "The moon brought its flippers clear. The sea lay under it, flat and black and moving at the edge of its light. The glass at the Star had fallen to sand. The hole kept its shape in the shining black. Silver Bell came up in it a little way behind the moon's tail. She set her chin down on the water at the edge and turned it far enough to see that she was there again, below herself. She began to sing. A jingle came up behind her, quite close at first. Bao kept a strip of water clear beside the *Turtle*, but saw nothing come into it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-2df9e4e7716ddf30",
+      "markdown": "He had the helmet in his hands. The last of the sea's upward pull went away without a sound. He lifted one foot from the moon. For the first time in a long while, it landed just where he thought it would. At the bow of the *Turtle* he saw a bucket that had hung mouth-up on its line in the sea. It came all the way round and knocked against the deck under its peg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-71be3a1e02eab126",
+      "markdown": "The islands were turning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-8d5fdde4987d5c50",
+      "markdown": "The closest bridge came past with one end toward him. It moved slowly enough that he saw the worn places in the rail turn up from underneath. Then it swung straight from one end to the other. He had always walked above the roof under the bridge. Now it swung over the heads of three men. They'd dragged a boat clear of the channel at its edge. Snow slid off the tiles. It had been frozen there for five thousand years. It broke in little pieces on the moonlit water. Bao smelled cold stone come clear of the sea. He could hear the water run off the roofs long after he had seen the first floors turn right side up under their pillars.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-d660c4012a833b60",
+      "markdown": "At the edge of the Hall of Ten Tides Jin Heng had a rope out. Bao thought at first he was taking hold of one of the boats. Then he saw the Captain, holding on with his knees to a window bar that was on its way to the ceiling. His father gave him one end of the rope without wasting the breath to tell him to catch it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch90-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch90-prose-66d5134080c0668d",
+      "markdown": "\"The rock goes down,\" said Jin Heng. \"So do you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-1dfe5f260e1239d9",
+      "markdown": "Wu put one bare foot on a bar where another man would have put a hand. \"I have been going down with the best of them since before you had a boat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-7b3f51c77f0587a0",
+      "markdown": "\"Sit a little farther back, then,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-f08c39012ef2b8d9",
+      "markdown": "Bao helped pass the second rope round the Captain. The rock would take his weight in the same direction all the way round. There was a little dip for his lower back on it and two knobs for his hands. Jin Heng settled Wu cross-legged between the knobs and tied him down. He ran the spare rope through a window so they could follow the hall round from its new floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-9a83ed6917e34f7b",
+      "markdown": "The grey rock had been right under the roof of the hall. Now it was halfway up the wall. Its own weight and the deep old bolt holes held it by the edge. As the hall came over, one edge of the rock pulled clear. It lifted slowly as far as the last hole. Then it fell the whole width of the hall and landed in a place just big enough for it. The boom went out under both sides of the roof. The palms on the two knobs did not move. Neither did the bare feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-d06fb8f622750cac",
+      "markdown": "Every bronze warden in the hall knelt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-3f44c3ecaf26f415",
+      "markdown": "Captain Wu snored.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-8360d96acbe45be5",
+      "markdown": "Before he untied the spare rope, Jin Heng put a starlit pebble in Bao's hand. It had no hole in it. \"If the old man is wanting anything up there,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-2749e853beea39ae",
+      "markdown": "Bao ran up the floor to the terrace door. It was the first time his feet had been able to do that in the Hall of Ten Tides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch90-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch90-prose-a58bd59e16c56a31",
+      "markdown": "The first light to go past the terrace could have been a gold cord someone was drawing up from the yard. Bao followed it to the top of the stone rail and lost it there. He looked at the space where the roof's edge should have stopped it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-7f9ca13b361d80f9",
+      "markdown": "A lantern had gone on past the roof of the Court. It was still rising. The other lights came in loose groups from the branches and boats, from the bridges, and from the far halls along the moon's back. A lotus, a teapot, a crane. One by one, the shapes he'd known them by got too far away to see. Their light stayed. It was an odd thing to stand with the whole floor under his feet while twenty-seven thousand lanterns went up and each chose where it would stay.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-f9e320e5ea43d7d7",
+      "markdown": "The Third Legion went up in rows. Bao could see the dark gaps rise from one row to the next like the steps in stairs he could never climb. The Great Lamps went up after them. There were twelve. He saw the cross lamp take its place and hold it somewhere above the peak of the old Court's roof. Then the sparks that had come out of Hollow Pearl found space among the rest. The little ones still looked small, and from far enough off the largest would fit behind his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-91fada1e1f711818",
+      "markdown": "He put his face up to them. He knew what the light of a lantern did when it fell through water. He had caught it in shells and found it set in crust on the roots of islands. Nothing fell from these. He held his hand out and watched the gaps between his fingers. There wasn't a thread falling through the dark between him and those lights.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-468c47d0ef2d9ae7",
+      "markdown": "Five kept moving. Amber slowly crossed the way a blue-white one was taking. A red followed. It was small enough now that he could see it all at once. The pale green was clear even at that height. Grey crossed two paths. It stopped just long enough for Bao to think it would join the rest. Then it crossed a third.",
+      "type": "prose"
+    },
+    {
+      "alt": "Righted jade islands afloat in a moon-whale's glow on a black sea, with thousands of lanterns rising into open night and five coloured lights on wandering paths",
+      "assetId": "f322d58c5f7ad8a84bf8963a88cfb89de9e2c8eb7be996bf193718835e1c7dd8",
+      "id": "ch90-image-6d94c61a965f2787",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch90-prose-4ba05cdc25c44453",
+      "markdown": "Pei came out from the hall. His collar lay flat at the neck now that the water wasn't in it. He held the twelfth pearl and looked at three small stars above the far halls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-11b4a468470a5257",
+      "markdown": "\"Third from the left,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-82aa0d1e4db0fd5c",
+      "markdown": "Bao had not pointed. He could still remember what it had cost Pei to ask where to look before. Pei put the pearl between his fingers and tilted it once in the starlight. There was nothing there to shine through his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-29d7b751d25c71f3",
+      "markdown": "Xiaoqing stood against the rail with both pipes in her teeth. She had her back to part of the sky by then. Bao moved up beside her to point out the place where the woman had gone. Xiaoqing put a hand on his wrist and turned it a little higher without looking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-a2428b88d610f1ce",
+      "markdown": "From the Hall of Ten Tides a rope came trailing into the light. Wu still sat on the rock, one foot hanging down with the big toe on the floor. Bao leaned back enough to see him look up after the grey.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-36f635372c9bcd5c",
+      "markdown": "\"It's got fat,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-6e0ec17b451a4fea",
+      "markdown": "Low in the east there was a small orange star. Four dimmer lights made their places round it. Xiaoqing took a pipe out of her teeth and pointed, the bowl of it held up between two of the four. Bao lined it up where she put it. The eye was on the left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch90-prose-cc67a178baa3d24a",
+      "markdown": "By the time Bao reached the East Terrace the rail was dry. He knew it by the feel of its stone under his palm, warm still from all the lights that had gone past it. The beam that had held the bell stood empty. Below the beam, in the Saddle Court, the Tenth Moon had its chin against the smallest post. The top of that post did not come as high as one of its eyelashes. It had found the right post all the same.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-c39704bc5f7fda5d",
+      "markdown": "The Emperor stepped out beside Bao. There was a thread of lamp in the glass. He did not look at it. He stood in his blue and gold. The hem was thin enough to show the toes of his slippers. He looked down where the moon had put its chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-25d0a845e6f6883c",
+      "markdown": "\"Chamberlain,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-5f7612af860418f1",
+      "markdown": "\"MAJESTY,\" said the Chamberlain. Behind it one tallyman stood with a blank sheet of bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-982db47a8b26aae9",
+      "markdown": "\"We lay it down,\" said the Emperor. \"The title, the seals, the rock. All of it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-4143d8ad3aac2f8b",
+      "markdown": "He held both hands out as he said it, palms up, as though there had been a tray there and he meant to set it down. The tray might have been very heavy. His hands went out quite easily.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-c9f9acd1300fcfb8",
+      "markdown": "\"WHO GETS IT,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-5adbf4bd0c54f295",
+      "markdown": "The Emperor looked at Bao. Bao shook his head once. Somewhere behind them the Captain drew a long breath in his sleep, and they could hear one heel slide along the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-a3c6d0ff97cff737",
+      "markdown": "\"To whoever raised it,\" said the Emperor. His mouth moved a little before he went on. \"See that it is done by the book.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-1b5f2dbef0e47e7a",
+      "markdown": "\"IT WILL BE DONE BY THE BOOK,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-e823990c63140888",
+      "markdown": "The Emperor turned from the door of the Hall of Ten Tides. Bao could see the old room through the blue on his back until he had gone far enough round that there was only air behind him. Lan put a hand on the little crown of the helmet. His fingers lay over the worst part, where the bronze had cooled into a lump on one side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-25de6607915ba547",
+      "markdown": "\"The other thing was never the Court's,\" said the Emperor. \"It was Ours to lose. And We lost it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-14caa4c506a26af9",
+      "markdown": "Bao could feel a little warmth under the gold seam. The face of the moon was very still below.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-7c678193524c20d7",
+      "markdown": "\"Rider of the Tenth Moon,\" said the Emperor. \"Let it be written, with witnesses.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-71721bb114b90b2a",
+      "markdown": "The tallyman's metal pen went across the bronze. The moon opened its eye. Wu snored in the hall again, a little higher on the note this time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-a36b52f356e3453f",
+      "markdown": "\"THERE IS STILL A BILL TO PAY,\" said the Chamberlain. \"FOR LOOKING AFTER THE LAMPS.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-f823bdeab4d30ee2",
+      "markdown": "\"We do not carry—\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-13b4512cb57d7b86",
+      "markdown": "Bao took out the starlit pebble his father had given him. He laid it in the Chamberlain's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-0ade87a594311570",
+      "markdown": "\"Paid,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-a0bff09a32707696",
+      "markdown": "\"Boy,\" said the Emperor, \"where’s the man who usually has to run after you?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-aefd7d51a90f6033",
+      "markdown": "\"It's not mine,\" said Bao. \"I'm only holding it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-e063e24943a5c3bf",
+      "markdown": "The Chamberlain tipped the pebble into the tallyman’s palm. Its metal pen scratched once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "id": "ch90-prose-d1b965c6b531a4c8",
+      "markdown": "The east turned grey. It began very low, across the edge of the new water. Bao held up the helmet with one hand. He could see the other through his coat now, even where his heart gave it no light. The old thread in the glass had not quite gone. When he lowered the helmet a little the Emperor's slippers were just visible through the far side.",
+      "type": "prose"
+    },
+    {
+      "alt": "A thin emperor in curly slippers on the East Terrace with his palms open, a patched diver holding a crooked-crowned helmet beside him as first light touches the rail",
+      "assetId": "bdbec7b6d011874add19f719f80865192c3e3c44ad58bca712c60b437f858588",
+      "id": "ch90-image-11c0e5e83a629de9",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch90-prose-736366e733b6b933",
+      "markdown": "The grey warmed. Bao had seen a hair of that colour through a crack and thought there could not be any more of it in the world. It came across the water. There was enough to reach every terrace. Every post in the Saddle Court cast its shadow the same way. It touched his eyes. He could look straight at it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-444cd53a175ca8f9",
+      "markdown": "\"One can look at it,\" said the Emperor. \"We told you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-fc8d01c7a9d73c39",
+      "markdown": "He moved a step nearer the rail. The light came through the place where his hands were and went on along the white stone. The slippers still made their own thin shadows.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-7f1c2d2ee4a1036d",
+      "markdown": "\"It is the wrong way round, you know,\" said the Emperor. \"We were to teach you something.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-651d1a6635e3ceae",
+      "markdown": "\"You did,\" said Bao. \"Don't price it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-07e7be48eea50f04",
+      "markdown": "Lan laughed. At first it had the old little echo in it. Then it was just the sound a man made over a rail early in the morning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-0937d6b4011d2c34",
+      "markdown": "\"May We,\" said the Emperor. His hands had come open again. \"May I go and look?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-b99259d80b520932",
+      "markdown": "\"Go on,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-d43870c9e201d97d",
+      "markdown": "The Emperor turned his head. For a little while Bao could see the blue of the man's sleeve in the same place as the new pale colour on the sea.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-2716e11d1c5ce267",
+      "markdown": "\"Bao,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-e5f49569cbdd5df0",
+      "markdown": "\"Lan,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-aa5b4267fe587556",
+      "markdown": "Lan went out like the lamp in a room where somebody has opened the shutters. There was light on the rail and light on the stone. Beside the rail the slippers stood side by side, their toes curled up into it. Bao stayed there long enough for the small shadows beside them to move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-eaf7a4a8aaefc027",
+      "markdown": "The glass in the helmet was clear. Bao picked it up. The sun lit the seam as he turned it and shone through the glass onto his fingers. He reached for the scarf he used to keep at his collar and found his face was wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-fea1d4240bad0d36",
+      "markdown": "There was a rip of cloth behind him. Wu held out a strip of purple. It was the last one along the ragged hem, with a little cloud showing at the end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-7d2941a111bac445",
+      "markdown": "\"Sea in my eye,\" said Jin Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-dd8c211801479160",
+      "markdown": "\"It's the sky that does it,\" said the Captain. He left the purple in Bao's hand. \"Terrible stuff. On the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch90-prose-b790aab079422ce0",
+      "markdown": "Bao wiped his face. Xiaoqing took the strip from him and knotted it to the end of the long purple ribbon. The wet patch went dark against all the dry ones.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch90",
+  "number": 90,
+  "title": "First Light"
+}

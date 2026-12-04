@@ -1,0 +1,388 @@
+{
+  "blocks": [
+    {
+      "alt": "Jin Heng stands on a boat ladder and tows his son by one ankle along the underside of the sea.",
+      "assetId": "2fc0cde6f52440d75851f18cbed665bb14aa8a99f8a98c24d4c43ddff50bd30c",
+      "id": "ch74-image-3371f3f9302b1af5",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch74-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch74-prose-47c476862477b575",
+      "markdown": "Bao put his face through the sea and found somebody's trousers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-fe6476c2ffdc27c1",
+      "markdown": "They hung from a line over a roof. The trousers had a square of old sail sewn between the legs. Below the trousers a woman was shaking water out of a blanket above a ladder. Below the ladder was another roof and another line, all the way down the side of Dripstone Peak.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-f1e18e0f8920d8f2",
+      "markdown": "He drew his face back. He'd always come into Ladder Town from below. He came either from the bad spots for boats by the Thumb or up the street with the fried onions. From here, above the trousers, he could see how the whole town was made. Old boats made the roofs. They sat front to back in curved rows, one inside the next. That sent the rain where the builders wanted it. There was something cooking in every row. He could smell the onions from here.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-0aa1a81e53767bee",
+      "markdown": "On the tall horn of the Post Rock stood rows of posts for tying up boats. The Thumb still stuck out on the other side. It was as far as a fellow could run without having to answer to the Hall. Between them ran the waist-thick Long Rope, with the cheap boats crowded at one end and the red awning halfway along it. In the Slack the rain hung exactly where he remembered. The drops near the awning were gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-0b6f4bd0725188ca",
+      "markdown": "It was the washing that made him have to look twice. Shirts, trousers, a whole row of napkins, lit up from above like paper offerings. The bun was lying along the Tideline. It had tried to bring its nose through and put enough water over the end of the Thumb to make a waterfall. Now it lay still with its nose in the green and its purple ribbon running almost to the harbour entrance. Its lee went all the way down to the Long Rope. Above the ceiling the lanterns hung so low a man could have touched the nearest with a good pole. None of them had gone through into the air.",
+      "type": "prose"
+    },
+    {
+      "alt": "Gold light falls on drying trousers and hull-roofed houses in Ladder Town's rain-hung harbour, with the red awning on the Long Rope and a ribbon-tailed whale lying along the green Tideline overhead.",
+      "assetId": "ee09f78b2e7def2670165c890784d88b0c5e56f75279ba4b4eff3d2402fd1e2d",
+      "id": "ch74-image-cd585cca41cfe8d2",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch74-prose-58b63d1c2463dd33",
+      "markdown": "On top of a small boat tied up a girl held up a hat. She had two front teeth now. One of them was chipped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-089e8584626b79dd",
+      "markdown": "\"Two coppers gets you a place on the ledge,\" called the betting girl. \"Four gets you a place and the one making the claim to win. Against the moon, seven to one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-8d31957fd6f363cd",
+      "markdown": "\"Who says the moon's against the one making the claim?\" yelled a man in the apron of a man who made sails.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-5b294a1eed519cec",
+      "markdown": "\"The Ribbon Star came on their boat,\" said the betting girl. She pointed at Bao. \"You can ask him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-a704bb45b5ba81f7",
+      "markdown": "Bao waved. The girl held out the other hand, flat, to see if he meant to put anything in it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch74-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch74-prose-3d393f1e6b5fb21f",
+      "markdown": "He had seen other bits of the Floor from above during the month the Deep Stage had been playing the coast. Since the night on the Gullery rock he had watched the other ports from the forehead. At this one he stepped off the bun, went through the Tideline, and waited for the air to pull him down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-04dc259add39abe4",
+      "markdown": "He went down half the length of his leg. Then he came up again and hit the sea with the back of his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-cbaf521012dec27a",
+      "markdown": "He did it twice more. Then he got his hands on a lump of the ceiling and found it really was the ceiling. His one short sleeve and both ends of his scarf hung up. His feet were at the level of his face. A glassfin minnow swam past his ear. The hooks on his belt made a dirty little sucking sound as they came out of the water and sank back in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-c5a630bfd2372490",
+      "markdown": "Under him, the girl with the hat was taking bets on something else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-6940df7ef8044712",
+      "markdown": "\"Stay there,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-eec93f2ebe06ff00",
+      "markdown": "The old man was on a ladder hanging from a boat's side. He had a boathook. He put one loop of the hook around Bao's bare ankle. He took his time pulling the other end down through his fist. Then he pulled his son across the harbour like a float that had come off a net. Bao crossed his arms. Farther down the rope three children saw the way he was coming and drew their feet in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-f4f4bd96c6d82206",
+      "markdown": "\"You could have said you were here,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-63fc2da1e061e82c",
+      "markdown": "Jin Heng looked along the hook at him. \"I did just now.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-e068c16ba491d86d",
+      "markdown": "Behind them three more heads came through. Xiaoqing, first to get her feet down, was also first to have them go back up. Pei caught her armoured glove with one hand and a line with the other. Deng had come through holding the lid on a pot. He and the pot went sailing up together. Jin Heng put his hook under the next ladder rung. Someone had tied a bucket of shore lead there. He reached into it and tossed Bao a diver's weight on a cord.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-6dc63fd8875f5d86",
+      "markdown": "Bao caught it. His feet dropped. He sent another three weights along the rope before he pushed himself under the awning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-f2feb7a0fd3c9e92",
+      "markdown": "The bun had put one eye near the place where the cloth met the sea. Red light went down its side all the way to the tail. It closed the eye under that warm piece of colour and Bao got down into the dry hole in the rain.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch74-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch74-prose-2f948b760c46c57a",
+      "markdown": "Widow Tang was standing where he had left her, with a ladle in one hand and a wet apron folded up under her belly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-6dca75ae979f1e1b",
+      "markdown": "Widow Tang lifted the loose corner of the white patch on his back. \"You’ve ruined that.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-90728980cf76cc72",
+      "markdown": "\"My old man said the same,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-8a7d9dd50390551e",
+      "markdown": "On the other side of the serving plank Jin Heng put the boathook away. He wore an apron too, with two strings run round his waist and tied in front. He dipped his hands in a wide bowl of water and took out a bowl. It made a little squeak when he turned the cloth in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-630a329cba11ce50",
+      "markdown": "A bowl slid along the plank and stopped under Bao's chin. The vinegar was in it already. He ate standing with his elbows out. When he looked up, he caught his left hand feeling for a copper in a pocket that didn't have one anymore.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-0773dbca2daa4d11",
+      "markdown": "He put the spoon down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-03f41543f5f47ccf",
+      "markdown": "From a second pocket he took enough starlit pebbles to make a little ridge across the plank. It took a while to lay them out. He'd taken sixty from the chest on the *Turtle*. The only way he knew to show he meant all sixty was to count them out where she could see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-9e1318049e86156f",
+      "markdown": "Tang looked at his bowl. \"You want another?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-8c165d9acb8bdf35",
+      "markdown": "\"I've owed you since I was thirteen,\" said Bao. \"I'd like the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-d1e57e056a6a355a",
+      "markdown": "Tang set the ladle across the mouth of her pot. She went to the spirit-shelf. That was where she kept little cups for people who hadn't needed a cup in a long time. She took a slate down from behind it. It was an old one cut from a roof tile. On the dark side Bao could see the greasy half-circle a bowl had left where somebody set down lunch on the day the account started.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-892606d0eaae3313",
+      "markdown": "The chalk at the top was in his father's knots. There was a loop for running line, a backwards tail for daily, and underneath them words she'd added to make it plain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-d29f91b6e0b2d421",
+      "markdown": "*A bowl a day for the boy till I'm back. Paid.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-76b0f7e835ba25d8",
+      "markdown": "Below that was a sum: a thousand days. Bao put his finger on the first knot and counted to the last, though the sum was there under his nose. When he was thirteen he used to watch her chalk each bowl and think she was putting it on his account. He had watched until one day she took the slate down. She brought the bowl without making a mark. He had thought she had got tired of watching him get hungry again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-82ba60d60a632723",
+      "markdown": "\"Out of his loan?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-5cd75a9857d05d24",
+      "markdown": "\"Before he went up,\" said Tang. \"It ran out the spring you were sixteen.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-98f280d6bc1c7c9f",
+      "markdown": "Bao looked at her. She had put her thumb where the chalk stopped. Beyond her thumb the slate was bare.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-d21ca66e6bc7c798",
+      "markdown": "\"Your father's late,\" said Tang. \"I'm not chalking that onto a boy's slate.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "At a noodle counter under a red awning, Widow Tang shows an old slate of chalked knots to a short diver with a grey scarf, while a tall man in an apron rinses bowls.",
+      "assetId": "27301daceadf8c161d63e80a4db5ef55b31e1ee50c6b2892141a14147912e3bc",
+      "id": "ch74-image-5a8df46ccd88122d",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch74-prose-8ca3541674d0fdfa",
+      "markdown": "Bao could do bowls in his head. He did them from the first spring he could remember having enough licence money to think about leaving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-1bf1895a6a3f980f",
+      "markdown": "\"Three years and some, two coppers a bowl,\" Bao said. \"Pickles I got a few times when you had the small ones.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-0b0858d715a58a69",
+      "markdown": "\"It's nothing,\" said Tang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-6a4edc975c51e119",
+      "markdown": "\"It's two thousand four hundred and—\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-f729b40c2447970f",
+      "markdown": "The ladle hit the top of his head. It was the first thing in four years he hadn't seen coming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-b925ba5e8ba26be3",
+      "markdown": "Bao sat down under the awning with his hand a little above the place the ladle had been. His father was holding a bowl so that the water could drain out of it. Bao looked at him across the plank. He had last got a whole answer out of the old man in the space between his looking up and saying *hm*. He gave that space back now.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-e77fb2b7dbc9c614",
+      "markdown": "\"Been washing up a year,\" said Jin Heng. \"I’m working it off.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-9cfe322b58ec2e8a",
+      "markdown": "\"He's broken eleven bowls,\" said Tang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-3360260439fbad8b",
+      "markdown": "Jin Heng set the bowl down where none of them could knock it over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-0a756b78018fd694",
+      "markdown": "Bao tied the sixty stones back in the ship’s bag. Deng took it back to the chest. He opened the short page and found room under a line about a helmet. Tang. Bowls. Three years and some. After that he stopped. Whatever she called it, it wasn't the number she'd said.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch74-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch74-prose-d38422756e576f7d",
+      "markdown": "Wu came under the awning in his Cauldron and had to take a feather out to get quite through. The bun stirred at the sound of his tokens, then put its eye down again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-ce95c65bac4ac743",
+      "markdown": "\"The house special,\" said Tang. \"To mark the day.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-45493d9ab9a0a9f4",
+      "markdown": "Before she had done putting it down he was halfway through it. Bao drank his tea and watched the house special come round twice more. Wu took the third bowl in both hands and set it down empty. He laid one hand on his belly, and the empty bowl sat in front of it like a lid the wrong size.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-a51c1e4119d90e06",
+      "markdown": "\"You can't get good pork in every harbour,\" said Wu. He wiped his moustache and put his feather back in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-9a2b968db4606eaf",
+      "markdown": "\"That's fish balls,\" said Tang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-351ea01128a2a4af",
+      "markdown": "From underneath the bronze rim, the colour went out of Wu's face. He looked straight down into the bowl. A small round bit he'd missed bobbed up in the broth and touched the side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-67c8a89c9635a5f4",
+      "markdown": "Wu pushed the bowl away with one finger. Bao ate the last fish ball.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch74-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch74-prose-fc035428a2046983",
+      "markdown": "*Tok*, on the post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-e1015bd93ea0220d",
+      "markdown": "The coat stood still in the shade. Nothing else did. The bun sent a wave through the Long Rope. It rocked the oil cup and moved the flaps of the awning. The bottom of the long grey sharkskin coat hung straight down. Under it a dark wooden leg had a new line of tide marks that Bao could just see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-ad0a6865e6f1b7eb",
+      "markdown": "\"Good afternoon, Inspector,\" said Bao. He still had the spoon in his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-176981525a228c22",
+      "markdown": "Inspector Mu Hanshi looked at the spoon. His eyes went up to the scarf and the gold seam and back down to the hook on Bao's left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-124a78bf6db3fd8b",
+      "markdown": "\"Jin Bao,\" said Mu. He tipped his head no further than the width of a fingernail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-19511f2847b15b07",
+      "markdown": "Bao stood up. The shore lead on his ankle tapped the leg of the serving plank. Mu looked there too. For a breath Bao was sure he'd open the ledger on the chain and write all the way down a page.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-99b374f25d2838a0",
+      "markdown": "Mu went past him to Wu. He gave the Captain a paper by hand. It had the same number as the gull's copy. Below that was a blank place for Wu's thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-8455878002549d4f",
+      "markdown": "\"Noon the day after tomorrow,\" said Mu. \"The Hall's ledge. Bring the boat and the thing on the paper.\" He raised his eyes to where the water curved over the roof of the stall. \"If it will come.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-ee80442248d02624",
+      "markdown": "The noise out in the harbour thinned. A man pulled his legs in through the window of a house that usually had them both hanging out. The betting girl put her hat down on her knees. Beyond the Post Rock, forty white ships let their anchors go up into the sea, their anchor lines unwinding like white thread.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-05a68755b23e36b3",
+      "markdown": "At the Hall's steps a white sleeve reached out. A woman with a cloth over her face took the offered hand and set one slipper down on Ladder Town.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-5123ad4c6eee1b44",
+      "markdown": "Mu had his brush ready for the Captain's thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch74-prose-1ab59cd1fc8686ad",
+      "markdown": "\"The one making the claim is on time,\" said Mu. \"I suggest you be too.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch74",
+  "number": 74,
+  "title": "The Widow's Slate"
+}

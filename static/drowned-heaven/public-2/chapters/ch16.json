@@ -1,0 +1,435 @@
+{
+  "blocks": [
+    {
+      "alt": "With both feet safe on the honey bone, Wu ties a strip from his purple hem around Xiaoqing’s slipping red gauntlet.",
+      "assetId": "5dc1a4c210b997398dee63720e42eef23ba3903b05f8e53a1d2d2609ae70ceab",
+      "id": "ch16-image-ca4a05d175edaf8c",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch16-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch16-prose-e2327913f250b621",
+      "markdown": "The first man came round the rib with his sword ahead of him. The sword was broken halfway down. He went past Bao, over the Lip and into a stack of empty duck cages so gently that only the top one came off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-1826d1be704ee5ec",
+      "markdown": "\"Next,\" said a girl outside the bone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-c7f7f9a82ae0ce11",
+      "markdown": "There was a line of them. Nine people had put their marks on a strip of bark on the rail of her small boat. The man in the duck cages had been the first. The last was folding up his good cloth belt and asking a friend to look after it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-76a438273a4f17fc-2",
+      "markdown": "Bao stayed by the rail of the *Turtle*. From there he could see Wu standing safe in moonlee at the inside landing. Yao's rope ran over the bone at the Lip. Just outside it was the ledge where a fighter could plant a foot to push off. When a fighter went farther out there was only open water and a great deal of it. A man came back inside with half his spear and complained.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-b98101fc74638fe6",
+      "markdown": "\"Outside is outside,\" Auntie Out told him from the top of the stair. \"If you wanted a whole spear you should have brought it past my sister.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-dc8e6d782876a68e",
+      "markdown": "The girl was short. She had freckles and a red braid down the back of her head. The sides were shaved so close that Bao could see where the hair changed direction above her ears. Her shiny armour was coral-red and two sizes too big. Every strap was on the last hole.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-85d7749b4ba33845",
+      "markdown": "*Thirty starlit pebbles,* thought Bao. *Twenty if you only count the part she uses.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-41319420494b2c04",
+      "markdown": "By the time he had added the hand guards, she had put the ninth man flat against the rib. His friend was still folding the cloth belt. She took a hard strip from her belt and drew it across the bottom of her sword nine times. At the last mark, a little coral bud came open halfway down the blade. The whole thing was a small red tree, all forks, with a cutting edge on every twig.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-9e6dac716d16de24",
+      "markdown": "\"Sixty-two,\" she said. She laughed. It sounded like a kettle starting to boil.",
+      "type": "prose"
+    },
+    {
+      "alt": "Beyond the honey bone a short, freckled girl with a red braid and oversized coral armour holds a living branched sword, while nine defeated challengers collect themselves behind her.",
+      "assetId": "02b915f75b54581f58f41e9bd4306d87a247ad366ad30cc35f79eb184a933d19",
+      "id": "ch16-image-cb0d254aa7ce23a7",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch16-prose-40c424a07ff66e34",
+      "markdown": "Bao went to the Lip to get the rope. His knee had a good view of the girl in armour. He let it wobble as he came up and coughed into his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-424caf253e550af8",
+      "markdown": "\"You've got a mouth full of water?\" she said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-04d20dd17be37308",
+      "markdown": "\"First-step Breath-Holding, senior sister,\" said Bao. \"Forgive me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-d5bfbf1e2730400a",
+      "markdown": "\"You're lying with your feet,\" said the girl. \"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-c990f254b70d0eb7",
+      "markdown": "Bao put one foot back and stumbled over the heel of the other. He had the rope between his first two fingers. One good pull and he could roll round the side of the boat. \"Please don't hit me. I bruise.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-0520cbc0064e0c18",
+      "markdown": "A little twig of coral stopped a finger from his nose. He could see something move inside its fresh bud.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-39e7585fe727433d",
+      "markdown": "\"Finished?\" said the girl. Bao looked up. She still had the twig against his nose. \"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-a7f4073b42730479",
+      "markdown": "\"No, thank you,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-36de20d03243868c",
+      "markdown": "\"And the first one?\" said the girl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-c3c3831682f3ef33",
+      "markdown": "\"No, thank you, senior sister,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-85efa974f998d380",
+      "markdown": "She put her sword on her shoulder. \"Yun Xiaoqing. If you ever go to the Dry Heights you'll need the name.\" She had a roll of red paper in a long case tied to her back. She tipped her head toward it. \"Notice for the Red Tide Trials. They told me somebody was killing stars as well. I thought I'd stay and kill him back.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-3476572158727f1e",
+      "markdown": "\"You arrived last night,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-dfea953918648482",
+      "markdown": "\"Night before. I slept until there was somebody to fight.\" She raised her left hand to point at the line of dark water. A strap let go. The hand guard slid down to the tips of two fingers and hung.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-00b6f0a94def8764",
+      "markdown": "A jingle came up behind Bao. Wu set one bare foot on the bone, well inside the edge, and tore a length of purple silk from the bottom of his robe. He waved the girl over. She put her hand through the Lip toward him, and he tied the hand guard to the outside of her wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-f0d2e3b0fc32a8a4",
+      "markdown": "\"On the account,\" said Wu, and patted the knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-254555fd5bfe6e19",
+      "markdown": "\"Whose account?\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-8bf2190d99b7af60",
+      "markdown": "Bao had found the rope and was winding it up. \"Could you beat a man without seeing him?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-0c022658700254cc",
+      "markdown": "\"You point me where he comes from and I'll see enough.\" She gave the hand guard a shake and set her sword arm out again. A little flag of purple flew beside the red and she did not look at it once.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch16-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch16-prose-d07269b4bb96d316",
+      "markdown": "A small grey boat rose into the Upper Harbour back end first. It was narrow and had a silver seal on the front, and it came upright with hardly a wobble. Bao could have got off the landing a dozen ways. All the ways that led anywhere were already in front of the man in the small boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-cd52339e157a3b4f",
+      "markdown": "Inspector Mu stepped out. Boats bobbed on both sides of him. A man passing soup from one deck to another had both elbows up to try to keep his bowl level. Inspector Mu hung level with the landing, hands behind his back, his long grey coat straight to the ankle. His right leg had one tide-mark above the bone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-b6daef2a885ea3e0",
+      "markdown": "\"Wu Gao,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-d8df84028ef9561f",
+      "markdown": "Wu stood up. He gave Bao the rope in a tangle that took both hands to take.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-002b77015953efe9",
+      "markdown": "\"Inspector. What brings you—\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-22769d71a043760d",
+      "markdown": "\"One starlit pebble,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-d5ad0dec1df4159a",
+      "markdown": "\"It's all in goods just now,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-1ba2e9c51d1d976a",
+      "markdown": "Mu looked at the goods under the net. The door had one hinge on it and the small remaining foot of the lion stuck out over the back of the *Turtle*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-ba5737f32eaec00c",
+      "markdown": "\"The Hall accepts payment in spirit stone,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-546027434d2b9c3a",
+      "markdown": "\"Of course,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-e84411559138f95e",
+      "markdown": "The Inspector had already looked at Bao's left hand. He looked at the collar. Bao felt for the fishing line holding it shut and found the knot exactly where he had left it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-0369716357aaddfe",
+      "markdown": "They went down to the gate together. At three paces from Auntie In the Inspector's brush lifted out of its case. His silver seal came off its ring with a dry little pop. The book gave one shake on its chain and stopped. The fish bone in his knot of hair did not so much as turn.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-e76d725c96b654bf",
+      "markdown": "\"It's a new seal,\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-f4b85d6cccb82dea",
+      "markdown": "\"It is,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-fb19fd0351743454",
+      "markdown": "\"Do you want to count it again when you come out?\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-d39f2d7ca34a9cf7",
+      "markdown": "\"I will count it once before I come out,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-d3b6da69613116e4",
+      "markdown": "She set it at the top of the other silver things, with the face showing. Bao wondered whether it made a difference to Auntie In whose face was on the thing the seal belonged to. She had put a white button next to it to keep the brush from banging on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-0884f334092188a5",
+      "markdown": "\"Can he—\" began Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-01964042031ecfd6-2",
+      "markdown": "\"The Hall cannot arrest inside the bones,\" said Mu. Mu put his nail beside the line with Wu's name on it. He had brought a second, thinner book as well, tucked flat into his coat. Bao had seen his name on one that size. \"The debt can be paid anywhere.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-3c66e836cb3d121c",
+      "markdown": "He went down three steps and stopped. From there he had a view of the Lane and a line through the gate to the *Turtle*. He took a spare brush from a loop inside the book and looked at the writing end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-967ae20446aeed08",
+      "markdown": "\"Where'd you get the girl, Jin Bao?\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-5c8f096b343d3d58",
+      "markdown": "\"She came with a sword, Inspector,\" said Bao. \"I don't think she's ours.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-565fd6f6b32db9d3",
+      "markdown": "Mu set the brush against the edge of his sleeve, tried it for spring and put it away. From then on they could see one another whenever Bao crossed between the boat and the stall. He crossed as rarely as possible.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-1316ad781bb9e3ea",
+      "markdown": "Yao called him back to the Lip at the hour when the lanterns began to shine brighter than the blue daylight. A man at a Kite Stall outside the bone had hung a row of little bronze teapots on strings. They rode above their counter like kites at a fair. His money sat on the bottom of a bowl. Bao knew what the palest pot would buy on the Coast. He was trying to see whether the handle on the next one was solid when the seller reached up and lit a lamp.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch16-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch16-prose-063693173ff5b447",
+      "markdown": "Something grey landed on it. It was as big as the seller's hand when it opened its wings. The flame went into it the way tea goes into a sponge. It left a little curl of smoke and a wick so cold that the seller put his finger on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-918f6af0f8dc7776",
+      "markdown": "The wings lit gold for a breath. The thing turned and went for the brightest thing near.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-eb98f8fa5b264acf",
+      "markdown": "It came at Bao's throat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-45f87214be2b9de4-2",
+      "markdown": "He put a shoulder up and caught a teapot string, but the moth went under his shoulder. The collar slid. Two little feet reached out ahead of its wings. Its grey mouth was sharp like the point of a pen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-a12ec9346d40fd16",
+      "markdown": "Red coral flashed across the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-3f9601eddf345032-2",
+      "markdown": "Half a moth slapped his neck. The other half twisted away with a broken string and three teapots. The seller reached for them, first with his bowl and then with his hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-2c47a640c0b45867",
+      "markdown": "Xiaoqing let her blade sink on its cord and took the part of the moth still on Bao off him by one wing. The tip of a new coral point put a line of gold in the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-7c0a9789288e9224",
+      "markdown": "\"That's one you owe me,\" said Xiaoqing. She gave him a look at the marks. \"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-0c8d9833d66eee0d",
+      "markdown": "\"No, thank you,\" said Bao. His knees really did buckle that time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-e1e24feeabcb60f5-2",
+      "markdown": "A second moth came from under the teapot counter and fluttered up toward an old paper lotus tied past the stall. The flame in the lotus stood straight and turned to it. The moth folded both wings and went down. Bao watched it make two tries at different heights and stop at the same place both times. Beyond the edge of the lotus's light it opened its wings again and flew along the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-1e20d3f4fcdbd769-2",
+      "markdown": "\"A lit one looks back,\" said Yao, holding out a covered shell for the seller's new wick. \"They won't cross where it can see them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-b34e3b7e6e2d0baf",
+      "markdown": "Fen's soup-skiff was pushing off from the Lip. Yao took a covered catch-shell from her belt and leaned out over the water to hang it under the boat. When she took her hand away, Bao could see a dark stain round the hook where oil had run down it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-2f41800967098c2f",
+      "markdown": "Bao pulled his collar up. He could still feel the little feet where they had touched the cloth.",
+      "type": "prose"
+    },
+    {
+      "alt": "A dark wick in a stall lamp, a broad grey moth wing glowing faintly gold, and branched red coral drifting among the strings of rising bronze teapots.",
+      "assetId": "94468861fd9c523385950643fada6c091fdbc61cbd4a7bffb152b55c05ecf4c5",
+      "id": "ch16-image-eef24337a531ad17",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch16-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch16-prose-861cde57a99fe5f1",
+      "markdown": "By the green hour he was out on the dark side of the Necklace. Xiaoqing took the end nearest the bone. Hu held the line off the lowest rib and Bao watched the middle. A little stone weight hung at his wrist. It had a hole in it. As long as he kept one finger against the hole he knew where home was without looking. He had the quilt again. He could feel the sea through it. The weight kept growing even when everything he could see stayed still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-f15fd322a6a51e8c",
+      "markdown": "He had counted the stars along the way. Under three hundred, counting the broken places he could still make out. One paper peach was the size of a child's fist and one boot lantern could have held a man as big as Wu. The lights had looked very close together from the deck. Even the two closest lights he'd passed were farther apart than the ends of the Long Rope in Ladder Town.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-21e36682ba012bf8",
+      "markdown": "The green began low in the south. It did not brighten the dark row they were watching. It went sideways from left to right, with something like glowing weed inside. For a long time he could see the shape of the light without finding either edge. Jade Lantern passed at that distance every night and never came nearer. Children on the Coast bowed when a moon went by. Bao bent his head out of a habit he had thought he had lost.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-1ee7e9e3318de7f5",
+      "markdown": "Mantou was already a dumpling. It had left off humming and made a cold hard lump in the bend of his arm.",
+      "type": "prose"
+    },
+    {
+      "alt": "Far beyond the lantern Necklace a pale green glow shaped like a whale travels along the southern water, with lit strands like weed inside it.",
+      "assetId": "49ed3a61eef9bc127759f17b13498ec719b3cbf4df86857d8e9aeb84d8e5a500",
+      "id": "ch16-image-3286db25427e049a",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch16-prose-1c3fbdf95bc6d76e",
+      "markdown": "Behind him, three hundred paces away on the side of the Necklace toward the Chine, a light blinked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-bb573d3618a4c388",
+      "markdown": "Bao turned. There had been a small bridge with a high curve at that end, with a paper rail and four tiny knobs. He had counted it twice because it looked like two lights when you came at it from the same height. It went out between his first look and his second.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-c85dd23dd7e2e25b",
+      "markdown": "He pulled on the rope to go up. The grey shape was already clear of the line. It sank up past the little peach and the boot and picked up speed. At that height his nails would be grey down to the skin at the bottom before he laid a hand on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-f53474f1c8946fc8",
+      "markdown": "The Emperor had his hand off the sword handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-78dacfe875e8cad7",
+      "markdown": "\"The Minister of Bridges,\" said the Emperor. \"He built Us a bridge of kites when We were six. It did not hold. He said that was not the point of it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-10a0df69ccaef0ee",
+      "markdown": "Bao looked for the man who had done it. No lamp moved in the spaces between the lit ones. No diver with tiles went up after the bridge. In the blue below it he could see all the way back to Auntie In's post. Past that he could see down through the bowl to an open doorway where a boy was passing out bowls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-abf9ae042409c007",
+      "markdown": "He pulled twice on the line for Hu. Xiaoqing moved toward him, following his eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch16-prose-17cc41cbcb636a36",
+      "markdown": "\"He's inside,\" said Bao. \"He's eating supper in there with everyone else.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch16",
+  "number": 16,
+  "title": "Duel Me"
+}

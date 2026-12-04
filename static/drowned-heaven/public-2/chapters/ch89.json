@@ -1,0 +1,327 @@
+{
+  "blocks": [
+    {
+      "alt": "Wu lands cross-legged on the Turtle with both hands on his cauldron hat and one plume still trembling.",
+      "assetId": "8fcad5ad9a461d73e6237f577ee8643c6322ec208fe684eab8ed225c2389426a",
+      "id": "ch89-image-28d4922c3fc9b0ab",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch89-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch89-prose-845f1ef3e216674c",
+      "markdown": "The wind took the small boat first. It went past Bao with the bow seat coming round and the bow rope flying behind it. Where it had come from there was pearl all the way up. Where it went there was a small round opening, and through it, for one breath, the Star and the palace.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-df4cc985c6b72b79",
+      "markdown": "Bao had his old hook through the moon's saddle-ring. He had got it in by feel and the pin had shut as the rope came tight at his waist. He had once hung from a roof beam with his whole weight on that bend of bronze and no idea what it had been made for. He could feel it fitting now, turn by turn, the way it fitted the animal that was coming out behind him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-50a65373509d9bd5",
+      "markdown": "The Captain went after the small boat, feathers first. His knees came past Bao's nose, then his six tokens, then the Cauldron. The inside of it was empty. The wind spread his moustache out along the two sides of his face. He still had both hands on the hat when the hole took him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-5c0b8ac9f90420ee",
+      "markdown": "Pei went up as straight as a rope pulled tight. His robe was over his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-7209e95ff02fbf35",
+      "markdown": "Then the lights came. They streamed past Bao to the opening, with room to go two or three side by side until the first of the hill-sized ones came by. He watched the amber follow the bend in the white wall. The blue-white came so close that cold ran all the way round his collar. The grey passed the red. A piece of green slipped between them. Then they were all out under the palace. They went west over the small boat, the Cauldron and all Bao could still see of Pei, his two legs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-e26c9768f21aa3f9",
+      "markdown": "Bao came last. The black rope ran along his arm. The saddle-hook lay behind his shoulder. The brow under him was bigger than any piece of land he'd ever stood on. It would not fit through the blowhole. He had enough time to see that and to put his chin down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-61d8b1d725f5e6db",
+      "markdown": "The brow came through. Its shelter swept west with it. Under the amber ribs the hanging bell ropes went slack as the first crews pushed off. By the time the brow reached the crane, Tang was back under her awning with her ladle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-e8284805e98203a6",
+      "markdown": "One moment there were white edges on both sides of him. The next he could see the whole Mirror and the palace where the cracks met. A li to the west was the *Turtle*, her crane out over the back. Xiaoqing had come up off the stool. She had the winch in both hands. Each time she leaned back on her heels, more rope came in. Bao loosened the turn at his waist so it would leave him free of the ship. In the time it took him to do that the brow had swept him along as far as the end of the crane.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch89-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch89-prose-4a6f62c0dd7feaec",
+      "markdown": "Wu landed on the deck from a great height. He arrived sitting, cross-legged, with both hands on the Cauldron, just as Bao had seen him leave the old rock in the Hall of Ten Tides. The feathers stood straight up. One of them shook for a little while after he stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-7cdac55033c8b362",
+      "markdown": "\"Exactly as I planned,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-12aa833d6af9612f",
+      "markdown": "Under Bao something closed an eyelid. It took the seawater with it. The wind caught the Cauldron at the ladle hook and lifted it out of the Captain's hands. The grey band, the gull feather and both tall feathers went over the side with the hat. They were gone in the dark before anyone could reach them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-52e7e39bae4226f8",
+      "markdown": "Bao's heart shone on Xiaoqing when she let go of the winch. Her braid was out to one side. She had not looked down once. Her eyes were on a spark in all those thousands of sparks, going up beyond the end of the crane.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-00314202967c3594",
+      "markdown": "\"DUEL ME,\" Xiaoqing yelled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-3f7ea1d94e5520d4",
+      "markdown": "The spark took the shape of a woman whose laugh Bao could just about hear. Xiaoqing put the end of the line in his hand without changing where she stood.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-8c710ccb0fb0b858",
+      "markdown": "\"She shone through,\" Xiaoqing said. \"The whole side of her. I saw the braid.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-b64541d9808aed5b",
+      "markdown": "Bao freed the line. He handed it back to her and got both hands on the brow-ring.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch89-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch89-prose-b6f2afad8fc0f452",
+      "markdown": "The Tenth Moon lifted its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-bf2d4e9b9793f587",
+      "markdown": "The Great Lamps had been hills wherever they lit the water. Now they lay like beads on its brow. A river ran out between two of them and ran past a group of trees. The pale dust on their tops was rain. The river had the sound of something he could have followed all morning and still not come to the end of. Above it the glass showed a second river going the other way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-202debf8eadc17d1",
+      "markdown": "Bao looked for the edge of his hand in the light and could see every ridge of it. It was the white of the shell under his bare arm, and then there were all the colours in it at once. The seven pieces were home. He could find the place inside where Jade Lantern's own light had been since the Hush. It was the only part of what the green moon had given that did not shine back at him from the open water. The jewels of light ahead had their faces free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-b034cf243a6a9098",
+      "markdown": "All the way from the open east to the Wreck in the west, the Mirror was lit. He saw his own small copy in the glass at the brow-ring. On the other side of him he saw a long row of roofs and islands below the bell crews. They hung from their ropes in the shelter of the moon. What he had been able to see only a little at a time, lamp by lamp, was one whole place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-34ee25763d733830",
+      "markdown": "Below it, in the middle of the open water, Hollow Pearl hung white as an empty shell. There was no gold left. Bao could see the rise of her head and the place where the blowhole closed, and the smooth stretch of her side. She was the size of a moon one could see whole. For as long as he looked at her the eye on this side stayed open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-68301e4f0e466e66",
+      "markdown": "She said nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-2b34909ce14eca89",
+      "markdown": "A boat with no weights to hold it up fell home because of the breath in it. He had watched Wu go that way in the Tideways. Hollow Pearl began to sink just as slowly, out of the big moon's light. He had known her from a li away while she slept. Now when she had gone a little distance she was as white and quiet as a bubble that would not break.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-176a25660f680204",
+      "markdown": "The Tenth Moon hummed five notes down to her. Bao heard them go soft below the bridges. He waited. There was no note coming back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-f7e13d04976eeb85",
+      "markdown": "With the rope off his waist he could reach the long page. He held it against the ring and wrote beside her name, *one no, given in full*. It took him two tries to get the line through it. There was no new name to write where that one had been. He folded the page while he could still see her, a little farther down than the last of the roofs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch89-prose-53a54c18e4df2c0b",
+      "markdown": "\"Now, rider,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-b38bd98662f3e513",
+      "markdown": "Bao closed his fingers round the hook. The old gong was quiet. There was a quarter of the lamp and he could see all the way through it. He had never heard the Emperor call another man rider. It was hard to think about that with the whole weight of the Wreck out in front of him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-9f0679025c5a94b0",
+      "markdown": "He wanted the palace, from the little end where there was room for a noodle stall to the far end where the roots were cut bare. He wanted the bridges between them to come as far and as fast as the islands did. He wanted the rest besides, and felt the Tenth Moon waiting until he had got to the end of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-1128cfa742d87cf7",
+      "markdown": "He let his hand open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-d539200ec7c68bab",
+      "markdown": "The glow opened with it. One island moved along the edge of the light exactly as it had moved when the men on the ropes had spent half a day untying it. Then it went in. The jade roofs showed through the side. The next island came past it and lay where the bridge between them drew it, with the lilies still hanging over the water in their pots. The Hall of Ten Tides went in with everything above it and below it. The Saddle Court went after. The lanterns that had once fallen from the Court hung inside the light. The tallymen had counted twenty-seven thousand with the rest now gathered in. Every face stayed the same. The other lights streamed in on their own, from the Third Legion to the smallest spark from inside Hollow Pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-9cbc3a84b63092f2",
+      "markdown": "The Great Lamps went softly white at the edges and came within the glow. It took all three hundred boats and the place where two long ropes crossed. It took a carpenter still holding one end of a plank, and Widow Tang's old red awning. A thin trail of ginger steam stood out inside the light for as far as Bao could see. It kept all its curls when the noon pot came after it.",
+      "type": "prose"
+    },
+    {
+      "alt": "An immense rainbow-sheened moon-whale carrying upside-down jade islands and bridges, three hundred tiny junks and thousands of living lights in its transparent glow",
+      "assetId": "9805366ec323ecb7bd2f652b3dbb1e005914711ecfd8af40eba2115cf10383b6",
+      "id": "ch89-image-91f4c5fa86c9413c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch89-prose-21c71052d571e34c",
+      "markdown": "Bao wanted it one length higher. The moon came up with every roof and boat inside it. Under the Star the bell boats found themselves level with the edge of the roof. The palace still stood driven into the glass, roots down and mouths of the bells up. At the closest bell, the gap between its rim and the crack beside it was just wide enough for his thumb.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch89-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch89-prose-1c6d9a0aca57ed79",
+      "markdown": "On the Deep Stage, Song Yuelin raised both arms. Four hundred sleeves went off at once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-7f181a0ea4d37a72",
+      "markdown": "Widow Tang drew back a ladle with both hands and struck the bell above her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-41a52789d5d5eb7d",
+      "markdown": "The Tide Twins shared a stick, with one hand each along it and the other hands shut tight on each other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-77573b1b0865fa56",
+      "markdown": "On the long bell rope, forty children leaned back all at once. Auntie Ruan had the knot at the end. Their feet left the deck one after another down the line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-7ca83c05b95dcb8d",
+      "markdown": "Mu Hanshi wrote down the time. He lifted his paddle to the rim and gave the flat of it one clean blow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-a5658e88b56f888f",
+      "markdown": "The lion-dog struck with its head. Its mane went into the bronze up to the first row of curls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-a786370ae803ecc5",
+      "markdown": "At the eleventh bell Bowl-Master Ke brought his mallet up and let it fall once. He listened to it ring along the edge of the roof.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-5a4eb2837b889fcd",
+      "markdown": "\"Hear that, Old Peng?\" said Ke. \"One glint. You can keep the mallet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-533d0454f6962481",
+      "markdown": "The other bells swung. All sixteen blows had landed so close together Bao could feel them as one through the bronze on his head. The ring took hold in the glass. Inside the old tips of the Star, each white fork split again. The black glass beyond the tips still showed the boats whole. There were nine thousand faces looking straight up at nine thousand faces.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-f2a6613bab164556",
+      "markdown": "Bao waited for the glass to fall to pieces the way it had in Old Tong's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-4c40f3991a0ef69e",
+      "markdown": "The white went out of the cracks. The lid held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-ddfacd2e142e7ffe",
+      "markdown": "At the far corner of the roof one bell had not moved. It was barely bigger than a teapot. Ruo had taken her red slip to it. She tucked a corner of the slip into the loop at the rim. Bao remembered the line of lamps outside the gate and Deng's white glove on the rope. Now Ruo stood there barehanded with a mallet. She shifted her grip on the handle and waited for his word.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-7daea4babbfeaa4d",
+      "markdown": "\"We said it must never be rung,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-70d8cd6b0d035da3",
+      "markdown": "Bao looked from the glass to the bell. The little red slip lay flat against the bronze, the same colour as the warning he’d unfolded five years ago.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-cc9f7d0fdd336a78",
+      "markdown": "\"I know,\" said Bao. \"Why?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-582f95d7d3c23fee",
+      "markdown": "\"We do not remember,\" said the Emperor. He was looking at Ruo now too. \"We think We were afraid of what would come out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-4588c829ff0f689e",
+      "markdown": "Bao was standing high enough on the brow to see the side of the bell that had gone almost into the glass on the day it struck. He slid his hand along the rim of the saddle-ring until he could get his whole arm free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-c3873faf290fbaaf",
+      "markdown": "\"That one,\" Bao called to Ruo.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-9edc1ec3139f8155",
+      "markdown": "She rang it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch89-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch89-prose-274cf3dbd3bcee85",
+      "markdown": "The black went white from the bell outward. It went as quickly as a skin of ice goes over water between two banks. For one breath the Mirror still showed the boats and faces. For half the next breath, a million little pieces of glass each showed their own picture. They went neither down nor up. They were sand. They ran past the edges of the palace. From one end of the Star to the other, Bao could see nothing behind them.",
+      "type": "prose"
+    },
+    {
+      "alt": "A woman with a mallet and a teapot-sized bronze bell with a red slip at the far corner of an eave, beside a li-wide opening where the black glass has fallen to sand",
+      "assetId": "389c2a698f38b1d07273dc5e219b9278cc1dd7f69cae543c71d07634ed880c7a",
+      "id": "ch89-image-3821eb2535af5ddf",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch89-prose-e10b4a26be9c4259",
+      "markdown": "He tilted his head farther back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch89-prose-849d3bbb02cc6209",
+      "markdown": "There was no ceiling.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch89",
+  "number": 89,
+  "title": "The Far Corner"
+}

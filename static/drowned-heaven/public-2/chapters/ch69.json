@@ -1,0 +1,321 @@
+{
+  "blocks": [
+    {
+      "alt": "Seated on jade with crossed ankles, Bao receives the broken helmet from a little whale that settles on his feet.",
+      "assetId": "cea66f0b5183061ba9ebf1afddbba4b3698e35c7e1a05995952c3e709e80e018",
+      "id": "ch69-image-b3d99c4bb8225fa1",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch69-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch69-prose-6c155c06e6481be0",
+      "markdown": "Bao stopped in the big doorway with one foot over the low beam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-8aa75d54e6271bf1",
+      "markdown": "The calf had gone in while he was away. It had swum up to the ceiling and now lay on the grey rock, barely as big as it had been the day it hatched. The long ribbon trailed over the side. Its nose was against the helmet. Beside it sat Wu with his feathers fallen over his face. His hands lay palm up on his knees, and one thumb moved a little with every breath he took. The slippers were still set out in front of the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-bd98b23dd7003555",
+      "markdown": "On the jade floor, Bao stood with Deng beside the Chamberlain. No one had pulled in the line from the crane. Its loose end ran through the red light of the first pillar. Bao went there and wound it twice round his hand. He let only a little light show around his body. He'd done the same on the Whale Roads to hide what he could do. Deng had got a look at the back of his neck while sewing. The Chamberlain only saw the thin shining edge of a Current-Soul as Bao went hand over hand toward the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-085bec5f25f72176",
+      "markdown": "The calf went on humming. Bao stopped when his face was level with its nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-36397dfc2f482bc9",
+      "markdown": "Through the web of cracks he could see the Emperor on his knees. His forehead was against the inside of the glass in the place where the bun had touched it. There was no sword at his hip and his hands lay flat in front of him. His head did not move at the first four notes. At the fifth, just where the tune used to break off, he shut his eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-6ad4920552043e5a",
+      "markdown": "The calf began again, and gave him the fifth again. Bao could hear the man who had taught it to the calf. In the old room with the chains, a piece of the tune had come out of his mouth. He hadn't known how it got there. He could hear how the last note must have sounded the first time. It had the end of the day in it. Back then there had been someone to finish the tune for.",
+      "type": "prose"
+    },
+    {
+      "alt": "A colourless whale calf on a rough grey throne with its nose against a web-cracked faceplate, a kneeling emperor's brow touching the glass from inside, and a broad captain asleep beside them with plumes over his face",
+      "assetId": "998ae1999334426216d3791ac031e2c3c4d08132290626e0c7e9a60ec32ee48a",
+      "id": "ch69-image-62e632d53cc25aed",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch69-prose-53c79ee28cb50118",
+      "markdown": "Bao stayed at the side of the rock. The calf slid its head back and looked at the forehead through the glass. It put its lip against the bronze band, just where the curve of the old hook began. A little farther and the hook was in its mouth. It took the helmet the way it had taken a piece of thick cloth with a pattern on the day it first saw it. The bronze turned and went down crown first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-e5d3697560a07284",
+      "markdown": "When the helmet lifted, Bao caught the warm pin against the stone. He put it in his dinner pocket beside the green-glint pearl and let the rope go through his arms. The jade floor came up to him. He landed sitting with one ankle over the other. The calf came in beside his right shoulder. It set the helmet in his lap as carefully as a dog bringing back a shoe and sat on his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-b8491e4cce0ca7d2",
+      "markdown": "It kept its eyes on the glass. Bao could feel heat coming through it into his coat where he held it. He waited a while before he moved either hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch69-prose-96c7e1b776e5fb18",
+      "markdown": "The Chamberlain's staff brushed the jade. Bao looked up. The Chamberlain had come a pace nearer on the floor. Pei and Xiaoqing stood inside the doors with Deng. Wu, on the ceiling, pushed a feather out of his eye with one finger. The calf kept its place on Bao's feet, well within a hundred paces of Wu, and the helmet kept its place in Bao's lap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-e34a6b271e844acf",
+      "markdown": "\"THE MISSING LEAF WAS KEPT WITH THE RULES FOR WHO GOES FIRST,\" said the Chamberlain. It had the Register open. At the back of it, against the back of the book, was a bronze leaf with one bright edge where a hinge had started to form. \"WHAT'S WRITTEN HERE CHANGES WHO GOES FIRST.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-8c3c954a725a04a1",
+      "markdown": "Bao knew the place by the back of the book. He had watched the tallyman put the uncle's leaf there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-c8a30b877c2ef536",
+      "markdown": "It set the point of a claw under the first line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-d37376993bfc80d7",
+      "markdown": "\"THE EMPEROR WENT DOWN AMONG THE NINE WHEN THEY WERE DONE,\" read the Chamberlain. \"ALONE. HE BROUGHT UP ONE LIGHT THE SIZE OF A SEED. HE HAD IT SEALED IN PEARL AND SENT TO LORD ZHONG, UNDER SEVENTEEN BELLS, AND ORDERED THAT NO ONE TOUCH THE SEVENTEENTH.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-e680e5a0655d0a57",
+      "markdown": "Bao remembered the calf sniffing around the cup in the room for melting metal. With the bronze over the wick it hadn't been able to smell a thing. He looked down at it on his feet. In the Palace it had fitted in the bend of his elbow, warm and steaming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-42df70a5478538a0",
+      "markdown": "\"HE THEN ORDERED: LET NO ONE IN WHO ASKS IN OUR NAME,\" read the Chamberlain. \"BY HIS OWN ORDER THE RIDER’S TITLE WAS TAKEN AWAY. HE WORE THE HELMET WHEN HE WENT DOWN WITH HIS ARMIES. THE PIN REMAINED AT COURT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-b690d1177d608b19",
+      "markdown": "There was room for one more entry on the leaf. The Chamberlain moved a finger to it without looking up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-0b342793b3a5865f",
+      "markdown": "\"ALL THE WORDS HE FEARED ARE WRITTEN HERE,\" read the Chamberlain. \"THE TENTH SHALL SWALLOW HEAVEN, AND HEAVEN SHALL SEE THE SUN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-9d03d53de0132a0e",
+      "markdown": "Bao put the helmet on, cold rim first. The water had all gone out. The face of the man inside stood in pieces across the jade. His lips moved.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-702972556f022bd0",
+      "markdown": "\"We never heard a second half,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-a360235a3eaa68cc",
+      "markdown": "\"He never heard the second half,\" Bao told the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-5b6a54aaee363f9b",
+      "markdown": "\"IT WAS NOT READ TO YOU,\" said the Chamberlain, tipping its head to the helmet. \"SOMEONE CUT THE MINISTER OF SEALS OFF.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch69-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch69-prose-4a9ce104808694b1",
+      "markdown": "\"The one with his eyebrows up here?\" Bao held a finger high above his own eyebrows. \"Surprised-looking?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-0c3f5ae60ccf7054",
+      "markdown": "\"YES, THAT IS HOW HE USED TO LOOK,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-3ff9c5361f3d2051",
+      "markdown": "The Captain pulled the General forward on his head to get his feathers out of his eyes. Bao had a look at the nearest set of brows he knew and found that the Minister's still beat them by half a thumb.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch69-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch69-prose-fd68c34bc8a331fa",
+      "markdown": "The bun put its chin a little way across his ankle. He looked down to where the Emperor was kneeling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-61b2229ca175f700",
+      "markdown": "\"I can't let you off,\" said Bao. \"I have no right to.\" He nodded at the calf. \"It has. It did. That's that account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-e024683448547c24",
+      "markdown": "He took the helmet off and turned it over. The cracks reached right to the rim. He remembered what he had been offered for it once. Five glints, and it was worth less than that now if you held it where a dealer could see every line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-e9db4924334f9b04",
+      "markdown": "\"This one's mine,\" Bao told the glass. \"I'm a wreck diver. I make my living pulling things out of wrecks. I don't throw things away because they're broke.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-0dfb6c5fe7fc3357",
+      "markdown": "A drop crept out of the seam where bronze met glass and ran along his thumb. He set his forehead against the plate. He could hear the bottom of the man's breath in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-8711f9eedfa7baff",
+      "markdown": "\"Get up, Lan,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-fd521a457b8b063d",
+      "markdown": "The reflection lifted its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch69-prose-a55de76a9e9c5022",
+      "markdown": "Bao put the helmet down on the edge of the kitchen fireplace and drew the fire-door to the first notch. The open doors to the washing room were less than a hundred paces from the Saddle Court by the servants' passage. He had come through that way, with the calf padding close to the windows so Wu could come along the ceiling in its lee. The calf fitted through the little door and settled in a dish of warm stone beside Bao's foot. Xiaoqing and Pei stood on the floor by the fireplace with him. Deng had gone to the floor by the serving rack to lay out a ladle and a pair of tongs. On the ceiling Wu found a beam to put his slippers on. The only light came from the red kitchen lamps until Bao put a hand inside his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-4f5e0b0e485464c9",
+      "markdown": "Before the climb Bao had put one of his own starlit pebbles in the old hole in Hu’s pipe. He could feel it there now. He eased it out without scraping the side of the bowl and put the pipe away again. In the fireplace, in the space behind the iron door, the pebble sent out blue threads through the whole width of the old layers of ash.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-4158181748acdb47",
+      "markdown": "Bao opened the door another notch. Warm water went over his knuckles. He set the jade light-pot on two bricks in the blue. The inside of the pot went black before he had so much as taken his hand off the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-d0bdb3cfd538f77a",
+      "markdown": "\"Seal-bronze,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-222f0ef126773187",
+      "markdown": "Xiaoqing brought him one of the two bars of metal. He weighed it in his hand and set the whole of it into the pot. He could use the first pour to lock the loose plates together from the back, if he kept enough for a rim around the pin. He had hammered seal-bronze flat before and seen the dents draw together on the side he was trying to strike. The spot you wanted came to meet the hammer. That was the side he set facing the heat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-242a35722a52d145",
+      "markdown": "While it softened he felt for the dinner pocket. He laid the pin on the folded fireplace rag and took out the fourth pearl. In that light the glint in it looked green as a shoot of rice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-c140c927b873697c",
+      "markdown": "He took the old catch out of the empty hole for the pin with the point of his clam knife. The catch came out bent so far to one side that Bao could see it had been pulled that way in a hurry. He put a loop of wire in its place, with the part he meant to keep clear resting in the loop. Then he tipped the pearl into the dark pot. It rolled once on the surface of the bronze and went in. A green line ran round the edge of the pot and back on itself. When he put the lid on there was a place in the dark that kept shining.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-db381d3c488c4a15",
+      "markdown": "\"I need gold,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch69-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch69-prose-2e0d3f6d46cb7fd6",
+      "markdown": "Six tokens jingled at the ceiling beam. Wu had both hands at the bottom of his jacket. He took a mouthful of it, caught an end of cloud-thread with his teeth, and pulled. The first cloud came out stitch by stitch. For the second he had to get his chin nearly into his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-aa7bb600a0fcfe2c",
+      "markdown": "\"Fifty-five glints,\" said Wu through the threads. \"On the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-1b501126073af81e",
+      "markdown": "Bao held up the lid of the light-pot. One long gold thread came down on it. There was a pause upstairs and then another. Wu found the narrow clouds under his arm with the point of a fingernail and pulled those stitches out too. By the time he held out the whole small tangle, there were only pale shapes in plain purple where the gold had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-73efb09e064a0bed",
+      "markdown": "\"It was always too loud,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-caf4a86b24204a09",
+      "markdown": "The bun opened one eye beside the fireplace. The General stayed on the Captain's head.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch69-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch69-prose-b78d8443e71bc320",
+      "markdown": "Bao laid the gold in the pot. Deng had put the tongs close to his right hand. He took them up, and with his left pulled the little fire-door nearly shut till all the light was on the inside of the jade. The pot rocked when he lifted it. Something inside it rocked just after it. He waited until they rocked together. Then he turned his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-952d622c27f08109",
+      "markdown": "Seal-bronze went into the rim first. He gave it time to settle. He worked the extra bronze around behind the plates, where the rim could hold it all steady. He kept the clear spot for the pin. There was a small bright ridge there for it to turn against. He tried it cold with the clam knife and felt the corner catch. Then he took the pin up by the ring.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-261f1f17484b50f2",
+      "markdown": "It slid into place. He didn't even have to hit it. He gave it a quarter turn. He felt the bronze push back a little, then give. At his ankle two black eyes opened wide. The calf pushed itself up from its little stone dish. It turned its head slowly until it was looking straight at the helmet. Bao wondered how long it had been since it had last known to turn its head that way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-122c0c8d7a6aca9c",
+      "markdown": "The pot was still hot. Bao tipped it back the way a tea seller tips a pot to get the last of the clear tea out. A little stream of gold came out. It followed the line of green from the pearl down into the first crack. He followed it with his wrist. Before the gold set, he moved the pot to the next crack and the next. He held the helmet in the rag Deng had folded for him and turned it. He stopped over a line so thin he could have missed it and waited until the gold showed through it all the way to the edge.",
+      "type": "prose"
+    },
+    {
+      "alt": "At a great hearth lit by one blue pebble, a short diver with a faint shell sheen pours a fine gold thread from a blackened jade pot into the cracks of a bronze helmet, with a whale calf watching at his feet and a plumed captain holding loose gold threads on the ceiling",
+      "assetId": "12a1d83bff152cdb196c6092a6a9dbe4521ad38b2434998d127fd6130f28473f",
+      "id": "ch69-image-959b8f727141d400",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch69-prose-8b6c3257ef43a659",
+      "markdown": "Bao set the pot down. Every break was still there to see, bright through the glass, spreading out like rivers on a map. He turned the helmet until he could see where the lowest join met the new pin. The water around it held no bubbles. He put his thumb on the glass and felt one piece.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-b31e56fbc9e5f8c6",
+      "markdown": "The lamp in the helmet steadied. The Emperor put one hand up on the other side of the glass, just across from Bao's thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch69-prose-0b068d4f43e5ac38",
+      "markdown": "It came through.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch69",
+  "number": 69,
+  "title": "Get Up, Lan"
+}

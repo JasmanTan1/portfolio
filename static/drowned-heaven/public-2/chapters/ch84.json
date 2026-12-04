@@ -1,0 +1,398 @@
+{
+  "blocks": [
+    {
+      "alt": "Broker Mo tilts a lacquer box until its lid casts a shadow around something almost invisible.",
+      "assetId": "d69b17f37c7e85bc2d06abe5bbaf6c0fea802a94f74f9947587e2470b4a5fd15",
+      "id": "ch84-image-ce1f8c32cfe9eed8",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch84-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch84-prose-324ca75865e900f2",
+      "markdown": "The little silver sound shook a cup off its hook.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-c352d6a5704c60e1",
+      "markdown": "Bao caught the cup by the handle. Down where the Bell Road came up to the Underhang, something shivered across the dark. It picked out a hundred tiny junks. Their ribs and planks and the men aboard all stood out in silver. The sound reached him again and he felt the handle move in his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-2dea62ed316ccf3e",
+      "markdown": "Silver Bell stopped short of the first island. She was looking up. Over Bao's head was the edge of the bun's light. Beyond it was the Black Pressure. It could crush a cup before he could let go of it. There was nothing he could see of Hollow Pearl. There was a lot of dark to look through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-d68a7a26cbb961e8",
+      "markdown": "Bao held up his free hand to Silver Bell. The sound broke off halfway through a note.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-6a520d656761b3f6",
+      "markdown": "*I said I wouldn't come here,* said Silver Bell. The voice made the cup shake. *I haven't come to fight. I only came to give it back.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-50edb216c27a77ca",
+      "markdown": "She held still long enough that Bao thought she might be waiting for an answer. He put the cup away and moved to the tip of Mantou's nose, where she could see both his hands empty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-7c6a1d484352e8cb",
+      "markdown": "*I've been sick for five thousand years,* said Silver Bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-6740cb4ff56f149a",
+      "markdown": "She opened her mouth a little. Light gathered behind it, drew to a point, and came out like a breath she had been holding. It was the size of a house. Bao kept losing its edges, even though he was looking straight at it. He could see the corner of a junk through the middle. As the light went by the junk, something turned like the inside of a shell. Then it had no colour again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-e941311468caa9ce",
+      "markdown": "Mantou stretched its head out to meet it. Bao looked down for the mouth to open. The piece of light went in a little higher, under where he was standing. By the feel of it, he'd been waiting all his life to put something there. A peg going into a hole cut for just that peg. He had fit pieces of wood together that way. When the ends met without a gap, there was nothing more you could do to make them fit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-8248344ea3e5a484",
+      "markdown": "The bun shivered. The shiver went away down its back and the boats went away with it, each a little further from the next. Pei, on the nearest island, brought his measuring line against the edge of his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-9170857fe831779d",
+      "markdown": "\"A tenth bigger,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-508c76a6b5dc8e74",
+      "markdown": "That piece was as big as a house, and it hadn't left a bump in the bun’s skin. Bao felt for it again where it had gone in. He could no longer tell where the joint was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-b12f2f6e2f5f98e5",
+      "markdown": "Silver Bell began to sing. It was the tune she had been getting wrong all the way from the Roads. Bao waited for the fifth note to break. It came out whole.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-52412248c9556e0e",
+      "markdown": "*Oh,* said Silver Bell, turning her head so that one eye caught the rest of her. *I'm prettier.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-c454ee595f2d8385",
+      "markdown": "Bao looked down at Pei. Pei wound his line slowly around his thumb. Silver Bell turned to try the other eye.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch84-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch84-prose-d861035bcb08f1de",
+      "markdown": "A small black boat came out of the narrow water under the *Turtle*'s keel. A flag hung from a stick in the bow. Two bars held it out flat so anyone could see it was a flag for selling. Nobody would think the man in the boat was giving up. Its owner came up with a shiny box tucked in the bend of his left arm. Bao watched him undo the catch. All five fingertips on that hand were black now.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-a1448e89c7289077",
+      "markdown": "\"One item, Jin Bao,\" said Broker Mo. \"The box is included.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-059176a19fde0702",
+      "markdown": "Even with the lid up Bao could have sworn that there was nothing in it. Then the broker turned it a little, and the shadow of the lid went round something that had no colour. It was folded smaller than the piece Silver Bell had carried. The fold left one black line. The bun's skin tightened under Bao's toes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-2bed2f160f94e0ea",
+      "markdown": "\"Whose was it?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-035c6a73ff21f918",
+      "markdown": "\"The lady knows whose it was,\" said Mo, with a bow to the bun. \"You’ll be wanting Violet’s share too. The one I work for sold that one to Hollow Pearl years ago.\" Mo steadied the box against his elbow. \"The one I work for wants to go through whatever opening the Company makes. No questions. And the bells off.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-bbfe44c7bdd82023",
+      "markdown": "Bao put his arm over the open box without touching it. \"The bells stay.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-61482f6519942f29",
+      "markdown": "Under the keel something jingled. It went on long enough for Mo's arm to get tired from holding the box. Bao waited. Beside him Pei put his book on his knee and turned to a clean page.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-eb2128535dc273fc",
+      "markdown": "\"The bells stay,\" said Mo.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-7d4e5e34a949787f",
+      "markdown": "Mo moved aside. Bao let the bun bring its nose up to the boat. The shadow fell across the box again and showed the piece's shape. Then Mantou did what it had done for Silver Bell. A corner of the shiny cover had lifted in Mo's hand. It lay flat again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-e86a5141bb44709a",
+      "markdown": "Bao opened the long page. Beside Ink Tide he put *one piece, sold back*, and crossed it out with the same brush.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-93fb92822cf13069",
+      "markdown": "\"You paid for stolen goods,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-e591b9fb3c6d39c1",
+      "markdown": "\"First time,\" said Bao. \"Felt odd.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-9768b4dc00bae33f",
+      "markdown": "Pei held the brush out to him again. Bao wrote that Ink Tide could come through and made sure the broker could see it. He had no way of telling what that would cost him. He knew the weight of what he had already paid for getting this far.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-b81793ddac7f3e46",
+      "markdown": "Two pieces were home. Seven were in the same place. He looked up from the page. He couldn't bring himself to look that far into the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch84-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch84-prose-3e6ec5d44524759e",
+      "markdown": "They had loaded the Court's lanterns in the sheltered water. There were so many smaller lights moving together now that Bao could put both his hands behind him and still see a seam in the deck. Below the roots the rows of the Third Legion went on farther than he could see. But above the brow, and higher than the best reach of Pei's line, twelve hills of light hung where they had hung for as long as anybody on the Floor could remember.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-206e5de5f43606b8",
+      "markdown": "The Great Lamps made the rest of the light look thin. He could see their gold on his left wrist through the white of his own fingers. And he could see, in all the water between him and the lamps, what might have been a thread of crust sinking up. It took a long time to cross the gap. The lamps did not move so much as that.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-a4e7770f497c0c23",
+      "markdown": "The Emperor stepped onto the deck from the glass. Bao had brought him to the highest part of the bun's brow and carried the helmet up in both hands. The lamp had been just under two-fifths full when Lan stepped out. Now Bao could see the level drop, the way it always did when the slippers were outside the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-fbba0dba231ec4f0",
+      "markdown": "The Emperor stood under the largest lamp. He put one hand where his sword had been and gave the full greeting a ruler owed his elder. Bao listened for the last of the titles to end. He knew the wording well enough to say where he would have cut some of it. The Emperor said every word.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-79d79f594601e34f",
+      "markdown": "Nothing came down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-ad191939a5b27455",
+      "markdown": "Then Lan stood straight and made the bronze sound that was an Edict. Bao felt it in the roots of his back teeth first and then in the brow-ring under his foot. He had heard the same sound clear a hall and turn a legion around. He put his hands round the helmet because there was nothing else to put them round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-1020917a85b5ee68",
+      "markdown": "The lamp stood at a third.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-796e1a6d189848f9",
+      "markdown": "In the water above him the great light went on burning as it had before. A little of it came away and ran down toward the Wreck. Lan watched it go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-bdc15871d16dceb5",
+      "markdown": "\"He never listened,\" said the Emperor. \"He had the rock pulled up from the Floor to make a point.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-13eca926873636b1",
+      "markdown": "\"Did it?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-7c52caafa41e2533",
+      "markdown": "\"For the next twelve rulers,\" said the Emperor, \"it was the only reason anyone stood up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-9572acbc036eb74b",
+      "markdown": "Captain Wu stood straight beside Bao. He finished swallowing something and set his bare feet wide. When he bowed to the founding emperor, it was just as far as he'd bowed to the man in the Mirror.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-2f05f8d3e26713f6",
+      "markdown": "\"Your Punctual Majesty,\" said Wu. \"I am ready to welcome you aboard with all the respect due to our high—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-c53686beead67453",
+      "markdown": "A flake of pale gold landed on the brim of the Cauldron. Nothing else happened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-cdd439eaa645748d",
+      "markdown": "\"—ranks,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-2bb6456554ed2982",
+      "markdown": "The flake melted away. Wu took the Cauldron off and looked into it. He set it back on his head without finishing his offer.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-11ab341293faaa02",
+      "markdown": "Bao knelt to put the helmet back on. The Emperor had come in without saying anything. His reflection lay low in the glass, with the ten levels of his crown just beside the gold seam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-adaed3a99c4d26da",
+      "markdown": "\"When We commanded the Celestial Legions—\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-df569f06018dbac8",
+      "markdown": "\"—the new soldiers were made to hum,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-e154271011d68c83",
+      "markdown": "He'd heard about the new soldiers while trying to sleep below deck and while plugging a leak at the mast. Once he'd heard it while biting a rope hard enough to take the skin off his gums. He had never got to the end of what the new soldiers were for. The Emperor's beard had gone out of the reflection for a moment and come back pointing at the bun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-0a1bbb64e770be19",
+      "markdown": "\"The nurses sang it,\" said the Emperor. \"Even Our grandfather had a crib, boy. Try him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-dbfab54ddc52aa2a",
+      "markdown": "Bao tried the first note. The Emperor closed his eyes. Bao tried the same note again, lower. This time the bun took it away from him and gave it back a good deal larger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-937dcd2306e14f3d",
+      "markdown": "The sound went down the boats. On the Deep Stage Song Yuelin put up one sleeve and held it without ringing. Four hundred voices found the bun's note and made it over the first rise together. At the ginger pots the Jadeweed monks came in, low and rough. On the next deck forty children got the tune two notes ahead and had to go back for them. The white divers had learned it that morning, and went through it with their hoods down and their hands still. Widow Tang tried it flat, went on flat and made Jin Heng sing flat with her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-79c8ecf84cbc61f0",
+      "markdown": "Bao had never heard the whole fleet without a hammer, a rope rattling or somebody calling for the water to boil. There was only the tune now. At the far end of the fleet a big square sail took the note out of a child's mouth and sent it back to the keel of the *Turtle*. Bao took breath for the last of the five and found that nine thousand breaths had come there with him.",
+      "type": "prose"
+    },
+    {
+      "alt": "An armada gathered in pearl light under the black ceiling, bellsleeved singers and children and white divers all humming beneath twelve motionless hills of gold",
+      "assetId": "4074b1fcf756e0d853e2b86c7989f68fc8e677e7deeb1295d55badf2981cb431",
+      "id": "ch84-image-288c80e4f98f3430",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch84-prose-a63cbcf6030a7ddb",
+      "markdown": "One hill turned. He could see the turning in the light on the boats before he saw it in the lamp itself. A second came after it, and a third. They left the places where they'd shone on the Wreck, slow as loaded junks leaving their ropes. The bun lay still under them. Its note had got very soft, and on each boat where that note died someone took up the next one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-f28485a62b87be88",
+      "markdown": "The biggest lamp came last. Bao loosened the helmet and held it up for the light to see. There was a face in the hill. An old man looked down a nose that could have belonged to the Emperor. He frowned as if he were reading a name on a cup he hadn't seen since he was a child. His eyes went down to the slippers in the glass. They stayed there a long time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-3f3405219ef187e8",
+      "markdown": "They went up to the lump of metal.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-bc6fca5fc657511d",
+      "markdown": "Something happened to the old man's mouth.",
+      "type": "prose"
+    },
+    {
+      "alt": "A cross old face in a hill of gold light bending close to a small gold-seamed bronze helmet with a crooked crown",
+      "assetId": "dc13eeb06a534b8355b30a6c11b10808aede4a4a279d2fd1c737616a39ad5a0f",
+      "id": "ch84-image-e2ff77ba0764a015",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch84-prose-b5fe034d35778806",
+      "markdown": "\"He says it's on crooked,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-200dc9895b05d01c",
+      "markdown": "Bao could hear him clearly with the helmet held out. For a moment he sounded as he had the first time he told Bao what was wrong with having a head that shape.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-bc36d38362f2efad",
+      "markdown": "\"He says his was knocked sideways when they crowned him,\" said the Emperor. In the glass neither of his hands was anywhere near the old place. \"He says he never dared fix it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-ddb2c33adeb8ae0b",
+      "markdown": "Bao put the helmet back on. He could feel the lump of metal with one finger under the rim of the crown. He left it exactly where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch84-prose-e4c62c6cc3b2f2dc",
+      "markdown": "They had spent nearly all of the five weeks getting the Wreck's islands up under the Star. It was slow work, untying one anchor-root at a time and laying lines to the next, so the sea could take them up without breaking the bridges. Four days were left. The last twelve lamps had come down at the very end of it. Bao put a hand over his eyes and found the line of the Mirror because he could see the lamps in it now as well as below.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-6263a57d20ed4ef8",
+      "markdown": "Beyond the bun's shelter, something that had been black since before he was born had a pale rim. It lengthened. It did not belong to any of the lights they had called. Far off over the Star, where the lid ran away into the dark, the water was white-gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-51f9283d515768b9",
+      "markdown": "She was awake.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch84-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "alt": "An old picture book open on a purple-clad captain’s knee as twelve golden lights shine beyond the rail",
+      "assetId": "5761e35bdc68066518a6f3c319e2f7e982ffd2eebb475fd4bc8389a76d3591ea",
+      "id": "ch84-image-7ad8fcb4e51cfcac",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch84-prose-f6dcd0e7857e1027",
+      "markdown": "Beside the stool Wu still had his book open on his knee. Bao had seen it there when the first of the children began to hum. On the open page a row of monkeys hung from a branch, hand to foot. The lowest one had its fingers in a pond. There was a little moon in the pond, right where it was reaching.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-8acc8571b0608b76",
+      "markdown": "The Captain shut the book on his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch84-prose-b4deed8afa089a6f",
+      "markdown": "\"This time it's foolproof,\" said Wu.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch84",
+  "number": 84,
+  "title": "The Smallest Piece"
+}

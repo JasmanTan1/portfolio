@@ -1,0 +1,555 @@
+{
+  "blocks": [
+    {
+      "alt": "Between the great teeth of the Jaw, Bao shades a faint shovel-shaped lantern while a honey-coloured calf peers from his coat.",
+      "assetId": "aedfe71a1144c23eae1079c173ac2f400d13f954139cc0f179658ff418dd149f",
+      "id": "ch25-image-0a8decee0896f35d",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch25-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch25-prose-083ebd3aea3f0fbd",
+      "markdown": "The click was still in Bao's teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-061c55db03559349",
+      "markdown": "Old Shen held out one finger. Bao took his thumb off the pearl band.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-94a54df459913bea",
+      "markdown": "Light from a stall across the Jaw put a yellow stripe over her knee, and over the bronze helmet in his hands. There were pearls at that stall for a glint a basket, in three sizes and two degrees of truth. On Shen's knee lay a bowl with one live gulper in it. The fish had been watching Bao's right hand ever since he arrived. It was the hand he blackened with soot to hide the first scales.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a7a7d270eb939141",
+      "markdown": "\"Here,\" said Shen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-1c4abfa9c3d54185",
+      "markdown": "He turned the helmet a little farther. The crooked crown scraped the bone of her throne. She had settled into a hollow in the backbone about the size of a mixing bowl, and managed to look down at him from it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-690fe144dc608536",
+      "markdown": "The first lens had priced the bronze. The second had looked at Bao and found him the cheaper of the two. Under the third, a grain in the pearl no wider than a hair shone like a stroke of ink.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-adc8ea0170c4f67b",
+      "markdown": "Shen read it with one finger going along the band, as if checking a receipt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-211d6c476a924e37",
+      "markdown": "\"His Unsinking Majesty, Lan, Sovereign of the Ten Tides,\" said Old Shen. \"Lord of the Floating Court, Rider of the...\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-1224ffcf6f547786",
+      "markdown": "She stopped. Her nail made a little scraping sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-14aec010bfcc7e7c",
+      "markdown": "\"Somebody went at this with a knife,\" said Old Shen. \"Down to the bronze in that bit. Rider of the something Moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-f3deaef2756ba474",
+      "markdown": "The helmet rang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a6cee90b012d4fe7",
+      "markdown": "The note set a row of bubbles loose under Shen's bowl. She put two fingers on the rim, waited for the fish to quit turning, and gave a small nod.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-3e41ef033212d21c",
+      "markdown": "In the glass Bao could see half his own face and, over it, the Emperor's. Lan's beard streamed behind him. One finger at a time, his hand came away from the sword handle. The little finger went last. He looked down at it, and tried to close it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-0c6d3ab73de56141",
+      "markdown": "\"Whose was it, then?\" said Shen. She turned the bronze with her finger. \"And where's the rest of the set?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-e57e94bbdfd94438",
+      "markdown": "\"Ours,\" said the Emperor. Bao felt the word in his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-30f9666d5aef4a78",
+      "markdown": "Bao had never heard him sound like this. It was still in his teeth, still deep. It had about as much of a court in it as the voice of a man calling to be let out of a well.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-8188e3f013e78ddb",
+      "markdown": "\"Our saddle hangs at court,\" said the Emperor. \"Look under the throne for the pin. Zhong made the case in the Hall of Seals. Two pours.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-4e5484145edb49b6",
+      "markdown": "Bao felt it through both palms.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-b93aa61b26097b6c",
+      "markdown": "At the foot of the crack, four hairs pointed at the empty hole for the metal pin. While he watched, a fifth ran out beside them. It stopped as sharply as a needle dropped point first into wood.",
+      "type": "prose"
+    },
+    {
+      "alt": "Lamplight across a throne carved from a moon vertebra, an ancient woman with a three-lens brass monocle bent over the pearl collar of a green bronze helmet, and a blue-robed emperor in its cracked glass with his fingers splayed away from an empty hilt.",
+      "assetId": "e3025982af85f68ee47e46f0f1c4ace689392b6e0e7dec6bd8b92cf25dace77d",
+      "id": "ch25-image-6fcf6432d927e254",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch25-prose-890daf4a6f5297ad",
+      "markdown": "Shen had not moved her finger. The gulper settled in its bowl with its jaw under the rim. A scrap of kelp came home out of the old woman's pipe and brushed Bao's knee, leaving a cold place through the cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-9ceaf64da6c30603",
+      "markdown": "He looked for a door thrown open or a seal broken. Even a lid lifting off somebody's pot would do. The yellow stripe from the pearl stall lay right where it had before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-d4b3845b71293d6d",
+      "markdown": "\"Was there more?\" Shen said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-f72bcdca62234e6f",
+      "markdown": "The Emperor's fingers closed round the place where the sword ought to have been. The glass gave him back his face, too. He wore it as if nothing had happened.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch25-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch25-prose-60980ebd15351a4d",
+      "markdown": "\"He says,\" said Bao. He could feel a drop of sweat roll down to where his turned collar met his neck. \"It says six starlit pebbles.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-d5f7910ca9c5f7e8",
+      "markdown": "Shen swung the middle lens down and looked at him through it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-477e5507060557d8",
+      "markdown": "\"Hm,\" said Old Shen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-5ccc1ff426037e5e",
+      "markdown": "There was a writing board in a long cut in the bone at her elbow, and a brush in a little brass channel in the bone. She left them both where they were.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-31db2439ea132063",
+      "markdown": "Bao bowed. He had paid six for things worth three and three for things worth ten. Until now nobody had ever waited for him to finish paying with his face. He wished he had said eight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-06c0af1908c045bc",
+      "markdown": "\"The rest of the set,\" said Bao. \"Do people usually split up a set?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-f89b26061f5fde4e",
+      "markdown": "\"If somebody's selling it,\" said Old Shen. \"I had half a pair of slippers once. Same foot, four owners.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-2e05aa8a254e430d",
+      "markdown": "\"Say it was a pin,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-c62e8ad65dada0b9",
+      "markdown": "\"Then I'd ask what it pinned,\" said Old Shen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-c518563b5a7c7195",
+      "markdown": "Bao put a finger in the gap at the bottom right of the glass. A helmet this old might have lost a metal pin anywhere. That it had lost one under a throne put a new price on the hole. There was an awkward little hook on the back too, which he had once thought was for hanging the thing on a nail. He knew a hook at Amberfall it fitted very well. The saddle itself had been put somewhere else altogether.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-0e285c2ed4c9e6ce",
+      "markdown": "\"Madam Shen, do you read wars off this thing, or only receipts?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-4320bda4cca99ada",
+      "markdown": "\"I read what's left to read,\" said Old Shen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-496b3c2902fc9b55",
+      "markdown": "\"If there's a word missing?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-1604bb0b5db1e4ed",
+      "markdown": "\"Half a name buys half an answer,\" said Old Shen. She lifted the helmet by the crooked crown and set it in his lap. \"The word's gone. You could bring me a fourth lens and I'd have no more to sell you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-c43a097a5fc81d39",
+      "markdown": "Auntie In came along the ring of teeth with a bundle of rolled awnings on her shoulder. The buttons that had once gone down the front of Bao's coat now went halfway round her left elbow. On the other side of her, in a lane of dry air with the sand piled along its edges, Auntie Out carried nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-6d7ecb9dac36ba38",
+      "markdown": "\"One more thing,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-67bf234260659c16",
+      "markdown": "Shen put a hand over her tablet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-7609d70485444f19",
+      "markdown": "\"Can I pay off a pledge a little at a time?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-4d97d5e45751637a",
+      "markdown": "\"It's possible to save in little bits,\" said Old Shen. \"Come back with the whole price.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-bef4c01e01edeac7",
+      "markdown": "\"A little off, for coming back so often?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-96a379034e166006",
+      "markdown": "\"Your father paid less interest than anybody on this rib,\" said Old Shen. \"He came to me with the cord and left with what he asked. I've never changed the price on you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-3705adb0c59caa86",
+      "markdown": "Bao had the bone tag in the pocket his father had sewn between the shoulders. He reached up the back of his coat, got a fingertip on it, and let it lie. A thousand starlit pebbles was ten moon-eggs. A moon-egg was the size of a fist. He could have fitted ten fists in the pockets that were left, if he ever found the money to try it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-725d7519f0d9a762",
+      "markdown": "\"Spring tide,\" said Shen. \"The nine years are up at spring tide. You can put that down without paying me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-d45486c6d011f97c",
+      "markdown": "The gulper opened its mouth and closed it. Bao took his hands off the arms of the throne.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch25-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch25-prose-ce05e28b4987454b",
+      "markdown": "Out in the passage between the Jaw's teeth he put the helmet on. His breath filled the glass, tasting of bronze after Shen's smoke. The stalls went by as little streaks of colour in the crack.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-d599fcb4d2af4007",
+      "markdown": "\"Majesty,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-9fc48065be9a4641",
+      "markdown": "\"We were clearing Our throat,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-56024164dc3f33c6",
+      "markdown": "\"Which moon did you ride?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-24255590afb4c3a7",
+      "markdown": "\"We rode,\" said the Emperor. \"We do not...\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-c0fa8337b4f12516",
+      "markdown": "Bao watched the reflected hand go down. It closed a finger's width too high. The Emperor tried again and got the cloth belt at his waist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-5f9e8cf7bd630a99-2",
+      "markdown": "\"There is a hole where the word was,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-e7007d70b7e69e4a",
+      "markdown": "Bao waited until the hand found the sword handle. He had seen that hand go there when the Emperor put a price on a thing he couldn't see, or claimed not to know a song. He had never seen it search like that. He took the helmet off before he came out under the last tooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a62e63dd8f6a3241",
+      "markdown": "A lantern hung beside the passage to the boats. It was the shape of a shovel with a short handle and a nick in the blade. Any other night he might have priced the bone that made the handle. Tonight he put up his hand to shade it from the brighter lamps across the passage. It barely had enough light to put a colour on his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-82f58f3ec3c15958",
+      "markdown": "Mantou nosed out of his coat, small enough to hold in one hand. It stretched up to the shovel, hummed, and settled back against the purple cloth. For a moment Bao could see the nick from both sides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-3942aa62526ab131",
+      "markdown": "He went on to the boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch25-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch25-prose-11ea5909f0aad598",
+      "markdown": "The tide-plate shone on the mast of the *Turtle*. Wu had put a hood over the lamp below it so that, of everything on the boat, only the plate could be read from across the Upper Harbour. There was still enough light left over to see the red paper Xiaoqing had nailed below it, with a corner sticking out like a tongue.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a006fb32742add00-2",
+      "markdown": "Bao came over the rail. The deck no longer squeezed the breath out of the Captain at this depth. By the time Mantou reached the boards it was the size of a small ox. Wu stood as close to its side as he could while polishing a mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-574d36ae263ffe00",
+      "markdown": "\"What did the old lady say?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-0736ef4e01264c9e",
+      "markdown": "\"There's an emperor in the pot,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-ed92812dfbf03307",
+      "markdown": "Wu laid the polishing cloth over his wrist. A hairpin on the side of his hat tinkled against a spoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-73bce2ecd3637fcb",
+      "markdown": "\"His Majesty talks to me,\" said Bao. \"Clear with it on. Through a cupboard door with it off.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-3488ebc1a61bbd35",
+      "markdown": "Wu took the cloth away and gave the helmet a little bow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a45f5a890746706b",
+      "markdown": "\"I always said the helmet had a grand look to it,\" said Wu. \"Five starlit pebbles was a gift.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-7edb51951fef5056",
+      "markdown": "Mantou put its head under the hat and gave it to the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-140e695352c9a75e",
+      "markdown": "Old Hu turned his stool a quarter turn and put one foot on the black cord before it slid over the edge. Wu collected the cord and bowed again with his head bare. Bao couldn't tell how much of the bow was for the helmet and how much was for Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-6b5afcefeb212ea2",
+      "markdown": "\"Can His Majesty hear me?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-110c0400e4b5f3d0",
+      "markdown": "\"When it's on,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-be0c5bff582c89d1",
+      "markdown": "\"Then put it on and tell him it was six,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a28efa1c648fbcbb",
+      "markdown": "Bao hung the helmet on his elbow. \"He has a crack. When the crack grows he remembers things. It grew just now, and he told me where to find something I need.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-da71665e299cda88",
+      "markdown": "Wu looked at the glass more closely. He wiped it with the cloth, once, from the good corner to the bad. Then he handed it back right side up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-572bed52be89c9db",
+      "markdown": "\"Tell him no charge for that,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a0216e8543c8126a",
+      "markdown": "Old Hu tapped the unlit pipe against his palm. It was the first noise he had made since Bao came onto the boat.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch25-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch25-prose-4895b877b25839e0",
+      "markdown": "Bao climbed to the top of the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-6b421422ba549bb9",
+      "markdown": "He could see the lit rings of teeth in the Jaw. Under the Lip, where the grey Hall skiff waited, the lights were coming on one by one. Beyond the last place to tie up the water was as blue as the dark in a deep jar. He rested his heels on the bar across the mast and put the helmet over his head again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-da5433c3560b1e27",
+      "markdown": "The new line in the glass had not reached the rim. None of them had. There ought to have been a chip, if somebody had struck it. He had looked for one when he found it, because a chip meant the difference between eight starlit pebbles and three. The outside of the glass had been smooth then and it was smooth now. Even the new line was under it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-227a254d4c6fd3b4",
+      "markdown": "He put his thumb against the faceplate. It felt like the top of the light-pot when he had the shutter shut tight. There was something to keep in, and a hand on the inside keeping it there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-eea19b7996042269",
+      "markdown": "\"Majesty,\" said Bao. \"Was the case at Zhong's house made to keep out the sea?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-eaec5264742f85d4",
+      "markdown": "The beard drifted toward the deck. Below, Mantou rubbed its back very slowly against a mast ring, and the ring slid out of the wood a little.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-2a9c8f3c1b2a152d",
+      "markdown": "\"The case kept it from every nose in the sea,\" said the Emperor at last. \"Five thousand years. It would have held longer.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-4c505be03e56dedc",
+      "markdown": "Bao had put his hand with the burn mark on it. He could still feel the warmth through his palm if he thought about it. He had counted the chains first, then set a number on what they held, and brought the glass right up to the pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-00b70b8c82381b12",
+      "markdown": "\"And if they're looking now?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-a2f1efd1e803fe7e",
+      "markdown": "\"A moon already stopped over your harbour,\" said the Emperor. The face in the glass went still. \"If they are looking, boy, it wants another shell.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-1c6632b9bdf28e4b",
+      "markdown": "\"Where do I find the Hall of Seals?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-9ff6a28335700b70",
+      "markdown": "\"It is under a good deal of your people's coral,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-972e9d8d05fc91d9",
+      "markdown": "\"There is a great deal of coral in this sea,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-c060ef720942a9cf",
+      "markdown": "\"Then your people have let a great deal of coral grow on things,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-17d222b085e43013",
+      "markdown": "Below, the red paper rattled in the swirl from Mantou's tail. Bao slid down the mast and pulled the loose corner out from under the plate. Xiaoqing had left a hole in the paper where the nail had gone in crooked and been hammered in again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-e4f251bc6b246954",
+      "markdown": "*Red Tide Trials. Dive rights in the Coral Cathedrals.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-ac28d05350d6adcf",
+      "markdown": "He flattened it with both hands. The ninth month, at the red noon. There were two autumns to go. The price of getting in was five hundred starlit pebbles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-e15e4cdc6b917d8d",
+      "markdown": "Bao took the lamp below and put it beside the bronze crane. He opened the belly and tipped all their money into the dip in the deck between his bare knees. Forty. He piled it in fours, then in fives, and heard the same thin sound whichever way he did it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-f428bfb13948b1d2",
+      "markdown": "Five hundred to buy a chance at the shell. A thousand for the cord. The spring tide on one side of the Trials, the long climb to five hundred on the other. He moved one starlit pebble from pile to pile until it warmed under his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-49fd874bd661b509",
+      "markdown": "Then he looked at Wu. The Captain had the pagoda down on the bench and was easing a crooked spoon off its side with a fishbone. He had three lined up by size on a cloth. When one stuck to the hat again, he started over at the small end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-599a8c0c0327ded0",
+      "markdown": "Bao closed up the crane. From the rail he could still see Shen in the Jaw. The lens glowed yellow over her knee. Under it, low on her coat, was a square of purple with one whole cloud and the beginning of another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-8e65d92774c60ba3",
+      "markdown": "He went back past the boats.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-65cc0172a2fa0006",
+      "markdown": "\"Madam Shen,\" said Bao. \"What did the Captain pledge?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-34885c55f2b69ef9",
+      "markdown": "The lens swung down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch25-prose-2975ea769bf0cbba",
+      "markdown": "\"Thirty starlit pebbles for its name,\" said Old Shen. \"For thirty-one you may take it with you.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch25",
+  "number": 25,
+  "title": "The Third Lens"
+}

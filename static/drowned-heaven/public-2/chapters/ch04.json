@@ -1,0 +1,665 @@
+{
+  "blocks": [
+    {
+      "alt": "An upside-down palace hangs among giant kelp trunks, its bronze bells pointing upward.",
+      "assetId": "88a3ffef790b20728aca35ef4d7f006fd32be11a316e2d87627cd7ed1f67cdc0",
+      "id": "ch04-image-3245fbde4a577d5e",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch04-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-41296863ff580681",
+      "markdown": "Bao stood on the *Turtle*'s rail and counted his sandals.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-7013e7dee0205636",
+      "markdown": "One. He needed two to climb kelp without tearing up his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-a22d0e409d338440",
+      "markdown": "Somewhere behind him, seven jade tokens jingled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f8e8c468fc97b25c",
+      "markdown": "\"Little Scoop!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-25b40b27dcf90c54",
+      "markdown": "Captain Wu came along the deck belly first, one hand behind his back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b027677a1b1ebcf9-2",
+      "markdown": "\"I was passing through the third ring,\" he said, \"and what should I see on the roof of a man who makes leather?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-10f78cb3cadd97b4",
+      "markdown": "Wu held out a left sandal tied with fishing line. Bao could see the hole his big toe had worn in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-9843c67fb9530923",
+      "markdown": "\"Five glints, and I'm robbing myself.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f4b2ba85e6ab022a",
+      "markdown": "\"That's my sandal.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f61ea2980e1c3d36",
+      "markdown": "\"It's *a* sandal. I risked my life to get it back. There was a dog.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-29a6fb802f916930",
+      "markdown": "\"The crown was three.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-2d092167fad6d6b6",
+      "markdown": "\"Crowns are common. Where will you find a left sandal, this exact size, at this hour?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-20aa4bb8b8895bbd",
+      "markdown": "Bao looked at the sea overhead, and the four hundred starlit pebbles somewhere in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-814dc41df2d5b9ae",
+      "markdown": "\"On the account,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-0287cb06235dd1da",
+      "markdown": "\"Of course, on the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch04-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-1423012c56d3b1b5-2",
+      "markdown": "It had taken two days to make the *Turtle* fit to leave the Slack. Old Hu spent them under the boat, hammering shut the gaps. Captain Wu spent them on deck, pointing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-03d8a2ce1f2e2850-2",
+      "markdown": "A drift-junk in the sea is a tug-of-war. Her load is drowned stone and bronze. It wants to sink up. Her bags are full of air, which wants to fall home. Let out air and she climbs. Throw out some of the load and she comes back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-bf32782add996d32",
+      "markdown": "Old Hu put the whole load in a net, crane, door and all. He tied a knot that would open with one pull. Wu called it the stuff he had for sale. Wu watched that knot the way a man watches a dog near his dinner.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-a4a69a9331d2d953",
+      "markdown": "Then Hu set a boat hook against the post where the boat was tied and leaned. The bowl of a boat lifted her blunt nose, and pressed it against the sky.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-79d7cf86dfd95f1c",
+      "markdown": "The Tideline curved in and gave way. The sea came down over the deck like a green curtain. The heap began to pull. The four air bags swung from above the deck to under the boat. They pulled hard toward home. Hu opened a hole to let some air out. They sighed, and she climbed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-e600ece486085596",
+      "markdown": "Bao breathed the sea in through the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b1374b8bca43b66e",
+      "markdown": "Wu, beside him, had taken a breath big enough for three men. Now his cheeks stuck out and his moustache floated, one hook up and one hook sideways. Old Hu had simply closed his mouth. His pipe had gone out. He kept it where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-9943e0fd47c05a9f",
+      "markdown": "All day the *Turtle* leaked air through gaps between the boards. It fell toward the Floor in silver strings.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-a0626e937be48498",
+      "markdown": "They passed the roof of an open hall. The glassfins under its edge all turned to look at the painting on her side at once. Then they looked at each other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-79497536ba5a58eb",
+      "markdown": "At two hundred and fifty zhang the boat began to tick. A stone gate had sunk up and caught on a dark rope. Old Hu tied her to the gate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-d42302a55b4ab7c7",
+      "markdown": "Then he went under the boat hand over hand. The small turtle on his head passed the large one on the boards. He thumped each air bag like a man choosing a melon. The boat could leak as it pleased. Those four were the road home. He came back up and nodded.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b9d0697e8984f3ed",
+      "markdown": "That was as high as the *Turtle* went. The rest was Bao's.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ece4c240338ed342",
+      "markdown": "Hu handed Bao a bag of roof tiles and tapped the slip-knot. Lift-stones. A diver went up by hanging on to something heavy and came home by letting go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-96ce5e148deba5f3",
+      "markdown": "It also meant that every piece of treasure a man picked up dragged him a little deeper. Bao's father used to say the sea was built that way on purpose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-9784bb418d0c81cd",
+      "markdown": "Wu tapped him on the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-8f2db0b2217da01a",
+      "markdown": "Wu held up the lid, pointed at Bao, then pressed it to his heart and closed his eyes. A fish went to look in his ear. Wu held up six fingers, pointed at the lid, and drew his thumb across his throat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-33b02f4c05c04877",
+      "markdown": "He took out five breath beads, each with a full breath sealed inside. He put one under his tongue and his cheeks filled. He laid three on his palm. He closed his fist around the last one and pointed at the Floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-aa1097782c8579a9",
+      "markdown": "Then he rubbed his finger and thumb together, and pointed at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b35af9c4a5522dad",
+      "markdown": "\"What is the fat one saying?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-fc74da8155ec3721",
+      "markdown": "\"He's lending me his hat. For luck. Up here one bead lasts him a quarter of the night. He's got one in his mouth now and three more to keep him breathing while he waits. The last is for the ride down. He bites it at first light, and every bead before it is on my account.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch04-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-4fdf0a3362d01248",
+      "markdown": "It came out of the bronze as out of a bell. Wu heard it, and nodded at *account*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-97e22785e2513a9f",
+      "markdown": "\"He said all that with his eyebrows?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-28ae682ad90fe362",
+      "markdown": "\"Mostly the eyebrows.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-2fad5d84005aa901",
+      "markdown": "\"It is the lid of a soup dish.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-fa80c5ec7c8e9411",
+      "markdown": "\"He paid six starlit pebbles for it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-1a456b4280991b72",
+      "markdown": "\"For the *lid*?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-e30094a67eaf5c06",
+      "markdown": "Wu hung the hat on Bao's belt by its grey silk band and tied the knot himself, twice. Then he gripped Bao's shoulder hard and held on for a moment. His eyebrows said something he would never have said out loud.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-eb31d6d10f026b19",
+      "markdown": "Bao slipped the rope on the bag off the rail, and the tiles took him up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch04-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-15dc1fa05648e04e",
+      "markdown": "The light changed first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-3b44458c6961f18a",
+      "markdown": "The gold went out of it. The beams of sunlight broke up into bars, and the bars turned green. Bao had been following the dark rope that had caught the gate. Up here he could see what it was. It was the tip of a single stem of kelp, hanging down out of the sky.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ab6dd84a9899804c",
+      "markdown": "Here it was as thick as his body. At three hundred zhang it was as thick as the Ledger Hall, and there were thousands more behind it, as far as he could see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-5d881f3b26271141-2",
+      "markdown": "The forest hung from the sky. Its roots were somewhere far overhead, in islands that had been drowned for five thousand years. Each stem had little bags of air all along it. Air falls, so the tops pointed at the ground. It swayed, all of it together, as slowly as breathing. The green light came down between the trunks in long bars that slid over his hands like warm water. Red and gold ribbon-eels curled through the stems like long strips of cloth left over from a festival that nobody remembered.",
+      "type": "prose"
+    },
+    {
+      "alt": "One tiny helmeted diver rising among thousands of colossal kelp trunks that hang down out of the deep like an upside-down forest; long green bars of light; red and gold ribbon-eels like streamers",
+      "assetId": "f862a70b24c9c1e97a4a5abd35fd8f84d2fac08cffcb1dc00f8832923662cb1e",
+      "id": "ch04-image-6d967ac6c2d308ac",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch04-prose-b911ef83923b0b00",
+      "markdown": "It made no sound at all. The only noise in the world was the creak of his own helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b7d7aac0d04df484",
+      "markdown": "It creaked because the water had begun to lean on him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-5b1a8ac6bc62f971",
+      "markdown": "At three hundred zhang his ears popped. At three hundred and twenty his teeth ached, and then the long bones of his legs, as if he were being slowly squeezed dry. Something warm ran from his nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-8db0a71bfb21ee92",
+      "markdown": "Every diver on the Dripping Coast learned one rule before he learned to swim. *Watch your thumbnails. Pink, you're a fool. Grey, you're a fool who is leaving.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-a42566d388b58582",
+      "markdown": "Bao looked. Pink.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ac7c91ca6439a9fb",
+      "markdown": "\"You can take more than you should be able to,\" said the Emperor. He was strong again in the green half-dark. His voice filled the helmet. \"You let the boy with the pearl buttons call you first-step.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-a885ca5215192e16",
+      "markdown": "\"I'm thin. There's less of me to squash.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-2dbc1e624ec55287",
+      "markdown": "\"Hm,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b604f3082dceb782",
+      "markdown": "Bao's father had gone up into this green six years ago, with a net bag and a joke about what he'd bring back for dinner. The green had kept him. Bao did not look for him among the trunks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-02c95e934526bdb4",
+      "markdown": "He looked a little.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch04-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-1fca3fa3f41190eb",
+      "markdown": "Then something came between him and the light, and he forgot to ache.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-7563bc1fdf5b62d0",
+      "markdown": "A tortoise the size of a house paddled past. Mud had turned to soil on its shell, and fruit trees grew in the soil. The tortoise swam belly up, so the trees hung toward the Floor. On every branch something round and pink stood up on its stem.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-6c088889929b25ee",
+      "markdown": "\"Peaches,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-49df32d0f31e32ad",
+      "markdown": "\"Do not,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ed7fdb5a77651442",
+      "markdown": "\"Peaches that have been soaking in spirit-light for five thousand years. Do you know what a pill maker would pay for *one*—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-bb474ec6d86a3472",
+      "markdown": "\"That beast was old when We were crowned. It bites.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f29fb0a49d1acd5a",
+      "markdown": "Bao watched the garden of fruit trees paddle away between the trunks. He marked the place on the map in his head, and put a price beside it, and underlined the price.",
+      "type": "prose"
+    },
+    {
+      "alt": "A house-sized ancient tortoise swimming upside down between kelp trunks in green light, a peach orchard growing from its shell and hanging toward the ground, pink peaches standing up on their stalks",
+      "assetId": "a686241f8063af463d14ee4fcbcaba4f89b15d27769a0e684eae8fe8e3020f9c",
+      "id": "ch04-image-7645013f7f70e71c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch04-prose-130a54ad38db42cf",
+      "markdown": "\"What did you leave in the palace, Your Unsinking?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-95eecfcc5826dc34",
+      "markdown": "\"A small thing. A bit of palace business.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-68738191e0e36d11",
+      "markdown": "It came out grand, and a little too fast. Bao had sold a great many things he could not have described, and he knew the sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-704aa8a32eff9af7",
+      "markdown": "\"Small things don't glow,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-d2a464cbab06ad90",
+      "markdown": "\"You will address Us properly.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-cfd07df2aa79b724",
+      "markdown": "\"That *was* properly. I used half of it.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch04-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-850db538246ff1f6",
+      "markdown": "The bars of light were going. Down on the Floor the day was ending. The green went out of the forest from the top. Soon the kelp stood like black posts against deep blue.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ab08ea28130d1933",
+      "markdown": "Then the stars came out. They lit up one at a time in the gaps between the trunks, far above, small and gold and steady. They were closer here than he had ever seen them. One or two had shapes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b775f33145cf5b1e",
+      "markdown": "\"Lady Qiu,\" said the Emperor suddenly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b48111c10c65fc11",
+      "markdown": "\"Where?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-9620de56b0358fa9",
+      "markdown": "\"There. Left of the great trunk. The one shaped like a wine cup.\" His voice had changed. \"She cheated at chess. She would look you full in the face while she did it, and move the piece with her sleeve. She is looking at Us now.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-87f3af0c8663bd5d",
+      "markdown": "\"You can see her face? From here?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-205c1b27179d7557",
+      "markdown": "\"We can see all of them. Beside her is the Minister of Bridges. A boring man. Above him, the three Sisters Bai, who sang. That small one is a kitchen boy. We do not remember his name. He burned the rice at the feast when We were crowned.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b147f4cc04124c73",
+      "markdown": "\"And you remember it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-13b12a11a3415b1b",
+      "markdown": "\"It was *very* burned.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-d829f836d3085e66",
+      "markdown": "The Emperor had come out of the glass to point out the stars. He rose at Bao's shoulder, blue-white. A kelp trunk showed through his chest and his long beard floated. He pointed with the hand that was not on his sword.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-291b66434269f3ab",
+      "markdown": "Bao rose through the dark beside a dead emperor quietly counting the people from his palace, and found that he did not want to interrupt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-3ffac85e865ddd7d",
+      "markdown": "Then something crossed the stars.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-bd477edd02383637",
+      "markdown": "It passed high above the kelp, between him and the lights. It was pale, and it had no edges that he could find. It went slowly from one side of the sky to the other, the way a hand passes over a candle. It took a long time, because there was a great deal of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-cfdd39e3e1012fd5",
+      "markdown": "One of the moons, passing on its way. Children on the Dripping Coast were taught to bow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-dffd3cf423b59b56",
+      "markdown": "The water it had pushed aside reached the forest a little later. The kelp leaned, all of it together, and came slowly back. The stars returned a few at a time between the moving trunks. The wine cup. The three who sang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-aa437905dd617db9",
+      "markdown": "\"You were telling me about the rice,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-0e6f30997fce78c8",
+      "markdown": "The Emperor did not name any more names.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-4096d1dd67f266dd",
+      "markdown": "Bao let two tiles slide out of the bag to slow his climb, and went on up in silence.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "id": "ch04-prose-72a711fa753f64ee",
+      "markdown": "They saw the light before they saw the palace.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-59800afdae5736cf-2",
+      "markdown": "It came through the black trunks ahead, pale and soft, growing brighter and then dimmer. Bao hooked one foot around the last kelp stem and pulled himself slowly around it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f34fc77f16862d90",
+      "markdown": "The kelp stopped. Bao was looking over the edge of a well of open water three hundred paces across. Black trunks made a wall all the way around it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-9f06b7b2c6d7c31f",
+      "markdown": "In the middle of it hung the Palace of Seventeen Bells, upside down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f6e536cdaff9aabc",
+      "markdown": "The peak of its roof pointed at the Floor. Nine steps led up to its gate from nothing. Glassfins nested in the roof tiles. The round windows shone through tangles of kelp, like a great paper lantern with something alive inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-35542da56af48095",
+      "markdown": "Along the edge of the roof to the left of the gate, in one long row, hung the bells. They did not hang down. Bronze sinks up. Each one stood straight up on the end of its rope like a flower on a stem, open end toward the deep, green bronze. The one beside the gate was twice Bao's height. They got smaller all the way along, and the last, at the far corner, was no bigger than a teapot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-fa95ca9c5c9b6e10",
+      "markdown": "A root as thick as a watchtower went from the base up into the dark. The palace strained upward against it. Starlight had run down the root for five thousand years. A little showed along the join, pale blue as frost. The rest had gone into rooms under the palace, behind stone as thick as a harbour wall. The way to four hundred starlit pebbles lay through the house.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-66653799de4b8a9a",
+      "markdown": "A piece of the root was missing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-d479c9f83169d7e4",
+      "markdown": "It was a single curved scoop, clean as a bite out of a pear. Two carts could have gone through it side by side. The edges were worn smooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-cfac46a7d73fc9e8",
+      "markdown": "\"Big fish,\" said Bao. He put it on the list of things to stay away from.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-0b7027d3b4dd8543",
+      "markdown": "The Emperor said nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b89b5b942083edca",
+      "markdown": "Bao looked at his thumbnails. Pink, with a thin edge of something he decided not to call grey yet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-57e35a62a062b4ea",
+      "markdown": "Then he saw the lamps.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-c18153f9301c1ae7-2",
+      "markdown": "There were seven of them, white and hard, hung in a line before the gate. Six divers hung below them, white from hood to gloves, a pearl button at each throat and silver weights at each belt. Young Master Pei floated in front of them with a hook-spear in his hand and nine buttons shining at his throat. There wasn't a bit of weed on him anywhere.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-5dc2876c680fb088",
+      "markdown": "\"He's a day early,\" Bao breathed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-d5aabb793029a806",
+      "markdown": "A man who has lost a map thinks someone else is reading it. He goes straight to the spot to guard it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-e4bef7cfac1e0692",
+      "markdown": "Pei held up a flat palm. His divers stayed in line. The order was simple. *Look, measure, touch nothing.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-ab27e0b4e77b4ea3",
+      "markdown": "The one thing that would have made him more careful still was in the third pocket on Bao's left, in red ink.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-c803eaab8d0462f9",
+      "markdown": "Pei turned to say something to the man beside him. Behind his back, the diver at the far end slipped away.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch04-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch04-prose-8413abf12716dfe6",
+      "markdown": "He was young. He looked once at Pei. He kicked along the roof, past the great bells that no man could carry. He was going for the little one at the far corner. It was Heavenware, and it would fit in a net bag.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-97bcd0f3b2d431bd-2",
+      "markdown": "Bao started at the gate and counted along the edge of the roof.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-3e9de6c196739337-2",
+      "markdown": "The bells swayed in the current, each on its stem, slowly, like tall grass. Four. Nine. Fourteen. Sixteen of them swayed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-5299dbc886fc6046",
+      "markdown": "The last one stood perfectly still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-714b89fe0ff60537",
+      "markdown": "\"Boy,\" said the Emperor. \"That is the—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-f85d08a233e80785",
+      "markdown": "Bao had already filled his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-5c7a83e0e32a52b0",
+      "markdown": "\"NOT THAT ONE!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-7ff114adfabea1f9",
+      "markdown": "It went across the clearing like a thrown plate. Seven lamps swung round. Pei's head came up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-4362e1d9ee613218",
+      "markdown": "The young diver jumped and looked back over his shoulder.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-b11368d4aaf16954",
+      "markdown": "His white glove was already on the rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch04-prose-29fdc768da905b19",
+      "markdown": "The seventeenth bell, which had not moved in five thousand years, nodded once.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch04",
+  "number": 4,
+  "title": "The Upside-down Forest"
+}

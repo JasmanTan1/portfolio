@@ -1,0 +1,399 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao carries the repaired helmet toward the hall with one translucent imperial hand resting through its gold-seamed glass.",
+      "assetId": "f479f215817e32dd8974728d6c50195fa4657e6e79db218b4d3d9a57767699a8",
+      "id": "ch70-image-a86fe235d6bedfb5",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch70-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch70-prose-b064b1c353de39db",
+      "markdown": "The Emperor kept his hand through the glass all the way from the kitchen to the hall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-03a3735e1eade0e7",
+      "markdown": "Bao carried the helmet in the bend of his arm. He had put it on once to see whether the new seal let water in. He had taken two breaths as dry as the air inside the old pot on a quiet day. Then the Emperor's hand had come past his nose. He took it off again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-9607a961e9526821",
+      "markdown": "In the Hall of Ten Tides Bao set the helmet down on the jade floor beside the empty hole. Xiaoqing stood close to his right shoulder, with Deng and Pei by the door on the floor. The Chamberlain and two wardens stood along the same edge, with their lamp-eyes turned toward the helmet. The Captain was on the ceiling. He had the slippers on a lamp lid and his toes on another to keep it still. Between the pillars ran blue and green stripes, and one clear stripe with no colour in it. The Emperor put his hand out into the clear stripe.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-b779407a96e938c8",
+      "markdown": "He came out a little way, and then all at once. One arm in a blue-white sleeve, a shoulder, his whole face with the beard still floating, and then below the face the long folds of his robes. The ends went all the way to the ground. Bao had thought he was tall. They stood for a breath eye to eye. The Emperor was about as solid in that light as the breath above a bowl of hot soup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2e133430bd432b6e",
+      "markdown": "He put a foot down. He looked at it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2b25d5ab442c0c22",
+      "markdown": "\"Where are Our slippers?\" asked the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-aedca42541767cdf",
+      "markdown": "The Chamberlain's head turned up toward the Captain. So did everybody else's.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2272068e1a9c08f1",
+      "markdown": "Wu dropped them. They sank up past the Emperor's nose, a little way outside the hands he put up for them, and touched the jade floor with their toes. The Captain made a noise with very little breath behind it. He picked up the boathook from beside the throne and lay flat on the ceiling to reach across with it. One of the slippers had landed on its side. It took a little fishing to get the hook in. Bao put his foot behind the second slipper so it would stop sliding away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-84ae3a0d690efdf1",
+      "markdown": "Wu drew both slippers back, set them straight in the bend of the hook and held them out on his knees from the ceiling. The Emperor put out his feet one after the other. The slippers shifted a little as his toes went in. They fitted exactly.",
+      "type": "prose"
+    },
+    {
+      "alt": "A slight blue-white emperor, translucent as frost breath, standing on jade and looking at his feet in small curly-toed slippers; a gold-seamed bronze helmet rests on the jade beside a short boy, with a plumed captain kneeling upside down on the ceiling and extending a boathook",
+      "assetId": "e55b5bee2bf8c49e41a4f3a00f78644d4753cbce0e150ca0dbbf154baf8b29c1",
+      "id": "ch70-image-a04881380659b719",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch70-prose-2c41fe42aac587b6",
+      "markdown": "“You sound just like him,” Wu told the Emperor, pointing the boathook at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-3f09090cf198e661",
+      "markdown": "\"Like me doing who, Captain?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c0fcbadbdaf2ac66",
+      "markdown": "Wu pointed the hook back at the Emperor. \"Him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-aa2abed5fbb59590",
+      "markdown": "\"The big one has been told he is disrespectful?\" asked the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-21ee911795bbd7a0",
+      "markdown": "\"Many times, Majesty,\" said Wu. He bowed so far on the ceiling that his feathers came round and brushed his own cheeks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-0c038e3904bc0baf",
+      "markdown": "Bao picked up the helmet. Xiaoqing moved a little to let the Emperor pass. She moved farther when she saw the corner of his sleeve go through the buckle on her armoured glove. Bao counted to himself. Thirty, thirty-one. The Emperor walked the length of the red light, and the blue. On every step he looked down just before his foot touched. The slippers made no sound at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-89aed0911c78ecfc",
+      "markdown": "He went out through the doors and stood in the Saddle Court. The bun got up from beside the tenth post. A calf would have come to the Emperor's knee. Before it had taken its chin the whole way off the post it was as big as a boat. It kept growing. Bao went to the side of the post with the clear tile and held on to the *Turtle*'s line as the bun's side went past. It was the size of a hill by the time it stopped. Its lee spread a full li around it. Fine rain fell over the whole court. The dark roof edges across the island came softly into view through it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-d64f706d1c4f5c52",
+      "markdown": "The Emperor set a hand on the little post at the place worn flat. He laid the other hand against the bun. It went a little of the way in, as a hand goes into mist. The bun leaned on it. Its eye shut on that side. Its jaw was so close to the stone floor that Bao could have put a foot out and touched it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-b288dfe3b8292a31",
+      "markdown": "At ninety the Emperor's sleeve was thinner. At ninety-seven Bao could see the knots of the boat's line through the back of his head. At a hundred the shoes lay on the stone and the light was back in the glass. Bao picked up the shoes and set them under his elbow. The lamp behind the glass was lower by about the width of his thumbnail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c7eddc2d1f69f363",
+      "markdown": "He put the helmet on. The crown caught for a moment on the end of the Greygull scarf.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-76bf6ec72f3b68b7",
+      "markdown": "\"What does that cost?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-89b6f3d4b2ccca0a",
+      "markdown": "\"What We have left,\" said the Emperor. \"It is Ours to spend, at last. Do not price it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c991674335f4590d",
+      "markdown": "Bao hooked a thumb in his scarf to loosen it. There was no notch in the ear he pulled it past.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-366929bedf545b27",
+      "markdown": "\"Does it come back if you rest?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-94851077bdaed5ef",
+      "markdown": "\"The lamp has no other oil,\" said the Emperor. \"There would be less of Us after an Edict, too.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-60d5cc3a0d9d5920",
+      "markdown": "\"The glass has all the cracks it had before,\" Bao said. \"Can you see everything now?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-7b5629bdfdf0dfb6",
+      "markdown": "\"We have it all,\" said the Emperor. \"Even the things We went to such a trouble to forget.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c63b0bb032a1dacd",
+      "markdown": "The bun put a lip out to the nearest dim lantern. Bao saw the face behind the paper come up bright enough to see its open eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch70-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch70-prose-f50ee32beecdd137",
+      "markdown": "The Chamberlain set a cushion across both arms. It stood with Bao and Xiaoqing on the jade floor of the Hall of Slippers. On the ceiling, Wu tried to tell one cubby from the next by the soles sticking out. A tallyman waited on the floor by the little stand for the Emperor's slippers. Its lamps picked out two shallow dents where the slippers had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-a0d9b35b9490524f",
+      "markdown": "On the cushion was a crown just wide enough for the helmet, with ten rows of pearl. It sat so straight that Bao could see a stair of ten fine shadows against the far edge of the cushion. He respected the work enough to take his clam knife out by the handle. He was careful not to scrape the blade on anything else in his pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-edd97a31b43416ac",
+      "markdown": "\"THE CROWN OF STATE,\" said the Chamberlain. \"TO REPLACE THE ONE YOU PUT ON FOR NOW.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2b8bdf134a03d35e",
+      "markdown": "Bao found the bump where he had made the place he'd joined the metal. He fitted the point of the knife to it. He would have gone through it in three small pushes. He remembered joining it in much worse light. He'd had to hold the crown down with two fingers. He'd had nothing else to grip it with.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-89b85047e2dde27e",
+      "markdown": "\"Leave it,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-6db5b2ef059348dd",
+      "markdown": "\"It's crooked,\" said Bao. He gave the knife a little more room against the old crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2e36dc06e3ac74bd",
+      "markdown": "\"We know which way it leans,\" said the Emperor. Bao left the point where it was. \"It was put on by somebody who wanted Us to stop shouting. We have got used to it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-465fbec864124295",
+      "markdown": "Bao slipped the clam knife back into his belt. The tallyman brought a tablet out from under its belly and made a mark at the left edge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-e5788553162fb704",
+      "markdown": "There was a small bronze carp at the mouth of a fountain in the passage. The fountain had drained into a dish in the floor. The dish still held some old pebbles. Wu walked past on the ceiling with the boathook over one shoulder. One of the small lanterns at the side caught the carp's mouth as it opened to let out the last pebble.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-4925ce0b5e12348e",
+      "markdown": "The Captain was halfway into a cubby before the pebble had gone past the edge of the dish.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-d1dba0f43ff65a46",
+      "markdown": "\"It's bronze, Captain,\" said Xiaoqing from the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-d4b4ae2e8804a686",
+      "markdown": "Wu kept one eye on it and felt for a shelf with his free hand. \"I've seen the colour of it,\" he said. He took the long way round by the other side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-a798f4748f3cce47",
+      "markdown": "When they came back through the room each of the lantern holders had been turned a finger to the left. A tallyman at the last one stood back to see whether it matched the others. The lee now reached the whole island. Outside, the Usher stood on the beam above the gate. It lifted an axe on a long pole to its head. The tip dipped with a soft knock. It lowered the axe and looked at itself in the jade.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch70-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch70-prose-bdecd08cdab3c3f2",
+      "markdown": "\"THE EMPEROR,\" said the Chamberlain at the hall doors. Wu once again stood on the ceiling, and Bao and Xiaoqing on the floor inside them, with Pei and Deng outside carrying a slate and a pot. Little paper faces were collecting under the roof edges out in the court. Bao set the helmet on his palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-094b302af11e3e65",
+      "markdown": "The Emperor came out again beside him. He stood for the time it took Bao to count ten; long enough for the Chamberlain to set its staff straight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-3fc3afd9eb63f9d4",
+      "markdown": "\"Let in anyone the boy lets in,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-2a246f5a21039bd8",
+      "markdown": "\"WHICH BOY,\" asked the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-ab3437968b04d376",
+      "markdown": "\"Jin Bao,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c376ff73542573e0",
+      "markdown": "Bao put his free hand on the empty place where the rim of his helmet usually kept the tops of his ears warm. It was as hot as if the bronze still covered it. Deng stepped forward with the pot and wanted to know where Bao thought he could put it to keep the contents hot. Bao pointed toward the kitchen. He had to point twice, because the first time he pointed at the window.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-e63e8773e286a0de",
+      "markdown": "\"THE EMPEROR'S ORDER IS WRITTEN DOWN,\" said the Chamberlain. It set its staff down to bow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-07ea2b5a71d955ee",
+      "markdown": "The Emperor was already back behind his helmet glass. Bao saw there was a little less of the steady light inside it. On the ceiling the Captain took off the General. Every warden in the hall took one step back to leave a way clear for Bao, with the staff of the Chamberlain held sideways in front of them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-6cbb19484002cae1",
+      "markdown": "\"Keep the gate lit for anyone coming from the Roads,\" Wu told the Chamberlain. \"Ask before you put an axe in their way.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-bcf550594c2e4c07",
+      "markdown": "\"THE ENVOY GOES FIRST WHEN THE EMPEROR IS AWAY,\" said the Chamberlain. It took its staff away from the doors. \"THE USHER WILL BE TOLD.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-4f061b7e9a493d62",
+      "markdown": "Pei had spent most of the night with the *Turtle*'s books. He laid the slate down on the deck beside the kitchen hatch and waited while Wu came aboard. The wide part of the bun's lip was under that side of the deck and a little rain came on the slate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-71234b9b94a53bf5",
+      "markdown": "\"Four bowls,\" said Pei, when the Captain looked down at it. \"That's how much you have paid Bowl-Master Ke too much. I left the rest of the debt in place.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-750cdcfbb7874b69",
+      "markdown": "\"Four?\" said Wu. His voice was still hoarse, but almost big enough again to fill the boat. Two of his tokens struck the slate as he bent to look.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-91bf5fd35e982074",
+      "markdown": "“The rent’s in your purse,” said Pei. “The fifty-five you charged the ship for thread is crossed out. There are still a hundred and forty pebbles in the chest.”",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-ce7193fb66b6f0e2",
+      "markdown": "Wu hugged him. Pei stood with his elbows out and his bare throat lit by the kitchen lamp. He kept one hand over the pearl and the name-tablet inside his sleeve. He was grey from the knees down and stood as straight as he had on the bridge before kneeling in the mud. Bao looked at the sums. He had added up Bowl-Master Ke's bowls twice on the Road and come out short both times.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-3d3bad963f4da709",
+      "markdown": "\"When do I get my match?\" Xiaoqing called to Pei from the winch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-f422fc3cb5482903",
+      "markdown": "\"After breakfast,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-1f3af19229cd72ed",
+      "markdown": "Xiaoqing pulled the clay pipe from between her teeth. At the kitchen, Deng put a spoon on the pot lid and took his bare hands away from the steam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-763c7ff10ad36b0b",
+      "markdown": "Deng came out with the first bowl. As Bao took it, something far below went *jingle*, a whole string of little Bellsong bells at once, and the noise went on past the island. Bao kept both hands on his bowl and looked down over the rail. No light marked where the sound had gone. The Usher had sent word of a red wake too, well below the Wreck. There was nothing that colour in the sea he could see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-adc8c5a00bb11bb2",
+      "markdown": "Bao went to the short page. He found the place after Hu's pipe. He wrote it down with the page held against his leg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-1341170cd95abb82",
+      "markdown": "*Lan. A helmet, five glints, given. A true answer I had no right to take. Bring it over to the next page.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-c93c073a160f4da1",
+      "markdown": "At the rail the Captain had opened the book of Stratagems. In the picture a man in a boat was cutting a mark in the rail to remember where his sword had gone down. Farther along the river there was the boat again, with the notch still there. The sword lay far behind, right under where the boat used to be. Wu looked from the picture to the Usher standing under the nearest roof edge. He shut the book. Bao watched him set his thumb in between two pages and open it again, at the same place.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch70-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch70-prose-99e640448b66323e",
+      "markdown": "The first morning of 4,985 had no dawn that far up. There was the Lamp Cloud, and then there was the dark. Bao let the hull carry him to the end of a creak and looked toward the eastern edge, where the pale gold lay.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-8d7343a5e6e68739",
+      "markdown": "At that distance the windows were little. He knew which had been lit in the last watch. A whole row of them had gone dark between one look and the next. As he watched, a second row went out. There was no change in the slow light beyond.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-bccc9f6162a70f9f",
+      "markdown": "Under the nearer roof edges he could see faces much better with the eyes he had now. They were coming in from the east. They pressed under the roofs, around the pillars and along the bridges, close as people sheltering from rain. The bun nosed one light brighter and then another. Its skin took on the colours of the lights above it. A single white-gold thread ran all the way to the tips of its tail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-ef68e0ae2ccb0e04",
+      "markdown": "\"Hollow Pearl has begun on the Court,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-b5b43ae3d7539558",
+      "markdown": "\"She's at the edge,\" Bao told Pei across the deck. Pei followed the pointing hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-62a295a96a418983",
+      "markdown": "\"She has never bitten first,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-feb385742e18b8ab",
+      "markdown": "\"No,\" said Bao. \"She waits till something's tired.\" There were only so many rows of windows. \"Who do we know that can't be tired out?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch70-prose-b57e3e9c93264da0",
+      "markdown": "From the ceiling of the hall, where he had gone to put the slippers on their stand, the Unknown Sovereign cleared his throat.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch70",
+  "number": 70,
+  "title": "Slippers"
+}

@@ -1,0 +1,362 @@
+{
+  "blocks": [
+    {
+      "alt": "Auntie Ruan steers the first soup barge into harbour with a child sitting on each of its eight pot lids.",
+      "assetId": "398c016f8650a5e0671903d9771382d1b66f1c6ed56ec4dfbb0a978dc2f86fd8",
+      "id": "ch78-image-f2f46ac078458e2a",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch78-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch78-prose-36d671543f7b5b55",
+      "markdown": "The first soup barge came in with a child on each lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-021555c7a61093d8",
+      "markdown": "There were eight lids in a row, each taller than the child on it when set upright. A ninth child sat on the bar across the steering handle and drew her foot in just in time as Auntie Ruan brought the barge against the rope. The next four barges had children on them too. Across the five boats Bao counted forty from the Gullery and enough green robes to watch all the pots. There was a basket of fresh ginger tied to a bamboo chair so the roots could get some air.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-0653842810e59d07",
+      "markdown": "Deng put his hand out toward the ginger. The monk in charge of the chair laid one more piece in the basket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-eb4eb40501b1c5c3",
+      "markdown": "\"For the cook,\" said the monk. \"Cut across the lines in the root.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-2667a7d50ae99745",
+      "markdown": "\"That's him,\" said Widow Tang, from under her red cloth. She pointed at Deng with her ladle. \"Let him cut it how he likes.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-f0ed41860eec3984",
+      "markdown": "Deng picked up the chair and bowed over it without losing a root.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-8ff97871a530eee8",
+      "markdown": "There were boats at both ends of the Long Rope and already two deep beyond the Thumb. Brother Tie came in on the first of sixty coral rafts, holding up a red stick bare of any cloth. At the back Old Tong pulled in a whole net, weights and all, with his one arm and gripped the wet rope between his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-a81cd25c18e9e52a",
+      "markdown": "\"Told you there was an army,\" said Old Tong.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-4e06f16b23acc51e",
+      "markdown": "Xiaoqing sat on the *Turtle*'s winch with her stem across her knees. Her pipe was still out. She gave the bare stick one slow nod and all sixty rafts took up their lines. Beyond them came the red plank at the front of the Deep Stage. With her sleeves quiet, Song Yuelin showed the barge where it would fit. On the white ships the faces showed above the rails. Pei had the little watch board nailed up where everyone in the harbour could see it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-71f58f9f6e512020",
+      "markdown": "Bao had marked a place for every one of them on the back of a sail. He had three hundred places. Some of them were round at the back because Widow Tang's raft and two of the soup barges would not fit in a square when drawn from above. Under the sail the list of food and gear took up the last dry part of the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-79acd99cc69f63b2",
+      "markdown": "\"One hundred and thirty-five pebbles,\" said Pei. He set the last bag of ginger against its line and wrote. \"There are sixty left in the chest.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-30c744df709ce340",
+      "markdown": "Bao put one finger under the figure. If the fleet could be fed on his light, he could have saved fifty just on rice. He was holding that thought so he could find another fifty in it when a ship's boy pointed to the east.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-4730f01c14ef67e2",
+      "markdown": "A rib came up out of the green. Its honey-coloured curve was followed by another and another, each carrying stalls tucked into its bend. A thick raft of husks rose with it. On the raft was a gate. Behind the gate was the whole Held Breath, cut free and gone to sea, even the Saddle-Loft. Old Shen sat there with her blanket over her knees. The things people had left with her for loans were sewn into it. The brass lenses over one eye clicked down one by one as she looked over the fleet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-6886f0a8a4dcdda6",
+      "markdown": "\"A place to tie up and sell things, Madam Shen?\" Bao called.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-0a533640ed8d78a6",
+      "markdown": "Old Shen clicked the last lens out of the way. \"Anywhere I like, if you want to eat the first week.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-cfcef16c2a04bb2c",
+      "markdown": "The bow came up under him. There stood Auntie In in dark layers covered with spoons and buttons. There stood Auntie Out in a simple white dress that fit close. She had a clear shell of air around her for a moment before the roof of the sea broke over the raft. The sisters had kept three paces between them for forty years. Now In's hand was in Out's.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-db61d7b566c479b5",
+      "markdown": "Bao saw a loose spoon spin past Auntie In, right under her nose, without so much as turning the bowl toward her. Auntie Out caught it. She stopped to look at the spoon in her hand. Behind them a hundred stall owners went by with full cups. The water under them was as still as the single pace between the twins at the old gate.",
+      "type": "prose"
+    },
+    {
+      "alt": "An amber ribcage market rides a raft of husks, with a spoon-crusted woman and her sister in a white shift holding hands at the prow as laden stallholders cross perfectly calm water behind them.",
+      "assetId": "791b960bab22c33bde576d9c46076ffaea68df9ad5895684b257d7b4dc0973cd",
+      "id": "ch78-image-365a8fc4744050fc",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch78-prose-5361b107b8c6bf8f",
+      "markdown": "\"Want your buttons back?\" asked Auntie In. She tapped one of the layers of spoons and buttons at her hip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-051a9d1f69841e98",
+      "markdown": "\"Keep them,\" said Bao. \"They're interest.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-b154330d4e1479fb",
+      "markdown": "Auntie Out put one spoon in her own pocket. The spoon stayed in it. She took it out again, put it back, and walked aboard still holding her sister's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch78-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch78-prose-e8b89afc83ed74f7",
+      "markdown": "Wu looked over his fleet from the bow with the Cauldron tilted up so that everybody could see his moustache. Bao had counted the boats again. Pei, who had counted the people by the dinner measures, told him there were about nine thousand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-6939e93d33baa3cf",
+      "markdown": "\"The Admiral of the Lantern Armada,\" said Wu, \"will show why it pays to stick together.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-b16783b0b35144b7",
+      "markdown": "He opened his book where the little bone marker came out. A father sat on a step with a number of sons in front of him. To each he gave a stick. Then to all of them he gave a bundle of sticks, with a string round it. Bao knew the picture, since the children on the Gullery had read it to him when he asked where Wu kept his silver.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-a23f0aa1313f91c3",
+      "markdown": "The Admiral held up a single chopstick. He put it between his thumbs and pushed. A red colour came up his neck as high as the rim of his hat. He tried the other way. The chopstick curled a little and straightened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-ad1c424147961c79",
+      "markdown": "\"First Officer,\" said Wu. He handed it to Xiaoqing along with the bundle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-30953cee7578d12d",
+      "markdown": "Xiaoqing put the loose chopstick under the string with all the others. She snapped the lot across her knee and gave both halves back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-8fab9d75209e801f",
+      "markdown": "Wu fitted the broken ends together over the picture. Xiaoqing handed him the string.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-468546b65f33e65b",
+      "markdown": "A row of flags ran along the front of the rope where the boats gathered. When darkness came the flags were gone almost before the first lamp was lit. Bao could see his marks on the sail because his own chest lit them. He couldn't see the flag on the last Ladder Town junk. That boat would need the longest warning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-8faef49902f37120",
+      "markdown": "\"What'll they see at thirty deep-li?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-c51bbc9894b252d4",
+      "markdown": "From the Deep Stage, Song Yuelin raised a still sleeve. Four hundred other sleeves went up around the barge. They fell once. The ring went through the hull of every boat, so even someone under a hatch would have felt it. The boards under Bao's heel made the note of a struck bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-c0b96466ab25b79e",
+      "markdown": "Under the harbour, forty other bells rang in answer. They rang out of time and got fainter, as if whoever had hold of them had stepped backwards off a step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-99e09eaccd9c9a9a",
+      "markdown": "\"And we'll always know where *that* is,\" said Song Yuelin. Her own sleeve came down without a sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch78-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch78-prose-ffbde0f3e07265b6",
+      "markdown": "A swarm of little silver moon-lice had come down from the deep. A road-shark chased them along the edge of the bun's lee, on the side toward the open sea. Bao saw it from the forehead, where he was fastening the *Turtle* for the climb. The shark swung wide on a turn. It was heading straight for a Jadeweed barge when Jin Heng wound a long line round a post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-9ba43bd9e89ad6df",
+      "markdown": "Forty of the nearer lamps followed the line. They were used to gathering round any dark in the bun's shadow. One followed the next into the shape of the jaw. Others pressed into a tail, and two lanterns swung above the line together at the place where the eyes might go. There was enough room in that gold shape to lay the road-shark twice from teeth to tail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-8276165fd1d6a08f",
+      "markdown": "The road-shark bent in the middle. It had been coming fast. The bent part went sideways, and a moment later Bao saw it on its way up with its tail tucked as far under it as it would go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-3bd549229109fc34",
+      "markdown": "\"Fish do it,\" said Jin Heng. He drew the long line in without a jerk. \"Why not the stars.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-c3bc5267c070a745",
+      "markdown": "Bao counted forty lights in the shark. He took the end of his father's line and hung it over the post. A shark for the ginger barge would take forty, and one for the next boat another forty. By the time he got to the fortieth boat he was carrying the number from one hand to the other. There were still lamps coming round the tail of the bun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-f500c95a0e52e938",
+      "markdown": "Wu looked at the hands and at the book still lying on the boards at his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-b4deed8afa089a6f",
+      "markdown": "\"This time it's foolproof,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-16bf305ace219e1a",
+      "markdown": "Bao hooked on. The hook slipped under the ring. When Bao slid the bar shut, he felt the bun open an eye. It had a whole mountain of water to fill now. The bun was so big now that cloud gathered halfway down its back. When the cloud crossed the little *Turtle*, rain fell on the deck. It hadn't needed the Tideline at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-6672ca6df6e6ce2b",
+      "markdown": "The boats drew in. Five li of lee lit up all around them, on the word to let the lines go. From the forehead Bao saw the last boats hang for a moment at the edge. They set their air bladders so they could rise. Then all that water moved with the bun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-8131e1a33ee5b1a5",
+      "markdown": "Tang served noodles in the Kelpwood. Steam fell past the long trees, out of the bottoms of the bowls when she poured too much with the ladle. Bao could smell the vinegar a good part of the way up the long stretch of water. The Inspector came by above the mainmast, with his coat off with his paddle. He was looking at sterns. By the end of the first day he'd handed out eleven notices. Each boat had put its lamp at the front. Its crew thought the Hall would count it as a lamp at the back if the Inspector passed going the other way.",
+      "type": "prose"
+    },
+    {
+      "alt": "A mountain-sized colourless whale climbs past long green kelp, surrounded by junks, rafts, soup barges and white ships inside its lee, with golden lamps streaming above and one small figure shining on the brow.",
+      "assetId": "adc5b4e46bb4b60a4e0b192b7747c44cca15cd13778df6a74620f230797a418e",
+      "id": "ch78-image-e032af592ee8ec4b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch78-prose-1825411f1991eaed",
+      "markdown": "Up past the kelp the water darkened. Fish came after Bao until there was a whole second wake made of fins. Far off were other things keeping pace. When he turned his head, he felt the bun widen its lee a little at a time. The last boats would have room to turn with the first. The deep looked at him with the weight of a small patrol boat behind his back. His lead lay in the hold now, beside the Inspector's coat. The strip of grey sharkskin had been sewn in at the throat and he had left it open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-290cf44391432c86",
+      "markdown": "On a Ladder Town rail an old man took half his breakfast out to watch. He had never dived past the tips of the kelp. When the first tall points of the Coral Cathedrals came by, he looked at his own nails and opened his right hand as wide as it would go. Bao looked at the top of the lee and saw the last of an old roof tile come to pieces as the water pulled at it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch78-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch78-prose-ead40788cd78845b",
+      "markdown": "The morning match began on the forehead. Xiaoqing called \"Duel me,\" as she had after breakfast whenever they had a board to spare since the tour. The divers with hoods down had bet on Pei. The sixty on red rafts had bet on the armoured glove. When the fighters met, the red rafts and the white ships rushed toward the same patch of water. A man in a white collar found his toes on the front of a coral float. He had no idea how they got there. Pei took the line by half a foot. The white collar went into the coral man's pocket for his winnings.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-a7688ebc340a27f9",
+      "markdown": "Xiaoqing wiped her forehead. Through the whole match Bao had felt one beat from her heart. The second came as she lifted the armoured glove. \"Four to five in matches. Thirty-eight challenges,\" she told Bao. \"Somebody put that one down.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-3c56860607891ef3",
+      "markdown": "\"I put both columns down,\" said Bao. \"Deng says the match on the Gullery steps counts. You were halfway down them before you could get a word out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-24b929577320cf08",
+      "markdown": "Deng set two breakfast bowls down on opposite ends of the stool. \"She went down all six steps,\" he said. \"I was there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch78-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch78-prose-ea2d75ab8a327afa",
+      "markdown": "They passed the Field in the time it took a man to finish a bowl. Marrow snow hung in the holes the Third Legion had left when it charged. Farther on the Fourth still stood with snow settled all across the raised arms. Nobody had called for silence, and the Company went through in silence. Bao could see Grand Elder Hong seated where he had sat, white to the chin. Xiaoqing went down to him with a broken twig of coral in her palm, and left it in his lap. When she came away from him her hand was empty all the way back to the winch.",
+      "type": "prose"
+    },
+    {
+      "alt": "In indigo water thick with still white marrow snow, rows of aged soldiers stand with weapons raised while a fleet drifts past and a red-braided fighter leaves a coral twig in a seated elder's lap.",
+      "assetId": "a9fa9201f46c4c52cbc173978238f70eca0642ee7f4179a469ad0820c84bbd8a",
+      "id": "ch78-image-81b50a982a9fbee5",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch78-prose-c44660b6efba9190",
+      "markdown": "Ahead, in the angle where Silver Bell's small water and the broad Road lay against each other, the Still Gate stood shut. The little side-current the moon had sung for the Star Fall would never take three hundred boats side by side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-d19389a48604ca38",
+      "markdown": "Xiaoqing looked at the ring and then at her stool. She slid a hand under the seat, where a hand had rubbed the wood smooth over a great many years.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-282910c53216df5e",
+      "markdown": "\"No,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-0353409e5817eb8a",
+      "markdown": "He heard the winch move. After it there was no sound for a while but the sea at the edge of the lee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-9d5f2eafbc97d292",
+      "markdown": "A little orange spark came out from the back of the fleet. It went past the red rafts and past the white bows and over the head of the bun, and nobody put up a hand as it passed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-29629e465e69cf96",
+      "markdown": "In the middle of the ring it sat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-d6167bdea2565c60",
+      "markdown": "The Road began to move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-f3caf864424a8885",
+      "markdown": "Bao looked down at the stool. Nobody was sitting on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch78-prose-483c1b751c5e5cf7",
+      "markdown": "Somebody was holding the door.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch78",
+  "number": 78,
+  "title": "The Boats Gather"
+}

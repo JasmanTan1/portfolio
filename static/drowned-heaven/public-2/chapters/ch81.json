@@ -1,0 +1,419 @@
+{
+  "blocks": [
+    {
+      "alt": "Deng and a lantern passenger in a high black hat bow across a gangplank the passenger’s feet never touch.",
+      "assetId": "15542488e2497d8799caf7d5e33fc5ad95c78c115cca93dccd642aa4e593b1d0",
+      "id": "ch81-image-8b24f88887f3d3f9",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch81-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-65d140dfe2ff37f4",
+      "markdown": "A lantern in a high black hat came down onto the *Turtle* and waited for a plank to be put out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-bb71edfce4c98f24",
+      "markdown": "Deng laid one end of a plank across the rail, and the man in the lantern went along it with small careful steps. His feet never touched it. At the far end he bowed. Deng bowed back, holding the plank. Behind the man in the hat, seven thousand lights came down from under the roofs. They came in little groups, like families getting off the same boat. Some had found family among the Star Fall and were being shown where to hang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-02fdae596fe9bbfd",
+      "markdown": "Bao found the small square lamp. It had come down very slowly with a group from under the farthest roof. The woman with the comb showed it along the brighter side of the soup barges. In the place beside the black hat there was a little slack in the line. Bao shifted the man over by a hand's width and showed the square lamp the space.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-6daf55408d36593e",
+      "markdown": "The bun had let the boats out one by one. The last had been the noodle raft. Tang crossed the light at the edge. She held the spirit-shelf up from the bottom in case the light wanted to take it back. Everything had come out with the same weight it had gone in with, down to the cut corner of a notice under Mu's paddle. Above the raft now there was a small rainbow. It trembled when the bun breathed. The bun was pleased and so tired that it could hardly keep one eye open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-75b351cae407bbac",
+      "markdown": "Bao sat on the forehead with the stars below him and the Great Lamps over his shoulder. It was night at the Underhang. Far away a warm line went down a root and disappeared into the cold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-7bf3d7ea0a5d34d9",
+      "markdown": "The Emperor turned in the glass. Behind him the lamp stood at half.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-d219ae5be1690d52",
+      "markdown": "\"We could look at it,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-dd72a69636dfa138",
+      "markdown": "Bao raised his head toward the Great Lamp. \"The old gentleman?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-ace3ce86e0aa795c",
+      "markdown": "\"The sun,\" said the Emperor. \"At home. One could look at it. It was nothing like the light from a lamp.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-66f760259977c3f3",
+      "markdown": "Bao kept both hands low where they could feel the bun breathing. \"Where was home?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-c3153f2fb26f0a74",
+      "markdown": "\"Heaven was on the Surface,\" said the Emperor. \"The ten pulled it along. Each pulled one root. She was built to carry the whole of it home if ever it went under.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-b029f773da0709cf",
+      "markdown": "While he talked his hand lay open at his side. Bao waited for him to look toward the tail or to put a name to what was under their feet. The Emperor looked straight out through the glass at the place in the dark where the bruised red light had gone out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-16ef5ada17eb44e0",
+      "markdown": "\"They told Us the writing,\" said the Emperor. \"They stopped at the comma.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-8a1cc6ed4fedfec8",
+      "markdown": "The bonelight of the Great Lamps shone over the throne island, and the lanterns were gone from under the east roof. Bao could see more of the island than he'd seen the first time he saw the Court. The island sat tight under its root. Behind it was another island, and another, all the way into the dark. Things were tied to them by people who'd thought they would always have a place there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-9c74414c0f3e6566",
+      "markdown": "\"Every island,\" said Bao. \"Every lantern and every Great Lamp. Eighty deep-li to here and then however much of that to get through.\" He put his palm up to the black. \"With that white one over us, and five weeks to do it. What's it worth?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-a385bd85033febe6",
+      "markdown": "\"Everything there is,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-0487b79157828048",
+      "markdown": "\"That's not a number,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-a6d33b9a14f51782",
+      "markdown": "\"No,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-9db649fb1fce07d3",
+      "markdown": "Bao let the hand come down. It lay across a pearl on the forehead which had a little bit of purple ribbon caught underneath it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch81-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-0ae062e58eef1ff9",
+      "markdown": "The Council sat on the Deep Stage. Song Yuelin had set four baskets under the front plank for different sorts of voices. They had marked a place for each group of boats in the water, in a curve that spread out from the chair. The wreck-wardens were to vote by raising one bronze finger because there wasn't room between the rows to raise a hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-6a839f21cb65ce9f",
+      "markdown": "Above the chair, Mu hung from his wooden leg with his paddle flat across the current.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-eb274b6c677d6f79",
+      "markdown": "Mu held his place in the thin book. \"Under the Writ, the person who holds the fleet's licence asks to raise something from a wreck. The people gathered here have to agree.\" He ran his finger down the thin book. The last item in the old Captain's list lay on the opposite page. *Licence holder.* It was in the place of a fourteenth charge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-7f0eb17331dacc34",
+      "markdown": "\"I ask for that vote,\" said Wu. \"As President-for-Life of the Drowned Heaven Salvage Company, I ask to raise all of Heaven. All in favour?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-09c4c7ac15eee52b",
+      "markdown": "Bao saw the hand of the girl with one shoe hold up her bowl. Hands went up across the nine thousand, dark little leaves against the Great Lamps. Ke kept his tucked under his bowl. The bronze Wardens put up their fingers with a small running click. The sound of it got all the way to the tail of the bun before it stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-33017a752e771708",
+      "markdown": "\"Against?\" asked Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-08ee95016aa4e40c",
+      "markdown": "One hand came up. Bowl-Master Ke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-8d11dbcca64d3f48",
+      "markdown": "\"One question,\" said Bowl-Master Ke. \"Who owns it when it's up?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-d3074aef9e80b02a",
+      "markdown": "A breath went by. In two of the baskets below Song Yuelin's plank there were little knots of paper that stirred when someone leaned forward. Nobody took one out. Above the stage Mu looked at his book. Then he closed it.",
+      "type": "prose"
+    },
+    {
+      "alt": "On the Deep Stage under distant hill-sized lamps, a man in a plumed cauldron chairs a fleet meeting as one man among the many boats holds his hand up alone.",
+      "assetId": "b8c746580fe57c6d40f8c728756771e4b83258f3fb1040befc609541342f2301",
+      "id": "ch81-image-179c693ad4e0bd9a",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch81-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-45f077b9aeba9015",
+      "markdown": "Bao took the helmet off and set it on the front plank.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e307ecba749847cf",
+      "markdown": "\"Twenty breaths, Majesty,\" Bao said, steadying the crooked crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-a63c3a7bae4801b4",
+      "markdown": "Lan stepped out. \"There was a sun above Heaven,\" he told the boats. \"The writing says we'll see it again.\" He moved to the edge of the plank in his curled slippers, where the people on every boat could see him. The light sank a little below half, visible right through the fine gold in the mended glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-b64b8130814f0992",
+      "markdown": "The Emperor pointed one finger Bao could see through toward the raft. \"The islands will ride inside the light just as your boats did.\" He looked up at the roots. \"The Great Lamps will have to come on their own. They do not come when We call.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-fd17eaae168ae2a5",
+      "markdown": "\"How much bigger does the bun have to be?\" asked Deng. He had one hand on the edge of the rice pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-bc50634c0d312a15",
+      "markdown": "\"Full grown,\" said Lan. \"You saw what fitted yesterday. The last raft went in and the roof edges were still outside.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-d109afdc5a964a0f",
+      "markdown": "\"Then it'll need feeding,\" said Bao. \"It used to help itself. See if it still will.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-39727bfdc17d3a77",
+      "markdown": "He set a pebble on the plank where he had set the helmet. The bun put one eye level with the edge of the stage. The pebble stood there a while with its eye wide open. Bao picked it up and held it out and the pebble went softly into the bun's mouth. There was a soft click deep inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-eee3166bc24affd9",
+      "markdown": "Old Tong drew an empty net through his one hand. He had put knots in it at the places where the root rose so his raft would know where to catch hold. He looked up to the place the roots stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-cda2ed51e9f472c2",
+      "markdown": "\"Glass breaks if you find the weak spot,\" said Old Tong.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-a38f5998cf6bceaf",
+      "markdown": "The lid looked the same from the front plank as it did from anywhere else. Nothing any diver had dropped into it had ever found a road through. He told the people that. He pointed to the stretch of it the white moon had taken for her bed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-4691d847f5bee61e",
+      "markdown": "\"She eats at the Dark Noon,\" said Bao. \"We'll get there with the islands or she'll come down here among the boats. Leave the spears in the racks. She wins every fight that somebody else begins.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-98750f1baf7100b1",
+      "markdown": "Lan nodded once. Bao saw his lips move on the last count. The little slippers vanished and the bronze grew warm under Bao's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-7d8de1e8918e638d",
+      "markdown": "Wu raised a sheet from behind his chair. A paper carp held down several hundred sheets behind his chair. At his elbow was another stack, still in the cloth the printer had sent them in. Bao took one and held it sideways so the light could get at it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e0321c3cca0e3caa",
+      "markdown": "HEAVEN: RAISED WHILE YOU WAIT.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-3d0821535a95e8d2",
+      "markdown": "Underneath came the President-for-Life. Below that there were VIEWS OF THE SUN, with a space for a number. There was a number in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-1330523a768c19b6",
+      "markdown": "\"You've put a price on it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-828f3f4e1a5f86af",
+      "markdown": "\"A small one,\" said Wu. \"Hardly worth mentioning at this stage.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-1198c8783901e02f",
+      "markdown": "The bun closed one eyelid. The rush of air went over the front plank and took the Cauldron straight off Wu's head. He stayed in the chair with both hands on the arms of it while the pot went over the rail. Xiaoqing stuck out her armoured glove and stopped it by the ladle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-fe7c808282477639",
+      "markdown": "Along the front plank someone had left a copy of the pages from the Archive. The last three Great Eclipses were printed with Hollow Pearl's kind words beside the dates. It was the same sheet already going around the Floor with the Hall's ruling. Where the paper ran out, Bao could have put in a fourth line. The printers would have wanted to know what she said to Coral Wrath first. He folded the paper so the first place to write was inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e150bbfb89785f94",
+      "markdown": "At the end of the plank Pei stood in his white robe with the dark edge at the bottom, one shoulder in the shade. The seven spots in his throat came on slowly, the middle one first now. He held the twelfth pearl in the open sleeve, with the name-tablet under his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-8bd55389893cb3a0",
+      "markdown": "\"Bao,\" said Pei. He waited until the plank was empty around them. \"My master. After the moon took him, was there anything left of him in her?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-aab22b09cc3b57c5",
+      "markdown": "Bao had looked at the moon as hard as he could. He had seen only what she let come out on her skin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-69fb834e616718d8",
+      "markdown": "\"I can't see inside her,\" said Bao. \"Nothing gets out of her. That's all I know.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e10cbd61bf626cf7",
+      "markdown": "Pei put the tablet back flat against the pearl. \"Then that's where I'm going,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch81-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-f08c5c4a20483717",
+      "markdown": "On the forehead Bao found his father sitting beside the ring. The old man had got a line between his fingers and was passing it from loop to loop, taking the bends out of it. In the light from Bao's coat he could see each bend as he came to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e49c0f11921cf963",
+      "markdown": "\"Can't hide a thing now, can you,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-282910c53216df5e",
+      "markdown": "\"No,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-0415a7de8ef408ed",
+      "markdown": "\"Good,\" said Jin Heng. \"Your mother couldn't either.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-8411a82503698228",
+      "markdown": "The hand with the line in it went on working. In a while Jin Heng held it out. Bao took it. A thumb-sized starlit pebble was drilled through the middle, and the cord ran twice through the drill hole. It rang when he lifted it against the ring.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-c3eeed4fbd93a312",
+      "markdown": "\"You drop it,\" said Jin Heng. He showed him how much line to let go, a little less than the length of a man. \"If it goes up, you're still in the sea.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-c34297412c712520",
+      "markdown": "Bao hung the end over his fingers. The pebble went up. The line pulled just like the copper coin on the Post Rock. That was before the helmet, or the boat, or the Emperor who remembered the light. To make a hole through a pebble of that size without cracking it took a very still hand. He rolled it back into his palm and put it in a pocket that he could find with either hand.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch81-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-0f450fd5d19e7bd1",
+      "markdown": "Deng rang for breakfast. Across the lee the white watch came on deck, and from the red rafts a crowd stood up with bowls in both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-3c050bd291cab2e9",
+      "markdown": "\"Duel me,\" said Xiaoqing. She set down her bowl beside Pei's. Bao drew the forty-first mark while she was still standing at the line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e96ed372bcfc6a04",
+      "markdown": "Pei came in on the clean side of the board. This time Xiaoqing gave him the first foot and kept the second. When she brought her blade back from under his, his heel went over the far edge of the line. She held out the armoured glove, and he took it long enough to get both feet back on the board. It was six matches to five. Everybody who'd put a bet on it was already looking for the other man.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-71734634df4f459c",
+      "markdown": "Pei bowed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-bd786a16383cd6b2",
+      "markdown": "\"Again tomorrow?\" asked Xiaoqing. Her hand moved a little, as if she had just opened it expecting to find something she had set down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-0e1fe1b2c677d465",
+      "markdown": "The two groups of boats went very still. One white diver held a bowl out for a man from a red raft without turning his head. The man from the raft took it with both hands.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch81-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch81-prose-2e4e0fb64403718f",
+      "markdown": "Bao climbed to the ring. Across the Underhang the fleet lay tied to the roots, and up from the glass the black did not show the least thing moving under it. He had been thirteen when he first put a borrowed hook through the sea. He had taken a spoon, a bell, another bell, a helmet. He had tried to put a price on a warm bundle that had grabbed his sleeve with two flippers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-325f1ac4984fd7dd",
+      "markdown": "The small covered lamp in the helmet shone on the back of his hand. He put it on. The hook found the ring. Bao slid the bar shut and felt the click in his teeth. Above him there was no mark in the black that a man might take for a door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-d2e5af9e6cebcb97",
+      "markdown": "\"Well, wreck diver?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-e1caca320cfd0489",
+      "markdown": "\"If I'm going to steal something,\" said Jin Bao, \"I'm going to steal all of it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-456c1479ebf3746c",
+      "markdown": "He wanted up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch81-prose-6fff12aa1b0ee36e",
+      "markdown": "A mountain went.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch81",
+  "number": 81,
+  "title": "See the Sun"
+}

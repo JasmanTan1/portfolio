@@ -1,0 +1,375 @@
+{
+  "blocks": [
+    {
+      "alt": "Song Yuelin slides a handful of wool across the table to Lin, whose blue cuff has one bell hanging on a frayed thread.",
+      "assetId": "57a944be2c7bd32dad8210d4c9d4ec571668ea36be5b791bd4798a56d2164d2e",
+      "id": "ch56-image-7a837e88cded86dd",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch56-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch56-prose-161d5330e342df3a",
+      "markdown": "Song Yuelin set a handful of wool on the table between herself and Lin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-650b27ebcbca7ff3",
+      "markdown": "Bao had been watching the two sleeves opposite him. One bell hung on a worn thread where Xiaoqing had turned out the wool. Apart from that, Lin looked exactly as she had when she brought the tea.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-38cf37ecb19d58ee",
+      "markdown": "\"Inkshadow by birth, Bellsong by training,\" said Song Yuelin. \"Have I got the order right?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-7c99dc8171d64fbf",
+      "markdown": "\"Yes, First Voice,\" said Lin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-e47b36fb7c809998",
+      "markdown": "\"Here,\" said Song Yuelin. She pushed the wool towards the girl. \"You'll want it. You're going on as a cloud.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-3761f4ad5d31534d",
+      "markdown": "Lin put her hand on the wool. Bao had thought he knew what would happen next, and a cloud hadn't been in any of his plans. He watched her take the wool away with both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-08fa38b9fede27b4",
+      "markdown": "\"The Unlit sent word,\" said Song Yuelin, when the blue door closed. \"Inkshadow wants talks on our deck. Pearl Vault agrees.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-80aade0353c08cff",
+      "markdown": "\"Do you?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-51abe5d2ae7a1560",
+      "markdown": "\"Every time enemies have met to talk in five thousand years, they've stood on a Bellsong deck,\" said Song Yuelin. \"Put men on a boat with nobody there to keep them apart and you will spend all night fishing them out. They trust us with their boats and their tea. It is how we know anything worth knowing.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-21ea3c10ad5a5f46",
+      "markdown": "\"She took the bun off your own Road,\" said Xiaoqing. She sat against the wardrobe door with her bare stem across her knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-9a101dbace42c89f",
+      "markdown": "\"I said yes,\" said Song Yuelin. Her sleeves lay perfectly still on the table. \"I also said there would be a show.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-b2cc3f256ed20930",
+      "markdown": "She took them up where they could get a look at the Deep Stage from above. Bao held on to the ropes level with the top deck. She showed him where each side would sit. On the front deck, under a shiny roof, stood a table with a narrow drain built into its base. It carried the used water to the bottom of the boat. Bao couldn't ask for a better little current. On the left there would be black veils. On the right white robes. The box would be between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-0c03a9c2754b0ae7",
+      "markdown": "The open stage at the middle of the boat faced both rows. At the back were the dressing rooms and Madam Ping's wardrobe. The *Turtle* would pull up just past the wardrobe. Bao looked down through the steps of the rope ladder under his feet. The Ink Road lay beneath the boat. White-gold light shone from the right and lit the bottom of every window frame.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-733d531f7538f93f",
+      "markdown": "\"The Captain is in the hold,\" said Bao. \"I mean to keep him there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-9cc74a05f9492c2b",
+      "markdown": "\"He can be in the hold and in the show,\" said Song Yuelin. From the ropes she pointed to the row of glass panes under the roof above the stage. \"We use the kissing panes to make a ghost appear on the boards. We can tilt a pane down and catch a face in your hold the same way. We'll keep his hatch pegged and put a light by the horn window.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-7fd175255b86b3cf",
+      "markdown": "One pane caught the image of a hand on the deck below. A palm as big as a roof tile floated on the open stage and waved. On the deck the owner of the hand went on scratching his chin. Bao stood where the row of veils on the left could see the hands of the row on the right. He looked for the *Turtle*. The junk's window was out of sight. The huge hand was bright as day.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-4dedeeebaa46d757",
+      "markdown": "Below him, a narrow trickle ran from the table drain under the front deck and down into the bottom of the boat. He knew where he could put his feet in it. He propped the nearest drain cover open with a roof tile while the carpenters brought the wardrobe bridge into place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch56-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch56-prose-912e783a8e190d24",
+      "markdown": "Three knocks came from the *Turtle*'s hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-ec6c15a11ede7e88",
+      "markdown": "Bao looked through the window. Wu put his slate right up against the glass. THIS TIME ITS FOOLPROOF.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-5d39abea2c3917a1",
+      "markdown": "He set the slate aside and opened the Book of Thirty-Six Stratagems against the glass. There were mice round a table. One had a bell lifted over his head. Outside the door a spotted cat lay curled with his nose on a front paw.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-069d10dc121e8302",
+      "markdown": "Wu spread his arms wide to show he held nothing. Then he pointed down, into the Ink Road. He took a bell out of a wardrobe basket and put it to his ear. He made two quick stitches in the air, bit through a thread that wasn't there, and pointed to his chest. The feathers on his paper helmet tipped forward and hit the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-182c75aef0d8f772",
+      "markdown": "Bao held back from the window so he could see all of him. \"He's going to sew the bells to Ink Tide.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-961c8c7ce7588b9a",
+      "markdown": "\"Who, exactly,\" asked Xiaoqing, \"is going to sew bells on a moon?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-9ade6ab9a26f6053",
+      "markdown": "Wu jabbed his thumb at himself once more, then looked down. On the page every mouse at the table had turned its head to look at the next mouse. His eyes followed the last one's pointed nose. Out beyond the wall, under the lowest fold of the picture, the cat had one eye open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-6604f796144b5606",
+      "markdown": "Wu closed the book on his finger.",
+      "type": "prose"
+    },
+    {
+      "alt": "Through a horn hatch window a plumed captain holds a picture book closed on one finger, his other thumb still pointed at his chest, a swordswoman crouched outside the glass",
+      "assetId": "ff7652e69ac24854d1b8c2ec3e25348bbbb496a60bf59a661fca3a703bb6d380",
+      "id": "ch56-image-fba6a281d98bbf9f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch56-prose-cadb1b6fe245655d",
+      "markdown": "\"The cat can keep its coat on until I've got the bun,\" Bao told Xiaoqing. He drew lines in wet chalk on the deck. \"They'll have that box shut whenever somebody can reach it. It closes in everything, even the lee, but the bun can still get a little sound through one way. I'm going to see if it can get a little sound the other way.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-d9794c5c2adb070c",
+      "markdown": "\"You heard it when your feet were in the current,\" said Xiaoqing. She knelt by his chalk and put a finger on the place he'd marked as the rail of their junk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-944d19f0a6d5814c",
+      "markdown": "\"I'll sit here, behind the stage set, with Hu,\" Bao said. \"The table drains this way. If we turn the little gate in the drain, the water will run from here to the table. I'll put my feet in it and send the tune along. I'll leave the last note. When the bun sings it, it grows.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-84ac5d1ed0123f9b",
+      "markdown": "\"And comes out of its own box in the middle of the talks,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-f94d919bdd5ec95d",
+      "markdown": "Bao drew another square and slid his thumb along his chalk line. \"I'll change the box first. I'll need another one the same size, black lacquer. I think the one I saw had a brass hinge.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-44a1e42875b4145c",
+      "markdown": "From under the hatch came the jingle of six tokens.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-2df83a205a9f8c80",
+      "markdown": "Wu held a black lacquer box against the horn window. It had a brass hinge. Madam Ping, squatting on the far side of the hatch with a white dish in her lap, knocked twice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-82f0ad6739cf0c43",
+      "markdown": "Wu lowered the box and pulled out the slate. 34 GLINTS. MADAM PING. ACOWNT.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-93b8e66e02f5fd34",
+      "markdown": "\"He's taken it on account and sold it to you on account,\" Madam Ping said. She put the dish on the deck. \"Do remember which account pays me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-12797af1e8528c67",
+      "markdown": "Bao looked through the window. \"It has to weigh the same when they take the lid off.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-e7b12de1164bd554",
+      "markdown": "Wu thought about that. Slowly he took the Bucket off its hook beside him, and turned it over. It was a perfectly good bamboo rice-steamer from Jadeweed, if you laid it flat. There were four holes in the bottom and a dark brown streak where the rice had stuck the first time he'd used it. The grey band could come off in one piece.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-4a6b0638c66e80ab",
+      "markdown": "A soft smell of rising dough came from the Deep Stage's kitchen. Through the door Bao could see a woman set a wet curve of dough on a tray. He looked at the steamer. He looked at Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-cfffde92c7a84871",
+      "markdown": "\"No,\" said Bao. He could feel his chipped tooth on the inside of his lip. \"Oh, no.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-011cee5e9c1690cc",
+      "markdown": "Wu began untying the band. Bao put one palm to the window. From the other side Wu slid the white-tipped gull feather into the band and set the whole thing round the top of the General's helmet. It fit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-b289c0ee11ef58fe",
+      "markdown": "The stagehands fitted their dry dressing bell over the hatch and locked its edge to the deck. Hu tried the seal with a scrap of paper. It stayed dry. Only then did he pull the peg out and let the four clouds down into the hold. Hu pegged the hatch again before the stagehands lifted the bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-a3a97fef11098fdb",
+      "markdown": "A set of dry sleeves rang when the third cloud bent to tie Wu's left shoe. Wu pointed angrily to his bare right foot. The fourth cloud put a blue shoe on it from behind. Bao saw from the sleeve that it was Lin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-5a1d920bfbc20c27",
+      "markdown": "Someone called for them to practise the entrance. Wu stood against the boards and shook his head. The four clouds bowed to him and waited. He shook his head again. The first two took him under the arms and the second two under the knees. They carried him past the horn window, stiff as a bench.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-7e496cc206406692",
+      "markdown": "From the middle of the boat came a single laugh. Bao looked over his shoulder. In the kissing panes a Captain the size of a temple roof had both hands tucked under his armpits. He had his shoes on, and looked as if he meant to wear them straight through whoever had put them there.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch56-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch56-prose-f8eeac4596786b6c",
+      "markdown": "On the ninth day since the theft, the Pearl Vault party came to look over the deck. Bao had a stagehand's loose shirt on over his coat and a wet rag in one hand. He found a knot in the boards to wipe. Four white hems went by him without slowing. The fifth had a stain at the right knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-8aec61a4bd13b054",
+      "markdown": "Young Master Pei looked right through him. Bao went on wiping the deck until Pei's Marrow-Tide weight stopped it humming beneath his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-6c1563cec8991389",
+      "markdown": "\"Only a moon may own a moon pearl,\" Pei said, very low. \"I was taught that at six.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-6bc53fc33bc15492",
+      "markdown": "Bao had let one corner of the rag slip over the edge of the step. He left his hand there in the cold current until the drop hanging from it stopped shaking. Pei looked down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-3afcfb8a4f980652",
+      "markdown": "\"A Still-Heart may serve the tea up here,\" said Pei. \"How deep a pot boy must come to earn his bed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-13f94f35fc3b60cf",
+      "markdown": "Bao kept the rag moving. \"A marble used to be enough to buy me a day, Senior Brother.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-b3ce7f8e3da88eb2",
+      "markdown": "\"That's where the box goes?\" Pei asked. His eyes had gone to the bare place between the seats. \"Nobody taught me what can own a moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-72789e09641d62c4",
+      "markdown": "A man at the top of the steps to the front deck turned. Ten pearl buttons made a straight line down the front of his white robe to his folded hands. Elder Shang Qinghe waved Pei over. Pei took his foot off the board Bao was wiping and went to join him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-943115e96218a6e7",
+      "markdown": "\"When the year turns,\" said Shang to a man whose face was behind the curtain. \"I am to Join then.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-102d619b91e3ceb6",
+      "markdown": "The elder touched the tenth button. His smile lasted until the last white sleeve left the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-6ac1b2a7e294ca02",
+      "markdown": "Bao took the cloth to the back of the boat and finished checking the slip-knots on the ladder bridge. He checked each one by pulling hard enough to feel it in his bare elbow. Last, he checked the cord on the helmet. The Emperor had been very quiet since the day Bao chose to hang it up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-759f3d4c8c5311df",
+      "markdown": "\"If the glass goes tonight,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-002671d8e493a386",
+      "markdown": "\"It won't,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-2e648034fe3cc47d",
+      "markdown": "\"If it does,\" said the Emperor. \"Look under the throne for the pin. Put it back, boy. Put it back even if the pot is empty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-b46611506ed2f324",
+      "markdown": "The knot rattled against the wood. Bao took it between two fingers to stop it rattling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-dde599d7abf39480",
+      "markdown": "\"Why, Majesty?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-b1db6a459d41a390",
+      "markdown": "\"Because We took it out,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-141ff2ab6ed3f847",
+      "markdown": "Bao waited for the rest. The Emperor's reflection lay across the glass with his hand on the sword handle. Below the reflection the water stood very nearly level.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch56-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch56-prose-f792047dd5536d76",
+      "markdown": "A bell rang twice at the door to the front deck. Madam Ping came along the deck with a folded slate under one arm and a padded tray in her hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-faa8fce855036a59",
+      "markdown": "\"Nobody carries tea without tying their sleeves,\" Madam Ping said to Bao. She put the tray into his hands. It was flat, with room for two boxes and six cups and a small open bowl of ginger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-6fb03b30fd69e3cc",
+      "markdown": "Bao tied his one sleeve just under the elbow. The knot caught his skin where the shark had taken the cloth. He loosened it far enough to let his hand in and went to the side of the stage.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-0caf981bbaad3164",
+      "markdown": "The house lamps went down one at a time. Black veils came in one by one on the left. Fingers stained with ink settled on knees. White robes filled the right, all the pearl buttons facing the stage. Broker Mo had brought a black box. He set it in the middle of the table and took a half-step back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch56-prose-cde8853c6c38bb0e",
+      "markdown": "From below the stage came two beats on a drum. The kissing panes lit. Into that light, four clouds carried a general.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch56",
+  "number": 56,
+  "title": "Who Will Bell the Cat"
+}
