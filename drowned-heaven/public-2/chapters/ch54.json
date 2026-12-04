@@ -1,0 +1,365 @@
+{
+  "blocks": [
+    {
+      "alt": "Hu levers a fouled cross-line free while Xiaoqing braces at the rail over the empty purple tie and the pegged hatch.",
+      "assetId": "15ff873a12e6e34f4e9274c2221d0fa06378d5540fb42a517785fa341a32e5a5",
+      "id": "ch54-image-0cd5f8c89fafbe3a",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch54-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch54-prose-43623daaef95e098",
+      "markdown": "Two knocks came up through the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-e7c48040bfcb4dad",
+      "markdown": "\"He's alive,\" said Xiaoqing. She was flat on the deck with one foot through the rail. Between her elbows a length of wet purple cloth lay over the boat rope, caught in the slip-knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-60ae1d7d73d42df6",
+      "markdown": "Three more knocks came up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-8ff9a9fc26e06054",
+      "markdown": "\"And mad,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-2d3ff57a987b069c",
+      "markdown": "One of the air bladders had swung under the bottom of the boat and jammed against another. Old Hu knelt by the winch with a pointed tool for working ropes. He pulled the rope between the bladders until they came apart. The bladders went down where air went in the sea, drum-tight now, and the front of the boat came up. By the time Bao was done swearing at the empty water, Hu had the boat level again. Someone threw a thick rope down from above, and Hu tied it to the boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-c8e0dea8edf5609b",
+      "markdown": "They had spilled to the edge of the Bell Road. Silver ran by on one side. The other was dark enough to make Bao's hand look pale all the way round it. He pressed it against his coat until the glow shut in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-029acd17fd04ff62",
+      "markdown": "The Deep Stage came up across the silver, all three decks ringing. Song Yuelin stood where the big rope ran through a hole in the rail. Her face had gone quite white. Around her, sleeves and lines flew.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-767bcface461199e",
+      "markdown": "\"One of mine,\" said Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-b67f299aaeef9a27",
+      "markdown": "\"Lin,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-75d05b45bfe5ad37",
+      "markdown": "Song Yuelin took the thick rope out of the hole herself. She stepped down the rail and fed out a length until Hu could wrap it twice round the *Turtle*'s mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-890c3bbb0a70e17b",
+      "markdown": "\"Untie the whole team,\" Song Yuelin called behind her. \"Put them on this. All forty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-1e6c72881ee103ab",
+      "markdown": "A horse gave a loud cry above Bao. Then manes streamed down between the ships. For a breath it looked as if somebody had hung the stage curtain in the sea. A pair of silver-sleeved riders brought the tow rope straight. The junk tilted. Old Hu let her tilt, then let out a little more rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-8ffab086176eece6",
+      "markdown": "Bao went to the rail. There was nothing under it that he knew. He could see the track where the bun had lain in the silver, a faint shine running away under the boat. It was old light, with the little swirls of the Road already eating through it. The track ended under his toes. Out in the darkness, Lin had somewhere to take a box, and no reason to use a lamp on the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-dc9c7c7ab2b9b5b8",
+      "markdown": "Bao steadied the helmet with both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-ab156d75309cad0c",
+      "markdown": "The Emperor stood in the glass with his beard blown out straight. The end of it lay over the left buckle on Bao's chin strap. Bao turned his head. The beard kept pointing down, past the left side of the boat's nose. He turned farther, until it seemed to stream directly out of the right side of the Emperor's face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-776a00cf1461b879",
+      "markdown": "\"Majesty,\" said Bao. \"How long has it done that?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-30cfad2036aede10",
+      "markdown": "\"Done what,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-15f05b8b5944ab6e",
+      "markdown": "Bao put the glass straight again. Through the crack he found the place in the sea the beard pointed to. It was a spot he would have sailed past a hundred times and never thought to look twice at.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-315172161b4f8fcf",
+      "markdown": "\"Never mind,\" said Bao. \"Which way is left of you?\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch54-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch54-prose-de84650cdb297b72",
+      "markdown": "From the top of the mast he could see the head of the team. Xiaoqing stood at the front of the boat with the square of deep blue cloth they used for calls in the rain. They had discovered that the horses took calls from the rail very well so long as the person waving knew what he wanted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-8c6fe895d00b643b",
+      "markdown": "\"Left a bit,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-621a236b5e2e07d5",
+      "markdown": "Xiaoqing swished the cloth. Forty horses leaned left. The junk went too far.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-3f53cb3be7eaea83",
+      "markdown": "\"No, *his* left,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-89e72e5ea84e7f97",
+      "markdown": "\"Whose left?\" asked Xiaoqing. She brought the cloth back over her head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-552e45bb3f8a322c",
+      "markdown": "\"Ours is a person, boy,\" said the Emperor. \"You do not use your Emperor to tell which way the wind blows.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-bb652e2c458c3054",
+      "markdown": "Bao pointed to the left side of the helmet's glass so Xiaoqing could see whose left he meant.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-39caeaeb50cf355f",
+      "markdown": "Two quick taps came through the hatch. Then two more, on the other side of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-f32c30a7b1e6498e",
+      "markdown": "\"The Captain says you're going the wrong way,\" Xiaoqing called up to Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-d40da525ff4412cb",
+      "markdown": "The lead rider looked back. Bao put both hands out, palms down, and held them flat until the tide-horse straightened its head. The Emperor's beard now pointed right at the tip of the lead rider's spear. Bao looked along it and picked out the gap.",
+      "type": "prose"
+    },
+    {
+      "alt": "A short boy pointing from a junk's masthead, a cracked helmet reflecting a long imperial beard blown flat sideways, forty tide-horses towing the junk toward a seam of dark in silver roadlight",
+      "assetId": "0e75acc8cad7f0e2cc36540130490362836fe4e3b2b1f7cb32d991764ea24ba8",
+      "id": "ch54-image-69edb33115683958",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch54-prose-adaed3a99c4d26da",
+      "markdown": "\"When We commanded the Celestial Legions,\" said the Emperor, \"we tracked soldiers who ran away by the smell of cooking.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-3c2c3e1ead2d5135",
+      "markdown": "Bao held up a finger to Xiaoqing for a very little more to the left. \"It's in a sealed box, Majesty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-9fbbc4d58d13cf6f",
+      "markdown": "\"Then we paid the cook to tell us,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-63b13683af193be7",
+      "markdown": "\"If we see a cook,\" said Bao, \"I'll ask how much they want.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-4ca55e4ca5a3b954",
+      "markdown": "\"A thing that is hidden wants a hider,\" said the Emperor. \"Do not follow the box. Follow the one who has to carry it somewhere to be paid.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-6594d1dfe673eb36",
+      "markdown": "Bao thought of Lin coming across in a small boat with a lit pearl so a man could see her. She had not needed to be told when to come, or where to stand. Someone had known the boat, and what the bun did when frightened. He looked ahead for a light he might have missed along the gap. There were none.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-7fe9d858a3d2e480",
+      "markdown": "The line tightened. From the Bell Road, the water inside the gap looked like the inside of a hat. Even the little black grooves in the horses' blue straps disappeared as the lead pair approached it. They tossed their heads and turned, the left one all the way around. The tow rope between the horses and the *Turtle* began to go loose. It was a hundred spans long.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-b175118ea0a8a69f",
+      "markdown": "Bao could see below deck through the horn window. Wu had both feet planted across the ladder, trying to steer something by leaning on it. He had put his book on the lowest shelf with a pebble to hold it down. As the horses turned the pebble went sideways, and so did the book. Wu caught it with one foot without losing his grip with either hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-350bf71004061b1f",
+      "markdown": "\"Captain,\" Bao called down. \"We're still on the Road.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-74c7581373c89cc9",
+      "markdown": "Wu put the book higher on the ladder and looked up at him. One eyebrow asked how long he gave that.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-40165c35ad392027",
+      "markdown": "Song Yuelin came out along the silver edge in a small, light boat. She put a bare hand around the tow rope and sang into the water. One note went right down it. The turning horse lifted its head. Its mane streamed straight. Both went forward.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch54-music-5b3d7e7a15e0c5ff-2",
+      "type": "music"
+    },
+    {
+      "id": "ch54-prose-7b025687432e7aeb",
+      "markdown": "At the gap, Bao came down from the top of the mast to the front of the boat. The team had made it through the black edge. It was the junk's turn. Beside Bao, Xiaoqing clicked her armoured glove shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-cf5307d6811352f0",
+      "markdown": "On either side of the front of the boat the silver specks were catching on fins. The road-sharks had lined up along the light, one nose after another sticking out of the dark. They were like dogs whose feet know where a fence is even when the gate is open. The tow rope pulled straight ahead. It was the only thing keeping the empty junk clear of the noses. Behind the mast the line had worn a smooth notch in the rail. If it jumped out and went slack there would be hooks to cast and nothing to cast them at.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-8d153a9724cad864",
+      "markdown": "Bao took one of those hooks and set it in the notch with the blunt side up. He tied it down with the short end of the boat rope. The tow rope could run under the bend of the hook without coming out. He pulled once to try it. The water pushed aside by the boat came all the way up over his bare left shoulder. In the dark where that water came together again he saw the tip of a fin change sides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-2562f762a6b80440",
+      "markdown": "\"The horses are almost through,\" said Xiaoqing. One of her legs was already over the rail. \"Can I have the crane chain?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-057f432d47c3c3ce",
+      "markdown": "He passed it across. It was a length of drowned bronze chain, heavy enough to pull her up against the pressure of the sea. She clipped one end to the junk and wrapped the other around her armoured glove. At twenty deep-li a Marrow-Tide could spend strength in a hurry and pay for it in broken bones. Her braid was already lifting like a flame. She grinned and went over, taking the bare red stem with her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-e80035c5598ec454",
+      "markdown": "Bao put his feet on the first rung of the ladder. When the cold water covered his head, his own light was the only lamp he had. It ran down his ribs and along the long right sleeve in a fine line. Xiaoqing held up the heavy chain at the front of the boat, ready to push away the first nose that came up by the notch. A different pair of little eyes turned at Bao's elbow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-696dd91426e00098",
+      "markdown": "He drew his arm in. The shark rose with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-0c8f2d1ba63b207f",
+      "markdown": "He got the old crane strop between its nose and the boat. It turned in the space he had given it and closed its mouth on his sleeve. He went sideways. He saw the stitching give, one stitch at a time. Then the cloth tore across at the elbow, and his hand came away free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-1e35b1d1bf47020e",
+      "markdown": "Xiaoqing pulled the chain sharp across the shark's tail. It twisted in the dark. For a moment its jaw hung open and Bao saw what it had in its mouth. All the cloth from the elbow down, dark with tar, bronze and bun. The jaws worked once. The shark spat the sleeve back in his face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-04cdae500725ddbd",
+      "markdown": "\"That was good blue cloth,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-ee629aee92705905",
+      "markdown": "\"Keep the good hand inside the boat,\" said Xiaoqing. She came up the crane chain head first and took two short breaths on deck before she tried to put her sword away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-944eee7579aa9461",
+      "markdown": "Behind them the silver disappeared. The last sound from that side was the tow rope knocking against the hook in its notch. The water was warm enough to make the wet wool in Bao's scarf smell like a sheep. Nothing in it shone. He rubbed his bare right elbow and aimed the helmet at the dark gap again. The beard went on pointing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-100499ec4d7614cb",
+      "markdown": "Old Hu put a wrap of cloth round the noisy hook, then set his stool beside the rail. Bao sat beside him and put his feet out, in the direction of the beard. He felt for the current with his toes. The junk was travelling with it. He had to put his feet out past the water the boat pushed aside to feel where it ran. He let his heels hang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-d890ac2f7707c5b1",
+      "markdown": "Hu put two fingers on his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-eab093ffd11a9c17",
+      "markdown": "Bao hummed the notes he knew and let the last one go. He went after it. Under him the water kept running. No silver specks came through it to show him the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-3091d6c5eb072b32",
+      "markdown": "He could see his own light only when it crossed the tow rope. The line ran out to the first of the horses. Beyond that there were no voices. He tried a little farther along, in the direction the beard had held, and found black water going down into more black water. He could still feel the pull on his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-542f7fcea7c658b3",
+      "markdown": "Then the current brushed the black bottom of a boat, and four little knocks came through the wood. Bao knew the gaps between the knocks before the fourth died away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-723edb1c0f4d8f49",
+      "markdown": "There should have been a fifth. He waited for the last knock. A hollow sound came from nearby. It sounded like something inside a box. It had tried all four corners and gone back to the first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-0aac50a7da878e3c",
+      "markdown": "A black barge hung over it. Bao could tell where the bottom of the boat was by the way the current split below it. On deck a row of people stood with next to no light on them. Beyond them, lit from a long way off, was a second row with folded hands. A place between the two was empty. He could hear the cloth of somebody's sleeve move when they looked at it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-2cc845b0a15729f9",
+      "markdown": "He tried to get near enough to do something about the box. His hand went through a rail without touching it. Under the empty place, the four notes began again.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch54-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch54-prose-9d419e796299527b",
+      "markdown": "Hu pulled once, hard. Bao came up with his back against the *Turtle*'s rail and both feet knocking the same plank. Xiaoqing had the crane chain in her lap. Her hand was bleeding a little where the metal clip had twisted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-cf15dcb981635d75",
+      "markdown": "\"It's on a black barge,\" Bao said. He brought his voice down. \"They're not keeping it. They're *selling* it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-e97e803f2be8586d",
+      "markdown": "\"To who?\" asked Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch54-prose-faa4781d5b0ae81f",
+      "markdown": "Behind them, down the long curve of the Pearl Road, the violet was turning gold. It went at first in one narrow strip, the way paper does when somebody carries a lamp up behind the wall.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch54",
+  "number": 54,
+  "title": "The Unlit"
+}

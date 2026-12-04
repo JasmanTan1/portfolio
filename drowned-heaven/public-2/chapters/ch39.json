@@ -1,0 +1,307 @@
+{
+  "blocks": [
+    {
+      "alt": "From the rail Bao looks up at a frozen swordsman whose bronze breast scales have buckled inward around a blow.",
+      "assetId": "255f101d21025e9b79fb56c06d3685b55769daaf2198b0e6fdcb09868f97a515",
+      "id": "ch39-image-ad8613a8155003db",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch39-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch39-prose-d941d0d77d1b3580",
+      "markdown": "A sword point came out of the snow above Bao's head. He took it for the top of a spear until the hand came into view.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-fe7df7795373ebc9",
+      "markdown": "The hand held a sword with both edges showing. A man stood behind it with his head lifted and his mouth open. His hair had gone up in a piece, like the hair on a running horse's neck, and stayed there. His chest plate was made of bronze scales the size of Bao's palm. Each had a little line down the centre and a notch at the bottom for the scale below it. Across his chest somebody had driven the line of notches inward with a blow. The edges stood out like roots from a broken flowerpot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-d281aa450927174c",
+      "markdown": "There was a light under his helmet. It was the gold of a lamp somebody had turned low to save oil.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-e880e96215d31210",
+      "markdown": "Bao drew himself along the outside of the rail. The next man was a pace away, with a long blade held in the other hand. The one after was sideways, his cloak rising clear of his elbows. Then the junk climbed out of the thin cloud nearest the point of the reef, and the light from all the other helmets came through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-9323d9b2caa8efd3",
+      "markdown": "He could have put Ladder Town's harbour in the first block, from the Post Rock to the Thumb and both rows of junks besides. The block behind it was wider. Row after row had stepped forward at once, with their cloaks up and their feet on nothing, and stood just where that step had left them. Snow had been falling on their shoulders for so long that he could see the raised lines it had left along their woven bronze belts. There were places where all Bao could see of a man was the snow on his shoulder. Then another helmet would come up in the dark beyond, a small gold square. He could see a whole line of men from there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-a4d612263ae8b1b4",
+      "markdown": "He put a hand against the glass. It had gone cold enough to make the tip of his finger ache through the glass.",
+      "type": "prose"
+    },
+    {
+      "alt": "Gold lights in ranks of raised bronze helmets, frozen swords and upward-streaming cloaks in indigo snowfall, with a little squashed junk and a white whale calf at the edge of the army",
+      "assetId": "a621d18ea815000660901c45d9d05b799b84303fed27d3a800154e8fd6814a10",
+      "id": "ch39-image-cc65e4199bdfe650",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch39-prose-e9ce14ab6c3f4bb5",
+      "markdown": "His first thought was what he could get for armour that good with all the loose pieces off. His next was what he could sell those pieces for on their own. Then there were the swords. You could leave the swords, which ran to a lot of weight for the price of a buckle from the Emperor's army. He would want the parade leader's buckle, if there was a parade leader, and the scales to go with it. He began to count by rows. The first four would cover a house at the Post Rock. A house with shutters. Next to it a place of his own to tie up. Big enough to put a table out on the deck and leave it there in the rain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-26f43ab61a329c0f",
+      "markdown": "The Emperor hadn't spoken for a long while. Bao was so used to shutting out the Emperor's talk that he checked the glass. Was the helmet still on?",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-62024f116722bcb4",
+      "markdown": "\"The Third,\" said the Emperor. \"That is the Third's banner. Those are Our...\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-0bb5cc550b1967b5",
+      "markdown": "One hand was half raised. There was light from the nearest helmet between the fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-ba0ea33663983da1",
+      "markdown": "Bao looked where the hand pointed. A pole lay almost level at the head of the nearest rows. Bronze sunk up, and the loose end pulled higher than the one trapped between two plates of rock. Near the end, under a piece of metal cut like a flying swallow's tail, were three straight strokes. He brushed some of the snow away with his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-f5557d4fcf727a98",
+      "markdown": "III.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch39-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch39-prose-db7b6f0f4221ed10",
+      "markdown": "Behind it stood another pole. Its plates hadn't caught on anything and the whole banner pointed up, straining heavily toward the deep. Its number was cut in clear, even lines on both sides, so that you could read it from either row.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-0ab306823035661b",
+      "markdown": "IV.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-f3aa8d58faa6a228",
+      "markdown": "Bao looked at the Emperor. The Emperor looked at the number. Three soldiers went by before either of them moved.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-19b236b6a2658a0b",
+      "markdown": "\"We did tell you,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-ad70e87cf656dc85",
+      "markdown": "Bao gave the first banner another pass of his thumb. He could have got that number off it with the clam knife. It would have come away as a bronze plate as long as his leg. He settled for pulling a loop of line round the end, so he knew where to come back. From the fallen banner, across the face of the Fourth, there was a lane between the rows wide enough for Mantou to take the junk straight through. Hu tied the short end of Bao's line at the rail. The boat settled against it, with the bladders pulling below and the weights pulling up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-dac731f47a737330",
+      "markdown": "Bao took the knot-chart out and held it between two buttons on the first man's chest. He couldn't say where his father had put in each of the little knots. They did tell him where to look. The last tight one before the bend without ends had a long straight back, like rope laid out to see how far something was. He looked along the lane. Beyond the Fourth the rows began to curve.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch39-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch39-prose-d09e4f7a50df2a45",
+      "markdown": "The first thing he saw of the Bite was snow sliding sideways. The flakes had come down straight down through the rows. Here a hundred of them hit a slope that Bao could not see, swept apart, and joined again below it. Behind the slope there was clear water for a li. The gold lights on the far side showed through it. There was not one flake between him and those lights.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-0331292a874f28e5",
+      "markdown": "He swam closer. Along the curved edge the front row of the army ended halfway through a step. On one side a man's hand stretched out. The end of his sleeve was level with the clear water. Beyond the sleeve there was nothing of his sword.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-1abf65aeae199629",
+      "markdown": "Bao set two fingertips against the edge. The water was colder there. He ran the fingers along and found a rib and then another, regular as the raised lines on the bottom of a clam shell. He caught one to draw himself into the gap. It took the whole length of him lying down. He raised both arms over his head. His wrists lay on one of the raised lines, and his heels touched the next.",
+      "type": "prose"
+    },
+    {
+      "alt": "A diver lies full-length in a groove at the rim of a vast bowl of empty clear water, with snow curling around the edge where the bronze ranks abruptly end",
+      "assetId": "aead1ac7f1c0986de875ec0b775a26509d10300b121be0eedc681bd707923b6f",
+      "id": "ch39-image-f3f432d17377cfaa",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch39-prose-edebe588c3b748a1",
+      "markdown": "Through the broken cellar wall at the Seventeen Bells he'd seen grooves wide enough to lie down in. He'd said “Very big fish” out loud. At the Jaw a seller of old things from wrecks had shown him a tooth with a piece of carved pillar still caught in it. And on the Glory Stair the same curve ran through the figures. The same curve had passed through the arm in the sleeve in front of him. It was still here. He could touch it. He took his hand away and tucked it under his other arm. Mantou came along the lane without the junk, and with it came the faint scrape of wool against his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-9590f43fc43110ce",
+      "markdown": "A little thread of air fell down past his eye. The Emperor was beside him, with a pale seam of snow drifting through his robes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-a822df532f8f0432",
+      "markdown": "\"Majesty,\" said Bao. \"What has teeth that far apart?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-df90b2e91c7b083b",
+      "markdown": "The Emperor left his hand hanging where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-1cd213b51af33d30",
+      "markdown": "\"You know what,\" said the Emperor. \"You have seen one's eye.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-8e31429658c7b6a3",
+      "markdown": "\"They're guardians,\" said Bao. He had said it the way a child says a line when somebody in the shrine has pointed to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-41e64b448ee1106d",
+      "markdown": "\"They were,\" said the Emperor. \"They were Ours. We fed them from Our hands.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-987aa14e562798c9",
+      "markdown": "A shiver went through the edge of the glass. Bao knew the tiny tick of it through the rim even here. He pressed hard against the bronze and waited for the new line. All five thin cracks were where they had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-c910b16aa35f4268",
+      "markdown": "\"All nine went under the islands in the night and took hold,\" said the Emperor. \"The Legions went down after them. We said hold.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-64f19cd74e540fd4",
+      "markdown": "One of the soldier's knees pressed against the still water. The plates above it had bent as if the whole weight of the water rested on him there. The straps were still buckled behind the knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-24a2284b45360e84",
+      "markdown": "\"They held,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-ae546ecfc5b88483",
+      "markdown": "Bao pushed away from the edge and swam back along the same lane. The soldiers were turned to face something above it. He could see all their mouths from underneath. The calf went ahead of him and the sound fell away again. Bao made himself look at the crushed teeth of bronze round their waists. As if the buckles could tell him why the men had stopped right there. All he could work out was which buckle to undo first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch39-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch39-prose-eef0d07528640c50",
+      "markdown": "A red lamp had come part of the way up from the Cathedrals. Here it was only a pinhead through the snow. Wu had Mantou tucked into the bell under the lid with the catch open, the flippers folded one on top of the other on the rim. One push would take the lid down and hide the light. Bao bent into that little pocket of lee to tell them what the Emperor had said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-48ae76ac5cadcdda",
+      "markdown": "The Captain's eyebrows lowered. He took the Steamer off his head with both hands. The black cord caught on the wooden pin on the hatch. The lid fell. Hu had Wu by the belt and sitting on the top step of the hold when the seal shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-88bf312bb66dd0d7",
+      "markdown": "The water leaned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-800f1aea194bad95",
+      "markdown": "Wu's cheeks went in. His left hand went to his ear so hard he nearly let the Steamer go with his right. Old Hu had a hand under it already and Xiaoqing reached over the curve of the lid and lifted the catch with one red finger. The Captain put the whole thing back on his head, as straight as he could.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-c6c011a4a7cd8ea8",
+      "markdown": "\"—amitabha,\" said Xiaoqing. She still had her palms together, with the one red finger out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-dfc7e5c2ed95ec2a",
+      "markdown": "Wu tucked the cord under his chin. Bao kept hold of the rail until the red pinhead passed away below the first rows. Then he opened the lid himself and let the calf into the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-3be4a26b81cedcbe",
+      "markdown": "In the white light a helmet shone just past the side of the boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-336b9d70050a52e3",
+      "markdown": "It had a long neck guard, no breaks at all in the bronze, and a fine silver cloud on each side just above the ear. Even under the snow he could find no sect mark on it. It might have been from the Emperor's weapon hall yesterday. It had a gold catch under the chin. It sat so neatly in its cup that Bao wouldn't need tools. He could take it without moving a buckle on that lovely coat. Just one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-8a51c5e1a62781a9",
+      "markdown": "The fingers of his left hand went round the strap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-986f87239e5886f3",
+      "markdown": "\"That is Sergeant Wei,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-a930343c4101d7ca",
+      "markdown": "Bao looked through the opening for the eyes. A lamp. He could have taken lantern oil from a palace with so much oil at the foot of the walls that it spilled over into the sea. He could have put the lamp back in a pot without cracks. Nobody would lose anything that way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-e81d5bfedb29e338",
+      "markdown": "\"He is in it,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-025dd1744530264a",
+      "markdown": "Bao took his hand off the strap. He had never heard the Emperor speak so quietly that the teeth could barely tell. He couldn't see anybody in the place the Emperor was looking. He shut the gold catch all the way, because his thumb had shifted it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-5b8874e3d5ed8e8c",
+      "markdown": "There was a place to step between Wei and the next row. Bao took it, with the knot-chart curled under his little finger. The white of the calf's light went past him on the outside of the row, and the junk came after it, a little higher than his head. He had the fallen banner ahead of him now. The junk's line ran out from the end of the pole and pulled gently against it. At the other end there was a shelf just large enough for a man to sit on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-bf703bb9ccb33d53",
+      "markdown": "Somebody had.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-9f5bd3dba3d26de1",
+      "markdown": "At first Bao saw the bare toes and thought they were a detail in one of the bronze plates. But there was a heel under them, and above the heel a seam of wet cloth. The man was cross-legged, wearing a diver's patched shirt, sitting where the bronze met the rock. Snow lay on his shoulders like a shawl. He was tall even folded up, and the net bag in his lap had been gathered in with both hands, very neatly, so nothing could spill.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-5a615d5011b1aabb",
+      "markdown": "Between Bao's fingers there was only one knot left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch39-prose-7e7600f31929edb2",
+      "markdown": "He felt its two sides come together. The ends ran right through.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch39",
+  "number": 39,
+  "title": "The Army That Fought the Sky"
+}

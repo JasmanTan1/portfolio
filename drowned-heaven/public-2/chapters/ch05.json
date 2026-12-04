@@ -1,0 +1,732 @@
+{
+  "blocks": [
+    {
+      "alt": "In an inverted hall, Bao reaches toward a pale calf floating out of a cracked pearl.",
+      "assetId": "05b33aacd83aa502e7ba8cb568fbc33532a8254ba13ebb9efd2a0ffaef54ed2f",
+      "id": "ch05-image-3f449cf6ba645415",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch05-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch05-prose-928b4c3476bd13cc",
+      "markdown": "All seventeen bells rang at once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2f3baa8c5153f90b",
+      "markdown": "The blow went through Bao's helmet, his teeth and the bones of his legs. For a li the kelp shivered from root to tip. Ten thousand glassfins left the roof, red hearts going up like sparks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-22413afb04cda16b",
+      "markdown": "The young diver hung at the far corner of the roof. His glove was still on the rope. He held as still as a boy who has broken a cup in a rich man's house.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c7e9528db64649d8",
+      "markdown": "Bao hung at the edge of the kelp. A hundred paces of open water lay between him and the gate. Six of Pei's lamps hung before it in their line. The seventh was at the far corner of the roof.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1d193037df77da6f",
+      "markdown": "Then the gate moved.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-5aa652f999357635",
+      "markdown": "The doors stayed shut. What Bao had taken for the beam over the doors unfolded. A bronze paw came down. A head came up. Its curls were as big as the stones used to grind grain. Light shone out of its two golden eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c0a3a81a829ba24a",
+      "markdown": "Stone lion-dogs sat outside every temple on the Floor, about as big as pigs. This one was as big as the Ledger Hall. It shook off a cloud of little shells that had grown on it.",
+      "type": "prose"
+    },
+    {
+      "alt": "A colossal green-bronze lion-dog uncurling from the lintel above the gate of an upside-down palace, shaking off a cloud of barnacles, mane of millstone curls, amber eyes lit from behind, tiny white divers and lamps below it",
+      "assetId": "61c9e518a6d4315f0784ad54011f09458e91f11a7a5fc4a428786955339f2e87",
+      "id": "ch05-image-f20fe75d1d8e2ed8",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch05-prose-b65ea920da042f5f",
+      "markdown": "\"The Gatekeeper,\" said the Emperor. \"We had forgotten it was so large.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-4693b645b536515b",
+      "markdown": "\"Can you tell it to stop?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1c02acb3a6548da3",
+      "markdown": "\"It does not answer to Us. It answered to the lord of this house. He was a stubborn man, and he built stubborn things.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b2d6a40c367bfd63",
+      "markdown": "The Gatekeeper opened its mouth. Its lower jaw swung down like the door of a safe, slow and square and heavy, and behind it was nothing but dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-57200ad62765a5a0",
+      "markdown": "Then it went through Young Master Pei's crew like a temple falling on a picnic.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-85c3ff3103621c80",
+      "markdown": "The line of lamps disappeared in one bite, and four of the seven lights went out. A paw swept sideways and a diver went spinning into the kelp with his arm bent where arms do not bend. A spear snapped. Somebody's silver weights went sailing up into the deep, and their owner dropped away toward the Floor, lighter than he wanted to be and yelling bubbles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-93ff87c6997035d3",
+      "markdown": "There was a page in Bao's book of accounts for what he owed. It did not have much on it. He wrote the arm on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-a4c3d9bb2dd46e6e",
+      "markdown": "Pei did not run. \"Close on me! *Close!*\" The words left his mouth in strings of silver and fell away below him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-72e994a5dd8013da",
+      "markdown": "Nobody closed. One man had dived after the falling one. Another was pulling the diver with the broken arm clear. That left Pei with two men.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-57e2a5567707cbca",
+      "markdown": "Pei didn't seem to think he needed any more men. The flecks at his throat shone bright. He went in under the paw, a white line in the dark. His pearl spear tip cut a long bright scratch across the bronze nose.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch05-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch05-prose-dd1c81dcd28a1ba7",
+      "markdown": "It was the first new mark on that face in five thousand years.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-9e4f425292ececb6",
+      "markdown": "The Gatekeeper jerked back. Its back paw, planted flat on the palace wall beside the gate, lifted for one breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-245d7e2202c0860f",
+      "markdown": "Under it was a window.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2d5563cb879ca682",
+      "markdown": "The first stamp had knocked the metal bars off their pins and bent them back against the edge of the window. Pearl light filled the hole.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-8435020c1c1e4075",
+      "markdown": "The paw came down again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c8135a743caba969",
+      "markdown": "*He's good,* Bao thought. *He's very good. That's useful.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-5ce4e5f49ba0e2f9",
+      "markdown": "Four hundred starlit pebbles lay behind that wall. The only way in had a bronze foot in it. The foot would have to be somewhere else. It would help if it was busy.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-72f62d4483215a5e",
+      "markdown": "He pushed off from the kelp and swam straight for the beast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-f5d724d5c5f09216",
+      "markdown": "\"What are you doing?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-83aae937f6ee1ebe",
+      "markdown": "\"Asking for help.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b162c909958b6021",
+      "markdown": "He passed under the great bronze chin. The first bell stood on its rope right beside that paw, a monster twice his height. He grabbed the iron bar on the loop of cord at his hip and hit the bell as hard as he could.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-23ed5dd4475725e8",
+      "markdown": "It rang. The golden eyes came round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-54c5ccad69fae722",
+      "markdown": "\"HELP!\" Bao screamed. \"SENIOR BROTHER PEI! IT'S AFTER ME! HELP!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-a9c2fe1afc0af244",
+      "markdown": "He swam as if he'd learned yesterday, straight at nine pearl buttons.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-72bc9499e4612157",
+      "markdown": "Pei turned his head. Even in the bad light, Bao saw that he knew the crooked little crown. \"The *pot* boy?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c78b4d03ec8646d3",
+      "markdown": "Bao arrived. He wrapped both arms around Young Master Pei's left leg and held on like a barnacle. \"Senior Brother is so strong! Save me! I bruise!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b8aac7f2befe8199",
+      "markdown": "\"Get off,\" said Pei. \"Get—*off*—\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch05-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch05-prose-c42b5d2f92229eb3",
+      "markdown": "The Gatekeeper came away from the wall, all four feet, and the water above them went dark. The heavy door was coming down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-91b4c3da3735700b",
+      "markdown": "With Bao on his knee, Pei couldn't get clear. He swung the hook-spear up and jammed it between the closing jaws.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-e728f7858588008e",
+      "markdown": "Bronze met pearl. The spear bent like a bow. It held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-7f4a9be4a1ed2ca3-2",
+      "markdown": "For one breath the three of them hung there. The Gatekeeper pushed down. The golden student of the Pearl Vault Palace showed his teeth and pushed up. Jin Bao hung between them, hugging a leg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-3c3adeb7642cb720",
+      "markdown": "\"Thank you, senior,\" said Bao, and let go, and pulled the slip-knot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-941515e3fe744d47",
+      "markdown": "The roof tiles left the bag all together. They were heavy, and heavy things sink up. They went up into the open mouth like a flight of startled pigeons and rattled around behind its teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-0b7fa38fcd64fc66",
+      "markdown": "And Bao, with nothing heavy on him but a soup lid, dropped out from under the jaws like a cork out of a bottle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-5db35366c022e41c",
+      "markdown": "A tooth caught him on the way. It took the left sleeve off his coat, and two pockets with it, and drew a line of fire down his ribs. Half a rice cake drifted away into the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-e41188b8a1617e43",
+      "markdown": "Then he was falling. Down past the walls. Down past the windows. The whole wrong-way-up palace slid by. There were three hundred and eighty zhang of empty sea under his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-f2c0bbb5fc83e3f1",
+      "markdown": "He snatched a hook from his rope belt, line and all, and threw it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-bfe2fda0d8530069",
+      "markdown": "It went round the rope of the first bell and bit. The bell stood firm on its stem, wanting only to rise. Bao swung in a wide curve on the end of his line and hit the palace wall with his knees. His breath pulled him down. He pulled himself up the line hand over hand to the bell. Beside it was the round window, its metal bars folded back. The paw was gone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-532d222c5c97f6fb",
+      "markdown": "He pressed his elbow to his side. The oiled silk made a little crack in the third pocket. The strainer pressed his ribs through the ninth. Both still his.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-909028468426bcf7",
+      "markdown": "He looked back once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-afde8c82cdbf7c0a",
+      "markdown": "Pei had torn the spear free. It would never be straight again. He was backing away with it across the clearing, shouting to the two men he had left. One of them was the boy from the corner of the roof, holding his spear like an apology. The Gatekeeper was shaking its head and coughing out roof tiles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-329ff0a3564a1417",
+      "markdown": "A cloud of little shells had come off that nose. It had to settle somewhere. Young Master Pei was grey from his collar to the bottom of his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-dd4202087c71f54c",
+      "markdown": "Bao wished he could stay and watch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-38d4e431d1454723",
+      "markdown": "He squeezed in over the folded bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch05-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch05-prose-2f5e2f32e7e5a68a",
+      "markdown": "Inside, the light was everywhere. It came along the hall in slow pearl-coloured waves, and between the waves it was almost dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2d9e472499109f71",
+      "markdown": "Bao drifted down and landed on his feet. He was standing on the ceiling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-74509d7d6fdaf837",
+      "markdown": "He stepped over beams with a shiny coat of paint. Overhead, a low table stood on the floor with four cups, a teapot, four cushions and a fan. It had been there for five thousand years. Everything drowned sank toward the deep. Bao's breath pulled him the other way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-e55193a871f47ae8",
+      "markdown": "He walked along the ceiling of Heaven with a tea party hanging over him like a bat.",
+      "type": "prose"
+    },
+    {
+      "alt": "Inside a drowned palace corridor lit by slow pearl light: a small diver in a bronze helmet walks on the ceiling, stepping over carved rafters, while on the floor overhead a low table hangs with teapot, four cups, cushions and a fan",
+      "assetId": "d75fd965f776e2c8d8bd00419a57b12f5bba9d0cc067f359cce6818a68f99aed",
+      "id": "ch05-image-b3fbc9f0b656ee95",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch05-prose-2ca6247799522bc3",
+      "markdown": "\"Left,\" said the Emperor. \"Then the long hall.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-918f4f912f82c6c3",
+      "markdown": "\"The rooms under the palace are up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-4d8a3a97bb367844",
+      "markdown": "\"So are the stairs. They're past the hall. Left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-f4bf0e63cffaebbd",
+      "markdown": "\"You know this house.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-e050cc59be08b9f5",
+      "markdown": "\"We ate here.\" Then he went stiff. \"Once.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c8067792e2e6ca78-2",
+      "markdown": "Something hit the palace from outside. Dust came out of the beams. Bao's ribs told him about it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-25080cca746a309c",
+      "markdown": "The long hall ended at a pair of doors.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-6c463fc2a174e0ab",
+      "markdown": "The bronze doors had silver clouds and a bell on each door. That was the sign of the house. They had no handles. A white jade circle as wide as a cartwheel sealed the join like wax on a letter.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-11e9ca6f882fb0d3",
+      "markdown": "He set the iron bar in the crack and leaned on it. Something bit back. The bar jumped out of his hands, and his right arm went dead to the elbow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b21ea0520e620203",
+      "markdown": "\"There is a spell on the doors,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1fe59a35e3224a97",
+      "markdown": "\"I noticed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-a99018a363a072fa",
+      "markdown": "The Emperor was looking at the jade. Someone had cut a small, neat crown with ten rows into the middle of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-91909374b543d746",
+      "markdown": "\"The doors were his,\" he said slowly. \"The seal is Ours.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-133c3a400f2f4e9f",
+      "markdown": "\"You sealed this room?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-dcbd8f6c0afd8bfb",
+      "markdown": "\"...It looks that way.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-cbb63151e6b5c7bb",
+      "markdown": "\"Then tell it to let us in.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b30f9d64aece9663",
+      "markdown": "\"Put the iron away. Stand in front of them. Stand *straight*, boy. You are wearing Us.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-e8753467ed47f27b",
+      "markdown": "Bao stood straight. He was upside down, on a ceiling, in a torn coat with one sleeve, with a soup lid on his belt and blood in his nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-73edf9d1c6038b9c",
+      "markdown": "The Emperor stepped out of the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-25d9ef6793bbb766",
+      "markdown": "He stood tall by Bao's shoulder, wearing a crown with ten rows of pearls. He spoke as a man speaks in his own house.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-849daf29d6331346",
+      "markdown": "\"Open. Your Emperor is at the door.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-7bb0191b541e63d3",
+      "markdown": "For a breath, nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c1b91b127074a754",
+      "markdown": "Light ran through the silver clouds to the seal. The two halves of the jade drew apart, and the doors swung open as lightly as kitchen window covers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-cbae926c9d7fd5ea",
+      "markdown": "It was a tiny sound, right in front of Bao's eye. It was the sound that ice makes on a pond.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c51342f33c867b78",
+      "markdown": "The crack in the glass had grown. The middle one of the three fine lines at the bottom was longer than it had been, by the width of a fingernail. It pointed at the hole where the pin was missing. The thread of silver bubbles leaking from it ran thick for a moment, then thinned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2bdb736d66499a93",
+      "markdown": "\"Majesty. The glass.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-f154d1758d8973d6",
+      "markdown": "The Emperor did not answer. He was humming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2d0a3566832c233b",
+      "markdown": "It was four or five notes, over and over, rising and falling. It was the sort of tune you sing to something small to make it sleep.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c53f25c5959b56b5",
+      "markdown": "\"What's that song?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-dd85959d9a25e99a",
+      "markdown": "\"What song?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-637f8bb576402839",
+      "markdown": "\"You were humming.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b67e35891b7abd55",
+      "markdown": "\"We do not hum.\" A silence. Then, more quietly, he added, \"We do not know it. We never learned it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-08a3bfecfa04dd3f",
+      "markdown": "\"Did you know the doors would open?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-19e240f3698d3fd5",
+      "markdown": "\"Of course.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1abbda1aa1d33f3f",
+      "markdown": "Bao waited.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-a5b19c1364ab6b3a",
+      "markdown": "\"...It has been some time,\" said the Emperor, \"since anything did as We said.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch05-prose-3e1c32ea85a06650",
+      "markdown": "The room beyond the doors was round, with a ceiling like a big bowl. Bao walked down into it as if into a dry pond.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-31f73ae68182174a",
+      "markdown": "There was almost nothing in the room. Overhead on the floor stood a clerk's low desk. On it was a jade counting frame. Its beads were pushed halfway across in a sum nobody had finished. Beside the desk, on a stand, was a small bronze bell with a black cord. It was the kind you ring once, for the dead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-7d9e0eb1c7e77500",
+      "markdown": "Somebody had sat here and kept count of something. And somebody had rung for it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-a7a92f7448deda04",
+      "markdown": "Bao looked at the Emperor. The Emperor was not looking at the bell. He was not looking at it with great care.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-5a020e63669e813e",
+      "markdown": "In the middle of the hall, held in the water by six chains, hung a pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-82faf51c50052f1c",
+      "markdown": "It was the size of the huge rice pot in a temple kitchen. The light came out of it, growing bright and dim again, slow as sleep. And the water around it was warm. It was the first warm water Bao had felt since the Shallows. The pearl steamed. White threads curled off it and sank down across his glass, like any breath. Bao hadn't eaten since morning. He was almost sure he smelled buns.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-534332f44bb0db3e",
+      "markdown": "*Two thousand starlit pebbles,* the map had said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-029983334a9a65bb",
+      "markdown": "Pearl Vault's clerks had no idea. This was twenty thousand. This was two hundred thousand. This was the number that did not stop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-9389bfdc00950008",
+      "markdown": "He pushed off from the curved ceiling and rose toward it, and laid his marked hand on the shell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-2e877bf9ed48f82d",
+      "markdown": "It was warm as skin. Inside, something turned over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1e2513aec472ff8d",
+      "markdown": "\"Boy,\" said the Emperor. \"Do not bring Us any closer to—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-cfd5ba8ea0e4fbab",
+      "markdown": "The helmet glass touched the pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c139234629e32e53",
+      "markdown": "A line of light ran across the shell, from the upper left to the lower right. It was the same line that ran across the helmet. Bao had just time to notice that.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-d708e72262c184ad",
+      "markdown": "The pearl opened like an egg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-0d2c34e9fb1bd7f8",
+      "markdown": "Steam rolled down over him in a cloud. The chains went loose. When the cloud thinned, there was something floating in the broken halves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-398463031419fb71",
+      "markdown": "It was round. It was white, and soft-looking, like dough that has risen overnight. It had two short flippers and a tail like a new moon lying on its side. Its skin had no colour at all. Pale rainbows slid over it and disappeared the way they do on the inside of a shell. It was about the size of a well-fed baby pig, and it steamed gently.",
+      "type": "prose"
+    },
+    {
+      "alt": "The calf",
+      "assetId": "2f08a510095790b3d95fec56459feafedf9cb0ea55b96c720e5ac986a13c8a88",
+      "id": "ch05-plate-35e6cfb3e547cabc",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch05-prose-245bc73d60a318ce",
+      "markdown": "It opened its eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-53f4d145197a7adc",
+      "markdown": "They were huge and perfectly black. Far down inside each one there was a glint of gold, like a lantern at the end of a very long hall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-0de64f9bda7eea41",
+      "markdown": "It did not look at Bao. It looked at the helmet. At the pearl band, and the crack, and the crooked crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c44ecd14a54f36ae",
+      "markdown": "It made one low, round sound, like a bowl struck with a soft stick. Then it paddled forward and went too far. It made a little loop toward the deep to get back and bumped its nose against the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-06e5d49e0e9710c3",
+      "markdown": "The glass fogged.",
+      "type": "prose"
+    },
+    {
+      "alt": "The white calf touches its nose to Bao's cracked helmet between the open halves of the pearl.",
+      "assetId": "05b33aacd83aa502e7ba8cb568fbc33532a8254ba13ebb9efd2a0ffaef54ed2f",
+      "id": "ch05-image-a225b62e02ab3ebe",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch05-prose-09e41bc21c3141d8-2",
+      "markdown": "It wriggled under Bao's chin and into the bend of his right arm. That arm still had a sleeve. It rested there, heavy and warm as fresh bread. Under it, his dead arm began to tingle as the feeling came back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-470189eff4b99f6b",
+      "markdown": "Bao looked down at it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-699bb11284eca145",
+      "markdown": "He tried to put a price on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-3db6bc339f2b65d6",
+      "markdown": "Nothing came.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-9e6a8d4009212636",
+      "markdown": "The Emperor had taken his hand off the sword that was not there. He reached a little way toward the creature, as if he had forgotten that his hand would pass through it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-1c750f14bf003039",
+      "markdown": "\"You,\" he whispered.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-5983498375611dcb",
+      "markdown": "\"You know what this is?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-c56a441615a83a4f",
+      "markdown": "The hand dropped. The hard face shut like a gate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-439b4ed8ebfb4018",
+      "markdown": "\"Put it back.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-749ab2c0d06c42ae",
+      "markdown": "\"What?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-88f3f86d91271030",
+      "markdown": "\"Put it back. Put it back right now, boy—before *they* smell it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-38426c7ae5c858fb",
+      "markdown": "Bao looked at the two halves of the pearl, swinging empty in their chains.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-92cd634df2effffb",
+      "markdown": "The calf yawned. It had no teeth at all. It found the end of the purple silk on his left hand, took it in its mouth, and held on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-915cc6963c7b3de5",
+      "markdown": "Bao closed that hand over its back, brand and all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-b9f75fd88aab6d2c",
+      "markdown": "\"With all due respect, Majesty,\" he said, very politely. \"No.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch05-music-a5e7c002443743c5-3",
+      "type": "music"
+    },
+    {
+      "id": "ch05-prose-2a4ee13547180655",
+      "markdown": "Behind them, the wall burst inward.",
+      "type": "prose"
+    },
+    {
+      "id": "ch05-prose-3e6ca21b9d176f0f",
+      "markdown": "Through the mud came a bronze nose with one long bright scratch across it.",
+      "type": "prose"
+    },
+    {
+      "alt": "Bao dives upward with a sack of salvage as the pearl-bright calf loops alongside him.",
+      "assetId": "12f02afd4499f06a3ec0ffdf8ac5445051438013ab343caccfaf5c0e97d5639b",
+      "id": "ch05-plate-4559ac298d5cede2",
+      "role": "coverReveal",
+      "type": "plate"
+    }
+  ],
+  "id": "ch05",
+  "number": 5,
+  "title": "Seventeen Bells"
+}

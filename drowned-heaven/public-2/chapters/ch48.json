@@ -1,0 +1,346 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao returns a thin-worn wooden ladle to Fen, who laughs as a little colour comes back into his cheeks.",
+      "assetId": "c09e9fcc1130856831bafa9f93a5806a85c8e259e9c14b600a8ff137b822fa4a",
+      "id": "ch48-image-7b93f4e5a1c43bcb",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch48-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-a00d35da38544b4f",
+      "markdown": "Bao put the worn wooden ladle through his belt and went up over the side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-2b132543faed4065",
+      "markdown": "Jade Lantern lay across the top of the Field. From below she looked like a green hill with a light going out inside it. Seven barges had their front ends under her chin. On her brow stood Fen in his rolled sleeves. He had got up there with the jade ladle and a long wooden spoon off one of the barges. He'd leaned the spoon against his knee while he waited. When Bao swam close enough, he took one of Bao's hands in his free hand, as if he were helping somebody aboard at a wet landing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-e577294706d90d37",
+      "markdown": "The bun was lying with its nose against Jade Lantern's eye. Its lee took in her whole brow and part of the green water above it. Bao could hear the little slap of the tail as Mantou held its place. Behind him he heard the boats arrive one at a time. The whole sea felt warm where Jade Lantern's brow curved up to meet his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-547d95b759ee0e2a",
+      "markdown": "Bao put the ladle Fen had given him at Amberfall into the abbot's empty hand. One side of the bowl had worn so thin it bent under his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-c599b8d123e62cab",
+      "markdown": "\"You overpaid,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-4358d99671facbd8",
+      "markdown": "Fen laughed. The colour came back into his cheeks while he laughed, which made his robe look greener. He put the worn ladle beside the long spoon. Then he unhooked the jade one from his belt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-3ae95e65a350dc8d",
+      "markdown": "There was no oil in it, no stain from spice, no dark mark from the fire. Bao had seen enough jade brought up from the bottom of a pot to know this had never been in one. Fen carried it right out to the place where he could take two steps across the raised part of the brow without bending his knees. Then he knelt. He put the ladle into the moon as if he were putting it in broth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-4b492506dcb2547c",
+      "markdown": "A little ripple ran out from its handle. The ladle came up full, shining pale green under the edge of the bowl. The light moved in it. Fen put his free hand underneath so he could carry it level. He took it across the brow to Mantou and tipped the whole spoonful over its nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-a6411b777d9df37a",
+      "markdown": "\"Eat,\" said Fen. He held the emptied bowl low, where it would catch the drips. \"It's only soup.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-7a96791cb20b82b9",
+      "markdown": "The light hung there. The calf let it slide down to the edge of its lip. It looked straight at Bao. He had seen the mouth open for glints, jade, brass, and a strip of thick silk it could barely pull through its lips. He had never seen it take light from anybody.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f1f09ec43b31999e",
+      "markdown": "He looked at the Emperor. Lan's hands were open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-ffd9ff3949baf8a3",
+      "markdown": "\"It is given,\" said the Emperor. \"That is different. Let it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-bad2e0a394b82f48",
+      "markdown": "Bao put his hand on Mantou just behind the nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-dc714048b06ba049",
+      "markdown": "\"Go on, bun,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-9b4c99e4e6c67256",
+      "markdown": "Mantou opened its mouth. The green light ran into it, and the little steam coming down off its back smelled of ginger where it touched Bao's hand. Fen went to fill the ladle again. The moon's eye turned a little way to follow him. There was a soft green glow along the lower lid where the calf had pressed against it. She held the glow there till he brought the next ladle back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-16d020a223668b6e",
+      "markdown": "Wu climbed up at Bao's side. He had tied the grey band tight to keep the feather safe. He put one hand under Fen's elbow and took the jade ladle with the other because the hand holding it had begun to shake. Fen reached for the worn wooden one. They took turns dipping from the pool of green and passed each other slowly on the brow. The wooden ladle was shallower. Fen filled his ladle to the same spot twice in a row. Wu put a finger on the rim to show how full it should be to match his. Fen filled it a little higher.",
+      "type": "prose"
+    },
+    {
+      "alt": "On a fading green moon's brow, a grey-banded captain carries the jade ladle to a white calf while a thin abbot steadies his worn wooden ladle with both hands",
+      "assetId": "5517a54253ac3f27be19290f0fe984c7b868c25d6d09a1a33dfdaf327584f84c",
+      "id": "ch48-image-f57d7b43e882abdc",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch48-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-4a1e1d2104180a98",
+      "markdown": "There was less of the green now. From under his feet Bao could feel her note come without its full rim. The eye stayed on the calf. She gave the men enough light to find their way from one side of her face to the other. Soon there was only a little light left behind the eye. Fen went there for the last ladle. Bao watched his empty hand rest against the lid as he leaned out. For a moment the dark centre of the eye held the shape of his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f8caa0b5c25b0f04",
+      "markdown": "The calf swallowed. It went pale jade all at once from nose to tail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-383a7ac8e40511d5",
+      "markdown": "Xiaoqing wiped her face with her armoured glove. The purple on the strap came away wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-479a42a88e3860d5",
+      "markdown": "\"Don't,\" said Xiaoqing. \"Don't anybody ask.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-00c116193939319a",
+      "markdown": "Mantou put a flipper down to steady itself. A fishing boat unfolded into a barn. The barn lengthened into something as wide as the Ledger Hall. Bao backed away with the others until he felt the slope of a hill under his foot. The hill was warm and soft. Rain pattered into a thin layer of mist along its back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-8a2a0b2e510a9cdd",
+      "markdown": "The gold Bao had seen far down in the calf's eyes had come all the way out into the sea. The mist lit up in front of the two lanterns when the bun looked back at him. At the base of the tail the purple streamer had shrunk to a thread. Wu looked at the thread. He looked down at his robe. It had barely reached the tops of his legs when he took it in both hands. He tore all the way around. When he'd got the thread tied into its new long fold of purple, his shirt only reached his hips.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-c9be980a8fe62c65",
+      "markdown": "Fen held the jade ladle out for Bao's belt. The last drop had gone. The bowl was dry and clean. Bao held his belt steady so the old man could put the hook in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-ec44a5fcfab6636e",
+      "markdown": "\"Ask what a Joining is, child,\" said Fen. He had to rest his hand on the belt after he let the ladle go. \"Ask someone who has stood at the top of a sect.\" He let his hand fall. \"I loved mine too much to say it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-fd49871a22d36aa8",
+      "markdown": "At the edge of the calf's mist Wu put the worn ladle into Bao's hands. Fen took the long spoon from where he'd left it, went back onto the brow of his moon, and sat down. He took the same care with his robe that Bao remembered from the end of the long table after the last bowl had been served. Jade Lantern's eye went grey. When her tail rose, her brow rose after it. A drowned thing sinks up. Fen shifted a little in his seat and went with her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-86787a7f496963fe",
+      "markdown": "He waved the spoon once. In the water beyond the widening lee there was a warm little note for as long as Bao could see the sleeve it came from. Then the sleeve lay still and the note was gone. Bao held the worn ladle against his coat, with the hollow towards him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-55d38d33cd3a845b",
+      "markdown": "The monks began to sing. Bao could hear one voice from each barge at first, coming in from different distances as the new lee reached them. At the last green sail it was half a li from Mantou's brow to the edge of the sound. He'd never heard them sing before. They sang in time with the slow work of getting all the sails round, like people rowing someone all the way home.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch48-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-5f5234878fc76ed5",
+      "markdown": "He could imagine what there had been to see from the Floor. Noon going dark over one valley and then the next. It went so fast the rice fires might have looked like lamps lit one after the other for a feast. Red and green crossing, the green gone. People coming out from under their roofs afterwards to count four, as they'd been taught to expect. And there would be five. One of them would be very small, with no colour they knew. If the old people missed it, a child would point to the speck of purple.",
+      "type": "prose"
+    },
+    {
+      "alt": "Below the sea in a rain-wet mountain town of hull-roofed houses, people point past four distant lights to a tiny colourless star with a speck of purple at its tail",
+      "assetId": "d7849da17dff2b00bb621af9fc8c8d20bba59cab0b0e7a34fa37a92e32a94886",
+      "id": "ch48-image-7542ba8a977079ca",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch48-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch48-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-61b5db7d61a15393",
+      "markdown": "On the morning the barges left, Bao had his coat hanging on a peg. Through the hole on the left he could see the peg board. Under his shirt, the bandage Pei had tied the evening before had come loose. He'd gone below the Terrace to make sure a stray barge got past it. Pei had pointed at the blood on Bao's side, then reached out with his sleeve rolled over the glove. He had bandaged the cut himself. When a white hood leaned out with the report slate Pei turned it over and sent the diver back empty-handed. Now the cut was closed, a pink line across the older one, and the coat still had the hole.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-c79ac77a1d24cc48",
+      "markdown": "Deng came swimming up from below with a fold of white silk. He caught the rail well inside the lee. A splinter came away with the palm of his glove. He looked the splinter over. Xiaoqing held out her hand for the silk, took the glove instead and put its palm across the place where the hole had been. She sewed it down while Deng sat watching with one bare hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-43bd1e9884b866c9",
+      "markdown": "\"Your Young Master know you're here?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-51e425db51ce0be9",
+      "markdown": "\"He told me not to tell him,\" said Deng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f2e40adcc1b3101e",
+      "markdown": "He left the strip for a bandage anyway. Xiaoqing put it in Bao's hand with the coat. Her blade was beside her with the bare stem laid right across an elbow. There were seventy-one cuts on the sword handle. The one under the thumb was the last, and the edge below it had been rubbed smooth. Bao brought the short page out to keep it clear of the new cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-4445a7fe85b5fdef",
+      "markdown": "\"Cross off the last one,\" said Xiaoqing. She had seen where his fingers stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-7e57bfb3faa408a7",
+      "markdown": "Bao shut the page with the line still in it. Then he opened it again and wrote down Fen's pearl, the amount returned in soup, and *settled*. He set down *Wu Gao: one voice* below the first line for him. He left the price beside the new line as bare as the one above it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-aee5fff30ed08091",
+      "markdown": "Jin Heng came across the deck with his net bag. He put a hand out when Bao tried to give him the coat. He took the coat by its folded edges. He turned Bao round inside it and laid the front open against the deck. Out of the net he took a bit of plain cloth folded to the size of his hand. He began to sew it into the chest of the coat from the inside. His diver's needle was almost as wide as the point of a hook. He went slowly. They had time to watch a barge come under the board between the boats and tie up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f93ccd767029b453",
+      "markdown": "\"For dinner,\" said Jin Heng. He put the needle back in the net.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-0fb63f4146f36cee",
+      "markdown": "Bao put both hands under the coat to lift it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-1b5f3f843f2cd23d",
+      "markdown": "\"Keep it,\" said Jin Heng. \"You've ruined it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f9d02023381d5c47",
+      "markdown": "The new pocket lay flat inside the chest of the coat, just under the knot-chart. Bao put on the coat. The wind of a barge going past the rail touched the back of his legs where it used to touch deep blue cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-9ba58bde88b1cbcd",
+      "markdown": "\"Is the widow still writing down what you owe?\" asked Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-85e683fa5beca4f0",
+      "markdown": "\"She stopped,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-84d9f7db46db3b8f",
+      "markdown": "\"Hm,\" said Jin Heng. He rested his hand on the net. There was a look on his face like somebody turning a bowl under a lamp to find a little writing on the bottom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-cc2de2c4f5a812f1",
+      "markdown": "He went down in the first barge. He had asked twice which boat would drop him nearest Tang's awning. Old Peng went with him to find a man who'd take forty glints from Wu. The monks had seven barges and almost as many pots. Before they went, one took a woven rice-steamer off a stack of baskets and gave it to the bareheaded Captain. He tied the grey band around the bamboo, tucked the white-tipped feather into it, and put the steamer on his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-ab7704babbd3c56b",
+      "markdown": "On the slate he wrote THE BUCKET. Lower down, after trying the chalk twice on its side, he put HE WHO SHOWTED AT THE MOON. He held the slate very still for Bao to read. The hat smelt of ginger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch48-music-2b4b2eadf7b2aece-4",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-07483eefa21d37bd",
+      "markdown": "Two days after the Dark Noon, the *Turtle* floated tied to Mantou's back. Bao put the bare funeral bell below deck, wrapped in its own black cord with a twist of cloth between the broken rim and the boards. The crack ran from edge to top. He'd once seen what came of giving a cracked bell a second blow. This one had a ring left in it. He put it away where nothing would give it that ring by accident. By the time he was done, Xiaoqing had run a second rope to a point of rock above the Field. Bao had felt the bun jerk back at the sight of its own face in the water. They would keep the junk tied to the point of rock until they could get her moving. There was no room on the back of a dumpling for a boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-abddfa937f11a411",
+      "markdown": "When he came back up, there was violet through the mist. Only a green glow remained at the edge of Mantou's flippers. Bao laid the wooden ladle beside the jade one and went to the rail. At twelve deep-li the snow thinned to a few specks. The deep blue water opened above them and a river of sparks ran through it, bending up and away. Bao watched the specks rush away together. Each turned silver as it caught the light and left a little dark gap as it went on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-f6e13e5233c38904",
+      "markdown": "Far along the river a red trail went up into the deep, with a blue-white stripe in one place. Bao waited until the trail stopped brightening before he let Xiaoqing undo the line from the point of rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-e4b2ca0a0fa9d7d0",
+      "markdown": "Hu took his pipe out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-638fb26c343c28aa",
+      "markdown": "\"Bell sings on the Roads,\" said Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-fe3066791cadeaac",
+      "markdown": "Xiaoqing's head turned. Bao held up a hand with all five fingers out. She pointed two of hers at Hu. He had put the pipe back and was looking up the first of the Whale Roads.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch48-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch48-prose-b68cf2176bc0f07c",
+      "markdown": "Bao followed his eyes. Far above the river there was white-gold. One eye had shut. The other was on them, warm as a lamp someone had left in a window. He could look anywhere along the violet sea and come back to it and find it looking at the same place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-ac01ba1d19ea5140",
+      "markdown": "He put a hand on the glass. Lan was gripping the place where his sword handle ought to be. The glass creaked under Bao's fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-b2a0b7c33db4ff0c",
+      "markdown": "\"She is not angry,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-6283f8d351a7af2f",
+      "markdown": "The bun lifted its head. Bao felt the whole hill move under his feet toward the road.",
+      "type": "prose"
+    },
+    {
+      "id": "ch48-prose-8d80fe5b35fce8ff",
+      "markdown": "\"She has never once been angry,\" said the Emperor. \"Boy. Run.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch48",
+  "number": 48,
+  "title": "Only Soup"
+}

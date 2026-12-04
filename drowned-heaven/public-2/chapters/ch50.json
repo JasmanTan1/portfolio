@@ -1,0 +1,437 @@
+{
+  "blocks": [
+    {
+      "alt": "At the edge of her stage, Song Yuelin looks down at one ordinary step and out at the hill-sized guest she has invited aboard.",
+      "assetId": "fe6f8ccaa41fb08b271e4a62bd3357ca0a0f77981abd53045cf1ba7eb0609607",
+      "id": "ch50-image-e19b23e9837b89db",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch50-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch50-prose-2f6ff17d6e3d43dd",
+      "markdown": "The first thing thrown from the Deep Stage was a feather. The second was the boy who had dropped it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-2d027bb333a837e6",
+      "markdown": "He caught it against the current with his teeth and grabbed a rope with both hands. He came aboard the *Turtle* ringing from wrists to elbows. He bowed to Bao. All the bells rang again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-05a8161017a064f9",
+      "markdown": "\"Have you a name to call out when you come in, sir?\" the boy asked around the feather.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-e13163ce3c6cdaf9",
+      "markdown": "\"The boat's called the *Auspicious Ascending Turtle*,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-4657515e2768cd90",
+      "markdown": "\"For the other boat, sir,\" said the boy. He pointed down at the hill.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-541b80ec86b4bca3",
+      "markdown": "\"Mantou,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-16e5578b6c022ce4",
+      "markdown": "The boy took the feather out of his mouth. \"Is that a title, sir, or is it a bun?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-898a27b4bcadb92c",
+      "markdown": "\"We've been using it for both,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-a56d55a33b5c3fc0",
+      "markdown": "The Bell Road was silver. It had a sound of its own. It was high and far off, like the note you still heard after you lifted a wet finger from the rim of a cup. The Deep Stage rose into it on three decks painted silver and blue and made to shine. The middle of her was open all the way up. Men on ropes walked along the bottom of a painted palace roof and lowered it gently into place. A carpenter had built a real roof for the play. It was the first boat Bao had ever seen with a house on it that changed from morning to afternoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-5e6348918777eda6",
+      "markdown": "Forty tide-horses swam ahead of her in blue straps. Their manes streamed back past the first of the ropes that pulled the barge. At every turn the last pair blew breath down through their noses. The bubbles ticked against the shiny wood under Bao's hand. He could smell horse even through the water.",
+      "type": "prose"
+    },
+    {
+      "alt": "A three-decked silver-and-blue opera barge with a stage open to the sea, drawn through silver roadlight by forty long-maned tide-horses, bell-sleeved performers on deck and a hill-sized whale alongside",
+      "assetId": "4761b961d3c086694a2f1824c546740f3ffe98fe05db56843ff347a0a02674ba",
+      "id": "ch50-image-20f8aad56cd08a85",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch50-prose-19c078b2c4f50696",
+      "markdown": "At the gate in the rail a woman in silver and blue waved them in. She walked across the deck ahead of them. Bao tried it with his eyes shut. Eight steps. A turn. Two quick steps back to catch hold of the gate. There were four hundred sleeves on that barge, and every one had bells sewn down the outside. By the time he opened his eyes, somebody was changing the painted walls and roofs. It sounded like hail in the next room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-06ff2994f185d018",
+      "markdown": "One woman stood still at the end of the open stage. She was about sixty, with her hair drawn straight up through a single silver ring. She looked past the bun for whoever had brought it. Then she looked down at the size of her step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-bfe464699c00ccf1",
+      "markdown": "\"Let it swim up here where I can see it,\" said the woman with the silver ring in her hair.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-d28898bfac9e2c66",
+      "markdown": "It was nearly a whisper. It filled the barge. A man sweeping a stair two decks below put down his broom. He came up to move the long pole for tying up boats out of her way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-ca7d50a91dbdd4ea",
+      "markdown": "\"The First Voice,\" said the boy. He bowed so deeply that the ends of his sleeves met under his knees. \"Song Yuelin.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-c88749f3f70426d6",
+      "markdown": "\"First Voice,\" said Bao, and put his fist in his palm. \"This junior thanks you for sending riders to meet us.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-50eba1cc8c10faed",
+      "markdown": "\"I sent you an invitation,\" said Song Yuelin. She folded her sleeves over each other without making a sound. \"If I'd sent riders to meet you, there would have been gongs.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-f9d9763cf009a2ab",
+      "markdown": "Captain Wu made a careful bow from the deck of the *Turtle*. He had his heels against the edge of the hatch. Old Hu was sitting beside it with his pipe in, watching the gap between the two boats.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-3217273e45dd5c08",
+      "markdown": "\"Does he come in?\" Song Yuelin asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-bc629a97974dca17",
+      "markdown": "\"While we're close enough to the bun,\" said Bao. He showed her the smaller drops of the bun's rain blowing across both decks. \"If it goes off or gets small, he needs that hatch. At this depth his own lungs will squash flat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-8b1e8e9df5671d73",
+      "markdown": "Song Yuelin put out two fingers. A stage worker took away the narrow board and slid a wide ladder bridge between the boats. Now even a man the size of Wu could be rushed back across in one trip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-73d2673bf68438e4",
+      "markdown": "Wu came across. His feet were bare. He stopped where he could see both the hatch and the stage. Then he saw there were people looking at him and turned his shoulders a little so there would be more of him to see.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch50-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch50-prose-2e356aebded175c1",
+      "markdown": "Somebody brought stools. Bao sat with his back to the open sea and asked what the barge had heard about them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-14f7db050888020c",
+      "markdown": "\"The fifth light is the Ribbon Star all down the Dripping Coast,\" said the boy with the feather.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-e01b94edc5957837",
+      "markdown": "\"The Red Coral Blade Sect calls it a demon,\" said a woman with a little paintbrush in her teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-88b595e4bedb209e",
+      "markdown": "\"Pearl Vault calls it a false light,\" said the boy. He wrestled the feather into the hole at the top of a painted cap. \"They asked the Hall to list it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-6b48b8b82029f7f9",
+      "markdown": "\"The Hall has listed it,\" said a singer with a high voice, and struck one knee with the palm of his hand. He sang it all on five quick beats, with a pause at the end for the words a clerk would put in a little box. \"Moon; no seal; owner: Jin Bao (so he says).\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-db4adca144adb8b1",
+      "markdown": "The woman with the paint brush looked straight at Bao. \"That means he owns it. If they take it, they have to take it *from* him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-c67acbcce7190598",
+      "markdown": "Bao could feel the hook on the back of his left hand without looking down. It was one thing to tell an inspector he owned what he'd found in a wreck. He had done it before. He had never counted on the inspector going back to his desk and putting it down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-a1f8069b67e8f73b",
+      "markdown": "\"An inspector who writes what he sees is a dangerous man,\" said Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-2778e240d5ee1e31",
+      "markdown": "The bun had been looking over the rail. Bao noticed that it had stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-79852750b8636662",
+      "markdown": "He saw the small round nose two decks down, at the end of a row of blue doors. A fold of sailcloth on a high shelf had caught its eye. It made one little upward kick with its tail. A white backside disappeared through a door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-72888042214ca790",
+      "markdown": "\"Captain, down,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-8b15b683b2b0f242",
+      "markdown": "Hu was already there. He backed Wu across the ladder bridge with a hand on the Captain's chest and dropped him through the hatch. Bao heard the peg go in. From the deck where they kept the costumes a woman shouted for a broom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-03a1a468764670c5",
+      "markdown": "\"Has it got into the pearls?\" asked Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-3f45fdc847c04b42",
+      "markdown": "\"It's had jade, copper, coral, and a seal,\" said Bao, on his way to the ladder. \"If it's only pearls, I know what that'll cost.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-637911416ef0c4e6",
+      "markdown": "He found forty spare blue sleeves laid out on a table. He counted the paper numbers pinned to the ends. The sleeves themselves were flat. The bun had started at one end and gone all the way down the row.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-8ed2a53d4295fb53",
+      "markdown": "It stood at the other end, down to the size of an ox, silver from the tip of its nose to the end of its tail. One bell hung from its lip. It looked down at it. Then it hiccupped and every other bell rang inside it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-776f966dddf8bd4d",
+      "markdown": "Madam Ping got there with the broom. She was a tiny woman who knew how to take up a whole doorway. She swept once at the bun's nose. It pulled its head in. Its backside shot out through a side door. By the time Bao got to that door it was sliding back under the two boats, growing as it went. He saw forty little silver points running along its side on the way down. The last loose bell bounced across the floor of the costume room. Madam Ping put a foot on it.",
+      "type": "prose"
+    },
+    {
+      "alt": "A wardrobe deck strewn with empty blue sleeves, a small ox-sized whale calf gone bright silver with one bell on its lip, and a tiny wardrobe mistress facing it with a broom",
+      "assetId": "f9caec9e7958633e579956dc49045644e79aaef9a4535b3b415b0c6ae72016d1",
+      "id": "ch50-image-aa872481bb8fdd0f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch50-prose-c43bde750ff60728",
+      "markdown": "When the board between the boats was steady again, Hu took the peg out of the hatch. Madam Ping stood on the far end of it with her bill folded in two.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-154f1426cfa0c758",
+      "markdown": "\"To the Captain,\" Madam Ping said, when Bao reached for it. \"It's his creature, by the ribbon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-e4b06d022f1e3085",
+      "markdown": "From the deck of his boat, Wu held up one finger. He took the bill and opened it. His eyebrows went up a little at a time as he read down it. He looked up at Madam Ping, and let her see how deeply a man could be wounded by a piece of paper.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-4d4b6bdd8325b224",
+      "markdown": "\"He already owes Auntie Ruan, Bowl-Master Ke and Old Peng, Madam,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-3c4310b1e3057b8b",
+      "markdown": "Wu crossed the board in two big steps and pressed the bill back into her hand. He pointed to his bare feet and what was left of the bottom of his purple shirt. He put both hands on his heart and opened his arms to show how little he had in the world. Then he caught sight of the bun behind him. He pointed at it with all ten fingers. The bun hiccupped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-c812870b3f9d8a77",
+      "markdown": "Wu took one wide step sideways and set a fist by his ribs. His face grew very serious. Bao recognised the first pose of the Ninefold Tide Fist. Then came the second, in which the foot went out one way and the bottom stuck out the other. He got as far as four. He held up an empty purse for some reason Bao could no longer follow. Then somebody clapped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-4bd954ecd3328189",
+      "markdown": "A rope man had stopped with both hands on a rope wheel. A woman in a white beard stood in the palace door with the beard half off. Down in front, a row of dancers were sitting with their elbows on their knees. Wu had brought the whole practice show to a stop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-b3e68a777df1a21e",
+      "markdown": "\"Who trained him?\" asked Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-0d77d3cf2ae05292",
+      "markdown": "\"Nobody,\" said Bao. \"He's lying.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-0b984d39aaabdbbd",
+      "markdown": "\"It's the best acting without words I've seen in forty years,\" said Song Yuelin. \"Madam Ping, measure him for the General.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-90e70562b2bb5b82",
+      "markdown": "Madam Ping put her thumb through a hole in the thick silk at Wu's waist. She looked at Bao through the hole. Then she went for her tape.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch50-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch50-prose-43b038f35ac8f0fd",
+      "markdown": "They were shown to a room under the stage where a tray of cups and pots had been held down with pegs. The shiny boards above their heads hummed as the horses took the next bend. Bao felt the note of the Road in the bottom of his cup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-e112679263f4eff4",
+      "markdown": "Xiaoqing took the last sweet off the plate. A singer with a low voice took hold of the leaf under it from the other end of the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-5e60354b13bd6030",
+      "markdown": "\"We can sing for it, if you like,\" said the singer with the low voice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-07518d458c274eba",
+      "markdown": "\"They sing to end an argument,\" said the boy with the feather. \"Whoever finishes with breath gets the sweet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-73313d5578e54321",
+      "markdown": "\"Duel me,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-dff9f15a7fd32c72",
+      "markdown": "The singer with the low voice opened his mouth and out came a low note so pure it stirred the steam in Bao's cup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-32d9ec6d0497f012",
+      "markdown": "Xiaoqing pulled her sword.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-8ff3d3b96a995964",
+      "markdown": "The singer with the low voice still had the leaf between his fingers. He let it slide across the table towards her without changing the note.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-1b0c55bd71cc967c",
+      "markdown": "A girl in the silver and blue dress the singers wore set a teapot at Bao's elbow. He drew his hand back just in time. The pot settled into the round mark left by the last pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-f550b21fabf9b730",
+      "markdown": "\"I'm Lin,\" said the girl. She set a clean cup beside his. \"Hotter on this side.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-501cb69fa9303250",
+      "markdown": "Bao moved his cup across. The girl had already gone on to the next table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-f4a5ba6da65f33ea",
+      "markdown": "Across the room Madam Ping opened a little box to change a pearl in a stage lamp. The box was shiny black, with paint right over the hinge. There was enough light inside to paint the lines of her palm yellow. She shut it, and he could see the tea table in the shine of the black lid, like a picture in the water between the Roads.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-2d0924ff7ef4dd5a",
+      "markdown": "\"That saves the lamp-pearls from fading?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-d85ed5f92ec688cb",
+      "markdown": "\"Put your hand on the lid,\" said Madam Ping.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-47b3799c0741a947",
+      "markdown": "He did. Black, cold, and nothing under his palm. If someone could have made a window that dark it would have been worth more than seal-bronze. He left his hand there a moment too long. Madam Ping took the box out from under it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-a757661ae1555487",
+      "markdown": "\"Silver Bell turns where the current widens. It's a week up our Road,\" said Song Yuelin from the doorway. Her sleeves stirred and came to rest. \"With the stops we've booked it will take a little longer. She will hear you if you come with a show.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-a89d276c8f33d364",
+      "markdown": "\"We don't have one,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-3cfd990a236bf0b8",
+      "markdown": "Song Yuelin looked across the passage. The Captain stood on a step by the costumes. He held one end of a measuring tape up between his teeth. His hands held back a crowd only he could see while Madam Ping's assistant measured the reach of his arms. He kept his bad left ear turned toward Madam Ping. When she came round to his right, he turned with her, measuring tape still between his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-78ebc80b26239125",
+      "markdown": "\"I think I can find you a show,\" said Song Yuelin. \"Let your star swim beside the barge where everyone who comes to watch can see it. We'll carry you up the Road. The Captain may have the lead, if he can remember where to put his feet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-7b8ae37df578054a",
+      "markdown": "The horse bells took up the Road's thin sound. Beyond the drinking room, a trail of silver had begun to gather along the upper rail. The bun drew level again, chin up, waiting for all the people at the windows to look.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch50-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch50-prose-5b1b13fc6e6b0ff0",
+      "markdown": "Bao went on deck. His sleeve was still damp where he had put his hand under the little nose at the costume room door. He stood at the rail and wrung it out. The pale green in the bun's shine was nearly gone. Where the light bent round its side, it looked like a thing with no colour carrying a coat of silver it would soon slip out of.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-fcdd2a84b4c42e98",
+      "markdown": "Song Yuelin came to the rail beside him. He knew she was there when her shadow crossed his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-fc091836485b918d",
+      "markdown": "\"You want to ask Silver Bell what your little one is,\" said Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-73db86cfb64e0b8d",
+      "markdown": "\"If she's listening,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-138f83a03e5e9fab",
+      "markdown": "\"I could tell you,\" said Song Yuelin. She kept her hands flat on the rail. \"I have known what moons are since I was made First Voice.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-586b21784e559cf8",
+      "markdown": "Light went running along the bun's back. Bao looked down at it, and when he looked up the First Voice had taken both hands off the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch50-prose-4c2b2fbce9685264",
+      "markdown": "\"I would rather she told you,\" said Song Yuelin. \"It ought to cost her something.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch50",
+  "number": 50,
+  "title": "The Deep Stage"
+}

@@ -1,0 +1,368 @@
+{
+  "blocks": [
+    {
+      "alt": "Broker Mo lifts a black lid by one finger’s width; a sliver of rainbow crosses his clean fingertips as Bao sets down the tea.",
+      "assetId": "5029f5fbd72b7bb0b1efc104623df8a2bf6a28385d083055001f8d8c7cad8db4",
+      "id": "ch57-image-ca9a09d7efab8ef0",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch57-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch57-prose-106550e2cf478742",
+      "markdown": "Broker Mo slid one finger under the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-7666990bb0a892a3",
+      "markdown": "Bao was at the end of the table on the front deck, setting a cup down on either side of the box. The black veils to his left dipped. The white row on his right stayed as straight as a bank of candles. He could see all ten of Elder Shang's buttons. Beside the elder, Pei had put one foot a little farther in than the other. The stain showed anyway.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-e8c984697f14f1b3",
+      "markdown": "The lid opened a finger's width. Inside, something round and very small had pushed itself as far into a corner as it could. It was shivering. A light with rainbows in it ran across Mo's clean fingertips, then went dark under the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-a4bc92a660dde0e8",
+      "markdown": "\"Is that enough?\" asked Broker Mo.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-359461504e844247",
+      "markdown": "The Pearl Regent sat between Elder Shang and Deng. A white veil hung in front of her mouth, and when she raised a gloved hand all the other white hands on the table lay flat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-f788887b42cc773f",
+      "markdown": "\"A thousand moon-eggs,\" said the Pearl Regent.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-38217c6751710fa2",
+      "markdown": "A moon-egg was a fist-sized piece of still blue starlight. You could break it into a hundred starlit pebbles with the right tools. Without them, nine times out of ten you'd lose the whole thing. Bao had seen one once, through a locked window. A hundred thousand starlit pebbles. Bao set the empty cup down with both hands. The eldest had named him the same price to the glint.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-27304118c9b6f9e3",
+      "markdown": "\"And you'll take it yourself,\" said Broker Mo.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-76b9d72418a3e0c0",
+      "markdown": "\"I'll take it myself,\" said the Pearl Regent.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-722086681a97effa",
+      "markdown": "He dipped a finger in the ink and signed. When he lifted his hand, the whole tip of the finger was black. He rubbed it on his palm. All his other fingers were still clean. The black did not move. The veiled elder to his left dipped his head.",
+      "type": "prose"
+    },
+    {
+      "alt": "An opera barge's foredeck with black-veiled figures on the left and white pearl-buttoned envoys on the right, a little black lacquer box on the table between them and a lit opera stage beyond",
+      "assetId": "affe92d4a75511b14e49c0437419bd7feeada875e680eba307ab9585d1d8221f",
+      "id": "ch57-image-57336487d6d6bd86",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch57-prose-6dfc90ced149c533",
+      "markdown": "Bao took the tray toward the middle of the boat. Through the stage opening he could see the General in the glass, clear as if he were there. Silver paper shone along the edge of his helmet. The two feathers stood up. A blue shoe had fallen off and been kicked under a heap of clouds.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-4dd71418bdf4d069",
+      "markdown": "On the front deck the white row watched the General. The black row watched the white row. Bao got as far as the stage steps before anybody in the audience turned his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-2fef7980ea9c55fa",
+      "markdown": "The General put one foot forward. Over the glass city, a willow painted on a silk cloth swayed. Wu raised an eyebrow. The gate swung open with a sharp crack as little sticks hit a drum. A man in a judge's robe fell on his face. His hat went on without him and stopped under Wu's foot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-de0e795aa8a459f6",
+      "markdown": "Bao had to cross the front of the stage to get to the tea tray. He took the low way behind the drummer because he could watch both rows from there. The Regent's glove was laid flat beside the box. It had hardly moved through the whole attack on the city. She pulled it back as the judge lifted his head. The Regent put two fingers to her veil. By then Madam Ping was lifting the carp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-19f0ee055eb9fa42",
+      "markdown": "Madam Ping was at the bottom of the back steps with a rope in each hand. She had a great grey tail tied to her belt. She let the first line go through her fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-87c9a4d62aeb7109",
+      "markdown": "The river music began.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-938f30dda5195337",
+      "markdown": "Something came up into the horn window below the far pane of glass. Bao saw it in the kissing glass before he saw where it came from. It was a paper carp with a belly as wide as a door. A girl in the hold let it down on a string. Its whiskers curled. Its painted eye went straight for the Captain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-644068a5ed568591",
+      "markdown": "Wu stood up straight with both hands in fists. The fish swung towards him again. Wu fell flat the other way. His feathers touched the deck first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-3042e90347d33db2",
+      "markdown": "Madam Ping looked down at the two ropes. She let the fish go limp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-a8fce00f45d34706",
+      "markdown": "The audience stood up. Three times the clouds carried the knocked-out General into the light. Each time, the audience stood a little longer. On the second turn the blue shoe came out of his sleeve. On the third a little cloud caught it without missing a step.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch57-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch57-prose-f4dbbe76a499c07c",
+      "markdown": "At the break Bao had to take the tea out. He went up the steps to the front deck with his tray open under both hands and his scarf pulled up to his chin. Silver cloth over the light made it very easy to see cups on the table and very hard to see into the corners of his tray.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-c841a1cd2b1c0d06",
+      "markdown": "\"Hot water, seniors,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-df78a50e66fe02f0",
+      "markdown": "Deng pulled his sleeve back to let the tray go past him. Bao lowered it flat beside the ink bowl, well clear of the box. The first tray on the left clicked as the man carrying it set it down a little too hard. Two black veils turned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-5b8e834e82ba480e",
+      "markdown": "Bao picked up the empty ink bowl. There was a black box under his thumb on the table, and a black box under his other thumb on the tray. For one breath there were two black boxes on the table. One shook a little against a thumb. The other gave off a little warmth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-d7d78245312ea070",
+      "markdown": "\"You're spilling the ginger,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-ebed2be71273e05d",
+      "markdown": "Bao bowed to the white side of the table. He set the ink bowl firmly in the wet spot, picked up the tray with both hands, and went down the steps again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-5eb474b6f802efa8",
+      "markdown": "On the table there was one box. It had a hint of ginger to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-c1fc7aca21074904",
+      "markdown": "At the stage the second act started without him. Somebody struck a little wooden clapper three times. In the glass above it the General's feathers lay flat. Only the cloud in front was in sight. Bao went past the little door where they had left a tile under the drain cover. He could make out where the trickle broke by sound alone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-961c4dc41c636df5",
+      "markdown": "He went on to the wardrobe. Hu was there on a stool, his feet between the deck and the little step at the bottom of the stage set. He made room against his knee. Bao sat cross-legged and set down the tray.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-84c7c70cb29c3cee",
+      "markdown": "He lifted out the real box. It beat once like a heart when he got it in his lap. He could feel that with both hands. There was no reason to go into the water now. Hu put two fingers on his wrist anyway. Bao bent his mouth to the brass hinge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-df519df3e36906a8",
+      "markdown": "Just before he sang, he saw a small dent in the lid. It was an old dent where the black lacquer had worn white. He traced it with a fingernail, thinking how the bun must have put its head there in the dark, time after time. There was barely room for a whole thumbprint from one side of the box to the other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-5ee8a1a2c076ff8a",
+      "markdown": "One note. Another a little higher. The third went down. The fourth was so quiet he could still hear the start of it when he had stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-28f403b6fe9f255b",
+      "markdown": "He left the fifth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-0d3a12fd72b81ff7",
+      "markdown": "On the front deck the Pearl Regent got to her feet. Through the gap between the painted gates, Bao had a clear view of the table and the black box.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-40d9eda92e2add53",
+      "markdown": "\"Open it here,\" said the Pearl Regent. \"Both sides will see it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-49fff0a8d70f2e23",
+      "markdown": "She took the box herself. The lid came up and showed a small bamboo steamer. The white gloves turned the steamer until its streak of brown showed. She put it on the table, lifted its lid, and drew back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-09072c4fde511ca2",
+      "markdown": "In the steamer sat a steamed bun. White. Round. Steaming. A wet leaf of ginger lay peeled back from its side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-b02494c5202872e6",
+      "markdown": "Elder Shang looked at the bun. Deng made a small sound and turned it into a cough. Pei's face did not move at all. Four specks went out on his throat.",
+      "type": "prose"
+    },
+    {
+      "alt": "A black lacquer box held open in white-gloved hands beside a little bamboo steamer with one plain white bun inside, a white-veiled woman's face lowered to it",
+      "assetId": "074c905b98d4b226226e11f3b6744620952b578e400ecf17b67d53896226f6b5",
+      "id": "ch57-image-8bf5b1b460ac0777",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch57-prose-39f19592d82a5187",
+      "markdown": "Bao felt the hinge jump against his lip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-0b6c64ddb2c5291b",
+      "markdown": "The fifth note came out of the box in his lap.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch57-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch57-prose-7d5a868e30339823",
+      "markdown": "The box did not open. It came apart.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-cdc7dc8d13509eff",
+      "markdown": "Lacquer sprang back in curling strips. Ink went into Bao's eyes and over Hu's fingers. A dumpling in his lap turned into a pig against his knees. The pig grew the length of a boat before it fell. Its back hit the roof of the wardrobe.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-424a1ad9165e38cd",
+      "markdown": "Hu caught Bao by the belt as the stage set went through the next deck up. What came up after it was a hill. It was black right down to its tail. It carried the palace roof sideways across its shoulders. The whole river scene hung down its side by two strings. It pushed on through the top rail of the barge into clear water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-8ff52f6980ccf3ee",
+      "markdown": "The Deep Stage stood on end. Bao hit the wardrobe wall. The green corner of a paper city hit him a little higher up. He pushed against it and found that there was less pressure on his ribs. There was mist on his hands, black at first and then clear. The bun had its lee back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-e9b003e541b84f12",
+      "markdown": "Below, white robes went down the front deck through the table that had tipped over. Black veils went down with them. Somebody at the bottom put out both white gloves and caught a black veil by the hem. They fell into the sea in one huge heap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-98f0343191bfe51f",
+      "markdown": "Broker Mo came last. He had his black finger up in the air. He kept it up, straight as a mast, all the way to the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-b343725fb4d684c3",
+      "markdown": "At the back the *Turtle* had swung free of the wardrobe bridge. The tow rope had caught on a broken stage rail and held. Bao put the city under his arm. He used it to push against the pull of the water and reach the hatch. He knocked the peg clear. The lit horn pane came loose in his hands. The Captain was still asleep with one arm over his face. Old Hu took him under the shoulders and put him on the nearest piece of stage, which had stopped against the bun. The feathers came too. One was caught between Wu's teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-844b999d2bffb844",
+      "markdown": "Below where the bottom of the barge had been, two eyes opened.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch57-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch57-prose-a466acb0e7b32fd9",
+      "markdown": "Xiaoqing came past on a tide-horse.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-7e088754ae0cfa98",
+      "markdown": "The horse's feet had found the border of the Ink Road and ran along it as if there were a beam under them. In one hand Xiaoqing had the bare red stem. In the other she had eighty feet of wardrobe cord with a full set of bells on it. Madam Ping had put them there to replace the bells the bun had swallowed. She had slipped the spare string over her thick glove. The forty bells flew out behind the horse like silver rain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-f061b538ae276d40",
+      "markdown": "The dark rose towards the bun. The water over it bent in a long smooth hump with two eyes high at the front. Xiaoqing drove the horse over the hump from the tail end. Her sword went down, then up, pulling a loop of cord through the rough skin. Bao watched her bend over the next stitch the way someone sewing a sail bends over a thick corner.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-74b9de406a85f18d",
+      "markdown": "Ink Tide dove. Forty sleeve-bells jingled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-1ba1ba91d5f34a00",
+      "markdown": "Ink Tide turned. Forty sleeve-bells jingled on the other side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-7f5b2fc19f600d27",
+      "markdown": "Every tide-horse on the Road turned its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-f8560ad81a845631",
+      "markdown": "\"DUEL ME,\" Xiaoqing yelled after the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-d7c794242f9c4af9",
+      "markdown": "She came round to the *Turtle* on the horse with a spare string of bells in her teeth. Bao lifted a corner of his loose shirt to get the ink out of his eyes. On the loose stage board the Captain sat up. He took a pheasant feather out of his mouth and blinked. He heard bells come up from the dark. He dug his little book out of his shirt and turned to the mouse with the bell held over its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-843db17b6b56adfe",
+      "markdown": "On the bun the last threads of the silk willow broke. It tossed the carpenter's roof back into the water. Xiaoqing threw him the purple strip she'd saved from the slip-knot. Bao looped it back around the bun's tail and grabbed the tow rope. He pulled it in until the *Turtle* settled on the bun's wet back.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch57-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch57-prose-d4959328ab43eb68",
+      "markdown": "To the right the dawn opened both eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-2c1e1863334170fc",
+      "markdown": "*Clever,* said the eldest. The word seemed to warm the broken boards in Bao's hands. *Come here, little one.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-5370c8733a9c2a93",
+      "markdown": "Deng looked up. So did the last black veil in the water. Wu had both palms over his ears.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-0545d26ad38f74bb",
+      "markdown": "The water slid down the rails ahead of them. Then it turned and began to lean toward the gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-90414b890033983d",
+      "markdown": "Song Yuelin rose on a broken rail. Her sleeves streamed toward the eldest. She held on and looked straight at old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch57-prose-787a33ce0ea3c209",
+      "markdown": "\"The Gate,\" said Song Yuelin. \"Old man. You know the Gate.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch57",
+  "number": 57,
+  "title": "The Silent General"
+}

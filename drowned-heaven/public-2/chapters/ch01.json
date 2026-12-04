@@ -1,0 +1,612 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao reaches through the surface of the overhead sea beside a floating bronze bell.",
+      "assetId": "243665e7e48db83db27c4910b20f3458b8f41c5686e1f6a2a41e45663600710b",
+      "id": "ch01-image-2b4792def842a6c7",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch01-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-5af304b4ddfaf4cb",
+      "markdown": "Jin Bao stood on one foot on a post for tying up boats. He held on with his toes and let go of a coin.",
+      "type": "prose"
+    },
+    {
+      "alt": "Jin Bao",
+      "assetId": "6fa236b977bad1a6ac10cec7a5630e5b89aae10afe13a44b01492bdd8e0a227a",
+      "id": "ch01-plate-459ba40bb5cffef9",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch01-prose-7d3dd7417f79dbac",
+      "markdown": "It did not fall. It hung in front of his nose, one copper coin on a fishing line, turning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-01b2fe3ef0624c1b",
+      "markdown": "That was the Slack. The ground pulled down and the sea pulled up. Here at the top of the mountain the two pulls cancelled out. Nothing weighed anything. Even the rain did not fall. It hung like ten thousand glass beads on threads nobody could see. Each bead held a tiny upside-down harbour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-4e04bf02a5eb0166",
+      "markdown": "He put a finger under the coin and lifted it as high as he could reach.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b5ef3db130a38727",
+      "markdown": "There the sea began. It lay over the world like a ceiling of green-gold light. The coin went into it with a small *plip*. Then it fell straight up, the way a coin sinks in a well, until the line pulled tight in his fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-6b2230bf9aeed34b",
+      "markdown": "That was the sea's pull. Whatever went into the water fell up. Five thousand years ago, the whole of Heaven had fallen into the sea, and it had been falling up ever since.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-9f4e67cc5534a352",
+      "markdown": "Bao pulled his coin back down. He was nineteen, short and thin but strong. His patched coat was indigo, a deep blue. It was made for a taller man and hung to his knees. It was mostly pockets. He took a deep breath and pushed his head up through the ceiling, the way you push through a curtain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-8d387c5d036bb64c-2",
+      "markdown": "On the far side the water was warm and bright. Long bars of sunlight cut across it. Everything Heaven had dropped the day it drowned was still sinking up through them. Roof tiles turned over and over. A bronze bell stood on its caught rope like a flower on a stem. The whole roof of an open hall sailed past. Glassfin minnows nested under its edge, each as clear as water around one red dot of a heart.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-99f835354454fa80-2",
+      "markdown": "*Roof tile, two coppers,* thought Bao. *Bell, forty starlit pebbles, and sixty zhang higher than my arm. Roof of an open hall, worth more than I can count, and somebody lives in it.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-a49077ca32c72504",
+      "markdown": "Then he saw something a hand's width past his fingertips. *One month's rice.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-40453c6c7cd9670f",
+      "markdown": "It was a chopstick. It was pale green jade with clouds cut into it from end to end. It was stuck in the crack of a broken tile. Some immortal had eaten dinner with it. This morning it was going to buy dinner for Jin Bao. Thirty dinners. With pickles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-bb680a600ee171ba",
+      "markdown": "Forty glints. A glint was the smallest spirit stone. It was a grain of starlight as small as rice, hard as glass and pale blue. Shake a purse of glints and they rang. Mortals counted coppers. Cultivators counted glints, and a thousand coppers made one. A hundred glints made one starlit pebble the size of a thumb. Ten thousand starlit pebbles was the price of never being poor again. He had worked it out at thirteen. Twenty-five thousand chopsticks to go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-ab78c0d98a0da1fa",
+      "markdown": "He stretched. The hooks on his rope belt clinked. A bubble slipped out of his nose, fell down past his lip, and popped at his collar. Breath was the one thing the sea would not keep. It sent every bubble home.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-e624f264fd45f955",
+      "markdown": "His fingers closed on the jade. Something at the other end pulled back.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch01-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-dabbeb95d56477d9-2",
+      "markdown": "A nibble-crab the size of his palm sat on the tile with both claws tight around the chopstick. It stared hard at him, its eyes on little stems.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-8ebf2381b789bcbb",
+      "markdown": "He reached into the fourth pocket on the left, took out a copper coin, and held it up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-e5a7a6fe155d0f23",
+      "markdown": "The crab looked at the coin. It looked at the chopstick. It took the coin in one claw, bit the edge, and let go of the chopstick. Then it held out the other claw.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-60ae5ba91229bb16",
+      "markdown": "Bao paid it a second coin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b180043b99e81eff",
+      "markdown": "He pulled his head back down into the air. Water ran *up* out of his black hair, past the twist of copper wire that tied it, and back into the sea. One drop had shaken loose. It slid down past his nose, slower and slower, and hung there with the rain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-28035fa03ac7321a",
+      "markdown": "On the nearest junk a woman cleaning fish had looked up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-9f27a6afca8bc7b6",
+      "markdown": "Bao gasped. He hugged the post and fought for breath. He looked like a boy on the first step of Breath-Holding, the lowest of nine realms, who'd stayed up one breath too long. The woman went back to her knife.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-4a1a2d704398f89d",
+      "markdown": "He stopped gasping. He could seal his breath for most of a day. That was the last step of Breath-Holding, not the first, and nobody on the Dripping Coast knew it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-3eaabc5f7b9b8811",
+      "markdown": "He looked down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b4db134d8b008d57-2",
+      "markdown": "Dripstone Peak fell away under his sandal, grey and wet. Ladder Town went down it in rings, stacked like bowls in a kitchen. Each ring was a street of houses on posts, with upside-down boats for roofs. Rope ladders ran from roof to roof. The whole mountain looked tied up like a shoe. Down there things had weight. Rain fell on the roofs, and breakfast fires glowed orange under their edges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-9ca312a6f8e520b7-2",
+      "markdown": "Up here the mountain ended in two horns of bare rock. Bao stood on the taller one, the Post Rock. The posts for tying up boats stood as close together as bamboo. Three hundred paces east stood the short one, the Thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-db09fc9456d07d9e",
+      "markdown": "Between them ran the Long Rope, as thick as a man's waist. It was the main street of the harbour. Drift-junks hung off it on every side like fruit on a branch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-7a27a784dd3c363e",
+      "markdown": "Nobody walked up here. With no weight on it, a foot only lifted you off the deck. You pushed off the nearest thing and sailed straight until you caught another. The thing you pushed went the other way. A boy pushed off from a small flat-bottomed boat and sailed straight out. A basket of shrimp trailed on a string behind him. The boat floated backward to the end of its rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-96d04d7ac4672c24-2",
+      "markdown": "Halfway along, Widow Tang's noodle stall sat on the rope itself, under a red awning, steaming. The sea dripped onto the red cloth. Under it there was a neat dry room of empty air.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-8db4ff86cdf0feb5",
+      "markdown": "The cheap places to tie up were out by the Thumb. Past the Thumb there was nothing but air, and a drop that started slowly as your weight came back.",
+      "type": "prose"
+    },
+    {
+      "alt": "Dawn, wide: a grey peak ringed with stacked hull-roofed streets laced with rope ladders; two rock horns at the top joined by one great rope hung with floating junks and a red-awninged stall; rain hanging still; the green-gold sea just overhead",
+      "assetId": "21bd43b3154adca826b1af2d88e51234146bb67d99cc443929d24a2b87c54616",
+      "id": "ch01-image-683ba8e7f6b4397f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch01-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-bccf51f0bc1fce31",
+      "markdown": "The grey roof of the Tide Ledger Hall showed just below the Post Rock, on the last ledge. A little grey boat with a brass seal on its nose had just left it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-4da318a97cad7fac",
+      "markdown": "Two clerks pulled it up a guide rope toward the posts. A third man stood in front, holding on to nothing. His long grey sharkskin coat hung still around his ankles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-9bea5f1353cde250-2",
+      "markdown": "Bao slid the chopstick up his sleeve and into a pocket he wasn't supposed to have.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-341eec702ec48da3-2",
+      "markdown": "He could run. But rain that does not fall does not close up again either. The boat had left a hole behind it, a round dark tunnel that would stay open until the sea dripped it full again. A man on the run would leave one just like it. The man at the front of the boat had followed tunnels like that for thirty years.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-5b9b3d4e9091dacf",
+      "markdown": "So Bao did the other thing. He let all his breath out, let his eyes roll back, let go of the post, and drifted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-ce55b42fdf838c1c",
+      "markdown": "A diver's breath soaks into him like smoke into a beam. The sea sends home anything with breath in it. Drowned divers came down out of it every month or so. They hung in the Slack with the rain until somebody hooked them down to their mothers. Bao let his mouth fall open and his tongue hang out. He began to turn, slowly, feet over head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-45ba433c5deb1acf",
+      "markdown": "The scrape of the little boat's rope came closer. Stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-8a12e539e9bcfdec",
+      "markdown": "Something hard tapped him on the ribs. *Tok.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c4b2645a6b0dafe6",
+      "markdown": "\"Dead bodies don't sweat, Jin Bao.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-9c529ba91ddfc078",
+      "markdown": "Bao opened one eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-7a4875027246d862",
+      "markdown": "A few drops of sweat had lifted off Bao's forehead. They hung there shining. Each drop held a small salt-brown face with one grey-green eye open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-aeaf8f2169c70993-2",
+      "markdown": "Behind the sweat stood Inspector Mu Hanshi of the Tide Ledger Hall. He was tall and thin. He looked along his hooked nose as if it were a ruler. A fish bone held his iron-grey hair in a knot. A ledger edged with brass hung from his left wrist on a chain. He'd tapped Bao with his right leg. From the knee down it was dark drowned wood with tide-marks cut all the way round.",
+      "type": "prose"
+    },
+    {
+      "alt": "Inspector Mu Hanshi",
+      "assetId": "1707d328db27bd78ea09252ec640affa33fa94379a60ebf4b330fc18d6c82185",
+      "id": "ch01-plate-14e37d53facbfb26",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch01-prose-482f80636d179543",
+      "markdown": "\"Good morning, Inspector,\" said Bao in his most polite voice. He gave him the grin with the chipped front tooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-6c2b3972fb82184a-2",
+      "markdown": "The Inspector looked at the grin the way a man who changes money looks at a lead coin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-fff955fc48156009",
+      "markdown": "\"You had your head through the Tideline.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-18aa9c0cdb7939e5",
+      "markdown": "\"To look. Looking is free. It's in the Drowned Writ.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-f5183e4dda093ff8",
+      "markdown": "\"It is not in the Writ.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c0d5994fd54b3b23",
+      "markdown": "\"It should be. I'd sign something.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c9ef4c3d86127003",
+      "markdown": "\"Turn out your pockets,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-bd71b8ae4aa77a7a",
+      "markdown": "\"Which ones?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b6fafda7995e51bb",
+      "markdown": "One grey eyebrow rose by the width of a hair. The eyes under it rested on the end of Bao's left sleeve for one breath. Then they went past him, along the Long Rope. Boats, heaps, awnings. Every place in a harbour where a boy might keep what was not up his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-a425c5203aa65b28",
+      "markdown": "Taking goods from wrecks without a licence. Bao knew the price to the glint. They took what you found, made you pay a fine, and put a hot iron to the back of your left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-5f239a9cc29e1840",
+      "markdown": "But the Hall could mark a diver only if it had goods to write down. It needed the goods on the table and the diver beside them. An inspector with no chopstick in his hand had only a boy, and the Writ set no price on a boy.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-d9d47e2495e9f583",
+      "markdown": "He looked past the grey coat, along the Long Rope. Red awning in the middle. The Thumb at the end. Somewhere out there, something with a roof on it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch01-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-58d4eaa0f21fae29",
+      "markdown": "He put both feet against the little boat's nose and kicked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-f02e7f1afacb4d36",
+      "markdown": "A grey hand was at his collar before his knees had straightened. Tiny scales shone across the back of it. Scale-Skin, two whole realms deeper than a boy who held his breath. Those fingers could have shut on him like a gate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-3664622612508290",
+      "markdown": "They did not shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-e864c1ecc5959b76",
+      "markdown": "In the Slack a push goes both ways. Bao shot backward through the rain. The boat shot the other way, spinning. Both clerks went over the side with their brushes still in their hands and hung there, paddling at nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-1d331ec24479e4d2",
+      "markdown": "Mu was no longer on it. He had stepped off onto the Long Rope as calmly as a man stepping onto a stair.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-12e162d205b0fd91",
+      "markdown": "Bao caught a rope where a boat was tied, swung, let go, and flew.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-92105c234e0e9e1b",
+      "markdown": "You went where you pushed, and you could not change your mind on the way. So he went back and forth across the Long Rope, from boat to boat, east, always east. Behind him his path stayed open, a dark crooked tunnel through a million shining beads.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-0d0cdf4ac220ba21",
+      "markdown": "\"Bao's running!\" someone yelled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b22641f4db5684ec",
+      "markdown": "Children popped up along the rails like gulls. A small girl with no front teeth held out her hat in her left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c9997e9f1db2fd4d",
+      "markdown": "\"Bets! On the Inspector, in the hat! On Bao...\" She held out her right hand, flat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-ee1e414d55df28dc",
+      "markdown": "Coins flew into the hat from every deck. The hand stayed empty. She wiped it on her trousers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-582d9abc5852398c",
+      "markdown": "\"I'll bet on Bao!\" Bao yelled. He flicked a copper coin at her as he passed. She picked it out of the air like a berry and closed her right hand on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-8c06307a61c6eafe",
+      "markdown": "Then the red awning came up, right in his path, halfway along the rope. He had already pushed. He went through Widow Tang's noodle stall feet first, saying sorry. The morning's soup came out of its pot and wobbled away over the harbour in one big golden ball, with the noodles still inside it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-cdcf4cd0c3b9af5f",
+      "markdown": "\"Jin Bao!\" Widow Tang yelled. \"That's forty bowls!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-2c6fa9848766fbea",
+      "markdown": "\"Put it on my account!\" Bao yelled back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-5df7489732beabd3",
+      "markdown": "\"You don't have an account!\" Widow Tang yelled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c3379b6e7107d307",
+      "markdown": "He caught a bridge rope and looked back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-839bf1814ccf12bf-2",
+      "markdown": "The Inspector was not swinging. The Inspector was not flying. Nobody walked in the Slack, and he was walking down the middle of the Long Rope with his hands behind his back. A boat lay across his way. He pushed off once with the wooden leg and crossed thirty paces of empty air in a straight grey line. The ends of his coat stuck straight out. *Tok.* He hardly seemed to chase. He just arrived.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-02a4574c97451169",
+      "markdown": "A Scale-Skin could have crossed that harbour in three pushes and picked a first-step boy out of the air like a plum. Bao had seen this one do it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-dae3e0a37c7584a3-2",
+      "markdown": "Today he walked. And his eyes were not on Bao. They went from boat to boat along the crooked tunnel, like a finger down a list of numbers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c83722c4691e1aa3",
+      "markdown": "He came to the ball of soup. He went through it without slowing and came out the other side with one noodle on his shoulder.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-12c25901cfe45d6c",
+      "markdown": "The children went silent. The girl with the hat closed her fingers on her one coin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-1a7674eb4ee78df7",
+      "markdown": "*Tok.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-42da0b05e5e81b50",
+      "markdown": "Bao ran out of harbour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-2ea182159db5adcf",
+      "markdown": "The Thumb went by on his left. So did the cheap places to tie up, more patch than plank. Past them was open air.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch01-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-847c450453fbbdf9",
+      "markdown": "There was one boat left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-c1bf32a0588a7082",
+      "markdown": "It was a drift-junk shaped like a bowl that someone had sat on. It hung crooked under four huge puffer-fish bladders. They creaked, full of air, the one thing the sea would not keep and the one thing that would pull her home.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-3f4be5d274dc0f5d",
+      "markdown": "Somebody had painted one large green lump on the side of the boat. It had four small lumps at the corners and a fifth at the front, with a dot in it. Beside it were gold letters as tall as Bao. *THE AUSPICIOUS ASCENDING TURTLE.*",
+      "type": "prose"
+    },
+    {
+      "alt": "A squashed-bowl drift-junk tilting under four huge puffer-fish bladders; on its patched hull a proud green painted turtle that is plainly a round lump with five stubs and a dot eye; sagging awning, junk heap astern, a gull eyeing the paint",
+      "assetId": "be033e600faa0aff8eb5d2feebc42cd7339480a47c13f5e77737fa8f6dd4de1a",
+      "id": "ch01-image-073038b455cd228b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch01-prose-263db18f7ab528f7",
+      "markdown": "A gull landed on the rail. It looked at the painting. Then it pecked it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-94c7f2942eba9770",
+      "markdown": "The junk had an awning that sagged and was covered in patches. Under it there was not one bead of rain. A man could lie in there all day and leave no tunnel.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-6f310d8dfd543f33",
+      "markdown": "Bao hit the deck, rolled, and came up nose to nose with Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-11e344cd3278b999",
+      "markdown": "He ran Captain Wu's winch. He was bald and bent and brown as a nut, in a vest of rough cloth worn thin as paper, with eyes gone milky blue. A little turtle was inked into the skin on his head. It had a shell, a head, a tail, and the right number of legs. He sat on a stool by his winch with a pipe in his teeth. The smoke stayed where he put it, in a ball around his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-63880d434d7c0570",
+      "markdown": "Old Hu looked at Bao. He looked past Bao, at the dark crooked tunnel through the rain that ended at his boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-5277c35cc576c3e7",
+      "markdown": "He picked up his stool, turned it round, and sat down again with his back to all of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-738895e4aa0ed8a7",
+      "markdown": "Bao put his fist in his other hand and bowed to the back of the old man's head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-26ac48b71f7529e3",
+      "markdown": "\"This junior thanks Old Uncle,\" he whispered. \"This junior was never here.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-6d5e6fa23a23d934",
+      "markdown": "The back half of the deck was a heap of junk. A bronze crane with one wing, a door, eleven cracked jars, an anchor, a broken instrument with strings, half a stone lion. He dug his way into it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-b18b92e24c5601ae-2",
+      "markdown": "The crane swung round on its one wing and hit the anchor like a temple gong. Eleven jars rang, one after another, each a little higher than the last.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-e43d898b2da4d2a3",
+      "markdown": "Bao froze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-ba1a00a4d84947a8",
+      "markdown": "The ball of smoke did not move. Old Hu scratched the turtle on his head and went on smoking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-d9cd5dc8409d358f",
+      "markdown": "Bao pulled the door over his legs and the broken instrument over his chest. His head still stuck out of the top.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch01-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-0c045b4f117556a1",
+      "markdown": "*Tok*, on the next boat over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-39014e115fe71c02",
+      "markdown": "He felt around. His hand found something round and cold, about the size of a melon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-7a9e47208fb313cf-2",
+      "markdown": "It was a diving helmet, and it was older than anything he had ever touched. Bronze gone sea-green. A band of white pearl set into the collar. Seven metal pins shaped like dragon scales held the glass front in place. Six, really. The one at the bottom right was missing. A curved hook on the back, for hanging it up. One crack ran across the glass from upper left to lower right. At the bottom it split into three lines as fine as hairs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-f518338f3b3d33c6",
+      "markdown": "*Heavenware. Cracked. Eight starlit pebbles to a fool, three to anyone else. Why is this in a rubbish heap?*",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-7bdae8a851735ff8",
+      "markdown": "*Tok.* On the *Turtle*'s rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-294d6e725b0fdd2a",
+      "markdown": "Bao jammed the helmet over his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-5f636d701e08be44",
+      "markdown": "It was dark inside and smelled of old bronze and something like blown-out candles. The crack cut the world into pieces. A slice of awning. A slice of grey coat. A slice of wooden leg coming slowly across the deck toward him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-3ae0c9d8b1136d3d",
+      "markdown": "He held his breath. He held perfectly still. He was a heap of rubbish with a helmet on top.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch01-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch01-prose-b3b814e8664977ca",
+      "markdown": "Then the bronze began to ring.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-f3de1f19a75bc5ba",
+      "markdown": "It was soft at first, like the last sound of a gong someone had hit a long time ago in another room. It grew until his back teeth hummed. The breath he was holding shook in his chest like water in a bowl someone had hit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-059a6cc835d6b0cd",
+      "markdown": "The ringing turned into a voice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-1ecc483544955aea",
+      "markdown": "It did not come in at his ears. It came out of the metal, as close as his own teeth. A man's voice, deep and grand and very old. Every word echoed as if it came from the far end of a great bronze hall. It was cold and dry. It was the voice of a man who had never once had to say a thing twice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch01-prose-6834420e83c6632a",
+      "markdown": "\"You will kneel,\" said the helmet.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch01",
+  "number": 1,
+  "title": "Dead Bodies Don't Sweat"
+}

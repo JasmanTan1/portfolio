@@ -1,0 +1,361 @@
+{
+  "blocks": [
+    {
+      "alt": "Auntie Ruan points out two knots in an old account net while Wu holds its corner and listens.",
+      "assetId": "1429d937d16585be9b0989bf7257f63c0edc0b36156493216618ce7598ac7b83",
+      "id": "ch73-image-189e617d7a3a0643",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch73-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch73-prose-8b7acfa4e4c61e29",
+      "markdown": "The first person to put a ladder up to the stars was a girl with one shoe.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-9b205a3723e043a3",
+      "markdown": "She dragged it out from under an upside-down boat. It was only a rope ladder, and every time she tried to throw it upward it came down in a heap at her feet. Behind her stood thirty-nine children on a bare grey rock. Auntie Ruan stood behind them in her grey shawl, with a broom across the doorway.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-1ce9ef83d6eb7435",
+      "markdown": "\"Use the gull peg, Little Fen,\" called Auntie Ruan. \"It'll take your weight.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-ed0ef5382c47238a",
+      "markdown": "That was to get from the house to the landing. It would not get Little Fen as far as the stars. The stars were on the other side of the green, a rope's length above the Tideline. Bao looked up at the sea. For the first time he could remember, he saw the gold of the stars fall on the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-2cb96a3467f2f786",
+      "markdown": "Above the Gullery the bun swam a slow circle. The purple tail went past like a ribbon over a stage. The dim lanterns made room for its head wherever it went. It bent down to nudge a very small one beside the landing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-695564b02ba5f85b",
+      "markdown": "The face inside came forward. She was an old lady with her hair held up by two pins. She blinked in the light as if someone had opened the curtains much too early. Bao saw Little Fen blink back. The girl set down the ladder, got a bowl from the rail, and held it as high over her head as she could reach.",
+      "type": "prose"
+    },
+    {
+      "alt": "At dusk a small girl on the bare grey Gullery rock holds up a bowl to the face of an old court lady shining in the green sea-ceiling, with children and golden lanterns all around.",
+      "assetId": "15536fd8079f68c7e5aaabf2333f0386909e18bc4abfef534a3a1e5f33874f25",
+      "id": "ch73-image-e0e181702e122884",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch73-prose-da91bdcc36fac683",
+      "markdown": "The light held for five breaths. In the sixth the old lady was a star again, and the little girl still had her bowl up. Bao eased the *Turtle* down through a fold in the green. Spray came out of the fold and ran back up the mast. On the rock there was a hard wind with the taste of old salt baked into it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-c2c1c5b8994d7b7e",
+      "markdown": "\"Have we got anything for a little girl to put in a bowl?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-500d8be659c26346",
+      "markdown": "Deng already had the rice pot off the fire.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-a975fcb9eadd84e4",
+      "markdown": "Wu went down the landing rope barefoot. He stood still for a long time at the bottom. Bao came down after him with Deng's pot and had to wait with both feet on the same rung.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-4473d984fc51eee2",
+      "markdown": "Auntie Ruan came down to the foot of the rope. She looked at the six jade tokens, the pale cloud shapes on the front of the Captain's jacket and the gull feather upright on a cooking pot. Then she gave him one good hit across the shins with the broom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-187f26751c8c2481",
+      "markdown": "Wu took the hit without moving. His hand came up, as if to catch the broom, and stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-c74542fe572f6852",
+      "markdown": "\"Last time you brought me half a roof and left owing for the trousers,\" said Auntie Ruan. She took hold of the end of his sleeve. \"You've got thin.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-85257f73cd9ea9d4",
+      "markdown": "Wu's cheeks went in. He had about a breath and a half of it in him. Then he put his arms around the woman with the broom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-0965a45a92d36cca",
+      "markdown": "Bao set the pot down at the end of the landing where a bowl was already waiting for it. Out past the rock the last of the gold river came round the corner, over the grey roofs. A small orange light came after it, on its own, without looking for a bigger one to stand by.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch73-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch73-prose-f42973a30d273e30",
+      "markdown": "The account was a net on the inside of the door. It had old bits of purple in it and new bits that were nearly down to the last thread already. Auntie Ruan spread the net over her knees and gave Wu one corner to hold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-c279a150189bd85d",
+      "markdown": "\"Here is what went out of the pot when you left,\" said Auntie Ruan. \"I lent you that much myself. These are what came back. One knot to a gull. I had to change the string that year you sent the one with the crooked beak.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-8d7caee5955ac95f",
+      "markdown": "\"The first gull came back, then,\" said Wu. He was looking into a part of the net he could have covered with his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-d210479cdfd0f943",
+      "markdown": "\"Both of them did,\" said Auntie Ruan. She found two knots and put a finger on each. \"She had twins in the spring.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-07c2dda9b06051a6",
+      "markdown": "Pei got his brush out. \"May I?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-e1880f123d43bc0a",
+      "markdown": "Auntie Ruan laid the net over her old ledger and showed Pei which knot went with which gull. It took three knots. He did it for a while with his mouth closed, setting the largest stones in a row on a plank and the glints down in the gaps between. Then he pushed the whole of one row over to the other side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-6cee7d704d1073cb",
+      "markdown": "\"There's eleven pebbles over,\" said Pei. \"You've paid more than you owe since the second gull last autumn, Captain.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-e838e0bb8d2274dd",
+      "markdown": "Wu sat down on the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-bd163f51fd6e3a0d",
+      "markdown": "One of the children brought him a cushion. He put it on his lap and kept sitting on the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-7eed13ea5b7cc2e0",
+      "markdown": "\"Leave it there,\" said Wu at last. \"There'll be another gull.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-c3e3064ae378fb02",
+      "markdown": "Auntie Ruan put a fresh length of string through her net.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-74b9e096305c9c9f",
+      "markdown": "Bao helped Deng rinse the rice pot. From up by the house, the children came down with bowls, each bowl a different shape. There was a square of purple on the knee of the trousers of the tallest girl. The one with one shoe had a strip of it round the handle of her bowl. Bao had seen that gold cloud sewn with the same pale thread on the patch at his elbow. He held the pot a little lower for her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-bf455eed856c3264",
+      "markdown": "The first sound the Deep Stage made on coming round the rock was a long note from a reed pipe. Then came a line of notes from the bells. The rebuilt barge had a red plank right across the front where two pieces of the old wood met. Half the crew at the rail wore silver sleeves. The bells in Song Yuelin's own sleeves made no sound at all as she came down the plank to shore with a rolled copy of the play.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-9b6a33006e742943",
+      "markdown": "\"I've read the first act,\" said Song Yuelin. \"I can put a tune to it. In the third act you must let the other people on.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-5ea8812d8698d49f",
+      "markdown": "\"I'm the hero of the third act,\" said Wu. He stood up, holding the cushion in front of him like a board with a dead man's name on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-4176ea4f5115a560",
+      "markdown": "\"Come on at the end,\" said Song Yuelin. \"It'll be a short act.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch73-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch73-prose-c93770e37096ff2f",
+      "markdown": "Xiaoqing took the part of Coral Wrath. They fitted a red sail over her head with a hoop at the front, leaving the braid out behind it. When she charged across the deck, the sail filled. Her two bare feet stuck out the bottom and sent sparks off the bell-rings they'd used to weigh it down. The children cheered. She backed up and charged again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-d07c59f14bf28c4a",
+      "markdown": "Deng wore a white curtain and held the twelfth pearl's name-tablet, copied on a piece of wood. He had to thank the moon for calling him. He stood square in the middle of the bare boards, got the first sound out, and swallowed. At his second try he got as far as \"thank\" and held the tablet upside down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-875c7f2207f07f9e",
+      "markdown": "\"Give him a cup,\" said Song Yuelin. \"Let him drink it first.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-1e8021ad964212a1",
+      "markdown": "Pei brought the cup himself. They had asked him to play his own part and he had said no before the offer was finished. A very handsome singer with a low voice did it instead. His white clothes were spotless. He held one arm up against the light as he sang for his dead master. Pei watched him for as long as it took him to turn the cup in Deng's hand so the little crack was at the top. Then he went down the plank to shore and stayed there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-6fe54937e8bb9a66",
+      "markdown": "Wu played Wu. Bao took the end of a bell rope and watched him run on for his first scene. Two steps before he got to the mark his bare feet stopped. The wave from the bun hit the barge and everybody else sat down heavily. Wu stood where he was, with his arm out, while the six tokens swung across his belly and back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-7449dd3b1daf2003",
+      "markdown": "\"Again from the left,\" said Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-fd7472f85c646f48",
+      "markdown": "Beside the curtain Madam Ping caught a paper carp by its pole. It had jointed eyes and a fold of paper under the chin that made the mouth work. She slipped a little crown onto its head and put the pole in the hands of the smallest musician. He lowered the carp until its mouth caught the handle of a little stage bell. It rang thin as a pot lid. The cracked funeral bell stayed wrapped up on the Turtle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-9e627836468d59d4",
+      "markdown": "\"Which part has the carp got?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-13e945986baac581",
+      "markdown": "\"The Emperor,\" said Song Yuelin. She set the crown straight. \"It's the only one we have who'll let someone else get the cheers.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-ae5ea3322a62654c",
+      "markdown": "In the gold-seamed glass Lan's reflection had come right up against Bao's cheek.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-18ca928133ffc0b9",
+      "markdown": "\"We always entered from the right,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-d6ab6727d12e3097",
+      "markdown": "Bao pulled on his bell rope. \"His Majesty says the carp’s coming in from the wrong side,\" Bao told Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch73-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch73-prose-39a0c5f23e833f69",
+      "markdown": "On the first night the forty children sat in four rows on the rock. Little Fen set her bowl upside down to give herself an extra inch to see over the head in front. Behind the rows the sea went on making its low noise. The lights of the barge put long gold strokes across the landing and brought out the lines in the damp wood of the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-8e11719ceba9f013",
+      "markdown": "When the time came for the bell, the paper carp bowed on its pole and took up the handle in its mouth. Wu stood off to one side, one bare foot on a chalk cross and one broad arm held up toward the water. Xiaoqing's sail waited to come out of the other side of the stage. Bao drew on his piece of rope, and one clear note flew off the red plank and went out over the rock.",
+      "type": "prose"
+    },
+    {
+      "alt": "On a lamp-lit opera barge a jointed paper carp wearing a little crown lifts a stage bell by the handle while a red sail-whale and a man in a plumed cauldron wait in the wings.",
+      "assetId": "c3c73d03327dd71d43a4bccc68aa3f54178f246ab3ca365ef9011c01a389e270",
+      "id": "ch73-image-0190433b0158675c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch73-prose-263f3cc161022bf0",
+      "markdown": "Song Yuelin's sleeves were still. At her side the woman with the reed pipe took her mouth off it. All that was left in the pause was Wu, standing on his chalk mark staring past the heads of the children.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-b41d84a5dc045448",
+      "markdown": "\"And every star's a face,\" sang Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-118185bc5b54b525",
+      "markdown": "Bao had given the bun half a dried bun to come down when the stage bell rang. It came down all the way. Its nose went along the front of the Star Fall in one smooth push. The first lanterns barely moved, like bowls touched by a careful hand. The gold went through the silk. For five breaths there were a hundred people overhead looking down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-8e0b6f1e681437de",
+      "markdown": "On the rock a child waved. Seven or eight different hands waved back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-c021212ae6931450",
+      "markdown": "One of the faces was a thin grey woman's face. Bao saw the small mark stitched into her shawl, almost lost under her chin. Auntie Ruan stood. She still held the loose threads at the edge of her own shawl between two fingers. At the edge of it was the same mark, sewn in the same uneven white thread. She let the loose threads at the edge go and laid a hand over the mark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-b8a97da6624f07b1",
+      "markdown": "Then it was the light of lanterns again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-6b9d62d643dcb24a",
+      "markdown": "The last note belonged to the Captain. He took in a breath, and the first bit of the note came out rough. It went up as he got his feet under him. It went through the long plank at the front of the stage and out to the landing. An echo came back from the empty houses on the farther rock. Bao felt it in the line he was holding. All the size had come back into it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-1319a6e1d01f5857",
+      "markdown": "At the side of the stage Deng closed his hand over the wooden name-tablet.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch73-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch73-prose-3b8d73af2f42a86f",
+      "markdown": "A gull came down the coast just as everybody got up. It circled the stage three times before it spotted the *Turtle*. It landed on the Captain's pot. Its feet went down on either side of the ladle. It had a roll from the Hall tied to one leg, with a brass stamp hanging by a string.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-39d936ea22320517",
+      "markdown": "\"That's for the owners,\" said Wu in his new old boom. The gull jumped and took the lid off a bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-87599a3f1c3e9b33",
+      "markdown": "Bao unrolled the paper. There was a printed date and a square for the licence. Then came the familiar little space where the Hall wrote what it had found in your hand. The square for the licence said *in doubt*. In the space for the goods someone had written *moon; no seal*. Pearl Vault had made the claim.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-bf1f3fd627f8092c",
+      "markdown": "He spread it on a board so the Captain could see whose name was at the foot. Behind them the paper carp, left on its pole in the side of the set, moved its mouth in the wind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-fe8d684ce3e5e436",
+      "markdown": "\"Tide Ledger Hall, Ladder Town,\" said Bao. \"We're to bring the boat in to be weighed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-dc48f38d105fa32e",
+      "markdown": "Wu leaned over the little square name at the bottom. Mu Hanshi.",
+      "type": "prose"
+    },
+    {
+      "id": "ch73-prose-621977c0e793c9ac",
+      "markdown": "\"He never could resist an opera,\" said Wu.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch73",
+  "number": 73,
+  "title": "The Dinner Bell, an Opera in Five Acts"
+}

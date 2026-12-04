@@ -1,0 +1,418 @@
+{
+  "blocks": [
+    {
+      "alt": "One long bronze foot rests on the Turtle’s freshly painted hull mark while Bao looks up through a leaking faceplate.",
+      "assetId": "59c95bcd2f4a4176e945c4f87e449a9e4846f78293056536426cdff1fa87b4b8",
+      "id": "ch60-image-84e8f32177846c84",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch60-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch60-prose-8d52ff6165d82f65",
+      "markdown": "A bronze foot came over the rail and rested on the newly painted turtle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-84370cfe14af8f25",
+      "markdown": "\"WHICH EMPEROR DO YOU SPEAK FOR?,\" said the thing attached to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-aad0821922664dcd",
+      "markdown": "\"Do not say Ours,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-cb53d40daf3045a4",
+      "markdown": "Bao had a hand on the rail and the other at the bottom of the glass. There was a finger and a half of water in it now. He had measured a finger at the Gate. He could tip his head and send the water to one side. That hardly helped. Two silver threads ran out of the crack and down past his knuckles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-c19cf163b007ce70",
+      "markdown": "The bronze foot had long toes like a wading bird's. There were nine feet in all, jointed one above the other, and each held a long axe where a bird would have had a knee. The axes had sharp points above their blades. At the centre of them hung a head with two yellow lamps in it. The whole thing would just about have fitted on the *Turtle* if the *Turtle* had agreed to lend it the deck and both rails.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-2693103daba96139",
+      "markdown": "\"Your Majesty,\" Bao said into the bronze. \"Whose, then?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-568453a0ccb911fb",
+      "markdown": "\"It was Our last order,\" said the Emperor. \"Let no one in who asks in Our name. We do not ... We cannot find why We gave it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-da4a3fda30748294",
+      "markdown": "Bao tipped the glass toward the Emperor. The Emperor kept his eyes on the gate. His hand was where it had been since the Whale Roads.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-47693c5fdcf129db",
+      "markdown": "\"The roof's got all those lights,\" said Xiaoqing, pointing with her one thick glove. \"What if we went in at a window?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-232f1fdf80fee4e2",
+      "markdown": "One of the axes turned to point at the window she had meant. Bao could only just see it, a yellow dot far up among a thousand others.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-84370cfe14af8f25-2",
+      "markdown": "\"WHICH EMPEROR DO YOU SPEAK FOR?,\" said the bronze head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-c0fad10b1a85a758",
+      "markdown": "\"The roof can wait,\" said Bao. He set both hands out where the Usher could see them. \"Senior, if a man came to see about a loose tile, and he was doing the work for himself—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-7983ee45d71112f7",
+      "markdown": "The Usher waited. Both yellow lamps lowered.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-82bee50d342fc1e1",
+      "markdown": "Jade tokens rang. Captain Wu came out from under the awning, one long pheasant feather bent flat against the canvas. He lifted his chin and the feather came free. The bells along the front of his helmet rang from high to low.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-9a7b08155742304e",
+      "markdown": "\"This time it's foolproof,\" said Wu in a rough voice. He turned his good ear toward the Usher. \"In mine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-20024fce6ca1fbf3",
+      "markdown": "\"GIVE YOUR NAME,\" said the Usher. One of its feet pulled a bronze leaf from behind the head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-9173fe8bc7053149",
+      "markdown": "\"Wu Gao, the Solvent,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-21ee489738d475d4",
+      "markdown": "A foot with a pointed pen in it made three quick scratches and waited.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-789d152b2f4f5bbe",
+      "markdown": "\"Captain of the *Auspicious Ascending Turtle*,\" said Wu, settling his jacket. \"Ninth-Generation Deep Master of the Ninefold Tide Fist. Grand Patron of the Gullery. Slayer of the Tree.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-7d6302c9fc0732cf",
+      "markdown": "The pen went on scratching. The Captain looked down, to see if it had room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-e8386ee9305843a8",
+      "markdown": "\"He Who Shouted at the Moon,\" said Wu. \"Silent General of the Whale Roads.\" He had to stop and take a breath before he could get the last one out. \"First Tenor, Honorary, of the Deep Stage.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-e285424f78df6c78",
+      "markdown": "The Usher set its pen down. It turned the leaf over, looked at the other side, and added a small mark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-95d1df8756875a98",
+      "markdown": "\"WU GAO, UNKNOWN SOVEREIGN, IS NOT OUR EMPEROR,\" said the Usher. \"YOU MAY ENTER.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-2d8a0bf5da39a682",
+      "markdown": "The hill the *Turtle* was tied to moved. Out of the mist came the blunt end of a nose, and then the soft edge of one lip, just level with the General.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-9428cdd344d1e614",
+      "markdown": "\"Not now,\" Bao told the bun, putting his hand between the lip and the feathers. \"It's working.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-6845801ba7d22537",
+      "markdown": "The lip went away. The Captain had taken his hat off to bow. He put it back on inside the circle of Bao's arm.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch60-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch60-prose-52e53523df3ef964",
+      "markdown": "The Usher took its foot off the *Turtle* and turned. It climbed the water nine steps at a time. The little lights at its knees went ahead of it like a string of lanterns carried by children. The bun went up after it. A fold of purple water slipped down past the rail. Beyond it the water was black.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-ce63ee263c7c0bfb",
+      "markdown": "And there was Heaven.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-7478b9dc0e4b926e",
+      "markdown": "The islands were white jade. The nearest island could give every hand on the Dripping Coast a jade bowl, a teapot and a lid. After all that there'd still be an island. Its roots pointed up and ran into the dark. Its roofs pointed down, tile on tile, little animals sitting under the edges with their feet in the air. Between it and the next island a bridge sagged in a long fold of green. Beyond that there were bridges with houses on them, and islands with bridges between their towers. Farther off Bao could just see an island big enough to hold the rest on its back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-cce79665b79fb47c",
+      "markdown": "Gold lay under the edges of all the roofs. At thirty deep-li Bao had taken it for one thing, a cloud with a light in it. He could pick out lamps now. Each was a person at a window. There was a woman at one with a pin lying sideways in her hair. There was a man at the next with a child's shoe in his hand. There were windows of the little sort an old woman puts a bowl under to catch the rain. The faces turned as the bun climbed. It was a hill coming to call, with a wet little house on its back.",
+      "type": "prose"
+    },
+    {
+      "alt": "Vast jade islands hanging roof-down in black water, roots pointing into the deep and bridges sagging between them, with a golden fog of lanterns under the eaves and a tiny drift-junk rising on a hill-sized whale",
+      "assetId": "57afb1ef4bd1fca79ca27d793cbf8a0c154e64fda8645c4a5a46697da0d32907",
+      "id": "ch60-image-e12b0d9139f53235",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch60-prose-9751ea225e59d08e",
+      "markdown": "The rail felt cold in Bao's hand. The sea had a taste up here, a little like water left after dipping a hot knife in it to harden it. The hull brushed the first hanging roof. The sound came through the bun's skin and into the junk. Bao felt it through the thin soles of both sandals. Marrow snow stood in long white spills along the roof channels. A wash of it had stopped halfway out of a drain, its little waves and edges still there to see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-8d4564f8e21cf742",
+      "markdown": "He took his hand off the helmet. For a while he had forgotten to hold it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-22cbc924cfffa0ef",
+      "markdown": "\"They have let the gutters go,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-192411c821b8fc72",
+      "markdown": "Bao waited for him to say whose fault it was. The Emperor's eyes followed the white spills as the bun passed. His beard kept pointing at the animal under the junk, even when the bun took the bend and the rest of his robes streamed out the other way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-480666a577d0896e",
+      "markdown": "Far below, past the last fold of purple water, the Pipe Light was just a point. Bao had been able to see it over the rail for as long as he could see the road. He looked back when the bun turned and found the point again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-72eb2242ac9fca3d",
+      "markdown": "The Usher came to a landing at the foot of a jade island. It hit the landing once with all nine feet. Over it was a gatehouse with two open ends and a little gate on one side. The light inside was the green of the jade itself, with a few weak yellow lamps along the way. Bao saw a strip of flat stones inside the opening, and a long row of chains that almost reached it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-5feb84d565d649a7",
+      "markdown": "A ring crusted with shells for tying up boats stuck out of a corner. Bao threw a rope from the *Turtle* through it before he untied the rope from the straps on the bun. The *Turtle* pulled up at once. Her weights tugged one way and her breath bladders the other. The rope pulled tight with a creak like an old man sitting down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-3a9041dc7f27bc04",
+      "markdown": "The bun brought its side up alongside the gatehouse. Mist ran off its side and curled around the doorway. Wu would have its shelter as long as he stayed close to it. At this height a Breath-Holder loose outside would fall toward the Floor in water that would close him like a purse.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-8039d2e7851eefbb",
+      "markdown": "\"I'll take the Captain,\" said Bao. He put out his left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-81083103b8dc4c86",
+      "markdown": "\"I can get through one door on my own,\" said Wu. He laid his palm across Bao's wrist and gripped hard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-07f796c4884a301a",
+      "markdown": "Xiaoqing went first. She put both feet into the opening and floated gently up. Then she stopped with her feet against the stones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-e8f9e9b2527d0f65",
+      "markdown": "Bao followed. The sea sent ordinary breath home, but a deep one had grown heavy enough for the sea to pull him up, boots and breath together. He put a sandal beside Xiaoqing's bare heel. They were standing on the palace floor. There had once been a strip of carpet down it, and the holes of the carpet pins made two straight lines to the end of the room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-00d240fcd905cacf",
+      "markdown": "Wu let go of Bao's hand.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch60-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch60-prose-ce947b290f07659a",
+      "markdown": "He fell gently the other way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-a61ccce1bab29d5c",
+      "markdown": "His feet touched down among the lamp-chains. He had landed on the ceiling, with his feathers bent against a little round window behind him. He took a chain in each hand, stood upright, and looked straight up into the top of Bao's helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-b77571d24fd97d42",
+      "markdown": "\"Somebody's upside down,\" said Wu. He let both chains go and folded his arms. \"And it isn't the Captain.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "Side view inside a jade gatehouse, with a short helmeted boy in a ragged indigo coat and a red-braided woman on the palace floor, a large man in a plumed opera helm standing opposite them among the ceiling's lamp-chains, and a nine-legged bronze Usher between",
+      "assetId": "ab6956540eaf478d6a9b1d31295f069a34d49e7a17ee1443c620ff436210f9c0",
+      "id": "ch60-image-d8e4bf516890a15c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch60-prose-0f4b3a28aab6f345",
+      "markdown": "The Usher put four feet on the floor and three on the ceiling. The other two held its axes out of the way. Something bronze and small came hurrying along the floor around its feet, carrying a brush twice its length. Bao had seen nibble-crabs hurry like that before a man could get his purse open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-3a2a89d41e0ad302",
+      "markdown": "The little thing went right past him, out to the *Turtle*. A click. It came back and scratched a line on a leaf. Out on the hull something bright hung from the place where the Usher's foot had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-e2def2685f49b18a",
+      "markdown": "\"TRADESMAN'S BOAT, ONE,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-8b3a7cde788a0aea",
+      "markdown": "\"Captain's ship,\" said Wu, bending at the waist to see. A feather went through a lamp-chain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-2ccb4d5156bdf64f",
+      "markdown": "\"TRADESMAN'S BOAT, ONE,\" said the tallyman. Its two pinching feet ran up Bao's leg and it slapped a tag on the chest of his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-8d893b8f142ff0c1",
+      "markdown": "Bao got it far enough from his nose to read. *TRADESMAN, ONE, SHORT.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-289068c5d6a6545c",
+      "markdown": "\"Do you need that last part?\" Bao asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-956fc7a270de95d6",
+      "markdown": "The tallyman stepped off Bao's wrist onto Xiaoqing's sleeve. \"TRADESMAN'S GUARD, ONE,\" it said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-6bf22cb23587d08a",
+      "markdown": "Xiaoqing slid the tag under the edge of her thick glove so that the words showed. Her red braid lay against the back of her neck. She stood in front of the Usher and looked over its axes one at a time. The Usher turned its head down to meet her eyes. They stayed like that for a good long while.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-d0ab86c3fe87cd97",
+      "markdown": "\"Duel me,\" Xiaoqing told the Usher.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-b662ca63a5596074",
+      "markdown": "\"YOU MUST BOOK A DUEL,\" said the Usher. \"THE NEXT OPEN DAY IS IN THE SPRING OF YEAR ELEVEN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-6bb2823f289d0588",
+      "markdown": "\"What year's this?\" Xiaoqing asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-d7b05411fa902122",
+      "markdown": "\"YEAR ELEVEN HAS NOT BEEN ANNOUNCED,\" said the Usher.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-e00f95bda3ce0821",
+      "markdown": "Xiaoqing looked at its weapons once more. It did not put one down to get at a calendar. She scratched at a chip in the lacquer on her thick glove and went back to stand by Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-170ac5ea7e0702da",
+      "markdown": "The tallyman had gone out again. It went up and over the edge of the landing and stopped just short of the bun. The bun looked at it with one lantern eye, then rolled the other round to have a look as well. The tallyman drew a tag from under its belly. It chose a place on the ribbon where two of the purple strips had been tied together, jumped, and left the tag hanging there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-cd6357efdd966de8",
+      "markdown": "*DOG.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-bb320d3c768848fc",
+      "markdown": "A lip came round. The tag snapped off with a small bright clink. The bun swallowed. The wet skin turned the colour of old bronze. The colour went all the way from the top of its head to the tips of its tail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-344ef71c6395c584",
+      "markdown": "\"Does that go on the bill?\" Bao asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-6a7889a08084bc39",
+      "markdown": "\"THE DOG HAS ITS TAG,\" said the tallyman, and put a mark on its leaf.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch60-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch60-prose-66615e3ce8ee183f",
+      "markdown": "Water in the helmet washed against Bao's chin as he turned to see the small gate. He thought of a pin in a hole under a throne. Old Hu had held a gate for the time a boat took to go through. That much time could have been measured on a rope with knots in it. Bao could not yet see the length of line he needed here.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-17f23b40a2feced4",
+      "markdown": "\"Senior,\" Bao said to the Usher. \"We need to ask about a part. Old bronze. A piece as long as my thumb, if the court is willing to let it go.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-ee3286bc32208af9",
+      "markdown": "The Usher shortened three of its legs until the lamps in its head were level with Bao's glass. Bao kept his eyes on the nearest lamp. The Emperor stood behind the glass in his torn robes, looking straight ahead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-533d72d808971ac7",
+      "markdown": "\"TRADESMEN USE THE TRADESMEN'S STAIR,\" said the Usher.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-4011ab7c34b1e1cc",
+      "markdown": "It lifted a leg and pointed through the little gate. There was a black crack in the island's root, no wider than the board you walk across to get onto a boat. A line of square lights went away up it, one behind the other. Somebody had put a handrail on both sides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-4d9831e3beba5816",
+      "markdown": "\"After you, Captain,\" Bao told Wu. He got a grip on a lamp-chain and reached across.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-da09d496ed55ab09",
+      "markdown": "\"WE LET ANOTHER GROUP IN TODAY,\" said the Usher, looking straight down the empty middle of the room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-a4c20f3a849ce445",
+      "markdown": "Bao's hand stayed where it was. \"To trade?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch60-prose-8f4ca4c4ec3d20e4",
+      "markdown": "\"IN WHITE,\" said the Usher. \"THEY ASKED IN A MOON'S NAME.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch60",
+  "number": 60,
+  "title": "In Whose Name"
+}

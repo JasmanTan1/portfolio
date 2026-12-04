@@ -1,0 +1,333 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao holds his wrist still while his father’s pebble draws a fine line sideways over the skiff’s rail.",
+      "assetId": "74234c6a1f2fd55d1fd883c428b984bee61319489545491723522478902ec87b",
+      "id": "ch87-image-02c403c00507143a",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch87-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch87-prose-7a6b1e3d4a99e9bc",
+      "markdown": "Jin Bao turned his wrist. His father's pebble stayed where it was, out at the end of its line, about level with the small boat's rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-b47be310e9d3b4a7",
+      "markdown": "He held his wrist very still after that. The pebble drew a curve so small he could just see it, one way and then a little farther the same way. When he gave it another finger's length of line, it took that too. In the sea he could have let it go and gone up after it all the way to the glass. Here he could put his hand above it or under it. The pebble always went to the same place, out past the boat's right side in the white.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-04719b7f106f97ad",
+      "markdown": "\"Give it a board's length,\" said Pei. He had one arm hooked through a Cauldron handle and a foot against the bench.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-bb16f0c3fec83236",
+      "markdown": "Bao let out what line he had. It came up short at the last knot. The pebble pulled straight along the edge of his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-34c0f4073388a482",
+      "markdown": "\"That way, Captain,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-e00e9d89c4a71730",
+      "markdown": "Wu put one bare foot on the loose oar and kicked it within reach. The oar took hold of something he couldn't see. The small boat made a slow turn until its bow lay along the fishing line. Bao let his fingers hang over the rail. There was nothing he could feel coming against them. Then he tried to guess how much rope they'd let out since the warm water went away. There was a great length of it somewhere behind them. What came in over the rail felt dry and cool where he pressed his thumb to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-9efcfecccccbb9c2",
+      "markdown": "His heart shone through his ribs, red at the patch, white where the edges of the coat fell open when he leaned. It reached the bow, and it reached the heel of the Captain's foot past the steering handle. He drew his own knees up so they would not take any of it. He could see the grain in the inside of the small boat and the tops of ropes. Beyond his light there was white all the way round, and it gave none of the light back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-01dadeb90659b95e",
+      "markdown": "They went a long way before he could have said they had moved at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-c50f72f81d787c83",
+      "markdown": "Then the bottom of the boat scraped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-1c1b36bcfcfeb7e8",
+      "markdown": "The small boat came level, right across the line of the pebble. Bao put a hand over the side and found something like dry sand with no rough grains in it. He drew his hand in. A row of seed pearls lay along the fold in his palm, shining in the red light. As he tipped them back, he heard each one in the boat. Two went over the rail. One went over the edge of the shore. He could still hear it falling long after he'd thought it must have stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-bd0ee027b59ecce2",
+      "markdown": "He brought the helmet close to the Cauldron and freed the hook from the harness. He could leave the bun fitted in the bowl now. The Black Pressure had stayed outside the opening. A sleeve-bell gave one little sound in the silence, under his hand. There was still a glow from the bun, just enough to show its own nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-6346709beab8152f",
+      "markdown": "Bao put his foot over the side. Pearls ran into his sandal. It was a shore of them, ankle deep, going away to either side. Each had a little round shadow and he could see those shadows in their thousands under the narrow strip of his red light. There was nobody he'd ever met who could have put a price on the whole shore. He could have picked up a handful at every step and kept going all morning. Nobody would have found a hole where he'd been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-decddb808780a856",
+      "markdown": "He thought of what she had said as the shore outside closed. A little word for a very large taking. There was room here for one pearl every time she'd said it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-51a932eb39ab30f1",
+      "markdown": "\"Do you hear that?\" asked Wu from the small boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-76cfd92933ec54e1",
+      "markdown": "Bao held still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-3e47ba4cc17095f9",
+      "markdown": "\"Neither do I,\" said Wu. He put both feet over together. \"Usually you can hear somebody wanting their boat back.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch87-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch87-prose-d0c69e9eaaf4e292",
+      "markdown": "Bao's hand had got to one of his pockets. His thumb was partway in. He looked at his thumb. Then he touched the other pocket, the one nobody knew to empty until they'd spent a day in the Ribcage Market, and lifted out the bronze slip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-fbc21fa0187fa860",
+      "markdown": "*ONE INTENTION.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-c9a79b6ff884121c",
+      "markdown": "He rubbed the words with the pad of his thumb and put the slip away again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-d19ae2d67ef16ab9",
+      "markdown": "\"Holding back?\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-51b71fb821e5f743",
+      "markdown": "\"Weight,\" said Bao. \"We've a rope to climb.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch87-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch87-prose-ac2f647dd85b6c2d",
+      "markdown": "Captain Wu stepped off the small boat with one hand on the Cauldron. Bao put a wrist out to catch him. He had seen Wu fall home through a great deal of water, straight down while every bit of sunken ship gear around him strained the other way. This time the Captain landed next to him, both heels in the pearls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-6873bc95916f72ba",
+      "markdown": "Bao let his wrist drop. Pei stepped down on the same side. He landed the same way, with his robe brushing the dry top of the pearls. Only the coin went on pointing out over the rim of the shore. Bao tried picking up a pearl and letting it go out past his feet. It followed the line of the coin as soon as it was clear of the others. There was something out there pulling on all of them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-d0b02b63ad5b0222",
+      "markdown": "Wu came up beside Bao. His eyebrows moved. He set one hand against his own shoulder and brought it straight across. It touched Bao below the ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-7d1cee4f390eb57d",
+      "markdown": "\"When did you get taller than my shoulder?\" asked Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-251fdffe849cfa90",
+      "markdown": "\"The Hush,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-19b6fdd5f7bf927c",
+      "markdown": "\"Nobody told me,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-9617289096b2e902",
+      "markdown": "The dumpling in his hat put its nose over the rim. There was no longer a sound from the little row of bells. Bao kept his hand on his end of the rope and moved away from the boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-cd47ae91b592aba6",
+      "markdown": "As soon as they cleared the shore, the pearls were under their feet, then at their backs, then in neither place. Bao kept the boat in sight till he couldn't see it any more. After that he went where the coin pointed. In the Black Pressure it had taken a mountain's glow to give him water he could move in. Here his arms and legs gave him just the push he asked for. He never made a sound loud enough to tell him where the roof might be.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-4f93df8e545eee16",
+      "markdown": "The bronze at his throat had grown cold. He put his tongue against the backs of his teeth. Nothing stirred there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-275368d11bb30891",
+      "markdown": "A low dim thing came up ahead of them, bigger than the patch of light he made with his whole body. It had some amber in it. He thought at first it might be very small and close to his face and reached a hand out to it. After he had moved his whole length toward it he could still see the same edge at the same distance. He wound the coin in until it hung between his wrist and his chest. The amber was a hill's worth of something all shut up in one place, burning no brighter than the last coal on a stove.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-799a43957620b5b8",
+      "markdown": "Beyond it was blue-white. The largest was red, with one white line across it that could have been the mark of a knife down the side of a root. Close to that was a pale green slice, thin on one edge, curved on the other. Then he found the grey.",
+      "type": "prose"
+    },
+    {
+      "alt": "Three small figures clear of the pearl shore, a taut coin-line pointing into a white vault toward five dim shapes of amber, blue-white, scarred red, pale green and grey",
+      "assetId": "5e3e28c1f1e445761127b988d9b1f3c9dac3a20256372e9987453db1d12531ac",
+      "id": "ch87-image-789f7cf48076a8dc",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch87-prose-1355acc41c2909b3",
+      "markdown": "The Captain took his Cauldron off. Bao heard the bronze rim touch a token at Wu’s belt before he lifted it to his chest. The dumpling looked over the rim, a round black eye above either side of the ladle hook. Wu said nothing. A gull feather stood in the grey band at the back, a white tip against the white wall. For a little while the tip stirred. Nothing else in the place had moved on its own. Bao did not see the Captain's hand move even when it was over.",
+      "type": "prose"
+    },
+    {
+      "alt": "A large man holding a cauldron and a tiny pale dumpling to his chest, a white-tipped gull feather stirring as he looks into a vast dim grey globe",
+      "assetId": "03ef8d3c748746ee7c18e39802d885daa548ef1233a437e76e10ec675f0fbc6b",
+      "id": "ch87-image-96f8006d97b7bed0",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch87-prose-ed26ebd6b581bbc3",
+      "markdown": "There were sparks in the spaces between the balls of light. As his eye learned to see one, the next was already there, dimmer, and the next in the dark beyond it. He started to count. At a hundred and ten he lost his place because he'd thought one was just light on the sleeve beside it. There were thousands still to count.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-1eed476a4389f7dc",
+      "markdown": "He could see faces. He did not think Pei could, from the way Pei slowed when Bao first pointed. Twelve in white were together. There was more space between the third and fourth. They looked like men who'd waited a long time at a door and kept the place beside their elder free. A broad man with a sword-shape across his knees looked cheerfully at the same distance, neither closer nor farther. Bao knew the shape of the sword. Off to one side, nearer than the rest, a woman had a braid over her shoulder. There was red in it where the light got out at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-b9a5fd2c505dc6d0",
+      "markdown": "\"Is he here?\" asked Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-6e177a96b6447d6a",
+      "markdown": "Bao went back to the white ones. He counted again from the left. \"Third from the left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-d52f00cb8eaae4d0",
+      "markdown": "Pei faced the spot Bao was looking at. He put his hands together and bowed just as far as a senior student should bow to his master. He kept his head down for one breath longer than Bao had seen anybody on a Pearl Vault deck do it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-5605ed359b210512",
+      "markdown": "\"Can he see me?\" asked Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-3709836ab0716e26",
+      "markdown": "\"I don't know,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-f81b528f05f87bb5",
+      "markdown": "Pei lifted the grey cloth between his fingers. \"Tell him I still haven’t got it clean.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-00bfc9eda832f368",
+      "markdown": "Bao looked at the grey where the white robe fell to it. He got his mouth open. He would have liked to tell the one with the sword something too, if he could remember in time what it was. There were too many of them and the silence was so very clean. The broad man had never sat still that long when Bao had seen him alive.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-becb618812894201",
+      "markdown": "*You see?* said Hollow Pearl. She could have spoken from behind his helmet or from the far edge of the white space. The sound was the same, from everywhere. *I kept them all.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-0adf0215829c07fa",
+      "markdown": "Bao waited. A grain of pearl that had been in his sandal had gone out over the edge after the coin. The line gave him a little tug and then lay still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-24a7980ba79b54cd",
+      "markdown": "*I never spilled one,* said Hollow Pearl. *The others wasted what they took. They put it into growing.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-f98c6eafc922bb43",
+      "markdown": "\"Can you hear them, madam?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-68e05ed35601e4ad",
+      "markdown": "*Somebody had to be last, child,* said Hollow Pearl. It sounded to Bao as if she had been waiting all this time to be asked why. *I thought it should be the careful one.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-58f958cced2e298e",
+      "markdown": "In the helmet there was a sound like a gong ringing very far off. Bao had to put his jaw against his chest to hear it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-29c5f281cf9eb55b",
+      "markdown": "\"She believes it,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-08e69c97182d6dd6",
+      "markdown": "Bao touched the gold seam. \"Is it true?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-4a6f5f06a2247340",
+      "markdown": "\"Look at them,\" said the Emperor. \"Look how they are kept.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-0cd410e137db8a1a",
+      "markdown": "He looked. There was a bright place at the shoulder of the red-braided woman where a thread of light had come loose. It did not go far. It never fell down the way starlight fell, and it never got as far as the much larger light over her head. Little by little it went back where it had come from. Bao had seen a shop with a lamp still burning after the shutters were up. Through the holes for the latch it looked as if there was somebody inside, no matter how often he came by and found the door shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-158682dd73640a97",
+      "markdown": "The third in white bent his head a very little. Bao saw nothing move after that. He took the end of the rope over his arm so that it would leave both his hands free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-59a48ed9ee12ed9e",
+      "markdown": "Wu held the Cauldron out without being asked. For a little while Bao had to work two fingers under the bun before it would let him lift it out. The last bell caught on the hat band. Bao worked it free. The bronze cradle lifted out around the dumpling, every little bell still quiet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-6ad2513134342b74",
+      "markdown": "Above its nose hung amber. There was nothing to see of a mouth there. The dumpling was shaking all the same. Bao could feel it trying to hide between his hands. It had tried to get under his chin like that when he still had two whole sleeves. Below the amber was the light of the braid, moving a little where the woman had put it over one shoulder.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-d83c76f51ef09394",
+      "markdown": "\"I know,\" Bao told the dumpling. \"Me too.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-9977f47e2a8b8b1a",
+      "markdown": "He brought the dumpling up to the nearest spark. He had held it that way once under the Seventeen Bells, while the Emperor spoke in his ear. The Emperor hadn't waited to hear what a bun might do with a lantern.",
+      "type": "prose"
+    },
+    {
+      "id": "ch87-prose-0c61b2b49a3f4cf7",
+      "markdown": "\"Go on,\" said Bao. \"It's given.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch87",
+  "number": 87,
+  "title": "Hollow"
+}

@@ -1,0 +1,418 @@
+{
+  "blocks": [
+    {
+      "alt": "Wu presents his jars on a door balanced across two supports, while Old Hu steadies the tipping edge with one finger.",
+      "assetId": "d5d223c0eb39caa92c9b0bef299df7789cc97a04ec6ae9423e00e4e58e7cc2e9",
+      "id": "ch15-image-97dc629198951396",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch15-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch15-prose-96e37d8d3d47b116",
+      "markdown": "Captain Wu lowered a door across two jars, tested it with both hands, and invited the people of Spine Lane to buy a door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-cbb2a6769576ddd1",
+      "markdown": "They went past. He turned the door over, put his eleven jars on it, and invited them to buy old treasures.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-5d876b3213f571d4",
+      "markdown": "They stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-db59c33991eb2b6f",
+      "markdown": "The sign said *ANTIQUES OF THE DRIPPING COAST*. Old Hu sat below it with the half lion between his knees. He'd turned the lion to look up at the sign. It seemed to be waiting for the other half of itself to come down. Whenever the door tipped he put one finger on it and the jars stopped singing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-af28b4544a60e2a7",
+      "markdown": "\"From the kitchens of an immortal,\" Wu told a man with a birdcage.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-62b38f6d2422ae78",
+      "markdown": "The man looked in a jar. He looked in the next one. Wu let him get to the fourth before he offered to sell him all the kitchens together.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-eaef655c9fc3cb88",
+      "markdown": "Bao took a jar off the corner of the table and wrapped it in a rag. It had a chip in its base that could put a hole in the bottom of a boat. Captain Wu put it back. Beside it he set a whole jar with a lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d9ea4ddc6fe54de5",
+      "markdown": "\"That one,\" he told a woman from the Coast, \"came from the kitchens of an immortal.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-50ce4a7b1df8f1a9",
+      "markdown": "She picked it up, turned it over and read the pickle mark on the bottom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-6bfec0844b612a0d",
+      "markdown": "\"That's my mother's,\" said the Coast woman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-ad8feae9e52f1325",
+      "markdown": "Wu took it from her gently. He looked at the pickle mark for a long time. Then he put the jar down exactly where it had been, with both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-07fd1fe507067458",
+      "markdown": "\"A treasure passed down in the family,\" he said. \"I risked my life to get it back.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d6658c23b604eeac",
+      "markdown": "She thought about it. She put eight coppers down where the jar had been. He put one back in her hand, for her mother.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d657ad38d2880dbb",
+      "markdown": "From inside Bao's coat came a low note. Mantou pushed its way out past the fishing line, curled up, and hit the tower under the lid. Wu held the bell against his head by both sides while the dented lid spun on the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-ca0567a921031091",
+      "markdown": "The woman went away with her jar full of the sound. She had it tucked under one arm and kept taking the lid off to hear if there was any left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-179c87844c89c05e",
+      "markdown": "\"Little Scoop,\" Wu said. He made a little mark in a column on a slip of wood. The stall had been open half a day. The mark was alone. \"We should have a meal to celebrate.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-144b96345de6f351",
+      "markdown": "\"We could have six meals and a pickle if you sold the lion,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-0bb596bc01eee52d",
+      "markdown": "Wu bent down to look the lion in its single eye. \"At my table you will never be asked to pay for half a thing,\" he told it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-c7f884b0c221007d",
+      "markdown": "They put the door and the things for sale back under the net on the *Turtle* for the dinner hour. The lion took both of them to move. Old Hu got up after they had it all done. He tucked his stool under an arm and carried it down Spine Lane toward the smell of ginger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-7486eacd6945e2fa-2",
+      "markdown": "At the Chine the ribs were small enough that a man on the highest stair could throw an onion to a cook in the street below. Someone did, and the cook picked it off the board where it fell and set about chopping it. The whole tail of the Market smelled good enough to eat. Half the bowls in the line were made out of broken jars.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch15-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch15-prose-8c0ffe508d806437",
+      "markdown": "A board hung above a wide doorway with *SECOND HELPING* brushed on it. Inside stood a long table and a great wooden soup pot. The windows were open to the bone. Steam touched the cold rib and ran back down it in shining lines.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-098b6f0392ddb59b-2",
+      "markdown": "The man at the pot was round and wore green. The steam had put a shine on his cheeks. He went along the table from left to right. The boys carried the pot after him, and he dipped his ladle into it for each bowl. He filled every one, even the little one at the end. The child who pushed it up could only get two fingers over the edge of the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-e0476d0c15661b3a",
+      "markdown": "\"Jinju,\" he said to the two fingers. \"Where's the other one?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-886d1f14d1ebb4a6",
+      "markdown": "The child reached up with a second bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-1ec25c4bf5276b09",
+      "markdown": "All the ladles Bao could see in the hands of the monks were wood, worn pale where hands held them. The round man gave his back to a boy at the pot, who dipped it for him. There was a ladle of pale jade in the man's belt. It was dry.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d55ed39a5d833dba-2",
+      "markdown": "On the shelf behind the table sat a covered jade soup bowl. The shelf was far from the fire. There was a mat under it made from the green ends of long grass.",
+      "type": "prose"
+    },
+    {
+      "alt": "A long plank table vanishes into ginger steam as a pink-cheeked abbot serves children from a wooden soup pot, with a covered green jade tureen on a shelf away from the fire.",
+      "assetId": "ee1dbd6183c511ac1d0387b7841211f0eacc710c77d9e420296300fe6e37c60d",
+      "id": "ch15-image-04a3fd4e88dd8d0c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch15-prose-fbeb3e42f29b1c78",
+      "markdown": "\"Elder Fen,\" said the boy with the borrowed ladle, \"they've brought you back the cracked bowl.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-c19b63c0a68e2eb2",
+      "markdown": "\"Put it under the full one then, Nuo,\" said Fen. \"The brother with the stool can have my place.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-6cdd7e6e784a8610",
+      "markdown": "Old Hu set his own stool down by the end of the table. In the doorway Mantou went suddenly small, and Bao felt the little flippers lock in his collar. He had been expecting to have to hold its nose out of the soup. There were more children in the room than it had ever seen. He covered the lump with his palm and went in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-7946651788460ff9",
+      "markdown": "\"Captain,\" said Elder Fen, when he came to Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-eb5965a5f2eb7576",
+      "markdown": "Wu had taken his hat off. His hair had the line of the grey silk pressed into it. \"You know the boat?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-18e7b9956dcba6e1",
+      "markdown": "\"I saw you bring her in,\" said Fen. \"What a difficult thing to do in the dark. Two bowls for you, Captain.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-07729ad31570710a",
+      "markdown": "He set down one. It had strips of chicken in it long enough to catch on Bao's chopsticks. Wu waited till Bao had taken a mouthful. Then he bent over his own bowl with both hands round it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-0b1612907c82b828",
+      "markdown": "\"What do we owe?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-a8a496facbeafb7b",
+      "markdown": "Fen turned his head to see if the question was for somebody behind him. Then he set a second bowl at Wu's elbow and went to fetch a stool for a woman with a bundle of wet clothes to fix.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-10b8b69f405cc873",
+      "markdown": "\"In Our court,\" said the Emperor, \"clear soup was served third.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-a71e2282f72aadcc",
+      "markdown": "\"It's free, Majesty,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d1a07dafeaf872ac",
+      "markdown": "Bao lifted the bowl again. For a moment he could taste the ginger right down to the back of his tongue.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-83e78ab2f1ac1903",
+      "markdown": "\"One might take a second bowl,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-d7ac16941afb5c1a",
+      "markdown": "Bao held his bowl out. One of the children touched the bottom of Fen's robe, where a little gold dust had stuck. \"What's that, Elder?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-7dc1252bc40682d7",
+      "markdown": "\"Saffron, little one.\" Fen bent his knee to put it out of reach of her soup spoon.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch15-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch15-prose-b6f7552011d34865",
+      "markdown": "The children outside jumped over a stick to a rhyme Bao knew. On the Coast the stick came up at nine and everyone ran to start again. Here it stayed down, and the last girl was still hopping.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-644dd3ee263acfb6",
+      "markdown": "*One moon white and two moon red, Three moon green and gone to bed, Four in ink and five in bell, Six in honey: down she fell. Seven frost and eight in dusk, Nine a gull that left a husk. Ten is who? Ten is you! Out you go.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-85c8f01b1eb5a80d",
+      "markdown": "The stick came up. The girl sat down hard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-efd85ae37104d8b2",
+      "markdown": "\"There's nine,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-65b6c2d9edaba6ed",
+      "markdown": "The girl looked up at him from the bone. \"Then who's out?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-64ebbda26493b245",
+      "markdown": "Bao gave her the stool Elder Fen had put down for him. It was warm where he had been sitting.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch15-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch15-prose-0bbdef1ca6362923-2",
+      "markdown": "A man at the Lip asked Bao to raise both arms. He wrapped a squeeze-quilt around him. The outside was shark leather and the inside was thick layers of kelp that left a wet patch under each arm. It tied up with cords made from dried gut. Bao could still move his elbows if he lifted his whole shoulders with them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-4bb66dec5be9bc75",
+      "markdown": "\"Stick of incense out there, in that, if you've got a good set of lungs,\" said the quilt man. \"I charge extra for coming and fetching it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-bb4b2bc1b584d713",
+      "markdown": "Old Shen had put the cost of borrowing it against whatever Bao brought back. A Pearl-Lung in a shop full of Scale-Skins could take a stick of incense and be grateful for it. He meant to bring back enough information to buy the whole quilt shop. Right now he would have been happy just getting his hands together.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-04b94a972d668b2f",
+      "markdown": "A short woman called Dripper Yao waited outside with one boot on a lift-stone. She wore two squeeze-quilts, one over the other. She had put the hood of the lower one on backward so the back of her neck was double thick. She pointed out the Lip, the lowest rib and the lanterns hanging beyond it, in that order.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-08ca604be0dda87d",
+      "markdown": "\"Keep the line clear of my basket,\" said Yao. \"I catch what leaks. I never touch flame.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-f8845f6699e6d107",
+      "markdown": "Bao pushed through. A pace past the bone the sea laid its hand on him again. The quilt creaked. Warm air still came out of the helmet when he drew it, but there was nothing warm about the next inch of water. He found the line and put his thumb through a loop of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-ffd27aba13438a30",
+      "markdown": "Old Hu was already outside on the rib, holding the other end. He had the rough cloth vest on, and the pipe. When Yao looked at him he lifted one foot to get the line clear below it. She looked back at Bao. He was trying to bend his wrist far enough round the quilt to tie the line. She looked out at her stars.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-df311e08de8536b6",
+      "markdown": "\"All right,\" she said. \"Come along.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-15be4a72dbec09f7-2",
+      "markdown": "Bao waited for a bubble from the pipe, or a jump in his chest. None came. He began to count.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-5251990a8226b4f6",
+      "markdown": "Yao took him to a little lantern shaped like a kettle. There was a much brighter one right beside it, on a cord the same length. The kettle hung a hand higher than its neighbour and the cord pulled straight up. Yao caught the dim kettle below the handle and let Bao feel its pull.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-a474d015e7755c1e",
+      "markdown": "\"Paper and bone sink up,\" she said. \"The light falls home. A lit lantern is its own Slack. This one's losing a little of the pull toward home.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-fee7b617df2a8f5d",
+      "markdown": "The kettle took the line up as soon as she opened her fist. It came to rest a hand above the other again. Bao remembered a lantern on a cord that had pulled like that while he was trying to steal it. He looked for the exact place the light went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-c21058ef1f154c5d",
+      "markdown": "Yao held out a tiny jade cup. One gold drop shook in its bottom. She tipped a tiny bit of it onto an old clay button. The gold got down into the clay before Bao had time to touch it, and the clay went back to its own dull brown. The rest of the drop sat shining in the tiny cup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-3e177259faf55682",
+      "markdown": "\"Jade or shell,\" she said, and put it away. \"The leak's legal. A man with a cup at a flame is a killer.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-4e2c85943401e7e3",
+      "markdown": "Mantou came out of the quilt. Its copper belly showed bright against the blue as it made for the kettle. Bao got a hand out of the end of his sleeve but couldn't get it there in time. Mantou brushed its nose along the paper. The flame grew a finger taller. The cord went loose, and the kettle came level with the other lantern and waited there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-4ae4207be0e81ad0",
+      "markdown": "Yao put her hand on the empty line. Bao thought she was going to ask him for a price. She just put two fingers to the paper where the calf's nose had been, very lightly, and took her basket off the hook. She had set the empty tiny cups there to dry and took none of them out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-8201d681d527bfa5",
+      "markdown": "\"There's what you came to see,\" she said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-79684c55ff7b0e63",
+      "markdown": "Under the lowest rib, something caught by one wing turned in the moving water.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch15-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch15-prose-74721c4a2c303f3c",
+      "markdown": "Bao asked Hu for another arm's length of line. Hu let it out. Bao worked along the bone hand over hand until he could put his left foot on a little bowl of shells. Grey had come back to the edges of his nails. He gave himself the time it took to look closely and get back to the base of the rib.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-b53e13a99c6fdba0",
+      "markdown": "The thing caught in the shell was a crane of grey paper and white bone. It had hung with one knee crooked, the way a living crane hangs a foot over water too cold to put it in. There was a dark little hole in the shell where the hook of its wing had worn through. It pulled up all the time, slowly and steadily, as if somewhere above there were another crane pulling on its beak.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-c9a3c4a8ae56b7f4",
+      "markdown": "Bao got a finger under the wing. The paper was cold. Under it was one round dent, just wide enough to take the edge of a spoon. There was no tear anywhere around it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-59a5b01b0120ff31",
+      "markdown": "Old Hu's line pulled at his belt. It was a very small pull, ready when he was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-ab8627be38d64f33",
+      "markdown": "\"The Minister of Bridges sent him to work for Minister Ye,\" said the Emperor. \"His name was Clerk Gan Yun. He wrote out the bridge accounts in lovely neat letters. His bees lived behind the Accounts Stair.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-c6673d3f67894087",
+      "markdown": "Bao straightened the crane's knee because it was all he could think of to do. When he let go, it bent back again. He put his fist in his palm and bowed. He had bowed like that in front of a grave with no stone and a bowl of rice in its place. He had been thirteen. There had been no name to put on the stone.",
+      "type": "prose"
+    },
+    {
+      "alt": "A cold grey paper crane caught under a glowing rib strains upward by one white-bone wing as a quilted diver bows beside it in the blue.",
+      "assetId": "4715245a939d101b05bf54519768b5ae9c847312bda09661aec705b5d96b4392",
+      "id": "ch15-image-757c40d999421c5b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch15-prose-37f7b51980d77129",
+      "markdown": "It was strange to bow to a grave you could see right through. There was no one in the paper and no one in the water behind it. Mantou moved along the rib to within a flipper's length and waited. Nothing there looked back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch15-prose-fc1177d2cc5fa93a",
+      "markdown": "\"That was a clerk of the Bridges, boy,\" said the Emperor. \"He is not anywhere now.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch15",
+  "number": 15,
+  "title": "Soup"
+}

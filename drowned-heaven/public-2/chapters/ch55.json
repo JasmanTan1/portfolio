@@ -1,0 +1,385 @@
+{
+  "blocks": [
+    {
+      "alt": "Gold shines between the deck boards and draws a rope out of Bao’s fingers; far beyond him, a fleet of pearl ships turns toward the light.",
+      "assetId": "a742cd12cdc27b1fb89ebff62da6331c18a2e5a3baf7854147b4fcdf48751b30",
+      "id": "ch55-image-841b34ca776aad9d",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch55-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch55-prose-8f9e6a3e7fc1b3ac",
+      "markdown": "The gold came through the boards under Bao's feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ab56e6470d4591cc",
+      "markdown": "He had one hand on the rail of the *Turtle* and one hand in the water, feeling for the current. A moment ago he had been able to see his own fingers shining in it. Now both his hands looked dark against the water. Even through the dark of the Ink Road he could see the little bends in the rope leading each of the horses home to the Deep Stage. The ropes were beginning to point the wrong way. One by one they leaned toward the light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-96875dd25acb2594",
+      "markdown": "He climbed back onto the rail. From there he could see ships sailing under the white one like gulls flying under a cliff. Their sides were pearl. Their lamps, which were always lit on a Pearl Vault ship, looked like nothing more than the nail heads in the sides. She'd already passed some of the ships. They'd turned to face her and were coming the long way round to follow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-4ad453f41e51b91e",
+      "markdown": "White-gold came out of the violet on his right. He looked for a line that would be the shape of her. There was a faint shine like the inside of a shell. Then it was as close and bright as the sky over Ladder Town at dawn when he stood on the Thumb. He could not see the curved edge of it on either side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-28bbbeb72f532083",
+      "markdown": "An eye opened. Behind it, a long way off, there was a place where another dawn might come.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-909d53a263008661",
+      "markdown": "Bao dragged a wet loop of rope over the toe of his sandal and tucked it under the rail. The rope lifted out of his fingers. Above the hatch the folds of the wet awning lifted with it. It reminded him of the beads of rain in the Slack when a smaller eye had come down to the Post Rock. That day he'd known in time to put his back to something.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ffb9b49614e2bba6",
+      "markdown": "He put on the helmet. There was cold at his chin where the glass had leaked in the night. It was a cold he could measure. He kept it in mind against the gold.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-cc1a878a98922e9b",
+      "markdown": "\"There's a place down there to listen from,\" Bao told Xiaoqing. He tipped one foot into the Ink Road. \"If you see something black come up, get whoever's in the small boat back behind the horses.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-22f82a2901715a9d",
+      "markdown": "\"It's First Voice in the small boat,\" said Xiaoqing. She drew the wet braid behind her left shoulder so it would stay there. \"The horses are waiting for her.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-c5855d7b57fbffe8",
+      "markdown": "Bao saw the small boat then. There were no lamps on it. The light picked out the fiddle-shaped curve at the back of the boat, and one silver sleeve on the steering handle. Song Yuelin was holding the team steady with the same note she had sent them in on. He could feel it travelling through the rail under him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-e9250f3c6050ceb5",
+      "markdown": "Under the hatch the Captain knocked twice. Bao knelt and knocked back twice. Wu had settled for the moment. The boat held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-cfe8d24a1efd4204",
+      "markdown": "Old Hu sat down beside Bao. He turned over Bao's left hand and put two fingers on the wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-db5c97ae88038a8d",
+      "markdown": "Bao sent the tune into the water. In the glass, beside his own tired face, the Emperor stood and watched the current take it. The hand on the sword handle did not move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch55-prose-aac70e101a937462",
+      "markdown": "At the black barge Bao held himself in the current under the steering blade. He listened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-7e6e278eff5cae92",
+      "markdown": "Something from a cord tapped against the side. He learned to listen underneath it. There were the four small notes still. He waited for them to stop, to see if they came again in the same order. They did. Behind the lack of a fifth, he could hear something barely the length of his thumbnail dragging at the inside of the lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-4e2ceac83c26380e",
+      "markdown": "Someone on deck lifted the end of a sentence and let it fall. There were no footsteps on the far side, where the empty space was. Beyond the back of the boat, the water changed from cold black to gold. It turned a little at a time, like rice straw held above a flame.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-472ebd500a45cb68",
+      "markdown": "\"Over here,\" Bao said into the water, to the box.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-72b8d89900c3e532",
+      "markdown": "He had sent the words just far enough to reach it when the big eye moved. His own light was enough to write the shape of a boy in the sea, if you knew where to look. He had never wondered what it would be like to be a glint between the boards of a floor with somebody coming by to pick it up.",
+      "type": "prose"
+    },
+    {
+      "alt": "A boy-shaped thread of light in dark water, one enormous half-lidded white-gold eye looking at him, the moon's flank lit with the sheen of the inside of a shell",
+      "assetId": "3f26d91a4767deddab0251495161b3115132d3c6ce1106fc5e200e3e01afd3e7",
+      "id": "ch55-image-869784948f93def0",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch55-prose-ab42dc7a2593873e",
+      "markdown": "The eldest spoke like someone calling from a lit doorway. The words seemed to come all the way down the current and through him. He could feel warmth in his hands, though his body sat by another stretch of water a li away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-837581866e75ffe9",
+      "markdown": "*Jin Bao,* said the eldest. *Gold Treasure. Your father named you for luck.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-be9655f1565b1fdf",
+      "markdown": "He had heard his name many ways. Mostly it came with an amount he owed. He had never heard it in this much water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ac18643f4b914266",
+      "markdown": "*I have been wanting to meet you,* said the eldest. *You must be so tired.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ce43cff6b4daf1d9",
+      "markdown": "Bao held himself still. It took more effort than he thought it would. He had been tired for a very long time. Almost everyone he met at the end of a dive wanted him to get up and turn his pockets out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-1287963caa5c73d2",
+      "markdown": "\"Have you come about a pearl, old master?\" asked Bao. It was what he'd call the most dangerous person in any harbour. The words had come out by themselves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-751c94e84124a8ae",
+      "markdown": "*The pearl, the bell,* said the eldest. *There is nothing to be angry about. Children pick things up.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-c2351a0fdbecf5b4",
+      "markdown": "At the word *bell* he felt the breath catch in his chest, a long way off. He could hear the shiver of the funeral bell in the cord below deck. It was like remembering a note without making one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-64ccee63108d4cf1",
+      "markdown": "\"The box,\" said Bao. \"You know what's in there.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-dbe22332d1d742cc",
+      "markdown": "*She is in danger with the others,* said the eldest. *There have always been greedy ones among us. Think of the little one you brought out of that pot. Have I put a tooth on her?*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-2ad0b9f326ed049c",
+      "markdown": "The black boat was called the Unlit. Bao saw its name at last. The letters were scratched so lightly into the shiny paint that only this light could bring them out. Somebody set a hand on the rail above the letters. The fingers drummed for a little while. Then they stopped, as if the person attached to them had been told to wait.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch55-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch55-prose-7ed76784e7a6fe77",
+      "markdown": "*I want her kept safe,* said the eldest. *I know what a wreck diver gives up when he lets a thing go for nothing.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-2e2f4117058989c1",
+      "markdown": "Bao drew farther into the running water. The rope stopped knocking against the barge. Nobody had told him to keep close to the current while he bargained. He did it because he knew at the end of it there was a hand he could count on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-d66f53d1570819c6",
+      "markdown": "*A hundred thousand starlit pebbles,* said the eldest. *That was the number, wasn't it? Counted out, in a vault I keep.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-46844daa0af2a7de",
+      "markdown": "Bao heard the whole number. He was used to hearing the hundred and adding the thousand himself on a good day. Most days he had to add both.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-73e30336a56aee7d",
+      "markdown": "*A plate for every sea,* said the eldest. *The Captain's debts.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-be0d431feb028ce2",
+      "markdown": "He knew what a plate cost and what a plate was worth. There had never been one you could carry into every sea. He knew what the first day's finds from the best wrecks would sell for. He could work out the tenth he'd be allowed to keep. He had done the sum in harbours where a man with the right plate never saw the bottom of his bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-705150969e47f39d",
+      "markdown": "*The children on the grey rock will have all they can eat,* said the eldest. *As long as the sea lasts. I will take care of your father when he's old. When the last pebble is counted, no one will come looking for you.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-b230c4bcf955b059",
+      "markdown": "The eye waited. Bao looked for the bad join in the offer. A piece set too tight would show a little fresh colour under your thumbnail. A word that could come out of the deal would be set in a hole too broad for it. He pried at *counted out*. He pried at *for as long*. He reached for any stray word you might turn over and find the cheap wood beneath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-9d7114d43b8a203c",
+      "markdown": "There was no bad join. She would count the last stone into his hand, and if it was one glint short she would break another to make it right. He could see her waiting while he weighed it. She would wait all day, looking at him exactly as she did now.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-130edb16c067c84b",
+      "markdown": "\"Boy,\" said the Emperor. His voice was thin, far back on the thread. \"She tells you the truth. She has never had need of a lie. Listen for what she leaves out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-5e44fdbf684cb3be",
+      "markdown": "Bao let the current run through him. He could feel Hu's fingers on his wrist as if they were right here.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-4f1c2fa3a39eda7d",
+      "markdown": "Bao faced the white-gold eye. \"Silver says all nine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-363187f6ee9fd322",
+      "markdown": "The lid moved, the way the horizon seems to move when the tide turns under a boat at night. For a while the note from the box was the only sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-e0ed454633d74053",
+      "markdown": "*Silver was very young,* said the eldest. *She remembers her own plate.*",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch55-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch55-prose-d771e85fe168db64",
+      "markdown": "There was a long page in Bao's head. He opened it at the top. A hundred thousand was still there. He'd put it there in a grey room below the Post Rock when a job he'd expected to pay went wrong. It had taken him until thirteen to dare write ten thousand. He had known before the ink was dry what he would ask for if he ever met anyone who could pay.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-48abefbf86076dd2",
+      "markdown": "He opened the short page. A captain with no voice. A girl with one armoured glove. Two fingers on his wrist. His thumb still remembered the skin between the bun's lantern eyes. It remembered how cold the skin got when the bun came to him as a dumpling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ec993d406e9b5f65",
+      "markdown": "Behind the eye waited a room full of starlit pebbles. Its roof was high and curved. If he spoke the right word he could have heard them chime.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-a2c7321c935f552d",
+      "markdown": "\"At thirteen I'd have taken a tenth of that,\" said Bao. \"My price has gone up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-b41318ceb12af588",
+      "markdown": "*To what?* asked the eldest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-829071c2cac1c2a7",
+      "markdown": "\"I'll tell you when I've stolen it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch55-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch55-prose-c32c51e303f4adf3",
+      "markdown": "The eldest laughed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-8a81424dbf336228",
+      "markdown": "It sounded as if he had brought her a present. A li away the *Turtle* moved sideways. Bao felt the rail slide a thumb's width under one of his heels. From beside the mast a whole empty supper pot went over the side and slid open end first into the gold. He could feel Xiaoqing go after it and Hu put his free hand in her way. The pot went on without her.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch55-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch55-prose-7ca9b4077f7b3758",
+      "markdown": "*Then I shall buy her from the others,* said the eldest. *They are not as proud as you.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-ba17a504443d74ec",
+      "markdown": "The second dawn opened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-1374d90ca929aeb7",
+      "markdown": "Below the back of the Unlit Bao lost sight of the dark edge he had followed in. In the open water above him, he could see ropes hanging from the white ships. They all pulled tight toward the bright water. One ship had turned all the way round. Its own nine lamps were pulling it along. Nobody stood at the front.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-daa7d71a9b01af27",
+      "markdown": "The pull at Bao's wrist tightened hard. The box gave out the first of the four notes. The second rang faintly through the light and went to pieces. Hu drew him home before the third.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-a9e1c54fdd6a7fb7",
+      "markdown": "Bao arrived coughing. He was half off the rail with one knee jammed under it and the boards wet beneath him. Old Hu still had his hand. The man had put his feet apart and leaned his whole weight back, the way he did winding in a hook that had caught on something.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-979de9baa58ce6d8",
+      "markdown": "Xiaoqing pulled Bao by the scarf until he was flat on the boards. She laid the bare stem across his shins to keep them from kicking as he found his breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-370b90aa98195fa7",
+      "markdown": "\"Can you hear me now?\" Xiaoqing asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-07912f76229c7fe6",
+      "markdown": "\"Yes,\" said Bao. \"Did the pot go far?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-1ad6ea7cd488ada8",
+      "markdown": "Xiaoqing sat back on her heels. \"The lid stayed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-60ed4a80f7237f6f",
+      "markdown": "The deep light on the side of the boat had moved. There was still a line of gold along a join in the wood, but the last of it had left the hatch. Bao crept over to it and knocked. There were two knocks from inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-cf25d06d364c75a7",
+      "markdown": "\"The eldest wants to buy the bun,\" Bao said to the boards.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-f6423d43e956b91b",
+      "markdown": "Inside the hatch somebody lit a lamp. Weak light came through the tiny horn window near the peg. Wu looked out with one eye. Bao could just see the weave of the Bucket over his brow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-31cb842e606c78c2",
+      "markdown": "\"She offered a hundred thousand starlit pebbles,\" said Bao. \"She would pay all your debts and feed everybody at the Gullery. And I said the price had gone up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-31f96664c6c534cb",
+      "markdown": "Wu's eyebrows climbed to his brim. They stayed there for a while. Then he dropped out of sight and came back with the slate. Beside him the little lamp put light into the ends of his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-c4b495c1cf98b84e",
+      "markdown": "Wu's fingers shook as he raised the slate to the window. NO.",
+      "type": "prose"
+    },
+    {
+      "id": "ch55-prose-a5b6daa3fc3b3bfe",
+      "markdown": "He looked at Bao for a breath. Then he took it down, rubbed the word out with the base of his palm, and wrote it bigger.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch55",
+  "number": 55,
+  "title": "Her Price"
+}

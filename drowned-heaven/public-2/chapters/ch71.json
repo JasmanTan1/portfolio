@@ -1,0 +1,441 @@
+{
+  "blocks": [
+    {
+      "alt": "Pei strikes a row from a slate while Deng catches a thread of loose ink in a rag.",
+      "assetId": "c3ad67f38203aca710eff057b81ce55f214c43fdeecd2b3add55580bcec985d9",
+      "id": "ch71-image-af900663384d4079",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch71-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch71-prose-3d47d373e2c5ddbf",
+      "markdown": "Pei drew a line through three rows of names.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d7f97bace951eb14",
+      "markdown": "The ink came out of his brush in a little black thread before it caught on the slate. At the end of the table Deng caught the thread in a rag. He had got very good at that. They had been doing sums since the bells for the first morning of the year.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-860e6c444cacb98b",
+      "markdown": "\"Those are from last night,\" said Pei. \"The other marks are from the two nights before.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-c13ab577da591fcc",
+      "markdown": "Bao hooked a toe under the table. Its feet were bolted to the jade under his sandals. Across the height of the hall Wu sat among the ceiling chains. The jade counting frame stood at Bao's elbow, with a drowned bronze counter pressed tight against the jade beside it. Wu had put himself on what he called the ceiling, where a man could at least sit down and put his feet in front of him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-20829e5c78168811",
+      "markdown": "\"Which row had the man with the broken comb?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-e4009d1660c18876",
+      "markdown": "\"The middle one,\" said Pei. He turned the slate so that Bao could read the names. A list of jobs went down one side and little descriptions went down the other, for the lamps that could no longer give their names. Ladle. Green hat. Two bad teeth. Broken comb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-bd4ddceffb199849",
+      "markdown": "Bao found the comb. One stroke of Pei’s brush had gone through all three teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-39a19921ab7acda4",
+      "markdown": "A light from outside moved across the slate. Bao looked out through the open doors in time to see the tip of a nose the size of the Hall's roof. The bun was pushing gently against a lamp under the beam above the door. Inside the light an old man with a tall hat blinked and raised two fingers to the side of his forehead. The lamp went from the colour of thin tea to the colour of good broth. The bun took a breath that shook the doors and looked for another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-6429b72310ae0c87",
+      "markdown": "It had a whole court to lie in. It hadn't lain still in it since they arrived.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-2cdd21e13ff51877",
+      "markdown": "\"Three rows a night,\" said Pei. He had an end of his dirty white sleeve folded over one hand. Every time he bent over the slate, the weight in the sleeve swung out. He caught it each time. \"Hollow Pearl doesn't have to chase a lamp here. She waits under the roofs farthest away until they dim. By dusk the bun has gone round half the island and can hardly lift its head.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-445dd4a765cafa58",
+      "markdown": "\"Has the white one put so much as a nose in the court?\" asked Xiaoqing. She sat on the handle of an old incense winch no one used. She turned the bowl of her clay pipe in her one armoured glove.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-89ff4d92ba952953",
+      "markdown": "\"No,\" said Pei. \"Nothing has been foolish enough to give her a reason.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-cab5fa756bae545b",
+      "markdown": "Wu got his boathook all the way off the ceiling before he put it down again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-c72e9effefa10aa3",
+      "markdown": "Bao could see Hollow Pearl out beyond the island. She took up the place where a man might have expected dawn, if he were a man with a window on the Floor. A broken roof tile went drifting across her eye and she let it go by. It took the roof tile a very long time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-12726ecdb064813f",
+      "markdown": "\"She can wait until the whole Court is dim enough to take,\" said Pei. \"If we stay here, we're keeping her pantry in order.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-bd8cae8c49ba414c",
+      "markdown": "\"Then we move the pantry,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-60b75952aff7e1a1",
+      "markdown": "He put the heel of his hand over the slate so the last bit of ink wouldn't lift off. In a li of moonlee a Breath-Holder could put his head out of a hatch and keep it. A li was a good deal of sea to put lamps in, if they would come. If they came, everybody on the Floor would see them coming.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d6210af29a1cdc9a",
+      "markdown": "The beads of the counting frame gave one small click as Bao moved them.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch71-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch71-prose-29535307d2644a8f",
+      "markdown": "Six jade tokens slid along their cords. Wu lowered a worn book to the edge of his ceiling and laid his palm on it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-b4deed8afa089a6f",
+      "markdown": "\"This time it's foolproof,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-383967d57259c006",
+      "markdown": "Xiaoqing took her pipe out of her mouth. \"What are we doing this time?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-cc13573e841856b1",
+      "markdown": "\"Telling the Floor,\" said Wu. \"The whole thing. From the day the Grey Gull left to the fine place the Envoy Extraordinary of the Floor finds himself in now.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-7d74801d7b7ca237",
+      "markdown": "\"The Grey Gull never left,\" said Pei. \"It was taken.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d6ffb4ecd70c6678",
+      "markdown": "\"By the end of the first act, yes,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-db78e12afbf1c461",
+      "markdown": "Bao looked up. Something had been pinned into the middle of the worn book with a fish spine. It was a long roll of paper, with an ink mark on the end where Wu had used his thumb to hold it down. Wu unpinned it. The roll went right across the ceiling, found the edge of a carving and folded back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-2782517e0657c472",
+      "markdown": "\"I brought you a bronze book,\" said Bao. \"The Emperor himself brought you a bronze book. You want a stage.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-0ff3e0e5cdcb4e49",
+      "markdown": "\"I remember every word of The Dutiful Eel,\" said Wu. \"I saw it once when I was seven. I was carrying a tray of buns. I can't remember who the buns were for.\" He cleared his throat. Only about three-quarters of the old noise came out. \"Now here, at the end of the second scene, I enter.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-60856258762de043",
+      "markdown": "\"You're in the first scene,\" said Deng, who was holding down the far end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d2e91c18db93a11e",
+      "markdown": "\"That's a younger me,\" said Wu. He tipped his good ear toward the paper and began to read.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-16d392d1eb050a96",
+      "markdown": "There was a moon shut up in a shell. There were nine long shapes underneath the anchor-roots with their teeth in the jade. There was an Emperor with a hand on the bell rope. A court reader got halfway down a line of writing before the bell drowned him out. Bao waited for the bit where the Captain put in a dragon, or an old saying, or a trip he'd made in a past life.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-acd86b78f0a5ec71",
+      "markdown": "Wu rhymed *shell* with *bell*, and *jade* with *afraid*. Both times he came in from the left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-348efd1d36dd1c45",
+      "markdown": "In the glass, the Emperor lifted his chin. \"We did not say 'Zounds',\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-0154795f47b14be5",
+      "markdown": "\"He didn't say 'Zounds', Captain,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-77bc36f2d20584d0",
+      "markdown": "Wu held the paper at arm's length. \"What did he say that rhymes with *bounds*?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-8802930d23ca7f20",
+      "markdown": "Bao looked into the glass. The Emperor had taken his hand off the place where the sword used to be.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-e228f48174722365",
+      "markdown": "\"We think,\" said the Emperor, \"that We should go and ask them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch71-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch71-prose-dc0618f1a292b802",
+      "markdown": "On the East Terrace the cold came up through Bao's sandals. The jade rail had a gap where a bell had hung. On both sides the rail was black from the hands of people who had waited there. Down past the rail stood the *Turtle*, tied to the tenth saddle-post. Above the terrace the lamp-fog lay thick in the roof edges. Farther east, where the gold stopped, Bao could pick out three straight dark rows.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d2c2b5453b6b4e4d",
+      "markdown": "He put his palms round the helmet as if warming them at a bowl. Deep behind the gold seam, the lamp stood about three-quarters high. He had seen what it paid for now. The good pin at the lower right did not move, and the glass never leaked, but the light had nowhere to come back from.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-b3b67e626bdd13de",
+      "markdown": "\"Shall I put you on the rail?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-aae2f420289e0be9",
+      "markdown": "\"We have feet,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-7e3cfe1012153ae9",
+      "markdown": "The bronze rang once between Bao's hands. Lan stepped onto the jade. Out here, under the edge of the roof with the whole island behind him, he looked very small. Blue-white light ran all the way down to his curly toes. His beard went ahead of him toward the bun, while his robes settled at his slippers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-73d9c52d8a7cf2c8",
+      "markdown": "Bao saw Deng stop rolling up the towel. Pei lifted his head. For the length of a breath every lamp in the nearest roof edge held perfectly still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-f966b330d801cd37",
+      "markdown": "Lan raised his empty hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-7f86cf699fba8277",
+      "markdown": "\"Court. Come with Us,\" said Lan. \"We are going down to apologise.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-1e95563a519b9661",
+      "markdown": "One lantern came off its hook. It floated down past the rail, a yellow silk thing with the figure of a woman sitting inside, her hands folded. Two more let go of the same roof edge. Then a third of the nearest lights pulled free together, filling the gap in the rail where the bell ought to have been.",
+      "type": "prose"
+    },
+    {
+      "alt": "A small blue-white emperor in curly-toed slippers raises an empty hand on a drowned jade terrace as lanterns with people inside them unhook from the upside-down eaves.",
+      "assetId": "7c0582ddca718d85253e0f0fee8303cec6115094c0d41bb08f42314658441acb",
+      "id": "ch71-image-89b102abc07f5342",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch71-prose-45dce78ba7c18e44",
+      "markdown": "The woman reached the bun. It put its nose under her as gently as it had learned to lift the *Turtle*. Her light went through the silk. Bao saw a little seam on the cuff of her dress and the place where one tooth came down over another. Then a streetful of lanterns slid out of the fog and joined her. Then another street. The fog drew into long loose threads.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-f5a5a01d4c8db26d",
+      "markdown": "For a while the island wore a long tail of gold. In it went lanterns shaped like bird cages and fruit and one old man's best shoe. There were so many that the bun's back took their colour from head to tail. Its low note came travelling through the rail, into Bao's palms and the soles of his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-0777695b6e9254d7",
+      "markdown": "The little lamp behind the glass dropped the width of a thumbnail. It stood a little under three-quarters when Lan came back to it. His slippers were the last part of him to go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-e82d0892313fdff9",
+      "markdown": "\"They were Ours,\" said the Emperor. \"They would have come.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d7991b2e85426e01",
+      "markdown": "Bao waited by the rail. In the spaces where the fog had thinned he could see the other lamps. A small square one tried twice to lift away. It didn't have the weight to pull free, and the hook held it. Past that one the roof edges were still full.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-5badfa98f60d6095",
+      "markdown": "\"Tell them again?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-28be4d69a41c7655",
+      "markdown": "\"They cannot hear Us,\" said the Emperor. His reflection faced the square lamp. \"They are too far gone.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-da6319904d2a4435",
+      "markdown": "Twenty thousand had come. Bao counted by roofs, then by rows, then by the number of lights the bun could nudge at one turn of its head. Twenty thousand still hung there. Three dark rows a night, if she held to three. If she didn't find a shorter way through them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-a2805d89071c8c65",
+      "markdown": "\"Then we come back for them,\" Bao said. He closed his hand on the rail where the old hands had worn it. \"By the turning of the year. If there's anything to come back for after that, I'll be a rich man.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch71-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch71-prose-8202d7d1cd54a909",
+      "markdown": "The Chamberlain stood on the saddle-post with the Register of Precedence held open against his chest. There was a warden at each shoulder and a row of tallymen down the path. The old Lamp-Trimmers' bill stuck out beyond the cover. Somebody had put a marker at the place where they'd stopped adding up the interest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-4716497dbaa7bee5",
+      "markdown": "\"BY THE OLD RULE,\" said the Chamberlain, \"THE COURT IS WHEREVER THE EMPEROR'S SLIPPERS ARE.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-6ffe7749a144a4aa",
+      "markdown": "Wu looked down at his bare toes. \"As Keeper of the Imperial Slippers, I agree.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-96e8832800ff1fcd",
+      "markdown": "\"ALL ATTENDANTS WILL GET ABOARD,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-65487dc03858606c",
+      "markdown": "Bao looked at the *Turtle*. There was room for Deng if Deng turned sideways by the crane. They had put a pot on a stool and tied the two together to make room for him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-029717c334971a02",
+      "markdown": "The first warden walked off the end of the court onto the bun. Its bronze knees folded the wrong way and the clamps on its feet caught like a crab's. Another set itself beside it. Nine hundred bronze servants walked out onto the hill and bent down in rows, until there was room left for the *Turtle* again. Two tallymen walked along the edge of the bun's flipper. One held a chalkboard over his head while the other wrote.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-c9f7d3a749e77913",
+      "markdown": "RIDE FOR THE EMPEROR, ONE (USED TO BE A DOG).",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-b5b6e08bfd98f199",
+      "markdown": "The hill rolled one eye up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-1d73b4819e72abfa",
+      "markdown": "Captain Wu took the General off his head. \"The Floor has had quite enough of generals. We are going as an Envoy.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-9ea131d4ea1b9497",
+      "markdown": "Deng brought something out from behind the pot on the stool. It was another pot. This one was wide, of Heaven's heavy bronze, with two good handles and a ladle pinned to the side to serve as a hook.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-8ad59d21bf5d6a46",
+      "markdown": "Deng tapped the pinned ladle. \"Remember the helmet I brought back? I kept it for your next hat.\" He tipped the pot to show Wu the inside. \"It's clean.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-5af817542c03ceb7",
+      "markdown": "Wu tried it on. His head went in to the eyebrows. He tapped the side and it rang. He moved the grey band and the gull feather over, and stuck one feather from the General in each handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-4c027447747e6e97",
+      "markdown": "\"The Cauldron,\" said Wu. \"Of course, I've been offered far finer hats.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-f94438baf21163c3",
+      "markdown": "The bun lifted its upper lip. Wu ducked. The empty General spun past his shoulder and over the edge of Heaven. Its bells went on ringing until Bao could no longer make them out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-bb94c30408990b86",
+      "markdown": "\"That's love,\" said Wu. He straightened a feather.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch71-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch71-prose-5d489bf3b262dd0f",
+      "markdown": "Pei untied the rope that held the boat. The post went up slowly past Bao's hand as the bun let itself fall toward home. Water from the court washed over the forehead. The Captain stood barefoot in it while the pots pulled at their ropes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-d59ea097011859bf",
+      "markdown": "Off to the east, white-gold reached out across the Wreck. Bao did not call to the woman in the square lamp. He had promised to come back while she was still on the hook.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-37375663c7b1f144",
+      "markdown": "*Tell them, child,* said Hollow Pearl. *They will be so glad to know I am real.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-845f0de7a2b6fe95",
+      "markdown": "She let the bun go. Through the mended glass Bao watched the terrace turn above them. The bare place between the two black rails grew small. The square lamp went back into the fog under the roofs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-492647d62cd740dd",
+      "markdown": "He put a hand on the mast. The bun's ribbon stood out behind it. Gold came streaming down after the ribbon in a river a li wide. A moment before, there had been only purple water. The lamps were still coming out of Heaven when the first ones passed under the island. Bao had seen a whole harbour light its lamps together. He could have put that harbour in a ripple on this river.",
+      "type": "prose"
+    },
+    {
+      "alt": "A colourless hill-sized whale with a purple tail ribbon carries a tiny junk and rows of bronze wardens down out of an upside-down jade city, trailing a river of gold lanterns.",
+      "assetId": "34f431a9ab868f5900e7d7765988a8521a028b8c92c14e1d65586c91616c3d2b",
+      "id": "ch71-image-456b8e91f093ddec",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch71-prose-54466e8ad37954ee",
+      "markdown": "He kept looking, to see how far back the last of them went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch71-prose-01775eea176f933b",
+      "markdown": "Away behind the gold, from the direction of a gate they had left shut, one small orange spark came down after them. It took its time.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch71",
+  "number": 71,
+  "title": "Come with Us"
+}

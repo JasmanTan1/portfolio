@@ -1,0 +1,352 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao holds the helmet level with both hands as three fingers of water reach his mouth and pass through Lan’s reflected sleeve.",
+      "assetId": "dc45df891b3759d57ea329359fc447a19e5e07f187eef804bcfd98556cd750d5",
+      "id": "ch67-image-e88b7722dd6341fe",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch67-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch67-prose-97933d724f56168f",
+      "markdown": "Bao jammed the helmet on and held it straight with both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-fdf677d99d6a299b",
+      "markdown": "Three fingers. The water came up around his mouth when he tried to speak. He held his breath instead and turned slowly toward the hall so that the line in the glass stayed level. In it he saw the water go through the lower part of the Emperor's sleeve. The rest of the Emperor's robes came to pieces at the ribs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-1236302498bd4918",
+      "markdown": "\"How far, boy?\" said the Emperor. One of the words came out with a bubble in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-3c963464f8d519c7",
+      "markdown": "\"We're at the doors,\" said Bao. He had to turn his mouth a little sideways to get it out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-9bb45141f39a9ceb",
+      "markdown": "Xiaoqing stood on the deck beside him, with the line for the crane over one shoulder. Pei held his sleeve close to keep the pearl and name board still. Deng had emptied his pot and set it upside down over the stove, ready for a fire whenever they had one. They went to the great doors together, all but Xiaoqing, who stayed at the rail to let out rope. Wu went along the sheltered edge of the court from the bun's side to the bottom of the beam across the doorway. The bun came in close against the doors. It shrank to a calf. Its lee pulled in to a hundred paces. Bao could feel that much water go slack and still around the doorway. It covered the room from the doors to the farthest pillar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-9c8107df5e1b36c0",
+      "markdown": "\"The pearl people coming?\" Wu asked from the beam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-07954ee70e7f074f",
+      "markdown": "\"PEARL VAULT IS MARKING A DEATH,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-e3bb817cf0b15b57",
+      "markdown": "It put the Register flat against one half of the door. All the marks it had made for the Captain were as dark as if they had been filled with new ink. One spot at the bottom was left for the last hit of the hammer. The Chamberlain set it there. The four days it took to write him in the book were up. They'd had to wait three more days for the lamps.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-2d67fb73e868986c",
+      "markdown": "\"PEI LINGXU, DEAD OF GRIEF,\" read the Chamberlain from a white slip inside the book.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-292cd711469717bd",
+      "markdown": "Pei stood with his stained hem touching the stone at the doorway. He held his sleeve by the corner. The tallyman beside the door looked from him to the white slip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-cc07489ed7a89a0b",
+      "markdown": "\"SHALL WE CHANGE WHAT THEY WROTE?\" asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-04c8b1d369d6061b",
+      "markdown": "Pei said, \"Leave it as they wrote it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-6215cdd8c7c2582f",
+      "markdown": "The Chamberlain put the slip back at the other end of the book. It leaned its staff against the doors and they moved. Light came out between them, red and blue first, then clear. The jade had a damp bright smell, like a stone split open fresh from a river. The louder sounds of the Court went away when the doors stopped moving. Bao could hear the rope running, steadily, against Xiaoqing's thick glove at the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-16f1239eb1bf7faa",
+      "markdown": "Bao, Pei and Deng stood on the jade floor. Xiaoqing came in behind them and put the spare rope down on it with her boot through the middle. The Chamberlain stayed on the floor in the doorway, with two tall wardens to either side. Wu walked along the ceiling through fallen lamps, setting his bare feet carefully between loops of chain. The throne sat on the ceiling, right way up for him. In the spot on the floor it had been torn from, the white cloth was still lying in the hole.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-8d4188303fc7bb44",
+      "markdown": "Bao went to the old hole and got his head under the rock. One side of the boulder had a flat patch, like a step that hadn't been cut deep enough into a slope. Beside it, in the narrow gap between the stone and the ceiling, was a glint no longer than a joint in his finger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-c65b6923e764e392",
+      "markdown": "\"Captain,\" said Bao. \"Lift it.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch67-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch67-prose-00167085556f666a",
+      "markdown": "Wu took the slippers out of their strap and set them on a lamp lid. He laid the General beside them, put his shoulder to the end of the rock and spread his feet. Bao watched the veins come up in his neck. His feet held on the jade. Far under the other side of the rock, one lamp lid sat in its place as if nobody was trying to get it loose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-b12c8f1d635ab34a",
+      "markdown": "Wu stopped. He bent one of his arms the other way and tried again. A little sand came out from where his front foot met the ceiling. He watched it go up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-8e5b491da2eabd73",
+      "markdown": "\"What do you think that stone weighs, Little Scoop?\" asked Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-b6fee84c641c32de",
+      "markdown": "\"Five tons,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-09160fab0b779eef",
+      "markdown": "Wu rubbed his shoulder. He sat down on the rock to think.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-816493627932fec1",
+      "markdown": "\"THE UNKNOWN SOVEREIGN IS SEATED,\" said the Chamberlain. It struck the foot of its staff once against the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-11b3d8c6b9004c1e",
+      "markdown": "All around it wardens knelt. Bronze legs rustled all around the hall. The last tallyman made a much smaller sound when it came in at a run and slid on all its knees. The Captain looked at them over the point of his belly. He took his hat up and put it on. Then he folded his legs, put the slippers into his lap, and rested his arms on them.",
+      "type": "prose"
+    },
+    {
+      "alt": "A plumed captain sitting cross-legged on a rough boulder among fallen lamp chains, two little curly-toed slippers in his lap, with bronze wardens kneeling across from him on the jade floor of the inverted hall",
+      "assetId": "04aab31a8175737f380cf0ef150fd0d77d5a5d164fe3ae0ee1faeb144866a38e",
+      "id": "ch67-image-891f36c8c8d13a58",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch67-prose-27a0ea100b2cf975",
+      "markdown": "\"Feet asleep yet?\" Bao called to Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-00011db6356d750b",
+      "markdown": "\"Wide awake,\" said Wu. He wiggled his toes under his knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-d18d61db95650f35",
+      "markdown": "Bao handed the end of the rope to Xiaoqing, took a run across the floor and pulled himself up a chain, one hand at a time. Wu edged sideways to leave a little seat. Bao put himself on it. He let go of the chain and shot up off the stone so neatly he was halfway back to the floor before he got hold of a loop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-c032cae546bfd113",
+      "markdown": "\"Push down with your feet,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-da360f9108dbe21b",
+      "markdown": "Xiaoqing tried it with one boot on the arm of the seat. She rose feet first, with a blank look, still pressing her foot against the place where the stone had been. She caught the chain and went back to the rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-8abc67720904351b",
+      "markdown": "Pei came up last. He set the sleeve carefully across his knees and moved his robe so the hem wouldn't brush the lamp at the bottom of the stone. Only then did he let go of the chain. He floated off with his knees still bent. Deng took hold of his hem from the floor before he went into a pillar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-4f022ee6c7055205",
+      "markdown": "\"Everybody's very welcome to stand,\" said Wu. He drew the slippers a little farther from the edge of his lap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch67-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch67-prose-f04e4b857a756b73",
+      "markdown": "The crane rope had a worn place that Bao could feel with his thumb. He put the worn place away from the edge of the boulder. Xiaoqing let out rope from the floor. Bao made a loop he could get around the top of the stone. Wu stood to let it through and put one heel on the loop. Bao got the loose part around the curved side of the rock. He had left enough loose rope at the other end to bring it back over the crane's one wing. Deng ran that end down to the winch while Xiaoqing followed. Then Bao was on the jade floor again, with Pei and Deng beside him, looking toward the ceiling. The Chamberlain stood where it had been in the doors. Beyond it he could see Xiaoqing at the winch and the clay pipe set sideways in her mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-2609be4e34ac069d",
+      "markdown": "She leaned. The *Turtle* creaked against the rope that held her at the tenth post. The bun moved its tail away and tucked it close. With the turn of the winch the line rose, shook, and hung straight. A loop of lamp-chain under the rock came out one link at a time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-419ebe5785ddd304",
+      "markdown": "The stone moved a hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-65fad6e70894c0d2",
+      "markdown": "Wu got down on his belly. He reached into the opening. There was a little hole in the stone where it had rubbed against the ceiling. Out of that he took something narrow and bright. Bao saw a little ring at the head when he turned it. It did not shine the colour of bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-c13923efa16272de",
+      "markdown": "\"Warm,\" said Wu. He held it out across the room to the helmet. \"Three glints,\" he began.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-376b50f01ed13551",
+      "markdown": "He stopped. Down between them he could see the level of the water in the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-353d5a4a025d76eb",
+      "markdown": "The Emperor saw what he held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-edbb7be2bf13df7e",
+      "markdown": "The crack did not tick. It opened everywhere at once. For a breath Bao saw it go across the glass like the white lines over a pond just before the pieces drift apart. Cold water ran out in little clear lines through the cracks. The wet line fell from Bao's mouth to the low edge of the glass and was gone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-9697d668b51c0a65",
+      "markdown": "Inside, the Emperor looked straight at him. There was light enough to see both his hands. They were open and empty.",
+      "type": "prose"
+    },
+    {
+      "alt": "Through a bronze helmet's web-cracked faceplate with water spilling away, an emperor in fraying blue-white robes looks straight ahead with both hands open",
+      "assetId": "b486932b302c8d038c699c3478d0e86c0e447f2ec3197e36e919bc5d1f75d7b8",
+      "id": "ch67-image-74f8fc41df9b8bf8",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch67-prose-49f247ca11bca8b9",
+      "markdown": "\"It is a bond-pin,\" said the Emperor. \"Feel the ring, boy. When We wore it, she could find Us in the dark.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-b457dccd48a46d33",
+      "markdown": "Bao looked past the Emperor to Wu's hand. Wu had lowered the pin on the loose end of the rope. Bao took it out of the knot. He could feel the warmth of it where the ring lay against the back of his left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-17b8f50dd0ec6a46",
+      "markdown": "\"They told Us a thing was written,\" said the Emperor. \"That the Tenth would swallow Heaven. She could still put her head in Our lap. Already the other nine cast shadows in her light.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-fee077973494aa8a",
+      "markdown": "Bao's fingers shut. He had the whole name that would have made the Emperor say what came next. He kept it behind his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-773b25d788f6566d",
+      "markdown": "\"We were afraid,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-187b715aa26c6a11",
+      "markdown": "There was a place on the floor where the red light from the nearest pillar ended and the rest of the jade was green. Bao put a foot beyond it. The Emperor kept looking at him through the change in the light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-e8550629dc1ef465",
+      "markdown": "\"We took the pin out with Our own hand, on the terrace,\" said the Emperor, \"so she would not feel what We meant to do. We had her shut in a shell. We took the rope in Our hand and rang for the nine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-9dc46e47451b056c",
+      "markdown": "Bao waited to hear whose funeral it had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-3ea3ab24f1453ce8",
+      "markdown": "\"We said it was a funeral,\" said the Emperor. \"It was a dinner bell.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-b792f8648370770d",
+      "markdown": "The rope from the crane had stopped shaking. Bao stood where he was with the pin in his fist. He didn't want to put it down and nowhere he would put it if he did.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-1d1474f2f4ac169b",
+      "markdown": "\"She came when We called her,\" said the Emperor. \"She always came.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-56e9952c2f981a10",
+      "markdown": "Bao saw the Emperor’s right hand go to his hip. The fingers closed. He looked down at them. There had always been a sword handle for him to hold. Now his hand closed on nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-aab06af49d44e418",
+      "markdown": "\"We gave the order,\" said the Emperor. \"We. Nobody else.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-101e13fe68ad7f64",
+      "markdown": "Bao looked back at the others. Xiaoqing had climbed from the junk and was standing on the floor beside the Chamberlain, the pipe hanging loose between two fingers. Deng stood beside the rope. Pei was there too, with the white sleeve against his chest. Above them the Captain had put the slippers down. Only Bao had heard a word of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-713a4f2ef567918d",
+      "markdown": "\"That was her bell,\" said Bao to them. \"He was her rider. He took the pin out so she wouldn't know what he was doing. He had her shut up. He called the nine to the terrace to feed them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-46061148b0738bcf",
+      "markdown": "Pei looked toward the empty hole where the throne had been. The ink on his thumb was dry. He moved his sleeve to the other arm and stood with his mouth shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-c0dbee09b33672f6",
+      "markdown": "Bao could still hear the last word ringing in the bronze, the word *else*. He did not let it keep ringing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-7c5c84362ebe2fab",
+      "markdown": "\"And after,\" Bao asked the Emperor, \"where did they go?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-b20b5f384dba628a",
+      "markdown": "\"They ate her,\" said the Emperor. \"Then they looked at Heaven. Before that night We fed them starlight. We showed them what else they could take.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-27ad5c2fbd342086",
+      "markdown": "\"They turned on Heaven after,\" Bao said to the room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-2381a609107ec6d9",
+      "markdown": "Nobody on the floor spoke. On the ceiling Wu took the General off his head and held it against his knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch67-prose-28888328cb53e2e0",
+      "markdown": "Through the great doors there was a little light, much lower than Bao had been looking. The bun stood there as small as it could make itself and still be a calf. At Bao’s last words, both its eyes had turned to the glass.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch67",
+  "number": 67,
+  "title": "Under the Throne"
+}
