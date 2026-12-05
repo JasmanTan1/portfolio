@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const { chromium } = require(process.env.PLAYWRIGHT_CORE || 'playwright-core');
 const origin = 'http://127.0.0.1:' + (process.argv[2] || 5193);
 const reader = origin + '/drowned-heaven/';
-const manifest = JSON.parse(fs.readFileSync('dist/drowned-heaven/public-2/manifest.json'));
+const manifest = JSON.parse(fs.readFileSync('dist/drowned-heaven/public-3/manifest.json'));
 const chapters = manifest.arcs.flatMap((arc) => arc.chapters);
 const key = 'jasmantan.books.drowned-heaven.';
 const counts = {};
@@ -264,7 +264,7 @@ async function moveToParagraph(page, index, action) {
       pass('audio tap, cue change and silent reload');
 
       await page.locator('.bk-reader-top').getByRole('link', { name: 'Back' }).click();
-      assert.equal(await page.locator('.bk-byline').first().textContent(), 'Jasman Tan · 92 chapters');
+      assert.equal(await page.locator('.bk-byline').first().textContent(), 'Clandestine · 92 chapters');
       await page.getByRole('button', { name: 'Download', exact: true }).click();
       if (width === 1440) await page.getByRole('checkbox', { name: /Scene music/ }).check();
       await page.getByRole('button', { name: 'Save arc 1', exact: true }).click();
