@@ -1,0 +1,347 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao leans close to four straight stitches and one crooked stitch on a sleeping diver’s elbow.",
+      "assetId": "f038d6ba018643a4af8096cac3ef2054b7e5c786ffd088ab20a753ec0221918a",
+      "id": "ch40-image-7f140cb94712233f",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch40-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch40-prose-f7c7f46917c94c36",
+      "markdown": "Bao caught the fallen banner with the backs of his knees and looked at the man's elbow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-62f5a320643434af",
+      "markdown": "Four long stitches held the cloth together. The fifth went in wrong. He remembered the fifth. He had done the elbow on a window ledge where the light was going, with the shirt still on the man and the man still eating. The old thread was the colour of the deep blue coat before a summer of sun had faded it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-b9f17b150357699a",
+      "markdown": "He went round the banner once. He could do that without touching the man. One heel rested on the bronze, the other on nothing. The belt was a bit of line with three turns at the end, so you could undo it when your hands were cold. It had been one of the first knots the man had taught him. Bao had seen it used on a pair of trousers and the leg of a table. Once they'd even used it on Widow Tang after she went over a rail trying to bring in a soup pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-cef848cf76f91551",
+      "markdown": "The snow in the beard gave him trouble. He could see the shape of the mouth with the beard out of the way, but to brush it aside he would have to put a hand on the man.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-1cf6d501572a9a88",
+      "markdown": "He looked closely at the net bag instead. Five peaches. Whole, pink, each standing on its stalk at a slight angle in the bag. He had forgotten how that looked. A heavy peach in the sea tried to rise out of his fingers. A heavy peach from that orchard tried to turn its thick bottom to the deep before it did anything else. These had been hanging upside down for five thousand years before the bag came for them. He put a finger to the net and felt all five together pressing up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-b3bdf167b54155fa",
+      "markdown": "His nose touched the glass. There was an old belt-plate on the rock beside the bag, under a corner of the shirt. The Emperor's clouds, part of a catch bent over on the back. Bao picked it up. The man must have brought the plate here from the rows, because there wasn't one missing from the two nearest soldiers. It would take a hot bed of coals to straighten the catch without breaking it. He could see how he'd do it, where he would set the tongs, how much coal he would need.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-08d4b32621c9d9ed",
+      "markdown": "Hu's hand came down on the bronze between his knees. The old man had come out of the lee in his vest. He looked at the sitting man from the side, with his face turned where Bao had been afraid to turn his. Then he reached under the net and put two fingers on a wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-c9b927d5c87c7686",
+      "markdown": "He lifted one finger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-25832f4332a54bf8",
+      "markdown": "Bao waited. A flake slipped out of the beard and caught on a peach. The light in the nearest helmet caught in its fork. Close to the banner, Bao's bare arm was cold from the shoulder down. He put the plate in his coat. He took it out again and turned it over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-0394726a35793921",
+      "markdown": "Hu raised a second finger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-6ad43fe8dd3671bb",
+      "markdown": "Bao had put a hand on enough dead men to know what cold felt like all the way through. He slid the backs of his fingers under Jin Heng's where they lay on the net. They were colder than Hu's but they were only as cold as his own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-a0247be7bc4e1223",
+      "markdown": "\"He is not drowned, boy,\" said the Emperor. \"He has put his heart away and forgotten where.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "A tall bearded diver sits cross-legged asleep on a fallen bronze standard among snowy soldiers, five pink peaches in his net bag, while a short diver in a damaged indigo coat studies his sleeve",
+      "assetId": "bd0ef73e6c1c01da735ea71117239a3117ca2d19e2abd890d23451791592f3cc",
+      "id": "ch40-image-18ec6cfac2de827c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch40-prose-fe9bd9ff9fbac9a6",
+      "markdown": "The Emperor had come close without his beard brushing the bag. Looking at him, Bao could see a reflection of the net in the glass and none in the man.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-81732404b30acd09",
+      "markdown": "\"One breath, given at the forehead,\" said the Emperor. \"We did it for servants. Get under his chin first. He mustn't lose the breath as soon as you've given it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-baab17cedda0ddd1",
+      "markdown": "Bao tucked the plate in his belt. Hu held Jin Heng steady from behind. The old diver's head was a long way up, even sitting. Bao took his knees off the banner and pushed up just enough to bring the glass to his forehead. Then he got his fingers under the beard and set the jaw as gently as he could. His own jaw was shaking. He held it shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-13142d6af811a4ff",
+      "markdown": "The air in the helmet grew thin. He felt half of it go. He'd felt that before, with somebody pressed up to the glass on the other side and only so much breath to give. For a little while there was nothing else. A hair lay across the crack in the glass. Bao watched it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-2b97ddd4357aa93f",
+      "markdown": "Then the chest under the patched shirt moved, once, like a boat bumping against a dock.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch40-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch40-prose-0aad1880f618ddb7",
+      "markdown": "Old Hu had them both by the elbows. Bao took the net and let the winch-man move him. Near the rail Mantou turned and brought the room of sound out to meet them. Bao came in backward and heard a plank knock. He heard the five peaches knock too, each against the next, like the stones in a little purse. Hu and Xiaoqing brought the tall man in over the rail. Wu laid a blanket out, folded over twice where the man's head would go. It only reached his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-d7c95ff82f8212e9",
+      "markdown": "Bao set the net on the deck and caught the bearded man's hand before he could put it down on the fruit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-cd6641d0ee224384",
+      "markdown": "\"Father,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-268e86d78bc3d4af",
+      "markdown": "The pale eyelids lifted. The eyes were grey-green. They went to the hand and followed it up to Bao's shoulder, where the sleeve should have been. Then they followed the fishing line across the front, the scarf at the throat, the worn bottom of the coat. His eyebrows pulled together. Bao knew the look from the peach seller's once, when somebody had put a neat pile of skins back in place of the fruit.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch40-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch40-prose-4b16708f70848c90",
+      "markdown": "\"What,\" said Jin Heng, slowly, \"have you done to my coat?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-1a4c0404921d3d2f",
+      "markdown": "Bao let go of his hand. He had got ready for a lot of other first words. He could feel Xiaoqing on one side of him and the Captain on the other, and both had stopped moving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-2de2df584ed1641c",
+      "markdown": "\"Seven pockets were yours,\" said Bao. \"I put in seven. I lost three. I found the other one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-8c5a97195da5e1e5",
+      "markdown": "\"You found it?\" said his father.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-e456a29c2fa69b16",
+      "markdown": "\"A woman with spoons all over her found it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-0beba917abeea9d5",
+      "markdown": "There was a pause so long that Bao thought his father had gone back to sleep with his eyes open. Then a bit of the beard began to lift on either side of the mouth. The laugh came up from a long way down and went on softly for a while.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-09c3a223d98157f6",
+      "markdown": "The man reached over for the net bag. Bao put it on his lap. His fingers closed on it much faster than they'd closed on the blanket. He still had to wait for the peaches to settle before he could lift it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-7dec246770f4b7e0",
+      "markdown": "\"I said I'd be back for dinner,\" said Jin Heng. \"I sat down a moment to rest my eyes. Is there any left?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-3f300542c23e37cb",
+      "markdown": "Xiaoqing put the end of the blanket over his feet. The Emperor's beard had gone quite still in the glass. Bao leaned one elbow on the deck. He could hear the calf rubbing its back against the hull outside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-812b0773d58d1ff5",
+      "markdown": "\"Eight years since you went out for dinner, old man,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-0cc8996ac6b1e3aa",
+      "markdown": "His father looked at the peaches. He looked at Bao's face, then his shoulders, then the bottoms of his sandals. They had a piece of fishing line right where the old ones had had it. He looked back at Bao's face. The tip of his tongue came out at the corner of his mouth and stayed there while he did the sum.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-bc3d78fd4c49efa9",
+      "markdown": "\"Then I'm late,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-73fc3d680f99fd93",
+      "markdown": "\"Come below, Old Jin,\" said Wu. The Captain had got three cushions out from under the hatch and set them in a stack, tallest first. \"You can have my own bunk. I'll put you down for a little rent.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-cb54e6dad42314e6",
+      "markdown": "Jin Heng looked at the bunk through the hatch. Then he looked along the deck at Bao's folded bedding under the rail. He kept looking at it a little while. He took the top cushion, turned it over to see whether the good side had been up, and laid it on the deck beside Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-087cdaceec3235b5",
+      "markdown": "\"Here'll do, Captain,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-0a8270e827d12893",
+      "markdown": "He moved one leg across to the cushion. The other leg took its time following. Bao found himself halfway up to help, sat down again, and twisted the net closed. Nobody on the Floor would have waited this long for a man to get out of a shop doorway. The Captain settled down at the other side of the cushion and spent the time smoothing the blanket over the places the legs had left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-5ca0e87b79eb38fe",
+      "markdown": "\"So that is the man who cut the coat,\" said the Emperor. \"He is very tall.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-58068ba51689e016",
+      "markdown": "Bao put the helmet in his father's hands. He had to show him where to hold it so he wouldn't put his thumb through the hole where the pin was missing. His father weighed it with the little turn of the wrists that Bao had used all his life.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-526a50ed66a3a4c3",
+      "markdown": "\"The Emperor's in there,\" Bao said. \"Put it on and look straight through. There's a bit of glass left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-a3ec15c31b2327e4",
+      "markdown": "Jin Heng put it on. For a moment his beard stuck out all round the band of white pearl. Then he put both hands on the bronze and lifted it straight off again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-71dd51c7e355e31f",
+      "markdown": "\"Noisy,\" said Jin Heng. \"How much did you give for it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-f2cbd6229ad71f7d",
+      "markdown": "\"Five,\" said Bao. \"It was a gift.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-c0e9685db030e87b",
+      "markdown": "\"You were robbed,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-5024ce657961c636",
+      "markdown": "Bao put the helmet back on. He heard a little gong in it too, though the Emperor said nothing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch40-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch40-prose-226fdbdde8912c60",
+      "markdown": "Hu fetched the clam knife for the peaches. Bao had thought the skins might be tough after five thousand years. The juice ran over the knife the instant it went in. He caught a drop before it went between the planks, and it tasted the way a good peach smelled on a price board at the market, before you bought it and found the bruised side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-4d58ddd21ad4871b",
+      "markdown": "They sat in a ring round the net. Jin Heng took the one with a pale streak on it. Hu turned his round three times in his fingers, as if he couldn't find a way in, then bit straight down to the stone. Xiaoqing held hers in her armoured glove to keep the juice off the deck. Wu ate his over his lap, with the Steamer tipped back against his neck. Bao took the peach with a place near the stalk that he'd thought was a flake. It was a dent from Jin Heng's thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-1bcf46c863cd5ba3",
+      "markdown": "Mantou put its nose over the rail. It took a single slice off the end of the knife and tasted it for a long time. Bao passed the stone along its nose to see if it wanted that too. It closed its eyes and breathed peach on him.",
+      "type": "prose"
+    },
+    {
+      "alt": "Five salvagers sit in a ring of white light on a junk's deck with pink peaches in their hands, while a pearl-freckled whale nose reaches over the rail for a slice",
+      "assetId": "14773965a2228b1d06401039f99fca2f58d6e5496e47b952cc21ed463f7f7d39",
+      "id": "ch40-image-1369cc608678c547",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch40-prose-d6e59680fbbda48c",
+      "markdown": "There was enough light to see the stitches on his father's elbow. Bao had thought he would ask all his questions right away, one on top of the other, before the man could close his eyes. He had had some of the questions since he was fifteen. He couldn't remember the first one now. There was a sixth peach in his memory, from a time when there had been two on a little plate and he had been allowed to choose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-fe82aaff1a3abe7a",
+      "markdown": "He took the belt-plate out. He laid it on the deck by his father's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-549df1789152fd18",
+      "markdown": "Jin Heng put the peach down. He picked the plate up by the cloudy edge and fitted a nail into the bent catch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-f05b54705519cb41",
+      "markdown": "\"Paid two glints for the hook to get it off,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-a5bf22a0d289e77d",
+      "markdown": "\"I've got a better hook,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-9e4b5395def44bbf",
+      "markdown": "\"I see you have,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-a8b5ef7026454abb",
+      "markdown": "The plate went back in Bao's hand. No shop in Ladder Town could give it a moon seal. At Amberfall it could go for the weight of the bronze, with the clouds melted down. Bao let it slip into the pocket with the boat's fishing line. He'd seen Sergeant Wei waiting in the same armour. He buttoned the fishing line through the bent catch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-a0a87c7f2a7c9d92",
+      "markdown": "He looked at the banner. In the lee he could hear the last drops of peach juice falling off his fingers. Beyond the rail the soldiers stood with their mouths open, row after row, and the snow came down so thick that the first lights had begun to look blurry. His father reached for the peach again. He brought it halfway to his mouth and stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-e6931d3511e2fdd1",
+      "markdown": "\"Why'd you sit down?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-d998e13142f86166",
+      "markdown": "Jin Heng looked out over the rows. The eyes moved from helmet to helmet, down the whole line, and the tip of his tongue came back to the corner of his mouth. Bao had seen exactly that face in the bottoms of spoons and the polished lids of pots. He set his own peach down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch40-prose-7aecfd3d9d9cefe8",
+      "markdown": "\"I only wanted one more,\" said his father. He held the fruit very still. \"And then I saw what came to feed on them.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch40",
+  "number": 40,
+  "title": "Late for Dinner"
+}

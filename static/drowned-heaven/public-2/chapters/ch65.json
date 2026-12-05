@@ -1,0 +1,338 @@
+{
+  "blocks": [
+    {
+      "alt": "Elder Shang’s finger finds two old repair staples on a rice bowl laid before him.",
+      "assetId": "28515d6651a6054a196423d65f0cc7336d7d97a74e250b6747ad444df913ca3f",
+      "id": "ch65-image-348144798bd64503",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch65-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch65-prose-a08bd6a7f72558d3",
+      "markdown": "Bao caught Pei by the elbow before he could go through the white doorway.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-007bf5c71ada412e",
+      "markdown": "Three days of lamps had warmed the water in the open hall. Out on the stair it was cold. A drop of oil left over from the first lighting hung on the edge of the top step, perfectly round. Every time a robe went by, the drop stretched out and then gathered itself up again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-1c48b66073aa3482",
+      "markdown": "\"Senior Brother,\" Bao said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-4a9c6e406a8406e2",
+      "markdown": "\"You can stand at the back again,\" said Pei. \"On the side nearest the stairs. Leave room for the men carrying dishes.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-0f3c3b6d9fde456c",
+      "markdown": "Bao held on to the sleeve. He had picked out the four sentences below the other end of the bridge and said them several times without making a sound. He said them now the same way he had said them to the *Turtle*'s rail. \"A moon makes a pearl after a meal. I think the light it takes in is what makes the pearl. I think it takes in the whole man. I don't think your master knows what comes back.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-d03026d55875b6a9",
+      "markdown": "Pei looked at the glove on his sleeve. Bao took his hand off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-10be39389db1cdbd",
+      "markdown": "\"You saw the pearl when you touched it,\" Pei said. \"Did you see a whole man in it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-02e751434e416bdd",
+      "markdown": "\"I saw what was there,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-55932a75f9bd6671",
+      "markdown": "Pei waited for him to say more. Men in white passed them on the stair holding shallow dishes flat on both palms. In one dish was a folded robe, small enough to be a child's. Pei held his sleeve out of the way until they had passed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-cb409c15fd4fb702",
+      "markdown": "\"You are a thief and you see theft,\" said Pei. He spoke as carefully as Bao had. \"I will show you a thing that is given.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-b19b2c8e3130cfd5",
+      "markdown": "He put his hand on Bao's sleeve where Bao had held his, with barely enough weight on it to pull the cloth. He led Bao through the door. They went past the back row and the square pillar. An empty cushion marked Bao's place beside Deng. Pei sat Bao in the front row and moved over to leave him a space on the edge of his own mat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-1a1684c97880fc42",
+      "markdown": "On the floor, the hoods sat in rows with the inner elders at either end. The Pearl Regent sat in her veil by the open end of the stands. Pei and Bao knelt beside the gap between the rows. Above them all, a tallyman stood inside the band of ceiling that went around the opening. Beyond the edge of the floor there was nothing between the opening and the black water on the deep side of the island.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-495f787619b24769",
+      "markdown": "The dishes came to Elder Shang in the middle, and the last man set them out for him. Bao saw what was in each as the arms moved. A child's white robe, with holes at the elbows. A little writing board with red lines on it. A bowl fixed with two little metal clips. Elder Shang bowed over each when it came. When the man brought him the bowl he ran his finger over the clips without looking. His hand seemed to remember them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-b134f49fbd92a1b4",
+      "markdown": "Bao got up on his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-3781332ccf7ef636",
+      "markdown": "One of the inner elders put out a hand. Elder Shang lifted his own first. The other hand went back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-48f066cf1d5ce2c3",
+      "markdown": "\"Elder,\" said Bao, before anybody else thought to stop him. \"Ask to see the inside of one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-ed8b2d9dfb7e4930",
+      "markdown": "Elder Shang smiled at him. Up close, Bao could see the careful fold that had been put into the old man's collar by whoever had washed and pressed it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-3974fa077de60cac",
+      "markdown": "\"I am about to,\" said Shang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-52276d5096b6db0e",
+      "markdown": "The man carrying the dishes came back. He picked up the bowl with the clips. A few grains of cooked rice had stuck to the inside from an earlier ceremony. Bao watched him put a white cover over it and carry it away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-c9550989812c6031",
+      "markdown": "The Pearl Regent put up her empty hand. Forty hoods came down. Bao could hear their sleeves brush the ground on either side of him. Somewhere water was running through an old crack in the jade. He'd heard water in the crack when they lit the first lamps. Now he could have pointed with his eyes shut to the spot between the third and fourth stands.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch65-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch65-prose-f51e3c62fa3689ec",
+      "markdown": "Somebody's tokens jingled up by the ceiling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-fa537e013e66c67c",
+      "markdown": "\"WU GAO, THE SOLVENT,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-f210ecb807e0b1a2",
+      "markdown": "Bao looked up. The Captain was walking round the edge of the ceiling with one hand on the edge. Beyond it there was only the open sea and a long way to fall. He had the slippers tied across his chest. His feathers bent as he took the curve, a ring of little bells running round in front of him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-315a36440773ea03",
+      "markdown": "\"THE UNKNOWN SOVEREIGN'S OBSERVER,\" said the tallyman, when it had worked through the titles. It pressed the heel of one of its feet against the stone to show Wu his place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-852f8c775560a058",
+      "markdown": "\"Don't mind me,\" said Wu in a rough voice, from the middle of the silence. He lifted his hand from the edge to greet them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-780c8f686c4c174c",
+      "markdown": "Pei lifted his head a little. \"I don't remember inviting the Unknown Sovereign,\" he told Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-9be2a151c99fa76f",
+      "markdown": "Bao looked past the corner of the ceiling and caught sight of the water below the island. A lantern eye the size of a window turned slowly there. The bun had tucked itself under the Vault with its nose almost at the bridge. Its lee reached the whole open hall. Wu settled exactly over the great eye, and two of the six tokens tapped once against his belt and were still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-6e94107b44c4d5a8",
+      "markdown": "Bao put one hand on his knee. He had moved the little pearl out of his pocket at the stair, in case Pei asked to see it. The good pearl was still in the pocket. The little one was inside the loose glove, held against his palm by his thumb. It was much easier to feel his own fingers than to tell if the pearl was still there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-7e4059a48990258f",
+      "markdown": "The Regent's empty hand went down.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch65-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch65-prose-ff59f78b0a2bb522",
+      "markdown": "At first Bao thought the lamps had brightened. There was a little more gold in the light on the edge, and it went along from pillar to pillar, like the lamps of a street coming on in order. Then the lamps looked grey. The three nearest were so weak beside what was coming that he could see every rough spot on their wicks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-99f18ddeef7abeff",
+      "markdown": "White-gold came down over the opening. The last narrow strip of black went out. In its place was a huge line like an eyelid. It opened so slowly the light seemed to stand still as the open hall sank up into it. Beyond the lid was the gold of first light at home. On the salt river, the fishing boats untied before there were any feet on the road. It was an eye. Bao could see fine lines inside it, like brush marks running out in every direction. There was no part of the room the eye had to turn toward.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-e95a595af6709dc1",
+      "markdown": "Warmth went through his gloves. The water moving through the crack in the floor was making no more noise than sand moved under a hand. Pei was looking up. Bao had seen that face under the jaws of a beast just before they shut. He'd seen it go pale at the sight of a little dirt. There was nothing in it now but the light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-254f697950c5b105",
+      "markdown": "Elder Shang unfolded his hands. Room had been left around his cushion for him to stand. He stood and walked to the edge of the floor. Then he stepped past it and let his feet go. He was heavy the wrong way. The water drew him up the way a lake draws a little lamp away from the child who has set it sailing. No white hood followed him into the gap. The inner elders kept their foreheads down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-fc1758e421425403",
+      "markdown": "The tallyman followed Shang with its lamp. His clothes were as white as they had been beside the cushion, and the collar was still sharply folded. He went higher, his arms open, his old face lifted. Bao could have told at that distance which cheek his smile touched first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-8fe76b767eb4461d",
+      "markdown": "The light folded over him. For a breath there was a line of little sparks at the height of a throat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-19ac775d421d6268",
+      "markdown": "Then there was no line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-df254176f27258bd",
+      "markdown": "*Thank you,* said Hollow Pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-d7e2d3f409960a03",
+      "markdown": "The white hoods drew in a breath as if a bell had rung. Bao had heard words. There had been no effort in them at all. That was when he knew the next thing was coming. His shoulder jumped before he could stop it. He caught a breath sideways, as if a drop of water were already touching his cheek.",
+      "type": "prose"
+    },
+    {
+      "alt": "An elder in white rising with open palms into shell-white radiance under an enormous gentle eye, with rows of kneeling white hoods and a young disciple looking up from the pavilion floor",
+      "assetId": "5fbb9eb1b11b185c9b3fe6d0f8b4ff6e39548e1d9df65b7ec7e39ba7e41bd19f",
+      "id": "ch65-image-a8cdc0c0263248be",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch65-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-b7fabb66ff777c0d",
+      "markdown": "A small white thing turned in the light above them. It fell the way breath fell, toward the Floor. It went straight into the hollow at the top of the new stand. The hollow took it round the shoulders and held it where it must stay. The lamp at the bottom of the stand shone on it. It was the size of a fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-ce71c232ef324a89",
+      "markdown": "Pei's eyes went to the stand, then came back to Bao. “And the pearl falls,” said Pei, repeating the words he'd been taught. His eyes stayed on Bao’s shoulder.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-0471de17427d579e",
+      "markdown": "Bao had made a fist. The glove had not. The little pearl slid between the cloth and his wrist. It caught at the end of the sleeve for a breath, then sank up like the drowned stone it came from.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-55a4bc5be68ea5c3-2",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-17f00c316547e55a",
+      "markdown": "It rolled along the floor, coming close enough to the Regent's hem to brush it. It made a slow turn in the worn stone between two stands and stopped against the bottom of the new one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-14f3dd14355895f3",
+      "markdown": "The Pearl Regent took a brush in her right hand. She set the other hand flat on the blank name board and wrote on it, slowly enough that Bao could follow the name as she made it. *Shang Qinghe*. The two pearls shone within an arm's length of her wrist. The small one had the same turning water in its shine as the one that filled the cup of the stand.",
+      "type": "prose"
+    },
+    {
+      "alt": "A small pearl resting against the foot of a new stand on white jade, a fist-sized pearl and freshly named tablet above it, with the Regent’s wet brush beside the tablet",
+      "assetId": "9d02dd2f1d6dae014663adba21255b9035127a8854d58c202bd4abcea19faba8",
+      "id": "ch65-image-650e4fb4ce0748ae",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch65-prose-6b59c717ece1c3de",
+      "markdown": "Bao could have put out a hand for it. He left the hand on his knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-9495986623de1725",
+      "markdown": "Forty heads bent. At the back by the pillar, Deng's hood went down off his head. He stood with his mouth open, looking at the small pearl and then at the large. His own bare thumb moved across his palm to the place where the little one must have been in the glove.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-fa355b4291076f57",
+      "markdown": "Pei got up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-b43c2b4df1ff288f",
+      "markdown": "An inner elder gave the smallest shake of his head. Pei went on. His foot brushed the cushion where his master had knelt. He got to the twelfth stand and reached past the lamp underneath to take hold of the pearl. The name board was still wet. There was room to put it in his sleeve with the pearl, if he brought his arm round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-cc5b033a1ba71ecf",
+      "markdown": "He held the pearl where the light was good and looked in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-f8eb0c9b0e2cf831",
+      "markdown": "Seven lights went out in his throat. Bao saw them go together, like the lights of seven boats on the same bend when a long wave came across them. He waited for the lights to come back at the other side of the wave. They stayed dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-f553238619101072",
+      "markdown": "\"That one's a receipt too,\" Bao told Pei. He had got the glove off his right hand. He pointed at the pearl on the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-9802d1a9718d76e7",
+      "markdown": "Pei shut his hands over the one he held. The Pearl Regent set the brush down on the new stand. She did it gently, lifting the sleeve with her other hand so the white silk would not touch the ink.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch65-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch65-prose-24c44a4ab0cd1bdc",
+      "markdown": "\"The Young Master is too upset to speak,\" said the Pearl Regent. \"He will be Joined next, and soon. Grief makes him ready.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-cec64f90e7b88fba",
+      "markdown": "Two inner elders stood up. One was at the square pillar, the other between Pei and the closed end of the rows. One reached for Pei's wrist. The other stepped over the dish that held the writing board.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-4ea948b5edb643e5",
+      "markdown": "Pei slid the pearl into his sleeve and picked up the name board after it. He looked at the hand coming for him. Then he looked at Bao. Bao had seen that look once on a white face under a beam, when there was just room for a boy to get air and nothing else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-81207729751a6ade",
+      "markdown": "Bao could see where the stair went out to the bridge. He put both feet under him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch65-prose-8f88a17374ab3d71",
+      "markdown": "\"Not that one,\" Bao said to Pei. \"This one. Run.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch65",
+  "number": 65,
+  "title": "Thanks"
+}

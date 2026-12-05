@@ -1,0 +1,912 @@
+{
+  "blocks": [
+    {
+      "alt": "Wearing the bronze diving helmet, Bao clings to a mast that rises into the night sea.",
+      "assetId": "a15679db6c57285358019fa00cad6e05d009f02371c8c0bfc11c5c8a9e6f5c08",
+      "id": "ch02-image-e62379366ff9a1be",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch02-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-8373eb9621fea432",
+      "markdown": "Bao knelt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-06d173479c97ef63-2",
+      "markdown": "Not at once. First he jumped. The helmet rang on the anchor. The heap shifted. The crane with one wing swung round on the anchor and hit him behind both knees. The door slid off him. Eleven jars wandered away in eleven directions. He ended up kneeling on the bare deck, helmet on, in front of a wooden leg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-2104811b2f3cd84d",
+      "markdown": "\"Better,\" said the helmet. \"Now. Who are you to wear the helmet of His Unsinking Majesty, Lan, Sovereign of the Ten Tides, Lord of the Floating Court?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b2bed673c3ed08fa",
+      "markdown": "\"Who said that?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c5d4e608f20be193",
+      "markdown": "\"I have not said anything yet,\" said Inspector Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-4b0617dd0fb6c3e6",
+      "markdown": "\"Not you,\" Bao told Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-83c078aeb5315dee-2",
+      "markdown": "Mu looked around the deck. An old man on a stool, his back turned. A bronze crane. The chain on Mu's wrist clinked as he wrote a note in the ledger hanging from it. \"Take it off.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e336a17168eedd50",
+      "markdown": "Bao pulled. The helmet came up as far as his ears and stopped. He pulled harder. \"It's stuck.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d7099ecac90b46aa",
+      "markdown": "Mu took hold of it in both hands and pulled, once. Bao's neck grew a little longer. Mu stopped. The helmet stayed where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-684cf911c3abf46f",
+      "markdown": "\"Let go of Us,\" said the helmet. \"Guards!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-797c47654747ff13",
+      "markdown": "Nothing happened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-a96ce3d48f45e183",
+      "markdown": "\"...Guards?\" said the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-806da709fd6f83b6",
+      "markdown": "Mu let go. He looked at the helmet, then at its hook. He put a finger through it and stepped off the boat. Bao went with him, pulled back along the Long Rope through the hanging rain like a balloon at a festival.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e208cbfe825e3bba",
+      "markdown": "They passed the children. The girl with no front teeth went along the rail with her hat, giving back every coin. That left one. As Mu pulled Bao past, she held up the coin so Bao could see whose it was. Then she put it in her pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch02-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-e5e4257c95d6f787",
+      "markdown": "The Tide Ledger Hall sat on the last ledge of Dripstone Peak where a thing still had weight. It was dark inside and smelled of ink and wet sharkskin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b117c2cf1362799e-2",
+      "markdown": "A clerk searched Bao's coat. He found seven pockets, counted them again with his finger, and wrote a big, fancy *seven*. He emptied them onto the table. A hook, a roll of fishing line, eight coppers, and half a rice cake.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f10911a11a46f9ac",
+      "markdown": "\"No goods, Inspector,\" said the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-528f03ce433835c0",
+      "markdown": "Mu did not look up from his ledger. \"Left sleeve. Inside the elbow.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e4c01faf7d862aeb",
+      "markdown": "The clerk felt up the sleeve. His hand came out with one jade chopstick in it. He looked at his *seven*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-5a7a72541c6f4c03",
+      "markdown": "*He saw it go in,* thought Bao. *From the little boat. He has known where it was since the Post Rock.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b6f311974608d77d",
+      "markdown": "The clerk wrote down the chopstick. \"Jade with a cloud design. Heavenware. Grade: dregs.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8ffcec5fa184d40e",
+      "markdown": "\"Dregs?\" said Bao. \"The lowest grade? That's forty glints of—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b8af35ee3e749256",
+      "markdown": "\"He is right,\" said the helmet. \"That is servants' green. We ate with white.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-258beb38ebd1e317",
+      "markdown": "\"Nobody asked you,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-14e347f987b418be",
+      "markdown": "The clerk stared at him. Mu made another note.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-ef425907f0b6ca0c",
+      "markdown": "Then the Inspector leaned down, close to the indigo coat, and breathed in through his long nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e99d4e8d2417dd01",
+      "markdown": "\"Bronze,\" he said. \"Heated again.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-761b1965d5269dfb",
+      "markdown": "The ninth pocket was sewn inside the coat under Bao's left arm. It held a drowned immortal's tea strainer that was no longer quite a tea strainer. Bao stopped breathing. This time it was not for show.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d37822448a218019",
+      "markdown": "Mu put two fingers inside the coat, under the left arm. He found the ninth pocket without touching the eighth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-1bbd5029219a9f00-2",
+      "markdown": "He held the strainer up to the window. It was a tea strainer, green bronze with tiny holes. The handle had a cloud and a small silver moon seal. The seal was real. This very Hall had stamped it *dregs* and sold it for six glints four winters ago.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-62a99aaead694ad4",
+      "markdown": "Its bowl was a little deeper than most. The edge would fit nicely over a nose and mouth, if a man thought of it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-340cfd143af4f0d7",
+      "markdown": "Mu ran a thumbnail around the edge, where two pieces would meet. There was no join.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b74b836162b3e25a",
+      "markdown": "\"It's for tea,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c8204f02c814992a",
+      "markdown": "\"A smell doesn't go in the ledger,\" Mu told the clerk. He took his time drawing the strainer in it, front and back, as if he'd need the drawing. Then he put it back in the ninth pocket himself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d95a53d25895038c",
+      "markdown": "\"Another day,\" he said, and Bao understood that it was a promise. \"Marks.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b3932cc697488e05",
+      "markdown": "\"Three cuts, left ear,\" said the clerk. He copied it from last year's page. This year's ear was inside a helmet. \"He's been diving for years.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-ddad4e880b1d16f5",
+      "markdown": "\"One cut,\" said Mu. \"The other two were made with a fish knife. They don't slant the right way. He did it himself, at about fourteen.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-635695ab2077a27f",
+      "markdown": "\"It was a clam knife,\" said Bao, before he could stop himself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-7c612bfc6a66e2ea",
+      "markdown": "\"Realm,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-0cd6c8ed816638e1",
+      "markdown": "The clerk held a lamp to Bao's chest. \"Breathe in.\" Bao breathed in and held down the light under his ribs, the way you sit on a purse. Nothing shone. The clerk still took the Hall's form off its nail and read it from the bottom up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-82aae648a6c79b80",
+      "markdown": "\"Pearl-Lung,\" he read. \"Does your throat glow when you breathe in?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-282910c53216df5e",
+      "markdown": "\"No,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6f1abe09b5d42e7c",
+      "markdown": "\"Scale-Skin. Do you shine?\" asked the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-561de9388206fe6e",
+      "markdown": "\"Only after I clean fish,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c3230dae86e66337",
+      "markdown": "\"Marrow-Tide. Does your hair float on dry land?\" asked the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-22b477c3b92d0af3",
+      "markdown": "\"It's in a pot,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-bfecb049212b4fdc",
+      "markdown": "\"Still-Heart.\" The clerk did not look up. \"Does your heart beat once an hour?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-275cfb3adf14030d",
+      "markdown": "\"Not this hour,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-92009af8fcf357cf-2",
+      "markdown": "\"Current-Soul. Can your soul leave your body?\" asked the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-197a3935aa7de926",
+      "markdown": "\"It tried,\" said Bao. \"At the Post Rock.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d19ac01aad3718d7",
+      "markdown": "\"Immortal-Shell,\" the clerk read. \"Has all your skin come off, like a crab's? Lantern-Heart. Is your heart a lamp?\" He turned the form over. \"Breaking-Through. Have you been out through the top of the sea?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b0cbb39752c7d127",
+      "markdown": "\"We were born there,\" said the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-282910c53216df5e-2",
+      "markdown": "\"No,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-79ea308501526399",
+      "markdown": "\"Nobody has,\" said the clerk. \"It's on the form.\" The clerk wrote: *Breath-Holding. First step.* \"First step, Inspector. And he reached the Thumb?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8906d27ad5f05843",
+      "markdown": "There was still a noodle on the Inspector's shoulder. Mu picked it off and laid it on the table, beside the chopstick. \"I walked.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-0936a22985f8a34d",
+      "markdown": "\"Why?\" said the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-5596305c05069823",
+      "markdown": "Mu did not look at him. \"Write what he had on him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-09afd9fbef6bfdbc",
+      "markdown": "A pot of hot coals stood in the corner. In the coals sat an iron rod. Its end was shaped like a fish hook.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-ff194aa7bf890d8d",
+      "markdown": "\"Left hand,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-65b5bb248ee62e2a-2",
+      "markdown": "\"What is that man doing?\" said the helmet. It grew louder. \"He means to mark the man carrying Us. As if he were a box of mackerel. We forbid it. Inspector! We forgive this diver now and for all time. Write that down.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-eb53dc3ef38651ab",
+      "markdown": "\"His Majesty says I go free,\" Bao said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c07a2f9ef8383a78",
+      "markdown": "Mu's brush stopped. \"Which majesty?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6c653120f276d194",
+      "markdown": "\"...Lan,\" said Bao. \"Sovereign of the Ten Tides, Lord of... there was more.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b08f8bdd69126758",
+      "markdown": "\"The Hall accepts the rule of nine moons,\" said Mu, \"and no majesties.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-fe860b38f972354d",
+      "markdown": "The iron came down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-07d74f5ff9f50e58",
+      "markdown": "It lasted three breaths. Bao counted them, because counting was better than the other thing. When it was over there was a pale hook on the back of his left hand, and it would be there when he was eighty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6342897c6624a0c5",
+      "markdown": "\"Thank you, Inspector,\" he said, very quietly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-3e40e0bafa80ee2b",
+      "markdown": "Jin Bao had a ledger behind his eyes too. He opened it. *Mu Hanshi. One chopstick, forty glints. One hand, price to be decided. It goes up every day.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c0f6be21f110a351",
+      "markdown": "The helmet was silent for a while.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-607efee294d98f73-2",
+      "markdown": "\"You did not cry out,\" said the helmet at last, in a tight voice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-7216a1c80ce0dde9",
+      "markdown": "\"It costs extra,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e2545f73e29061af",
+      "markdown": "\"When We return to the Surface,\" said the helmet, \"that man will be whipped.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-56c6de93141e7ab9",
+      "markdown": "\"When you *what*?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-63a65dd7521272aa",
+      "markdown": "\"Return,\" said the helmet. \"One does not *stay* down here.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-2318cf75179fab3e",
+      "markdown": "\"The fine,\" said Mu, \"is eight starlit pebbles.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-92aabdd5e21c4993",
+      "markdown": "Bao looked at his eight coppers on the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-470c1ba909531f73",
+      "markdown": "Mu turned a page. \"Or eighty days on the Hall's kelp racks.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch02-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-78f223b35daa9728",
+      "markdown": "The door slammed open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e43247c04069cb4f",
+      "markdown": "\"LET GO OF MY APPRENTICE!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-2f235e230677f0f5",
+      "markdown": "The man in the doorway filled it. Tall and broad and purple. A belly as round as a temple drum. Wax held his black moustache in two hooks that pointed up.",
+      "type": "prose"
+    },
+    {
+      "alt": "Captain Wu",
+      "assetId": "3abcc9fab46f5ce632b787ebbe13d63c69299ad1642a31755f4c35dd954c0bea",
+      "id": "ch02-plate-74f2794556a708e4",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch02-prose-ce3acc8ed5aaf983",
+      "markdown": "On his head, at a proud angle, sat the lid of a bronze soup pot. A gull feather stuck out of its band of grey silk.",
+      "type": "prose"
+    },
+    {
+      "alt": "Captain Wu filling the dim Ledger Hall doorway: huge, purple brocade too short over hairy shins and bare feet, hooked black moustache, soup-tureen lid for a hat with a grey band and gull feather, seven jade tokens flying, one arm flung out",
+      "assetId": "c517327ef9caab5fe728be72b3146075da07cee43e8e25a26e395975a3e3a109",
+      "id": "ch02-image-f4b5b4f1057631fb",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch02-prose-f38629678ec8c6e3",
+      "markdown": "Mu did not look up. \"Wu Gao.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d95784945ede3233",
+      "markdown": "The man bowed to the whole room. Seven jade tokens from seven different sects rang on his belt for some time. \"*Captain* Wu, of the *Auspicious Ascending Turtle*! Ninth-Generation Deep Master of the Ninefold Tide Fist!\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-3eaae7d3ab43ea23",
+      "markdown": "\"Wu Gao,\" said Mu, writing it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-930cf140ecbbfa24",
+      "markdown": "\"That boy dives under my licence,\" said Wu. \"That is my helmet on his head. So by law, that is my apprentice inside it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e094c8cb1427afe6",
+      "markdown": "Bao had never spoken to the man in his life. He looked at the purple back in front of him, and at the Inspector, and kept his mouth shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c8fa1aed8d5822df",
+      "markdown": "\"Your licence ran out in the spring,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-9f23fbd842cbad43",
+      "markdown": "\"It's good again!\" Wu pulled a paper from his sleeve and snapped it open. A round silver stamp shone at the bottom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-562dc749b32498c2",
+      "markdown": "Mu looked at it for some time. \"The moon is smiling.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-7f27865d1728a514",
+      "markdown": "\"Everyone knows how kind Hollow Pearl is,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-eb69a33450fc2698",
+      "markdown": "\"This was cut from a turnip,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-3e25c9e048a8ca9d",
+      "markdown": "\"A radish,\" said Wu, looking hurt. \"A turnip won't take cuts that fine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-2ec7dc10a5bb7a83-2",
+      "markdown": "Mu turned to the clerk. \"The Writ takes a man's head for making a fake moon seal. Do you think this is a fake moon seal?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6c602f759416d9c1",
+      "markdown": "The clerk took a close look, head on one side. \"I think, Inspector, that it isn't a moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-46f9e2bb1166fa5c",
+      "markdown": "\"Wasting the Hall's time,\" said Mu. \"One starlit pebble.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-4f67fda3c203782b",
+      "markdown": "Wu's large eyebrows went up and down a few times.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-242d7199ecf93016",
+      "markdown": "\"We all heard the captain say the boy is in his crew,\" said Mu. \"He pays his crew's fines.\" The clerk put a frame of counting beads in Mu's open hand. \"Two hundred and ninety-one still to pay. Eight. One.\" The last bead clicked. \"Three hundred starlit pebbles against the *Turtle*. You have ten days, Wu Gao. On the eleventh, the Hall takes the boat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-bf2a3febf64f367c",
+      "markdown": "\"Now, Inspector,\" said Wu, \"between old friends—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6e9d2714644e2dd6",
+      "markdown": "\"I have arrested you eleven times,\" said Mu. \"I keep a separate ledger for it. Do not make me start a second book.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch02-prose-7148a0ea49dc74d7",
+      "markdown": "Two clerks threw them out. The door was one step below the Slack, so they did not land. They sailed up into the rain side by side, with the soup pot lid spinning behind them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b38e474b212d7e93",
+      "markdown": "Wu reached out and caught it without looking, and set it back on his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c9048984c3206963",
+      "markdown": "\"That,\" he said, \"went perfectly.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-38617bd0d30ef7ce",
+      "markdown": "\"Captain,\" said Bao. \"You owe nine starlit pebbles more than you did this morning.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e5d0803c956815fe",
+      "markdown": "\"*You* owe eight of them,\" said Wu. \"To me. The ninth was the cost of doing business. You can work it off. You're hired, Little Scoop. Your pay is a bed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-9d416e9e2fbf3b3a",
+      "markdown": "\"My name is Jin Bao,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch02-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-f46fabecb7e9010d",
+      "markdown": "\"That's what I said,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-900a5edaeac6eaa9",
+      "markdown": "Then Wu saw the mark burned into Bao's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-a0087e6a7cdc758b",
+      "markdown": "The eyebrows came down. Wu said nothing. Even the seven tokens stopped ringing. He tore a strip two fingers wide from the bottom of his purple robe. He wrapped it around the burn, and his big hands were careful.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8ec550371b328b0f",
+      "markdown": "\"That's fine cloth,\" he said in a rough voice. \"Two glints for a thumb's width. It's going on your account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-0958d138596bf3ea",
+      "markdown": "Bao took his first good look at the robe. Gold clouds ran along the bottom edge, well above two hairy shins and two bare feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-4e599ef5d63799c2",
+      "markdown": "It was torn all the way around.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-16fb1a8449e6a988",
+      "markdown": "Back on the *Turtle*, Wu took the helmet in both hands and turned it a quarter-turn to the left. The pearl collar clicked. It came off like the lid of a jar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-840ecf41dbfc68be",
+      "markdown": "\"It unscrews,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-078e712c6bbeddc1",
+      "markdown": "\"Of course it unscrews. What sort of fool pulls?\" Wu tossed it to him. \"Won it at dice. Tried to sell it eleven times. Every man who puts it on hears it ring like a gong and takes it straight off again. What did you hear?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-08ce8b151dcc3b60",
+      "markdown": "Under Bao's arm, the helmet sounded like a bee in a jar. It demanded to know who had put out the sun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-921b785ff8ede555",
+      "markdown": "\"Nothing,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f9533d9b3e83c346",
+      "markdown": "\"Then it likes you. Keep it. That's five starlit pebbles of Heavenware I'm giving away. Don't thank me. I'll put it on the account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "id": "ch02-prose-1e48d6d93256c31d",
+      "markdown": "Bao's bed was a hammock below deck. He lay with the helmet on his chest and his hand aching with each beat of his heart. The helmet talked like a man shouting in a cupboard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-cbb1becfa4da8222",
+      "markdown": "It was louder in the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-330b97507bc5fbd5",
+      "markdown": "\"...and one more thing,\" said the helmet. \"An emperor's helmet carries an emperor's mark. Some thief has pulled Our crown off the top. You will put it back. We will not be silent until you do. We have had five thousand years to practise not being silent.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-76f890e3079ae1a6",
+      "markdown": "\"What kind of crown?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f78095281977df5e",
+      "markdown": "\"A crown. Bronze. Small, but fit for an emperor,\" said the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-83ba74e2fa471dbc",
+      "markdown": "Bao sat up and looked around. He had fishing line. He had half a rice cake. What he did not have was a small bronze crown fit for an emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6d407439da5517af",
+      "markdown": "The hatch creaked.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch02-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-55f4d4db2a9f4220",
+      "markdown": "\"Can't sleep?\" said Captain Wu, upside down, in a nightshirt and the hat. \"I can't either. I happened to be passing with this.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-b310b4b4d444b442",
+      "markdown": "On his palm stood a chess piece: an emperor the height of a thumb, green with age, in a tiny, perfect crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-76a126a0c7499f34",
+      "markdown": "\"Three glints,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f775c3ef124a2711",
+      "markdown": "\"I have eight coppers,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f8ff91b85bbf5cec",
+      "markdown": "\"On the account,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-fac3699022f71972",
+      "markdown": "Once the hatch shut, Bao sawed the crown off the emperor with a loop of fishing line and a pinch of sand. Then he pulled the blanket over his head and set the crown on top of the helmet. He pinched the join between finger and thumb. He pushed in a little qi, the power under his ribs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-9c3b4326efe1a985",
+      "markdown": "Drowned bronze remembers the fire. You only had to remind it, gently, the way you would wake someone you liked. For a few breaths it would glow and soften and take hold of whatever you gave it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-c291787d5189b266",
+      "markdown": "The Writ called this wreck-forging. If they caught you, they'd send you away to the Barrens for good. Bao had been doing it under blankets since he was eleven.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-6befa8f80c3936a1",
+      "markdown": "\"What is that scraping?\" said the helmet. \"Are there rats? Boy. Something is warm. Something is warm *on Our head*.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-522052dae24a3495",
+      "markdown": "\"Hold still,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-67e81283c66545bb-2",
+      "markdown": "\"We have been still for five thousand years,\" said the helmet. \"You have the hands of a man who works the soil. We can tell by the sound.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-f83b0d1e84203c09",
+      "markdown": "The glow faded. Bao lifted the blanket and looked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-683f5bd8bca4c4e5",
+      "markdown": "It was crooked, quite badly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-69ef296ce8f9b303",
+      "markdown": "\"Well? Is it straight?\" said the helmet. \"One can't see a thing from in here.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d159e627fb6cf9d8",
+      "markdown": "\"Perfectly straight,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-16a2bd247cd6bf38",
+      "markdown": "\"Put Us on,\" said the helmet. \"We will see for Ourselves.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch02-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-d83799bcbd918fca",
+      "markdown": "Bao screwed the collar shut. He saw his brown face and chipped tooth in the glass. Over his reflection another face looked back. A man of thirty or so, thin and serious and handsome in the way of an expensive vase. His long beard drifted as if he stood in a slow current. His crown rose in ten rows of pearl.",
+      "type": "prose"
+    },
+    {
+      "alt": "His Unsinking Majesty",
+      "assetId": "03d6d924e9880059bde3a78baac5bd0beb2463c4dd576d4efb0b7f7e45845bb2",
+      "id": "ch02-plate-b6f61d5d48b917c5",
+      "role": "character",
+      "type": "plate"
+    },
+    {
+      "id": "ch02-prose-808d50639d51f824",
+      "markdown": "The only bright thing below deck was Wu's second-best ladle, on a nail. Bao held it up. A small bent helmet looked out of the bowl at the pair of them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-5a40438788c6cb94",
+      "markdown": "\"It is crooked,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-4226b3416b74cf2a",
+      "markdown": "\"It's at a stylish angle,\" said Bao. \"All the emperors on the Dripping Coast wear them like that.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-ab0890e67ad91e94",
+      "markdown": "There was a pause.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-fcfa6f5c3bcb59fb",
+      "markdown": "\"...Do they?\" asked the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-45ae3af35dc60ba9",
+      "markdown": "\"Every one,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e6ac5a4d752d4848",
+      "markdown": "\"Then We will allow it,\" said the Emperor. After a while his voice changed. \"Take Us up, boy. We have not seen the sky in a long time.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8b02f92bf9373d95",
+      "markdown": "Bao climbed the mast. The Tideline hung just above the *Turtle*'s bladders, black now and breathing gently. He pushed his head up through it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-0041d68c8ec9ea6f",
+      "markdown": "Night in the sea was dark blue, and it was full of stars. They hung at every height, gold and steady, far up where the lanterns of the drowned immortals still burned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-691a8ab4185e63cb",
+      "markdown": "\"Why are you doing that with your face?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8d13f6fd91d86e37",
+      "markdown": "Bao pointed at his puffed cheeks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-7a4bf867849ec55c",
+      "markdown": "\"In *Our* helmet?\" said the Emperor. \"Breathe, you fool.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-9ceaca95f8582efc",
+      "markdown": "Bao breathed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-181400767e0eeda2",
+      "markdown": "The sea came in like air. It was cool, and tasted a little of bronze and rain. He breathed out. A line of silver bubbles slid from the crack in the glass and fell away below him. He breathed in again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-e57f41424f7f3383",
+      "markdown": "No breath beads. No counting. No limit. Every wreck in the Sky-Sea, for as long as he liked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-699bb11284eca145",
+      "markdown": "He tried to put a price on it, and the number would not stop.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch02-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch02-prose-7a5adc92aaf00c2b",
+      "markdown": "Then it did. A helmet was not a set of ribs. Air was only half of what the sea charged. The other half was weight. Up where the great wrecks hung, the water would fold him flat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-5a59617c63ec7963",
+      "markdown": "Every wreck his bones could stand, then. All day, with both hands free.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-637284523b1effe7",
+      "markdown": "He laughed anyway. He laughed until his foot slipped at the top of the mast and kicked his left sandal off, down out of the Slack. A long while later, far down in the dark, he heard it land on somebody's roof.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-714a9328bf29c30a",
+      "markdown": "\"Ten thousand starlit pebbles,\" he said. \"No. A hundred thousand.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-5e1e473e8d77bd59",
+      "markdown": "\"Be quiet,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-54ed6dea253aba32-2",
+      "markdown": "He was no longer in the glass. He stood beside Bao in the black water, tall and blue-white. Stars showed through him and his long beard streamed straight up. His blue and gold robes came apart into threads of water below the knee. His hand held the handle of a sword that was not there. He was looking up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-8dc19952c4dd12a1",
+      "markdown": "Bao looked too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-a79b0438dbe18840",
+      "markdown": "The first dark lengths of kelp hung below the lowest star. They were the start of the Kelpwood, higher than any tidepicker climbed who meant to come home. Among their beads of air, something glowed. It was pale and soft. It grew bright and faded, grew bright and faded, as slowly as the heart of someone asleep.",
+      "type": "prose"
+    },
+    {
+      "id": "ch02-prose-d8d3f74219e81607",
+      "markdown": "\"That,\" said the Emperor, very quietly, \"is Ours.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch02",
+  "number": 2,
+  "title": "His Unsinking Majesty"
+}

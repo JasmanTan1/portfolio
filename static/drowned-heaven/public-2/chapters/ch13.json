@@ -1,0 +1,513 @@
+{
+  "blocks": [
+    {
+      "alt": "Held by one ankle beneath the Turtle’s rail, Bao catches falling breath in his upturned helmet.",
+      "assetId": "92daa4c71e3974e1642d5b0c3c3fca25fd4e887a683e639940d48727048b24fb",
+      "id": "ch13-image-60596fc38667d8c4",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch13-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch13-prose-094f3daabeb541c0",
+      "markdown": "A fifth star went out before Bao could take his hand off the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-4269ea7b5482c7e7",
+      "markdown": "\"The crane,\" said the Emperor. \"Minister Ye's clerk. He kept bees.\" Bao looked back to the first dark place in the row.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-683b048d97480e71",
+      "markdown": "Behind the place where the light had been, the bone shone the same colour as before. There was nobody swimming away from it. Nothing moved but Mantou's tail and a thin silver thread that kept coming out of the crack in the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-906d14a14ca26e38",
+      "markdown": "Bao had one foot against the mast and the other on a rung. He could get to a dark star with a bag of roof tiles and no trouble at all. He could just about get back to the boat. The question was whether he could do either before his nails told him he had stayed too long.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-d1785428845f5d39",
+      "markdown": "He tucked his hands under his arms, where he couldn't see them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-3e14dc397376fae5",
+      "markdown": "Something knocked twice under the opening in the deck. Old Hu knocked twice back with the bottom end of the boat hook. Under the tarred boards there was a long pause, followed by a single much louder knock. Bao thought it sounded like a book hitting a ceiling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-c043890328bf5d0b",
+      "markdown": "Ahead of the boat, a line of bubbles came falling out of a gap between two ribs. They were broad flat things, shaking at the edges, each with a little market of upside-down lamps in it. One touched the end of the boat hook and broke into twenty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-9b104023b26e5a89",
+      "markdown": "\"Hold on to my leg, Old Uncle,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a0c0ba3c923cb5da",
+      "markdown": "Hu hooked an elbow round the mast and put a hand on Bao's ankle. Bao let himself swing out below the rail. He took a deep breath, took off the helmet and turned it crown-down under the falling bubbles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b59bd6dad298d420",
+      "markdown": "A string of them went in. They made one big bubble that slid into the bottom of the helmet and stayed there, the way water stays in a cup. He tipped it. A little breath spilled over the edge and fell past his face on its way home. He straightened his wrist and the rest stayed put.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b5f6aa2fc3112085",
+      "markdown": "\"We have had prisoners with better rooms,\" said the Emperor. Bao steadied the helmet in both hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-fdc43d89c2a90521",
+      "markdown": "\"Majesty,\" said Bao. \"Look.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a8728f78200b8eb6",
+      "markdown": "He put the helmet on and looked up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-e053c91ce08315fc-2",
+      "markdown": "The ribs curved away on either side of the spine and up again. Somebody had stretched sheets of ribskin between the bones. It was made from the skin of rays and patched with tar. It was black where the sheets lay over each other. Where lamps shone through, it was brown as old tea. Put a little cup under a crack and it caught a breath. Put a bowl a li long under the sea and it caught enough breath to stand a town in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-f43003e55617fc61",
+      "markdown": "Hu pulled him in by the ankle. They came up out of the Kelpwood on the outside of the bowl. The bronze and stone pulled up against their net. The puffer-fish air bags pulled the other way under the boat. Hu put his pole against a rib. The boat scraped along honey-coloured bone. Bao felt the scrape through his teeth. Then he felt something *give* all down his back, as if somebody had loosened a wet rope tied around him.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch13-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch13-prose-656d4773e1735217",
+      "markdown": "Hu knocked the peg out of the cover over the opening in the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-1aa7c1d57df39825",
+      "markdown": "The tower came up first. It cleared the opening sideways, the gull feather dragging, and came upright in two large hands. Captain Wu came after it with his book on his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-0a77eed91f6ad85c",
+      "markdown": "\"Nobody move,\" said Wu. He took a breath, put a thumb in one ear and took it out. He did the other ear. \"Oh.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-bf2608afbef01869",
+      "markdown": "He took another breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-9288823ac49bc596",
+      "markdown": "If Wu had opened the cover a moment earlier, the water would have cut him in half. Only when they were close enough to the bone was it safe. Here he stood in his bare feet and rubbed the side of his nose. Bao pulled a hand out from under his arm. The edges of his thumbnails were still grey, but there was a line of pink coming up from the roots.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-9487bcd655f4d3bd",
+      "markdown": "\"Moonlee,\" said Wu. \"The sea can't lean on a man under a moon's bone. Shallows all the way down to the spine.\" He put his book in the bend of his arm. \"A sheltered man grows no scales. I've always said so.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b26328d85e5e642b",
+      "markdown": "His ears had stopped hurting. He gave them each one more rub, for pleasure this time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-28153c032266380c",
+      "markdown": "Over the edge of the bone the air spilled in silver sheets. Beyond that edge was a thin band where the two pulls cancelled, a little Slack of its own. Boats floated there nose to nose, tied off to rings in the bone. Hu ran the *Turtle* in among them. The net went loose. One after the other the four air bags swung out from below the boat and went to ride over it again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-d93a5401e293f744",
+      "markdown": "Bao put two fingers through the wet ceiling and felt them go cold. He could see through it to the Necklace, lanterns spread all round Amberfall where a moon would never come to look. He caught a smell of sesame from below. Past the edge was a whole dry street under the water. A man was frying one perfect white egg in a pan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b75d079e19828e24",
+      "markdown": "A woman in a boat next to them was hanging up her washing. She shook a sheet out over the side and every drop she shook loose stayed there, a second little wash hung beside the first.",
+      "type": "prose"
+    },
+    {
+      "alt": "From the rim of Amberfall, honey-coloured ribs patched with dark ray-hide cradle a town of warm lamps in dry air beneath a rippling blue ceiling, with drift-junks hovering among silver bubbles at the Lip.",
+      "assetId": "0a34fad6b03466e57a06b3dab4dbe3a818955d72842ff472d0f608e2c060decf",
+      "id": "ch13-image-820e873f7fa4f323",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch13-prose-d4ee13af1f635330",
+      "markdown": "\"Upper Harbour,\" said Wu. He nodded from the boats down toward the cook's fire. \"That's the Held Breath. Mind your elbows up here. They charge by what you knock over.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-e93e49ef3e6e53ed",
+      "markdown": "Hu tied up beside the Gate Rib. A stair ran from the landing down through a notch in the bone. Beyond the notch there was a long way down to the town, with steps most of the way. Nobody had put that many steps in a harbour Bao had ever been in. He watched a man come up them carrying two trays. Every time the man put a foot down he stayed put.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-c90500a8795750b6",
+      "markdown": "At the top of the stairs you could still change your mind and go back to your boat. Somebody had painted *NO FIGHTING INSIDE THE BONES* there in red. Below it, in smaller letters, was *YES, THAT INCLUDES YOU*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-03c04bcad38fffe6",
+      "markdown": "\"Licences first or pearl first?\" Bao said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7ce47274dea76b9a",
+      "markdown": "\"Pearl first,\" said Wu. He filled his lungs with the good air. \"Everything starts with what you've got to sell.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch13-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch13-prose-3dca27851f12c968",
+      "markdown": "The woman on the left post had a spoon in her hair.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-ad13f2d0b5c64ef1",
+      "markdown": "That was the first one Bao saw. Six more stuck out of the knot on top of her head. Enough spoons for most of a table clung to her tide-black sleeves, mixed in with buttons and hairpins. She sat with both hands in her lap. When she moved her head the spoons talked to one another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7837737fc4520e0e",
+      "markdown": "Her sister stood on the right in one plain white dress, with short hair and bare feet. The faces were the same, down to a little flat place on the top of the nose. The drops from the harbour hung all round the woman in white with a space between her and them. Bao could have put both hands in that space without getting wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a65709c81a27439d",
+      "markdown": "A pearl-diver ahead of them bowed to the woman on the left. From three paces away two knives came out of his boots, a spoon out of his vest and a buckle off his belt. The knives laid themselves flat against the padded sleeves. The man had just time to catch his trousers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-270801b6395c24cd",
+      "markdown": "\"That spoon's my supper, Auntie In,\" said the pearl-diver.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-6ebf686134783e1f",
+      "markdown": "\"You can have the supper,\" said Auntie In. \"The spoon's staying.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-fa24201ce9e925d0",
+      "markdown": "The man after him went right. He had his hat in his hands and was looking very straight ahead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7fcb544e8b482adc",
+      "markdown": "\"Anything on you that'd hurt a person?\" said Auntie Out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-4c73f34aed4e2965",
+      "markdown": "\"No blades, madam,\" said the man with his hat in his hands.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-f0961fe1cd998d47",
+      "markdown": "A little white handle showed at his ankle when he bowed. Auntie Out put one foot forward. He went backward without her laying a finger on him. His hat went with him. It got over the Lip a little ahead of the rest, and somebody in a grey prawn boat put it on a pole to dry.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-9ee957dfab1ee8b4",
+      "markdown": "\"Three paces,\" said In. \"You could ask from farther away.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-aa6e43a0e0bd57f8",
+      "markdown": "\"Then they'd all say yes,\" said Auntie Out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-21ca8c9847e68b37",
+      "markdown": "In got off her post and reached across to take her sister's hand. The edge of the fish smell from the prawn boat came through. Auntie Out took a cup a child was holding up for her, drank and set it down. They let go. A stray drop from her mouth moved sideways and stopped a hand's width from her face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-56c48dc005d282d1",
+      "markdown": "A boy learning his trade carrying a stack of little plates tried to squeeze straight down the centre. His front foot left the step in the middle of the notch. His back foot followed, and he hung there with the little plates rising off his palms.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7aa5a84aa932b83b",
+      "markdown": "\"One pace of Slack,\" said Auntie In, reaching an arm into the middle to pull him toward her. \"Go left or right, pet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-5be44c14e94d461a",
+      "markdown": "His little plates came to her first. She gave him a long look over the top one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-2a5fe017c9d0f2ec-2",
+      "markdown": "\"Left or right *before* you bring the dishes,\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-72e6ab7d610a8a3e",
+      "markdown": "Bao had thirty breaths while somebody went to scrape off the little plates. He set his back against the rail. The pearl was in the fist he had slept on for two nights. He pushed it between his collar and his throat. Mantou caught sight of it, came down in a gold loop, and shrank between his hands. He tucked the dumpling inside the neck of the helmet with the pearl and pushed the helmet down hard. A quarter-turn caught the collar under the bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-1c7ddabb50a05ca3",
+      "markdown": "\"There is a whale in Our neck,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-6473783a04b1ab60",
+      "markdown": "\"As long as it's in tight,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-e54c401784c70376",
+      "markdown": "Bao went left. In his fourth pocket, the clam knife stirred.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b84b4d0727802e77",
+      "markdown": "He took another step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a4c6eb4bfeeb0762",
+      "markdown": "Out came the knife, handle first. Next came the strainer and the iron bar on its loop of cord. The bar pulled him one pace with it. Then came the cork he used to stop his knife rattling, a bent needle, two lengths of dry line and every hook off his belt. A glint he had given up for lost rang against a spoon. A piece of yesterday's rice cake went by right in front of his eyes. He could see the old tooth marks in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-48aaa77cc017e25e",
+      "markdown": "One corner had the little square pickle mark from yesterday's breakfast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-de70fa60cac227cb",
+      "markdown": "*Pop.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a3fd0b30ae678021",
+      "markdown": "One coat button.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-bead9c1e90eadf3a",
+      "markdown": "*Pop. Pop.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7fe594ff09fa28fc",
+      "markdown": "All in order, down from the collar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-6de764f2b41ce927",
+      "markdown": "Auntie In looked at the rice cake.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-38a18148075bce5a",
+      "markdown": "Bao reached after it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-2bde003acebb6c81",
+      "markdown": "\"Don't,\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "alt": "At the Gate Rib, a woman in layered blue-black robes sits crusted with spoons and buttons, while drops hang clear of her bare-footed twin in a plain white shift.",
+      "assetId": "525e88a944aa8bb83847c68861d2606df95ad02158125c6e3ced29666a5460ce",
+      "id": "ch13-image-7288435ff1afbb32",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch13-prose-3b7cdccb84fadad2",
+      "markdown": "\"What have you got on your head?\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-a37c203b7425d74a",
+      "markdown": "\"Family pot, Auntie,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-d320528db23a9302-2",
+      "markdown": "The helmet strained toward her. Bao felt the pinched collar bite. He could feel two flippers pushing against his throat and the edge of a little tail jammed up the side of his nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-f64225307d9d3873",
+      "markdown": "\"That's on tight,\" said Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-afd01956c1100569",
+      "markdown": "\"A very good fit, thank you,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch13-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch13-prose-015baf4e37ed940b",
+      "markdown": "Wu took the right-hand side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7fcb544e8b482adc-2",
+      "markdown": "\"Anything on you that'd hurt a person?\" said Auntie Out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-4375cbd4a590d8da",
+      "markdown": "\"Madam, I *am* the weapon,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-d6f22a12960bc9d0",
+      "markdown": "Bao heard the first word of the name of the Ninefold Tide Fist. The second went by him belly first. Wu went backward out of the gate with his arms folded and his mouth still open. One bare foot brushed the rail of the prawn boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-d0f2ad41a0fa8e8e",
+      "markdown": "Old Hu caught him by the black hat cord. He was looking down at a bit of tar on his thumb and did not look up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-6b42c4660da17243",
+      "markdown": "Wu swung down like a bell on a rope. The cord creaked. Hu let him get both feet under him and went left to be searched. Nothing came off the old man at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7e6ddf957cb6d200",
+      "markdown": "The Captain went back up to the woman in white.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-7fcb544e8b482adc-3",
+      "markdown": "\"Anything on you that'd hurt a person?\" said Auntie Out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b452b872b66d6465",
+      "markdown": "\"No, madam,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-006f9977275e53f9",
+      "markdown": "She nodded. He walked in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-fc3a69b6bda47caa",
+      "markdown": "Bao thought that would be the end of it. He was just putting a knee against the bone to pull his helmet free when Mantou squeezed a flipper through his collar, then a nose. For one breath there was nothing holding it. It floated out of the helmet and went straight to Auntie In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-095fc0dea06a8c5a",
+      "markdown": "She looked down at the round, wet thing on her sleeve. It licked a copper off the stitches and fell free. It bounced off Auntie Out with a soft sound like a bun dropped on a table. It came straight back to Bao and looked over its shoulder at them both, ready to do it again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-24d13532a13e4a6a",
+      "markdown": "\"That yours?\" said In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-ca1a9925a21c5672",
+      "markdown": "\"A kind of oyster,\" said Bao. He put a hand over it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-0fbbdc59f1a776d7",
+      "markdown": "Wu stopped two steps below the gate. The tower stood very straight over his back. Bao thought he was waiting for somebody to ask him what kind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-c046809771cbb0c8",
+      "markdown": "\"Give a man his tools,\" said Auntie Out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-8933a6274fc463d6",
+      "markdown": "\"Won't give themselves,\" said In.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-c80694aba1757160",
+      "markdown": "She hooked two fingers around her sister's wrist. Bao caught the strainer and his other things as they slid to the bottom of her sleeve. The buttons had caught deep in the stitches on her sleeves. They had been on the coat longer than he had, and the thread had gone to powder in the holes. He pulled a bit of fishing line off his sandals and ran it through an empty buttonhole to hold the coat shut.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch13-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch13-prose-9483c4929a226e13",
+      "markdown": "They let go just as he thought he'd got everything. Something small scratched the back of his neck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-98298e35fb336df2-2",
+      "markdown": "It could not be in the collar pocket. Before he took the boat up, he'd felt all the way around inside it with two fingers. All he'd found was a stitch he'd meant to sew again. The scratch came again, lower. It pulled on cloth he had never once managed to get his own hand flat against.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-444a2b5caa3771fb",
+      "markdown": "A thread broke between his shoulder blades.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-b1336efcdecf1e1d",
+      "markdown": "Something sailed over his head and clicked on Auntie In's palm. It was a tag of yellow bone with a bit of rotten thread still in the hole. A mark had been cut on it so deep the cuts were black.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-ca067871b2c8e519",
+      "markdown": "Bao had worn the coat for six years. He could have told her what it weighed when it was empty, to half a copper.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-f34acaaf0cb84afa",
+      "markdown": "\"That's Shen's mark,\" said Auntie In. She turned the tag over. \"Old one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-5274c8996405e537",
+      "markdown": "She looked at the gap where his sleeve should have been. Then she looked at the shoulder that still had one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch13-prose-ed048100f377692c",
+      "markdown": "\"Sister,\" she said. \"Look at the coat.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch13",
+  "number": 13,
+  "title": "No Fighting Inside the Bones"
+}

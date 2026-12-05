@@ -1,0 +1,424 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao draws a purple tail beyond the edge of a harbour diagram while Inspector Mu holds the drawing steady.",
+      "assetId": "71e6023cd7b2da8e4eecb9b19f518a078c8c6f0f754d45b58039f46f4f80f228",
+      "id": "ch75-image-17cea9892a735f6e",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch75-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch75-prose-374a4d193d0dd93c",
+      "markdown": "Inspector Mu shut the door on the paper carp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-21234d6521984013",
+      "markdown": "Its pole was still in Deng's hand. Deng looked down at it, turned it round and propped it under the edge of the roof with the crown against the wall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-ada4b9ab51d20a98",
+      "markdown": "\"Leave the bell as well?\" Bao asked through the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-300122f5b2728c07",
+      "markdown": "\"The bell may come in,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-ee7f058eb046988b",
+      "markdown": "Inside the Hall there was a high window, wide enough to look over the whole harbour. The bun's light came in at the bottom of it. Along the wall nearest the mountain a clerk was hanging diver's weights on a peg for visitors who kept rising out of their seats. Bao tightened the lead at his ankle and went to stand by the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-0bb0e00825c6375a",
+      "markdown": "The Inspector was already standing there. On the shelf behind him lay the notice the gull had brought and a printed sheet for the opera. Bao also saw a little torn square he knew from the gate of the Deep Stage. The best seat on the barge cost a glint. The square was the colour of the seats that cost four coppers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-cc347171c21b50ad",
+      "markdown": "\"How much did you hear?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-37429b478db819ae",
+      "markdown": "\"All five acts,\" said Mu. He set his chained ledger flat on the table. \"I paid at the back.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-5a96ef37da756b7d",
+      "markdown": "\"Good song about the root, isn't it?\" said Wu. He turned his good ear toward the Inspector. \"The bit about teeth.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-24d9736a8e68f8d2",
+      "markdown": "\"I do not weigh songs,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-eb73140d2b71698a",
+      "markdown": "Through the window Bao could see the white ships, which had not moved a rail's width since they dropped anchor. Pearl Vault could put people on the ledge tomorrow who had worn the same white since long before he was born. If all the crew had was a song, the Hall would give the bun to those people. The Hall had forms for handing over an object and had filled them in for things smaller than a jade chopstick.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-a125c0cf4b1299e3",
+      "markdown": "A chalk drawing lay at the far end of the table. On one side was the Hall's usual little picture of a junk seen from the side. Beside it was a square for the number of the spot where the boat tied up. The other had the same picture with something much bigger tied to it. There were six lines marked for ropes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-323b9dfd04bdb1e7",
+      "markdown": "\"Is that what she's asked for?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-f05605db21ac3011",
+      "markdown": "\"Six ropes are allowed for a thing too large for the holding shed,\" said Mu. He turned the drawing so Bao could see the price of the rope. The one making the claim had put the cost on Wu's space at the dock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-9c1d8dcbf11d6e71",
+      "markdown": "Bao drew a little purple tail on the large thing. It went over two columns and into the price.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-183219d4df445c55",
+      "markdown": "\"At Amberfall you asked me what I had on me,\" said Bao. \"If the Captain came in here with a pot full of light from a living lantern?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-cf2bc02f55e68f63",
+      "markdown": "\"I'd want the pot,\" said Mu. He put one hand open on the table. \"I'd want somebody who saw him take it and would gain nothing by saying so. And I'd want to look in the pot.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-74633677ffb2088d",
+      "markdown": "\"Suppose we brought what came out afterward,\" said Bao. \"The shape it left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-79443419f2309731",
+      "markdown": "\"Jin Bao,\" said Mu, \"you say somebody went into a moon and a pearl came back. Put a man on my table.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch75-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch75-prose-0298020f600d02e1",
+      "markdown": "Wu set his feathers straight. \"We'll have someone to speak for us. I have argued before kings.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-77f581868d17f470",
+      "markdown": "The Inspector opened the thick ledger. He did not have to look for the page. Its outer corner had been worn nearly through and a strip of grey cord hung out of the back of the book. A name stood at the top in small black letters. Bao counted the lines that had been crossed out upside down, starting with three on the first line because the Inspector had been shorter about the early ones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-5f80c5da71402f13",
+      "markdown": "There were thirteen. Beside the last, someone had scraped a drop of wax off the paper without tearing it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-529c420924261a07",
+      "markdown": "Mu turned the ledger round with one hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-f9cb5565b08019b0",
+      "markdown": "\"As I was saying,\" said Wu, leaning round the edge of the page to look at Pei, \"we'll have someone to speak for us.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-4fc75636630fadca",
+      "markdown": "Pei came up to the table with his sleeve held forward. The robe was the colour of a wet step from the knees down. He laid the pearl on the bare wood, drew the cloth out from under it, and put the name-tablet down next to it with the writing toward Mu.",
+      "type": "prose"
+    },
+    {
+      "alt": "A grey-coated inspector turns his ledger toward a man in a plumed cauldron as a young man in a buttonless white robe sets an elder's fist-sized pearl and name-tablet on the Hall's table.",
+      "assetId": "3a5b36aa5ce01d2fb81e74d009fffd6e34d11147204d1b0268e66881a0e42cf3",
+      "id": "ch75-image-0cb9d8f12c742093",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch75-prose-c2a65c709c508b04",
+      "markdown": "\"The goods,\" said Pei. He rested one finger on the tablet. \"It was given into my master's place when he went up. I can tell you what he was taught to do, because I was taught to do it too.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-b127e75ede71579f",
+      "markdown": "\"You gain a good deal if I believe you,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-109410d5c4643943",
+      "markdown": "\"I had a name, a place, and nine buttons,\" said Pei. \"They put up a notice saying I died of grief. If you believe me I'll still be the man who brought you his master's pearl.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-37286c950a7a63ab",
+      "markdown": "The Inspector looked at Pei's throat. By the time he looked away two small lights side by side on the right had come on, and another one near the middle, where daylight caught them. Bao remembered them going all in a row before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-d915f9413d6171ea",
+      "markdown": "\"What am I to see when I look?\" asked Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-1db679d8e0747e13",
+      "markdown": "Pei took his hand off the tablet. The pearl stayed a pearl, as smooth on the near side as on the far side. It put a small round patch of light on his knuckles and showed nothing of what was inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-9d02b9b907f9dfb2",
+      "markdown": "\"A receipt,\" said Pei. \"I can't make the goods come with it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-f6726ba187e7bc03",
+      "markdown": "The bronze hummed. \"An Emperor's word,\" said the Emperor, \"was enough in some cases.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-d5546fda62ded4be",
+      "markdown": "Bao looked down into the seam. \"The Emperor offers to speak,\" he told Mu and Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-cc0fc64fc3f9698e",
+      "markdown": "\"His Majesty is on one side of this,\" said Pei, turning to the helmet. \"He gave the first order.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-e8a82a3d94cb272c",
+      "markdown": "Outside, somebody turned a boat over with a single long creak of rope. Deng had brought the funeral bell in by its black cord. He set it down so softly that Bao heard the grease on the table stick to his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-b08e50976f7dc9f2",
+      "markdown": "\"We like this boy,\" said the Emperor. \"He is quite right. But We can tell the Inspector who rang the bell.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-653493c00a05f1c6",
+      "markdown": "\"The Emperor will tell the Hall what he knows about the bell,\" Bao told Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-2bc71a73c00fec82",
+      "markdown": "\"Then we'll put the bell on the table,\" said Pei. He moved the pearl over to make room for it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch75-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch75-prose-083acd551d82971c",
+      "markdown": "At the cheap places to tie up the *Turtle* lay under a string of borrowed floats. Forty paces out from the Thumb, where the sea was already too high to touch, the wet side of a black little boat showed through the green. It had no lamp and the one oar was wrapped in cloth. Bao stopped with his fingers on a ring for tying up a boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-c3727dc41e0ddad2",
+      "markdown": "Broker Mo came out of the boat like a man stepping through a curtain. A thin black cloth hung loose below his eyes. He held up two fingers, black from the tips to the first joint, and spread them to show Bao the small piece of white paper between.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-d1919d2e9121fe0d",
+      "markdown": "\"The whole of her argument,\" said Mo. \"There is a price of course.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-6ef618d997d314c2",
+      "markdown": "Bao kept his hand off his purse. \"How much of her argument is *it has a pearl in it, so it belongs to me*?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-e15f59bb5a54113a",
+      "markdown": "Mo drew his fingers together, as if folding the price down a little. \"Would you like to know who she wants the Hall to hear from?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-0536fb3652c34ad7",
+      "markdown": "\"No, thank you,\" said Bao. \"Very likely we'll be there to hear.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-5739b573d77a4b3f",
+      "markdown": "Mo tucked the paper into a sleeve. \"She took yours.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-1f7926dcae1adb33",
+      "markdown": "He bowed, and went backward into the green. Something jingled below the water, about forty yards out in the harbour. It had the sound of little bells shaken in a cloth. Bao looked for a boat to match it and saw only the white ships, in their pockets of clean air.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-1d0a907234575cdd",
+      "markdown": "Jin Heng was at the far end of the Thumb, mending a net. From where he sat it was possible to see down into the place under the Slack where rain began to fall. He drew one torn side of the net toward him with a finger. He stitched it to the other side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-d48fe35e9e9ac5a2",
+      "markdown": "Bao sat down on the rock beside him. There was room now to sit quite close before either of them had to talk. Below them a sail from the Deep Stage was hung out to dry. The puppet carp's pole was back on it. In the wrong light a man might see the carp go overhead and swear he had seen a fish with a crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-55c1c355bb692f65",
+      "markdown": "\"Inspector wants a man out of a pearl,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-284df7e9212b95e9",
+      "markdown": "Jin Heng turned over a knot to see the back of it. \"When I sat up there six years, I watched what got taken. Bright ones, every time.\" He lifted his chin to the Tideline, to the place the bun had turned in. \"The goat didn't want the dim.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-348c22b248b224ca",
+      "markdown": "Bao touched his scarf. It was the Greygull grey, and under it there was still one place in the row of spots where the skin was dark. Above the Wreck, at the depth the body shed its old shell, he had come within a hand's width of changing again. For the whole month the Deep Stage played the coast, the last spot had stayed dark. The gap hadn't got any bigger. Bao had held himself there the way he used to keep a little money in a pocket the Hall couldn't turn out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-3a80cafee42ba911",
+      "markdown": "\"A lantern against a pearl,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-cd9c516daaff917b",
+      "markdown": "Jin Heng passed the tool with the thread through another loop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-e33f28c8f969b637",
+      "markdown": "Bao had seen a man through a lantern. He had looked into the pearl until his own face came back from it and he'd said there was nothing there. But a pearl was what was left around the place where something had been. He could hold a light against the back of it and see what shape the nothing was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-60313a51c6d1c950",
+      "markdown": "A lantern that could take the deep without breaking. A Lantern-Heart could get out on the ledge with its own feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-cc73a4008e117841",
+      "markdown": "\"You've always had a good eye for looking like less,\" said Jin Heng. He hooked the mended part over Bao's hand, and Bao held it open for him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch75-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch75-prose-d61ccb1d6626ae34",
+      "markdown": "At night Bao climbed to the top of the mast. The lanterns had found places to hang just above the Tideline and put little washes of gold up among the ropes where the boats tied up. From the *Turtle* he could see the lit rings of Ladder Town below. When the lower rings went dark, there was always a little spot of orange left. Someone down there was late putting out the stove.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-adc1618c3da3ce13",
+      "markdown": "\"The light,\" Bao said. \"How far is it off?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-924ed9c696c82049",
+      "markdown": "The gold seam ran across the glass, over the Emperor's reflection. His hand was quiet beside his robe.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-2629a03a3556a965",
+      "markdown": "\"You could put your palm over a candle,\" said the Emperor. \"Move your hand away. It takes about as much strength as that.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-ebe59b49091b382d",
+      "markdown": "Bao put the heel of his hand over the place on his chest that rose and fell. For a moment he could see himself up among the lights overhead. More than a month ago, at the Court, a little paper lantern had failed to get off its hook. It had been able to hide under the edge of the roof. He didn't think there would be a roof deep enough to hide what he was about to do.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-0ce5948d44f8c950",
+      "markdown": "\"And then I'm dinner,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-b978da8fd144f654",
+      "markdown": "\"Yes,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-a94b08cb28d0a41d",
+      "markdown": "Bao could hear the long slow clink of the cheap pin that held the boat's rope when the junk leaned toward the Thumb and away again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-080c19c85ceeb94e",
+      "markdown": "\"We were dinner for sixty years,\" said the Emperor. \"We ruled well enough. One gets used to being looked at.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-40beaa93e653bb64",
+      "markdown": "\"Did people in the palace ever stop looking?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-307a281837dfcdf7",
+      "markdown": "\"When someone dropped something,\" said the Emperor. \"For a breath or so.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-b997734186c0f253",
+      "markdown": "Down on the deck Xiaoqing was knocking the base of her armoured glove against the winch to tell Bao she had put tea beside it. He went down the mast and took his cup. She had propped her sword against the rail and had her bare feet up on the stool. He told her what he was going to try with the pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-87b9dc7a7d0cd042",
+      "markdown": "\"Just glow,\" said Xiaoqing. She shifted her feet to give him room. \"I'd glow.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-91ec5316805ac7ca",
+      "markdown": "\"You can't,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-c28479e2556167dc",
+      "markdown": "\"I'd glow harder,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-212432fe5f0090b7",
+      "markdown": "She went to sleep with the sword close enough to take without opening her eyes. Bao sat on the rail with the town below him. He still wore the old borrowed weight on one ankle. The scarf lay loose in his left hand. A damp corner tapped the place where there'd been a collar. He could see all the way down to the little orange stove light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-82416306228a1ea4",
+      "markdown": "He wound the scarf twice round his throat. Then he crept off the rail and went to bed in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch75-prose-f79385a7f2474753",
+      "markdown": "The hearing was at noon.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch75",
+  "number": 75,
+  "title": "Proof in the Hand"
+}

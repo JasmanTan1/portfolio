@@ -1,0 +1,796 @@
+{
+  "blocks": [
+    {
+      "alt": "Captain Wu offers a pearl on the white deck of the Immaculate Tide as Bao approaches.",
+      "assetId": "56a291b423cd0c7af2c1b345347a9125491752cddb812ea350499288555fee39",
+      "id": "ch12-image-5b5e87d73a83a3a4",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch12-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-f0f141e0c2624b03",
+      "markdown": "Bao kept the pearl shut in his fist all night and all the next morning. In the afternoon he blinked. The pearl was gone. So was the Captain. His book lay open at the page with the monkeys.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch12-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-886cac0a066e8118",
+      "markdown": "Bao crossed the harbour in three pushes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-3db715717b0f2398",
+      "markdown": "His trail through the rain ran straight from the Thumb past the red awning, thirteen flecks lit under his collar. He remembered he was meant to be a first-step and waved his arms the rest of the way. A girl with no front teeth looked at the straight trail and held out her palm to the other children.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-d5e108c64fcaac8d-2",
+      "markdown": "At the Post Rock end the white ship sat in her clean hollow of air. A grey small boat was tied to her silk rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-5e06d667a20aefca",
+      "markdown": "\"He didn't,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-488092011f858569",
+      "markdown": "He had.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-d22916906ae1557f",
+      "markdown": "At the far end of the silk rope sat Pei, strapped into his white chair, with Deng and two white hoods behind him. Mu stood by the table. His clerk had a brush out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-64de9d3e6a0ea97a",
+      "markdown": "Wu floated halfway along the deck, one hand on the rope and the other shut. The tower was on his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4a8cbf64e58fab91-2",
+      "markdown": "\"—and I invited the Hall myself, Young Master,\" Wu was saying. \"A sale needs somebody to see it. With the law looking on, neither of us can be cheated.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch12-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-f2f5727bb14bcf26",
+      "markdown": "\"Majesty,\" Bao whispered. \"He asked the Inspector to come and watch him sell a moon pearl.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-43de53215dcc9063",
+      "markdown": "\"We heard,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-2e6db2859f72a0dd",
+      "markdown": "Bao went along the silk rope hand over hand, bowing to everybody, and stopped at the Captain's elbow with his right hand on the rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-1a77805c854c12ef",
+      "markdown": "\"Captain,\" said Pei. \"I asked you a question once. If they are false, you are a cheat. If they are real, you are dead.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-46328f447111576f",
+      "markdown": "\"And this time, Young Master,\" said Wu, with his hand on his heart, \"they're real.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-13e274bbd2269749",
+      "markdown": "He opened his fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-17270b7ed97e8149",
+      "markdown": "It lay there, the size of a small bird's egg, with a rainbow going slowly round it. One of the hoods looked at his own palms.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-86763a3a54d55e2b",
+      "markdown": "\"I think, Inspector,\" said the clerk, who had not looked up, \"it isn't a—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-82d5e03e9a422417",
+      "markdown": "\"I did not ask,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-25d32e4980c316b5",
+      "markdown": "Mu was looking at it. So was Pei. The flecks on his throat had stopped halfway along the string.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-667b85f6472048e2",
+      "markdown": "\"Four hundred starlit pebbles,\" said Wu. \"To pay off every claim. And thirty over, for my trouble.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch12-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-0f625a9f0cf8de03",
+      "markdown": "The light went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-7e43a5cc78684e29",
+      "markdown": "The shadow came over the Thumb at its usual hour. The red awning turned brown. The clerk reached for a lamp that wasn't there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-14b124e96cd21060",
+      "markdown": "Bao counted past the time it usually took the shadow to move on. It stayed. The sea over the Post Rock went white like paper with a lamp behind it. The lamp came closer.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch12-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-42ea974c78c06809",
+      "markdown": "It was an eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-3db52d74f4fe69e6",
+      "markdown": "It was as wide as a yard for beating grain, and round, and the colour of the inside of a shell. A lid hung half across it like a slack sail. Deep inside, a single gold light burned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-caae577fd868967d",
+      "markdown": "The lid went up. The eye came down until it lay against the bottom of the sea, the way a man puts his eye to a hole in a board.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-269817ff807f7a14",
+      "markdown": "All along the Long Rope, people bent to bow. Children on the Dripping Coast were taught to bow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b379bb0dbec1a67b",
+      "markdown": "The two hoods lay flat. Pei bowed from the neck. The clerk was under the table. Mu bowed as low as the Writ says to, then put his hands behind his back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b9ff885422d1232a",
+      "markdown": "Captain Wu stayed as he was, with his arm out and a pearl on the flat of his hand, like a man offering a plum to a horse.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4452f42d1946fa32",
+      "markdown": "Every bead of rain in the harbour held a small white eye.",
+      "type": "prose"
+    },
+    {
+      "alt": "A harbour of floating junks gone dark at midday; pressed against the rippling underside of the sea just above the masts, one colossal round pearl-white eye with a single gold light deep inside it; every hanging raindrop below holding a tiny white eye; on a white ship's bare deck small figures bowing, and one large purple man in a tall hat holding out an open palm",
+      "assetId": "3a92f3ca201ec9791e6abcacc8d33b4fb4f1161c5fe0b94f2804f593d0b7b730",
+      "id": "ch12-image-dc901921a3696086",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch12-prose-24cbaa5b75d36f6c",
+      "markdown": "No realm stayed hidden in that light. Mu's hands shone with scales. Pei's throat shone bright. Thirteen flecks lit under Bao's chin. He pinched his collar shut. Everybody had their eyes on the moon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-f3a2b53f58ea4b82",
+      "markdown": "Then the beads began to rise.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-cded622b4cfc00f4",
+      "markdown": "The sea pulls up, and a moon is a great deal of sea in one place. The rain went up toward it slowly, all together. Wu's six tokens stood up on their cords and pointed. So did the gull feather. Pei's nine lamps pulled hard on their hooks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8272a1a9acfb60b5",
+      "markdown": "The pearl lifted off the Captain's palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8e6da0af702094c9",
+      "markdown": "It rose a finger's width, and then a hand's, turning. The eye moved to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-fedc7143ae793206",
+      "markdown": "*Let it go,* Bao told himself. *It's one head's worth of trouble. Let it—*",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-faa26714880bce59",
+      "markdown": "His hand had already shot out. He had never in his life watched money leave.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-1018a7034a48fac0",
+      "markdown": "His left hand shut on the pearl. The eye moved to the hand, and along the arm with no sleeve, to the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a3c00bbb82d0e14a",
+      "markdown": "\"Do not look up.\" The Emperor's voice filled the bronze. It was dark enough for him now. \"Show it the crown, not the glass. And put your back to something, boy. It must not see the hook.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-09345c80973d0d5f",
+      "markdown": "\"The hook's for hanging it up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8a798890fe938171",
+      "markdown": "\"...Yes.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-857e80674947e051",
+      "markdown": "Bao had sold a great many things he could not have described, and he knew the sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b3f8dc0a6a06ab68",
+      "markdown": "The pearl pulled Bao's fist up like a kite. He slid along the rope until his shoulders hit the rail, five paces from Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-ba07dc7af25374b6",
+      "markdown": "The calf shook inside his collar, a flipper caught in the cloth and his purple silk in its mouth. The Emperor's beard hung straight down toward it. The rain lifted faster. Bao hooked his heels against the rail as the pearl pulled him off the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-086688a2e3b68ef2",
+      "markdown": "\"Majesty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-2f3db2bcd0ed97bf",
+      "markdown": "\"The bell,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-cfdf43fd23f10224",
+      "markdown": "\"You said it isn't rung twice.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-fa5ad8d35c665052",
+      "markdown": "\"It has been rung twice in battle since, once with Our own head. Ring it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-d5c5cf11d87adec7",
+      "markdown": "Bao thought of a spoon on a cup at the top of the mast, and a hand that had stopped over the candles for one breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-898bb148ff6c48e5",
+      "markdown": "The bell was on Captain Wu, five paces up the rope. Nobody on that deck was moving. The white light lay on anyone who did.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-94a78a8a5c58f93a",
+      "markdown": "So Bao coughed. It was the wet one, with the rattle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-ab746a2b48ffea9d",
+      "markdown": "\"This junior,\" he said weakly. \"This junior feels—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a7133b8fb716009d",
+      "markdown": "He lost his grip on the rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-e87b4ed5448acf92",
+      "markdown": "His arms went one way and his knees another. Both heels kicked hard off the rail. He went up the deck all elbows, head first at a purple belly. The moon lifted him as he'd hoped. He tucked in his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-abc06a658171f72b",
+      "markdown": "He rang the Captain's hat with the Emperor, crown first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-d872e5205c0772bc",
+      "markdown": "It was the note you ring once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a3dee90e27ec6a14",
+      "markdown": "It went out over the harbour, and up through the ceiling of the world. Every bead of rain shivered, and stopped rising.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b91967757487585d",
+      "markdown": "In the eye, the gold light sank. The lid came down across it, halfway. It lay there a while longer, the way a man stands at a grave he had not known was on his way.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch12-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-806d86851d09e680",
+      "markdown": "At last it went. The white drained from the sea. The rain hung still, and the calf stopped shaking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c466f12e4eb0aaa8",
+      "markdown": "\"They heard that bell once before,\" said the Emperor. \"All nine of them. They went away then, too.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-15eaa75240aed625",
+      "markdown": "\"When?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-94dd3596e7b8f677",
+      "markdown": "The hand was on the handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-66bd1e073d367fbc",
+      "markdown": "\"We do not remember when.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b22dccdcf018162d",
+      "markdown": "Wu was upside down, with his hat coming off. It hummed. Bao caught it by the cord.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-836cec343e33ce83",
+      "markdown": "Mu was the first to speak. \"Your hat rang, Wu Gao.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-08d2ed1a7ee5ecb0",
+      "markdown": "\"It does that,\" said Wu, from underneath himself. \"When the soup's hot.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c88db5db623c2d0f",
+      "markdown": "\"And the thing you came to sell,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a07ed56cd1372044",
+      "markdown": "Bao opened his fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-fe638f8eaa13a58a",
+      "markdown": "Mu did not look at what was in it. He looked at the white chair. \"Pei Lingxu. You have seen what comes out of a moon. The Hall has not. Is this a moon pearl?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-880fbc92fee81d77",
+      "markdown": "Pei sat as straight as a brush in a pot. He looked at the pearl. He looked at the helmet with the crooked crown. He looked up at the place in the sea where the eye had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4448486d495ca359",
+      "markdown": "\"It is a marble,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c4bec6829c37c335",
+      "markdown": "A fleck went out on his throat. It did not light again for some time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4e772a1179a4c186",
+      "markdown": "\"A better one than the last,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-46f9e2bb1166fa5c",
+      "markdown": "\"Wasting the Hall's time,\" said Mu. \"One starlit pebble.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-1aa15c6c291d14a2",
+      "markdown": "\"*Again?*\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-5c054ccd2c826e09",
+      "markdown": "\"The Hall is owed one starlit pebble, Wu Gao. Do not leave harbour owing it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8314dc74dfbbb156",
+      "markdown": "\"Inspector,\" said Pei. \"Yesterday you asked who can say when it happened.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-519f5d6a005556ee",
+      "markdown": "Deng put a brush in his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-2b00e71b7e5af7be-2",
+      "markdown": "\"I do,\" said Pei. \"The house rose on the night of the eighth. I was in it.\" He wrote that under his own claim. Under that he wrote his name in small, neat letters.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8826e4d4bc8d7b59",
+      "markdown": "Mu read it. \"Then on the ninth, Pearl Vault had no house.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8fd20a2fc1d15cf6",
+      "markdown": "\"It did not,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-667fc84ffadc1205",
+      "markdown": "\"And on the eighth?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-04aa3e05addb6a0d",
+      "markdown": "\"On the eighth it had no claim.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c131103835d5a4c1",
+      "markdown": "The corner of the Inspector's mouth moved by the width of a hair, and went back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-f3a0c39f318b80e7",
+      "markdown": "\"Cross it out,\" he told the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-7efda08231d9e69e",
+      "markdown": "Bao came back along the rope with a hat on his arm. Pei spoke without turning his head, and low. \"That was interest.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-bee784bfff2b3282",
+      "markdown": "\"I know how it's counted, Senior Brother.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-03ad2abbb356272f",
+      "markdown": "\"At this hour tomorrow I write to my master. What stopped over this harbour, and what it looked at. I write slowly. I do not write what is false.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-3a30913e82d8ebdc",
+      "markdown": "\"One day.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-33fa1e5f0ba8bb2f",
+      "markdown": "\"Be somewhere it does not look.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch12-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-01c44d007168a824",
+      "markdown": "\"Exactly as I planned,\" said Captain Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c2e29c9c458bf295",
+      "markdown": "He set the hat on his head and tapped the book. Nine monkeys hung over a pond. In the pond was a moon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-6b02cdac18e2eb9c",
+      "markdown": "\"It's all in here.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-dbc647ab890ca02d",
+      "markdown": "A gold nose came out of Bao's collar. A gold forehead came after it, and went in under the edge of the hat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-3b675cb93125fd67",
+      "markdown": "Bao caught the hat by the cord.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-2806e11e633016f1",
+      "markdown": "\"It likes me,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-18a35ddab608ad5a",
+      "markdown": "\"Captain. Where doesn't a moon look?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-6c2d9da1149d5ae5",
+      "markdown": "Wu was quiet. The eyebrows had stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-6a7efaf3af2c915d",
+      "markdown": "\"At its own dead,\" he said. There was no boom in it. \"There's one hanging up in the Reach. Amberfall. They go round it. All of them. Nothing likes to see its own ribs.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-739a100461ae7163",
+      "markdown": "That was where the Ribcage Market kept shop. A place to hide, and a place to sell the pearl.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch12-music-2b4b2eadf7b2aece-4",
+      "type": "music"
+    },
+    {
+      "id": "ch12-prose-1caf93ca3357ddff",
+      "markdown": "When they reached the *Turtle*, her air bags were as tight as drums. Old Hu had been at the pump since noon. That was before the eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-f6e95e1d20777edb",
+      "markdown": "The heap had doubled under its net. Half of it was the Thumb. Rock drowns, and what drowns takes a boat up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-e7baf70ae4f80656",
+      "markdown": "\"She's yours, Captain,\" said Bao. \"You owe nothing on her except one starlit pebble. You don't have to take her up there. It's me it's following. I've got the helmet. I can go up a kelp stem with a bag of tiles.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-beffc74754cd94cf",
+      "markdown": "Wu looked at him for some time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-cdd93649882da047",
+      "markdown": "\"Your pay is a bed,\" he said. \"The bed is on the boat. The boat is going up.\" He tied the black cord under his chin. \"You haven't begun to work off that account.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c9e83e2b791302aa",
+      "markdown": "Bao opened the short page, the one for what he owed. He wrote a name on it: *Wu Gao.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-7caa1f7acdfb224d",
+      "markdown": "He tried to put a price beside it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-dce9502aa32f7e7f",
+      "markdown": "Nothing came. He left it as it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-aab87e67f05aae47",
+      "markdown": "\"We owe the Hall a starlit pebble,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-43393cacdcdc69a3",
+      "markdown": "\"Then he'll know where to find us.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch12-prose-bc69a8e8d7471e22",
+      "markdown": "Wu went down through the opening in the deck with his book. The hat only fitted sideways. He took it off and sent it down first, like a man lowering a baby into a boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-7b5e597f478eaed5",
+      "markdown": "Hu shut the cover with pegs and sealed the edge with tar. Above three hundred zhang the boat would take the pressure for a Breath-Holder. The *Turtle* had leaked at two hundred and fifty. Since then Hu had plugged the gaps with tar, kelp and two of Wu's shirts.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4fe0694af93c222e",
+      "markdown": "Hu pushed off with the boat hook. The sea swept over the deck. The rock from the Thumb dragged the *Turtle* up. Four tight air bags pulled her down just hard enough to let her climb slowly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-ef307367b2159404",
+      "markdown": "Bao rode the top of the mast, with his collar up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-7d292c87a825e2c0",
+      "markdown": "The calf came out and grew as big as a pig, gold, with a purple bow on its tail. It went up ahead of them in loops, like something that knew the road.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a7a89cac2300d2c6",
+      "markdown": "It hummed as it went, under its breath. It was not its one note. It was five, rising and falling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b117c2794ae5cea0",
+      "markdown": "The Emperor stood at the top of the mast with the first kelp showing through him. His hand had left the sword handle. He did not seem to know it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a063b7dbc60c62e0",
+      "markdown": "\"Majesty. You're humming.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-db942dca7ff911e1",
+      "markdown": "\"We do not hum.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-b50177540d7dcde5",
+      "markdown": "The calf and the Emperor hummed on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-4718f5e95942b467",
+      "markdown": "Bao looked down once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-5579d4b5b81acc53",
+      "markdown": "The lamps of Ladder Town were coming on. On the last ledge stood one grey figure, looking up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-c9ef63020f5f7a21",
+      "markdown": "The evening sea is dark blue. A diver who goes where he shouldn't wears that colour for a reason. By now Bao's coat had melted into the evening.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-0927a226bad870e8",
+      "markdown": "The figure looked a while longer. Then it looked down, at its own right leg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-3809f505b938872f",
+      "markdown": "\"He'll come,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-a688f8741477adf5",
+      "markdown": "\"For one starlit pebble?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-65d2a01f688dea52",
+      "markdown": "\"For one starlit pebble.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-5e2aa507f53b915d",
+      "markdown": "They climbed two nights. The boat ticked. On the second night the kelp thinned out, and the stars had shapes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-0374244659ea1ec1",
+      "markdown": "Then the last trunks slid apart.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-9f06bb1b4d1277a2",
+      "markdown": "Above them hung long curved bars of honey-coloured light, one over another. They looked like the ribs of a boat being built. Each was longer than Dripstone Peak was tall. They were lit from inside by ten thousand lamps.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-9946bb6a55eb7903",
+      "markdown": "It was a moon. It had been dead four thousand years, and there was a town in it.",
+      "type": "prose"
+    },
+    {
+      "alt": "Night in the deep blue sea, seen from below past the last black kelp trunks: the colossal skeleton of a whale as big as a mountain range, honey-coloured ribs glowing from within with thousands of tiny market lamps, lantern-stars shaped like cranes and teapots hanging around it; far below and small, a squashed-bowl junk rising under a net of rock, four taut air bladders hanging below her keel with a tiny diver at the masthead and a gold calf looping above",
+      "assetId": "593787d56672ea3ebb6ba034844abb4da61807e8feebf7530c4af9a716eb5688",
+      "id": "ch12-image-f0b8c08215616e49",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch12-prose-532d3bded448788d",
+      "markdown": "The calf stopped looping. It came back, and took the end of the purple silk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-eaa40ce8ca2c2247",
+      "markdown": "Old Hu stood on the open deck in his vest, with his pipe in his teeth. He had stood there for two nights. At that depth the boat ticked like a kettle. Under the deck a man turned a page.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-70fe9e1def89f998",
+      "markdown": "He looked at the bones. He looked at Bao's coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-debd8104eb1025eb",
+      "markdown": "\"That coat's been here before,\" said Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-871d63d5eebea488",
+      "markdown": "They were the first words Bao had ever heard him say.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-dfebf10dc8831d40",
+      "markdown": "\"What? Old Uncle. *When?*\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-db6b16847c23821a",
+      "markdown": "Old Hu went to his stool, turned it round, and sat down with his back to him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-5f6388914212f0a9",
+      "markdown": "Under the lowest rib hung a row of stars. They were close enough to have shapes. A crane, a teapot, a sword, a lotus flower.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-95a0708bd87c6cec",
+      "markdown": "The crane went out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-ce55b3dbf57be8f3",
+      "markdown": "Then the teapot went dark. The darkness moved along the row one light at a time, like a man going down a table after a feast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-850c1472f08a89be",
+      "markdown": "Bao looked for the pale thing crossing. The sea was empty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-8401c728bd96c64d",
+      "markdown": "\"Majesty. There's no moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch12-prose-43168802978a9699",
+      "markdown": "\"No,\" said the Emperor. His hand had come off the sword handle. \"That is being done by hand.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch12",
+  "number": 12,
+  "title": "Up Is Deep"
+}

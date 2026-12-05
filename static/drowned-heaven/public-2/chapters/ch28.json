@@ -1,0 +1,380 @@
+{
+  "blocks": [
+    {
+      "alt": "A fishing-boat-sized Mantou loops back to Bao’s whistle, its purple streamer making a wider loop behind it.",
+      "assetId": "015182fae195d59d7e759366d8c2fa9b7e76ee4518b9b4d37268047958925637",
+      "id": "ch28-image-086eb60434b68bb6",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch28-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch28-prose-fca09e7210ede781",
+      "markdown": "*The Auspicious Ascending Turtle. Money in and out.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-a75b7375755fb4da-2",
+      "markdown": "*Year 4,981. Last entry at Gullcrag. West roof, paid. One roof tile stamped by the Hall. Sold in Ladder Town for two coppers. Price of one nail. Sent nine starlit pebbles instead. First free corner of the crane's belly now reaches all the way round the inside.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-4394a60586224dfa",
+      "markdown": "*First full season back on licence. Third month, 4,982. New account. Earned on licence, Reach, lamp chains and a bronze comb, valued at two hundred and twelve starlit pebbles. Handed over nine parts. Kept one. Sold through Madam Shen. Her tenth taken out before payment. Bun's share to be entered when it gives back the chain with the little dogs on it.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-3df86361d957c26d-2",
+      "markdown": "*Second month. Gull sent to the Gullery, with six glints and a repair for a kettle. Same purple leg-tie back on the gull. Sent money last month. Send some every month from now on. There is a page for this now. The Captain does not know there is a page. Red shadow over Gullcrag on the way home. Both ends clear from the top of the mast. Wrote how wide it was at the side of the page, next to the note on the high line of rock to the north.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-f6b29cfc019a06fd",
+      "markdown": "*Fourth month. An eye turned where it should have gone on. Rang the bell. Nothing lost except a bowl somebody kicked down through the Tideline. Captain says to charge the bowl to the moon. No address given.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-fa32946bbed23a4e",
+      "markdown": "*Sixth month. Moon again. Bell again. It took longer for the eye to shut. His Majesty says a bell rung every month stops meaning death. The Captain has put an extra tie on the piece that strikes the bell.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-5655bd54fd67b9e9",
+      "markdown": "*Eighth month. Bun's share of five loads of jade too poor to sell, all five loads. Colour now green. Also one good pair of jade ear spoons from my right pocket. It will not touch a piece of jade from the lantern stalls. Have tried keeping the ear spoons in one of those bowls. It took the spoons without touching the bowl.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-c5984ed45e2b5603",
+      "markdown": "*After ten months. One pearl. Put behind the ninth rib on the low hook in the loft. No other entry. The old winch-man saw. He pulled the hatch back over it. Let it be.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-71131cfc083010fa",
+      "markdown": "*Twelfth month. One more pearl. Same place. Have known poorer men to sleep better.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-54a0eb9c551eff58",
+      "markdown": "*Fourteenth month. Jacket let out at the shoulders. If the sun is on the bare shoulder it looks like a plate of small silver seeds. No sleeves that fit at the used clothes stall. Keep using soot.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-168417103bd66de9",
+      "markdown": "*Sixteenth month. An old man who sells animals at the Jaw said Bun looked a year old. Dealer would not put his hand in its mouth to be sure. Too big for my collar and the space below deck. Captain rides on its back. Says Bun is his riding animal. One new long ribbon from his robe. Hem now at the top of his thighs. Kept the old ribbon for a coil of line.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-1bb4c36a55df7c9c",
+      "markdown": "*Eighteen months on this account. Year 4,983, ninth month. Weighings thirty-one, no new rules broken, Inspector's face the same. Madam Shen's tenth settled for the whole of this book. Starlit pebbles saved to enter, five hundred. Four hundred besides, under the bent wing of the crane. Nobody told. Twenty-one years since my father named me Gold Treasure. He could have left a little in the coat.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch28-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch28-prose-474591c177540d1c",
+      "markdown": "Bao shut the book with his thumb inside it. The *Turtle* had put her nose through a band of warm gold water. From the back rail Bao could see a ship's mast with a red mountain behind it. The mast and the mountain were on the air side. Water went on above them as far as he could see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-a3909c1b6c324d82",
+      "markdown": "Hu had held the boat at six hundred zhang on a kelp rope to let the other boats go down first. The bladders strained toward the Floor. A round jade-green back broke through a patch of sun above the sail's top bar. It came past them tail first, then went up in a loop. Its long purple ribbon made a bigger loop behind it. Every time it got to the top Bao whistled. On the fourth whistle Mantou came back and put its nose on the rail. Tiny pearls dotted its forehead. At that size there was room on its back for a man and a good deal more besides.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-43f18160ea5353ef",
+      "markdown": "Wu came out of the hatch without even ducking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-87357e736164e0eb-2",
+      "markdown": "\"Six hundred zhang,\" he said. He filled his chest until the grey trousers went tight at the waist. \"See how freely I breathe.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-a876e12161ab557f",
+      "markdown": "Bao had seen it before. Within thirty paces of the bun's full size, water ran over the rail just as water ought to, and the pressure did not lean on him. Wu could breathe. Farther out the kelp tip bent. A fish swam round the boat and turned on its side, as if it had swum out of a quiet doorway into the wind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-f87cc8e1064d6096-2",
+      "markdown": "Bao opened the book again. Mantou had seen the pale edge of the pebble Bao used to mark his page. Its nose went from as long as the bench to as long as his thumb. It flopped into the bend in his arm. Something that small barely needed more shelter than a pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-d160a3a432aff056",
+      "markdown": "Wu's eyes went wide. He clapped his hands over his ears.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-c5d9a5bdf56c6481",
+      "markdown": "\"End of the show,\" he said, and the last word came out as thin as a pipe note.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-a7bbbceb95522b0d",
+      "markdown": "Bao put the pebble away and slapped the rail twice. Mantou went big again. The Captain took his hands away from his ears and looked to see who had been watching. At the winch, Hu had his back turned. He was letting go the stone that would bring them home.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-4e75844ad6849ef9",
+      "markdown": "The water thinned to gold over the peak. Then it went out of Bao's ears all at once and hung over them, a ceiling of hard green light. Dust stood in the air beneath it. Red grains, each with a dot of gold on one side, went all the way from the Tideline down to a row of red roofs. A boy let go of a rope on a water boat and shoved off toward the roofs. He left a clean hole through the dust in the shape of a boy with his arms spread. He had not gone through an awning near the end of it, though Bao could see the boy's fingers on the rope beyond. Under the cloth the air was already clear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-5b1b4256405b1afb",
+      "markdown": "Above the awning a child held a little coral sword on a string. She let the toy go into the very bottom of the sea. It sank up, blade first, and stood on the string until she pulled it back. The girl in turn had a line to the awning. Her little brother held that, looking as if he badly wanted to let go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-7d82fe8fd506d71b",
+      "markdown": "The harbour smelt of something warm and dry like clay just out of an oven. One side of each boat wore dust like fur. On the other side, where the crew had come up from the hatches, there were clear openings at shoulder height. The *Immaculate Tide* lay in a white hollow, with a man on either rail making long, slow strokes with a silk brush.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-486bf5e8baf2a3f0",
+      "markdown": "\"Redtooth Peak,\" said Wu. His tongue stuck when he said it. He passed it over his lips. \"They have water boats.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch28-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch28-prose-e74c93d87aae4036",
+      "markdown": "A man in a red cloth belt drew alongside before Hu could tie the boat up. His boat had four flat jars on it and a rack of bowls with red letters burned into the wood. Above the rack hung a slate. Bao read the number at the top just before the Captain dipped a bowl in the nearest jar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-35973f81f24d60d8",
+      "markdown": "\"Captain,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-f638206f28401a48",
+      "markdown": "Wu drank it to the bottom. A line of clean wet skin showed along each side of his mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-8fa07d03c260a3d3",
+      "markdown": "\"How much?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-0b49fa133b658ced",
+      "markdown": "The man in the cloth belt took the bowl. \"Ke. Head Bowl-Master.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-5743c8bb41aec55e",
+      "markdown": "Wu wiped his mouth. \"Wu. Captain.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-e65d04af2bc46794",
+      "markdown": "Ke pushed his skiff round to the far side of the *Turtle* and began to chalk on her hull.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-631b54426f3aa655",
+      "markdown": "\"That's the price of forty bowls,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-9be848a76c6a201b",
+      "markdown": "\"Yes,\" said Ke. He put a stroke under the number. \"A dipped bowl takes the rest of the jar off sale. Look at the water.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-cb7ef3277d26186e",
+      "markdown": "A curved line of red dust floated on top. It had come in off the Captain's moustache.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-74f2584fb9b2002a-2",
+      "markdown": "Wu put a hand over his belt just as Ke looked at the six jade tokens. They settled on a narrow one with a chip missing from the edge. Ke tied it to the slate against the forty bowls. A man with iron-grey hair tied on top of his head passed along the long landing behind him. There was a *tok* of drowned wood.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-520135d4d9278937",
+      "markdown": "\"Wu Gao,\" said Inspector Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-4a6656dbfe58b922",
+      "markdown": "He pulled out the narrow ledger before he took another step and wrote *13. Water taken without a chop.* The Captain drew a starlit pebble out of his own change bag. Mu took it, crossed out the line, and went on walking. The brush was still moving as he went under the next awning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-5d071f967c04e4ce",
+      "markdown": "Ke put a stamp on a clean bowl, put the bowl in Wu's hand, and lifted the jar he had bought onto the deck. Hu took the jar by both handles and set it below deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-8e0802f910bf2abf",
+      "markdown": "\"Forty bowls in one,\" said Wu. He left his empty bowl on the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-5d08497f3661c031",
+      "markdown": "The dust beyond Ke's boat opened in a clean, straight tunnel. A little girl on the landing looked down it, saw something coming, and folded both hands over her toy sword.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-31cad2f835017e4b",
+      "markdown": "Xiaoqing caught the rail. Dust reddened the shaved sides of her head. She had grown about the width of the finger she hooked over the rail. The same chest armour had room for her and some folded rope besides. Her braid had got long enough to catch in the forks of her sword, which she carried over one shoulder. She pulled it free and stared straight at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-76eb89728f34a307",
+      "markdown": "\"Twelve,\" said Xiaoqing. \"Duel me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-908c39c03be8f703",
+      "markdown": "\"Senior Sister, I'm saving my strength for the weigh-in,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-52be875c09d93837",
+      "markdown": "She opened her mouth for the answer. Beyond the rail a green head the size of Ke's water boat came around the back. Mantou looked at her and blinked. She closed her mouth. Then she put the sword down, still over her shoulder, which made the end of the handle hit the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-f08517ea03c8a0a5",
+      "markdown": "\"Your pig *grew*,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-af5b5369db36bdb5",
+      "markdown": "The crowd gathering round Ke's boat looked up. Mantou saw all of them together and reached for its usual hiding place. It got the end of its nose between Bao's coat and his jacket and picked him up. It held him two feet above the deck until Hu took Bao by the back of the belt.",
+      "type": "prose"
+    },
+    {
+      "alt": "Red dust hanging motionless around junks over Redtooth Peak, clear tunnels where people have pushed across, a white ship being swept clean, and a boat-sized sea-green whale calf with a long purple streamer trying to get its nose inside a diver's indigo coat.",
+      "assetId": "891b27050315bccc171eb265173edb7b9f2d0f36962a70bd1f5e1e29b31086e9",
+      "id": "ch28-image-f01dad40054a1cdf",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch28-prose-ec061a0172ca3336",
+      "markdown": "Bao tied his fishing line twice. The coat still took him through a crowd if he kept the scarf up. With the new jacket he'd gone one more season pretending the black was an old burn. There seemed little chance now of getting the bun through any place smaller than a harbour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-ecf55b44d29e3ddc",
+      "markdown": "On the white ship the brushes had stopped. Pei Lingxu came down the ramp with one hand at his side and the other hanging loose. His knees bent well. The right one showed no sign of a brace under the cloth. Bao checked a second time for the chair and found a stack of sealed weights where it would have stood.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-9001df60ef5ab9c6",
+      "markdown": "There were still nine pearl buttons down his front.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-e29b830cdff8d65a",
+      "markdown": "His eyes passed over Bao's chin and stopped just long enough to count a string of flecks through wool. Then he dipped his head about the width of one of his buttons and went past.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-779c814bd56a89ed",
+      "markdown": "Behind him Deng started to wave. He brought the hand back and used it to straighten a rope that was hanging perfectly straight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-break-e3b0c44298fc1c14-3",
+      "type": "break"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch28-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch28-prose-820452140e1b3869",
+      "markdown": "Noon took the gold out of the sky.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-e52b95c71e8012d4-2",
+      "markdown": "Red light slid over the roofs of the Coral Fortress, and the shiny red paint on the gates went almost black. Live coral stuck out where it had grown through the painted wood. A row of disciples had been oiling the gate hinges. They straightened as one, brushes still in hand, and raised their brushes to the sea.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-c7afee16e3b6996f",
+      "markdown": "Bao had seen a whale's shadow cross a town at noon. He had stood underneath when it stopped and looked through the Tideline. That light had been white. In the red there was just enough of a line where the shadow ended to set it against the mountain. The shoulder of it lay across a third of Redtooth Peak. He waited to see the rest of its shape and saw the corner of the farther gate darken instead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-3d9f10e04053757b",
+      "markdown": "Mantou came down small at his elbow. The dots on its forehead went out one by one. Bao closed the coat over it and waited for one small tail to stop moving.",
+      "type": "prose"
+    },
+    {
+      "alt": "A red-lacquer fortress grown through with coral below a sea gone rose-red, the shadow of something immense lying across a third of the peak, and ranks of red-armoured disciples with oil brushes raised in salute.",
+      "assetId": "860ed04fe6ae1d5fbcb36ca8fe0c6c8d4aa51d3dff8472e786910cc4cea8356b",
+      "id": "ch28-image-a97697fb257c2bcf",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch28-prose-9aa441af2642aac9",
+      "markdown": "The shadow kept going. Nobody had rung a bell.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch28-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch28-prose-8319b2fb0814f877",
+      "markdown": "At the far end of the drill yard the Tally Wall stood above a row of low steps. Whole swords had been set into it handle first. Some were smooth as the toys where the boats were tied up. Others had thick bunches of coral buds with room for birds to get between the branches. Bao could see a bird with a straw in its mouth looking at the wall and trying to choose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-8ec2df22ff63b649",
+      "markdown": "The lists went up on a board beside it. Eight crews had paid to enter. The line beside the *Turtle* said *spirit beast, calf*. Bao eyed the five hundred in the clerk's tray and gave the slip back before the man could ask if he had counted every stone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-7cf37cadc525c56e-2",
+      "markdown": "The first round was called the Weigh-Up. A man could read that from the far end of the yard. The letters for the second round were smaller, and under them came smaller ones yet. *The Silt Lanes. One against one. Draw a name to see who you fight.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-f8886004aa2c6fa4",
+      "markdown": "Wu opened *The Book of Thirty-Six Stratagems*. He turned past the bird and the clam. He stopped at a page where a fox went down a path with his nose up. Behind the fox walked a tiger. In the bushes on both sides all the other animals were running with their tails in the air.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-62256cb599c80f3c",
+      "markdown": "He looked at the little boat drawn beside *Wu Gao*, then at the long purple ribbon falling out of Bao's coat. He put his finger on the fox.",
+      "type": "prose"
+    },
+    {
+      "id": "ch28-prose-2fd93bb88a32f8c6",
+      "markdown": "\"Little Scoop,\" he said. \"This time it's foolproof.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch28",
+  "number": 28,
+  "title": "Eighteen Months in the Book"
+}

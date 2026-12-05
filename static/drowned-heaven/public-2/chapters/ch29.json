@@ -1,0 +1,431 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao gets a grip on a copper kettle just as Mantou begins to swallow the spout.",
+      "assetId": "e898d355cbeca8123be3d322e57011facac2fb6c27671e92b649bbeac12f7bbc",
+      "id": "ch29-image-a5395fb4a66002ab",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch29-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch29-prose-a32245e03e47d6c8",
+      "markdown": "The starter struck the drum with a bronze ladle. From the Hall's ledge, six fish jumped clean out of a bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-199b984d11467dbf",
+      "markdown": "Bao put one foot on Mantou and waited for the man to bring the ladle down again. The first stroke was for the rules. At the second they could go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-53c0fc1ebe243a9d",
+      "markdown": "\"Eight crews,\" said the starter. \"Seven places in the Lanes. A false weight costs a crew its place. You have from sunrise to the evening drum. If it's on the scales when the drum goes, it counts. Everything weighed gets a seal. Nine parts in ten to Red Coral, for the moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-5a3806df3ad96a02",
+      "markdown": "The man put a piece of iron in the pan to show that the scales worked. The pan went down. Two of the disciples nearest Bao leaned across to see how much the example weighed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-a878d591e04a1fa4",
+      "markdown": "Bao was looking up. Directly above the peak lay the Red Shallows, all gold-green light and a part of town once full of gardens, with nothing left growing but the roofs. Drowned garden halls drifted like leaves until they pulled against the bits of wall that still held them. The nearest one had a green tiled roof and no walls at all. Past it, at three hundred zhang, the kelp formed a thick wall. A bright thread of water ran along the bottom of that wall and came down the peak to the ledge. He could get a net home along it if he had anything left to put in the net.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-56022183a3d75cd3-2",
+      "markdown": "\"Let's beat five,\" he told Mantou. A white diver was taking a tool with a pearl handle off his shoulder nearby. \"That's enough to make a good morning.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-5cd33071bcb28aba",
+      "markdown": "Mantou opened its mouth. There was a piece of hull paint on the roof of it, potato green. Bao took it off before the second stroke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-7da5a12bd2fd999e",
+      "markdown": "All eight went up. Red armour flashing in pairs. Pearl Vault white hoods in an even line. Bellsong silver, a note at every stroke, like a tray of cups carried too fast down a stair. And Bao, with the white lamp of his helmet's reflection bobbing in front of him and Mantou's long ribbon beating his ankles.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-ea3c7ad235f4d53d",
+      "markdown": "The first garden hall had a doorknob with the shape of a peach cut all round it. Bao got his thumb under the band and looked for the small part of the wood that would have to go with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-971dac81f53da63d-2",
+      "markdown": "Behind him there was a high chime. He kicked up through the door frame. Mantou had dug out a whole set of dishes in the stone hollow where the one giving the dinner would have sat. The plates stood on one edge and the cups on the next. A copper kettle rose above them, still in the shape its maker had given it. It must have had the peach pattern once too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-1a79329d70c88a87",
+      "markdown": "The kettle's spout disappeared.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-b245d2b21cffc686",
+      "markdown": "Bao took hold of the handle. Mantou went on sucking, and his sleeve went halfway in with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-764a777634eb740f",
+      "markdown": "\"Found,\" said Bao. \"Door parts, one. Dishes, twelve.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-43178febab9b865f",
+      "markdown": "The plain end of the kettle's handle broke off in his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-e206c802e43b8d47",
+      "markdown": "\"Found and swallowed, one,\" said Bao. \"I'll set a price after I've had a look.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-ace798cb78aab1c7",
+      "markdown": "He went for the plates. The bun got its head round his back and had a bowl. He strung the plates in the net and checked behind him for the cups. There had been four. He could see the rim of the last one going up out of the bowl of the net.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-e39fa3100f8d46f4",
+      "markdown": "\"Found and swallowed, six.\" Bao put a thumb against the doorknob in his belt. \"Found, seven worth keeping.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-f2aac5dda82478f1",
+      "markdown": "Mantou nudged his hip. The doorknob bounced.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-c09b5d3c2befa1f3",
+      "markdown": "By the next garden hall the second column was ahead. At the kelp wall they found two thin bronze picture frames. One went straight down Mantou's throat and the other went around its head and ripped a hole in the pocket of the net. Bao pulled it off. Somebody's shadow fell across the green tiles. Xiaoqing came by. She had a coil of salvage wire over one shoulder. She swam with one hand and kept her sword out of the weeds with the other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-7836f80cde52ecf9",
+      "markdown": "\"Duel me, pot boy,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-247c340231054eca",
+      "markdown": "\"Could you hold its mouth?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-2f1a3de3fb7cb616",
+      "markdown": "\"Put it in a *net*, pot boy,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-af990a32a4b5b048",
+      "markdown": "She went on, grabbing a little bronze dragon out of its path. Bao looked at the net bag. He looked at Mantou. Its lips were already closing in for the other frame.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-20c105c71f9c0b73",
+      "markdown": "He kept the big net to pull their finds in. He shook the hooks out of his little net bag and put the bag over Mantou's nose. He drew the mouth shut behind its cheeks. The bun stared back at him over the knot, looking hurt. He tied one end of the salvage sling to the ribbon, with enough loose line that it wouldn't pull the long ribbon off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-862351d2b0111fba",
+      "markdown": "The bun found another cup less than ten strokes away. It brought the net down on the cup and waited for Bao to take it through a hole in the net. He gave it a pat. It looked sadly at the back of his hand.",
+      "type": "prose"
+    },
+    {
+      "alt": "Sunlit water full of drifting garden roofs, a jade-green whale calf with a net drawn round its snout and bronze in a sling off its purple streamer, and a helmeted boy making tally marks in soot on his palm.",
+      "assetId": "4ab413dd4dd6aaaaa4dea634e2dcc371a1ea4b52bd4c487f8fd2426ab779a27f",
+      "id": "ch29-image-6bbb627efa2a406c",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch29-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch29-prose-8e4d18b2237956f1",
+      "markdown": "\"When We led the Celestial Legions,\" said the Emperor, \"the men who kept the pay chests went to the Lesser Treasury of the Outer Gardens to be alone. They could take no money or friends inside.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-d9ae7407aec35fcc",
+      "markdown": "\"Near here, Majesty?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-267969dcbfbbadb3",
+      "markdown": "\"The northern edge of the gardens,\" said the Emperor. \"A green doorway and a screen of carved willows.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-fb3a93820148ab98-2",
+      "markdown": "Bao looked up. There were only two green doorways close against the kelp, and at the second he could see a branch that might have belonged to a carved willow. Beyond the doorway was a narrow hall with a row of private stalls and holes in the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-5d658330b1b2738e",
+      "markdown": "In each stall sat a round bronze seat with a hole down the middle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-4bda0073265bbe14",
+      "markdown": "The silver sleeves had already been past. A handprint and a heel mark showed in the soft growth at the bottom of the doorway. Somebody had swum in just far enough to see what the place was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-de39e80417f61e7d",
+      "markdown": "Bao put a hand under the edge of one seat. Solid bronze. He took out the pry-bar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-25397dbc6beeb36a",
+      "markdown": "\"Majesty,\" said Bao. \"Your pay chests.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-d5e73e7ee6e4b45e",
+      "markdown": "\"We kept perfect order in the gardens at all times,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-25950ef377d30722",
+      "markdown": "Eleven stalls. He took eleven seats. The second column stayed where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch29-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch29-prose-db414b88cdc81bfe",
+      "markdown": "He had just drawn the sling in against the kelp when he saw the first white line of a sword-squid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-12a0f016636b776d",
+      "markdown": "Its thin arms lay folded down the length of its body. There was one black eye between the tips, and as that eye passed the carved willow the tips opened like big scissors. A plate came in half. Bao pulled on the sling and got back a strip of line, cut clean at the end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-c2b041d0e033e2dc",
+      "markdown": "The seats sank up. Beyond the kelp wall the net would go on sinking until it reached a ceiling he couldn't see, if it reached one at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-3dca49a7df7cb558",
+      "markdown": "Bao was between the wall and the green doorway. To come home he had to go down past the roof and out into the pale run of water to the ledge. There were white hoods a hundred paces away along the wall. He could count six. With that many eyes on him he ought to let a few things go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-4c2c133475597a61",
+      "markdown": "The squid crossed the doorway. It went after the bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-1a1e4afbee412c53",
+      "markdown": "Bao moved. He drove one foot against the door frame and went up through the weeds hard enough to draw two straight lines with his forearms. One breath to get above the sling. One to pass the loose end through a bronze seat. On the third he pulled the knot down, took the cut line by the end, and set both feet on the nearest thick stalk of kelp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-96c64664cdec19b7",
+      "markdown": "The squid's eye turned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-8809d2d5cdc8a676",
+      "markdown": "On the fourth breath he shoved. The kelp snapped back and the line took him, the sling, and everything in it down below the green roof. There was a short click as the squid closed on a tile. The tile came past his ear in two pieces.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-76de3af88ce8a40c",
+      "markdown": "A white hood at the far end of the wall had stopped. It tilted. Behind it, out along the rock, Pei stood with one hand on a new hook-spear. He turned his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-ec12215e8452d3ba",
+      "markdown": "Bao let the sling pull him crooked for the rest of the way down. He had to slow down to make it look good. A thin patch of gold still shone on his knuckles where the soot had come off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-4c0a16d9073bf49b",
+      "markdown": "Below the roof Mantou put its head through the sling. It caught a loop of line round the net on its nose and pulled the sling into the long light down the peak. Bao got both hands on the long ribbon. They came through the Tideline together with the last three seats still knocking against Bao's ankles.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch29-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch29-prose-5603f0aa0ca9b0df-2",
+      "markdown": "The Hall had set a wide ledge under a red awning. Past the scales a line of crews in red, silver and white went round the edge of the peak. Their nets hung in the Slack above their heads. An old diver in a shiny painted coat with a sleeve pinned back was lifting the nets down one by one. He gave Bao's a lift and took the weight, then grunted and set it on its good side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-ca710dc58db30a28",
+      "markdown": "\"Old Tong,\" said a clerk. \"Move up. Second Coral crew.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-a6ea0b39e63ecbeb-2",
+      "markdown": "The net in that crew's place held a chest with silver vines worked into the lid. It was a good enough chest to keep a wedding robe in, though a bolt at the corner had been put in with the head sticking out. Mu set it on the scales. The bar went all the way down. The disciples in the line took one step forward.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-9ce95d695eb3096e-2",
+      "markdown": "Mu picked up the chest again and turned it with the corner to the light. A dull grey line showed through the foot. He put his knife in, lifted a folded sheet of lead, and let the corner drop back on the pan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-5f90861be1d8562d",
+      "markdown": "The youngest diver in the crew reached for the bolt with two fingers wrapped in white cloth. The older one beside him put a hand over them. Bao had seen that done at a street game when a boy was about to touch the cup with the stone under it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-4055443b760f3228",
+      "markdown": "\"Lead in the chest,\" said Mu. \"Crew out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-33bdc2ecf6a9449f",
+      "markdown": "Old Tong lifted down the chest. No one came to help him carry it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-34ed38f05a92d9b8",
+      "markdown": "Bao pulled his load to the table as the first shadow of the drumstick came across the scales. A clerk counted the seats, matched the lot to the *Turtle*, and put in eleven strokes. Mu turned the first seat upside down to read the mark left when the metal was poured. He did the same with the next, and the next. At the bottom of each, where it would feel least cold to sit on, he put the correct seal. He held the highest one up to check the stamp in the light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-b9dabc775c3b7254",
+      "markdown": "\"Seventh,\" said the clerk. He turned the eighth slip face down.",
+      "type": "prose"
+    },
+    {
+      "alt": "A tall brass balance under a red awning with eleven round bronze privy seats stacked in one pan, a gaunt inspector holding a seal against the top seat while red-armoured crews queue behind him.",
+      "assetId": "d0e4bf21ca60efbd56945661a3b1d27bec68a7ecdfa0fddd7c6973aa6eecb5f7",
+      "id": "ch29-image-22687611748624c8",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch29-prose-aa5d338df6d87af4-2",
+      "markdown": "Bao thanked the Inspector. The other seven crew slips had either a mark under the weight or a line through them. On the *Turtle*'s slip the weight was whatever eleven toilet seats weighed, and enough. He reached for his own spoon, which he had brought to eat his lunch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-9db8590da8342d75",
+      "markdown": "\"Arms out,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-a595f6e610182e38-2",
+      "markdown": "Bao held them out. Mu searched his coat. He went through eleven pockets. At the collar his hand paused over the fold of Ruan's scarf. He looked under the edge just far enough to see that it covered skin, then let it fall. The pockets Mu had found were all empty. The one his father had sewn so far back held only a bone tag. It took both hands to reach it, even if you knew how.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-20e62564a827e2b4",
+      "markdown": "Mu opened his thin book and wrote one word.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-1785cfc3bc6ac773",
+      "markdown": "*Nothing.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-f7ca2091f072da64",
+      "markdown": "The corner of his mouth moved. It went back before he blew the ink dry.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-82cf4f243fab308f",
+      "markdown": "Old Tong brought back the empty sling and set it on Bao's arm. \"If you want heavy bronze, this isn't where you look.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-332657818458bddb",
+      "markdown": "\"Where do you look?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-e528e597403f6e39",
+      "markdown": "\"Up where the army is,\" said Old Tong. He laughed once and went down the line, lifting a net with his one good hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch29-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch29-prose-b80a3c64fefcfc77",
+      "markdown": "The evening drum went while they were all reaching for their clothes. The ladle struck its rim afterward. The bowl that had lost six fish at first light now had six empty holes on a peg beside it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-9d6bf6fa452562b3-2",
+      "markdown": "Down at the Tally Wall the clerk shook a long jar of slips and turned it upside down. He left the slips for the Inspector to match to the crews. There was a single line under the *Turtle*, for her diver. Wu had got himself a line too, for a match between captains after the draw. He had filled it in before anyone came along who would ask him to prove his realm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-d8c156f474f52f1b",
+      "markdown": "*Wu Gao. Lantern-Heart, by his own word.* He was up against a Red Coral man with a neck like a stone post.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-c33605bb107b6da6",
+      "markdown": "Xiaoqing had a Bellsong fighter with a sword. She read the name aloud twice, saying a different part more strongly each time. She counted seven spare places along her blade for new tally marks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-d1d715796143514e",
+      "markdown": "Bao got up to the board. His neck ached where he had been holding it bent on the fall home.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-faf0e30041294583",
+      "markdown": "*Jin Bao, Pearl-Lung.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-2b633cf2b63f7ffe",
+      "markdown": "Beside that, one clean slip, with lines drawn on it, hanging straight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-755543a961b58c09",
+      "markdown": "*Pei Lingxu, Scale-Skin.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-699a351f7cbb356d-2",
+      "markdown": "Across the yard Pei was looking at his own cuff. His thumb passed along a small fold where the sleeve had been made wider for his wrist a second time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch29-prose-bdd09e4b9ab9f793",
+      "markdown": "Bao put his spoon back in the empty pocket.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch29",
+  "number": 29,
+  "title": "The Weigh-Up"
+}

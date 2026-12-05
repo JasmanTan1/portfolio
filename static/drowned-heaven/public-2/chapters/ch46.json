@@ -1,0 +1,268 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao points Mantou along the motionless bronze ranks, towing the tilted Turtle clear of the red jaw.",
+      "assetId": "6d9ab8d7e0f6827dbd27365ebd372fced949e1db8c1609ce78383b89a30148de",
+      "id": "ch46-image-d57efdb65e695bee",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch46-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch46-prose-25fb596d261e6ab7",
+      "markdown": "Bao cut the junk loose from the Third's standard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-a35659dc34cad079",
+      "markdown": "The bladders pulled down. The ballast net pulled up. The *Turtle* rose back end first and tilted away from the rows of soldiers. Bao ran the free end round the base of Mantou's tail and tied a knot he could undo with one tug. The calf felt the junk's pull and straightened. His father caught the rail with both hands. Hu caught his father by the belt and set him where the side of the hatch would take his weight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-80f6e9974cf93cc5",
+      "markdown": "The mouth opened over the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-c014a16a380ffbcf",
+      "markdown": "Bao got onto Mantou's brow and grabbed the streamer. The pull of the mouth stretched it out from the tail. Xiaoqing scrambled onto its back with her bare stem. Beneath them he could see down through the line and the planks to the faces of men with their jaws tipped up. They had looked like small lamps from the moment he'd found them. Now he could see the backs of their throats.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-1b296d6e740088d9",
+      "markdown": "Mantou pressed its brow into Bao's palm. Its five notes crowded together. *Which way?*",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-40ff197afbe38b51",
+      "markdown": "\"Along the ranks,\" said Bao. \"Follow my hand.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-321003efbe0b8ed8",
+      "markdown": "He held his arm out so Mantou could see. The calf took the line from the III, with the junk behind it. The bare mast slid clear of the jaw. Bao could see the lower lip from one end to the other, only because it was against the red. It was a rim and after the rim there was dark. The soldiers' cloaks leaned toward it without their owners moving. The water leaned. Bao held himself steady. The pull picked up every hair on his bare arm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-231c615627d91b97",
+      "markdown": "They came to the Fourth's standing pole. It stood straight in its hole, with the bronze sign at the top. Between it and the next row there was a gap as high as the junk. Bao saw the front of the raft beyond it, with the coral tree across the planks. Grand Elder Hong stood on the tree with two hands on his bright red board. He saw the red come along the row of soldiers and put the board down. He raised both arms, palms out, the way an elder welcomes a student who kneels after a long march.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-2d61a9894d8f8169",
+      "markdown": "The calf went past right under him. Coral Wrath came past the raft so close that the red lamps tipped far out to either side. Its eye slid straight over the Grand Elder's face. Hong lowered both arms. In the red light he turned his palms up and looked at them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-6392d5d3af059c9f",
+      "markdown": "The calf beat its tail once, hard. Bao could see the snow bend up ahead. They were coming to the first Bite.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-9245e8c23cf1d432",
+      "markdown": "\"Into it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-39a189d3e12cbfd0",
+      "markdown": "Mantou went into the clear water. Bao pressed a foot hard against the calf's brow and looked back. The white scar dipped. At the edge of the still water the great red head slowed for one breath, the way moons slowed and went around Amberfall. The curve it had made before was still there in the water. Bao saw the upper rim of the mouth come level with one of the raised lines he'd measured with his body. It fitted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-e8300c9c155fc20f",
+      "markdown": "He put his heel down. Mantou swung up the inside of the curve and out again, facing back the way they'd come. The junk followed too slowly and slid tail-first between two raised lines. Bao undid the knot with a yard of rope to spare. The boat came free. Hu put a hand out to the first bronze shoulder to keep the boat from hitting the others. The bladders swung all the way round. The old man let them swing. The boat settled down along the rank where the head of the Third had stood watching.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-242364a660ce337d",
+      "markdown": "Hu threw a loop over the standard to stop the junk climbing again. The loop slipped along the bronze until it caught on the fork at the end. Bao could see the boat rope pull tight over Wei's shoulder. The mast turned away from the mouth, as if the old man had tied up the boat in the harbour on a wet afternoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-64d6519cdba1c4af",
+      "markdown": "The red eye had come through the edge of the Bite.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-e0d24428df4c74d0",
+      "markdown": "Bao looked at the standard. Its loose end was going up and down, not much farther in either direction than the width of a hand. He told the bun to go to it. He had taken his hand out of the streamer and could feel the little ends of wool sticking to his palm. They would not have a breath to spend a second time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-e3ad3e223716cee9",
+      "markdown": "\"The Third, Majesty,\" said Bao. \"They're right here.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch46-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch46-prose-38d98edb22332404",
+      "markdown": "The Emperor was at his shoulder before the calf stopped. Snow fell through the crown with its ten steps. He stood blue-white, with both his hands open. Bao felt the beginning of him in his teeth and then the rest of him ran out through the bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-8f60f4895361641c",
+      "markdown": "\"LEGION,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-fd893bbe28595526",
+      "markdown": "The first light turned. Wei's broken nose had been pointing up into the red. It came level. One after another on either side of him the faces followed. Ten thousand heads moved above ten thousand collars of bronze. They turned past Bao and the crooked crown, to the man standing beside him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-adcd6672f7012066",
+      "markdown": "\"You held,\" said the Emperor. His beard streamed back across one shoulder and did not turn him. \"We said hold, and We went down after—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-4d910bc56ecf84c1",
+      "markdown": "He closed his fingers, then opened them again. The jaw was coming down over the standard.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-7053dbf4b572fad9",
+      "markdown": "\"You *held*,\" said the Emperor. \"ONE MORE.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-a2e8a763317a340f",
+      "markdown": "The glass sang. Bao thought of a long thin strip of bronze under a file, one end held still while the other sang on its own. Out from the bottom of the old crack ran a whole web of lines. It crossed the lower right quarter of the glass and met the rim. At the rim the main crack forked. One branch ran along the brass rim. The other pointed straight at the empty hole for the metal pin. A finger's width of clear glass still lay between.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-2b06a9c695217f54",
+      "markdown": "In the same breath the Emperor's blue-and-gold robes streamed out into water to his waist. He didn't look down. Bao rested his thumb gently on the bronze where the lines met. He thought one more Edict like this would break off the whole side of the glass.",
+      "type": "prose"
+    },
+    {
+      "alt": "Beside a fallen bronze standard, a blue-white emperor with water for robes below the waist holds both hands open as a field of gold-lit soldiers turns toward him",
+      "assetId": "c5ec046f1110cb331f36196201f1effc7086d7631bcf1948a3b2f938213952cd",
+      "id": "ch46-image-a7afb4d08d2c92e5",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch46-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch46-prose-77f56594c6f4220c",
+      "markdown": "Wei took a step.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-9055e9caf6dbc53b",
+      "markdown": "He planted his foot on nothing. His sword came down level with his broken nose. Light ran along the short straight edge of it, and his mouth opened wider. The man on his right came with him. Then the man after that. Bao felt the first three notes meet as the boots went past. Every man past the fourth added his note to the ones before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-0fd53a86da318d34",
+      "markdown": "They came on both sides of the junk. A sword passed so close to the rail that a point of gold stayed there on the wood after it was gone. Bao could see a boy with freckles, with his mouth wide enough to show how young he was. He saw the woman with many bronze scales on one side of her cloak and only a few on the other. She bent forward and the cloak flew. It had been waiting to do that since the Sinking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-58e350cc2b7c5990",
+      "markdown": "At the fallen pole another soldier stopped long enough to take hold of the end. He had been at the back of the rank when Bao came through, one arm bare from the elbow down. The bottom of the pole was stuck tight in the rock. He put both hands on it and pulled. Bronze bent a little. Bao felt the pull where the man felt it, in the knuckles first. The soldier let it go. A man behind him reached out a hand and the two went up shoulder to shoulder. They left a clean print of each of four fingers in the snow on the standard. Bao could see the white coming down in the prints before he could see where the two men had gone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-9dda0c519c6ea346",
+      "markdown": "Ten thousand notes rang together. Bao had never seen so many people go anywhere at once. For a breath it felt as if he were the one who had stopped. The junk and the standard and the calf hung in the middle of it. Bronze and gold passed upward like a tide in deep water. He couldn't hear a boot or a voice with his ears.",
+      "type": "prose"
+    },
+    {
+      "alt": "A river of bronze soldiers and gold face-lights charges past a tiny junk and a radiant whale calf, straight up into the vast red rim of an open mouth",
+      "assetId": "8f7458ce6c9e06f73951c8b54ce5a67c82c8151040571c5ee5413cf9239d66b0",
+      "id": "ch46-image-f79dd94700b977f0",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch46-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch46-prose-a6b922f81d61b02d",
+      "markdown": "The Emperor's fingers trembled. In the helmet glass Bao saw a shape like a whole island go by upside down, with roots reaching through the water beneath it. Lan was looking through it, eyes wide and very dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-3bad4259361275ea",
+      "markdown": "\"We watched from the east terrace,\" said the Emperor. \"The islands went under one after another. Their backs were between the roots. We had...\" The fingers moved again. \"There was something in Our hand. We do not—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-1b82a0e0bdcfb5b5",
+      "markdown": "Bao put his hand on the little crown and bent forward. He could see the Fourth over the top of the standard. They still had their swords raised and their cloaks straight up. The man nearest the pole hadn't so much as moved an eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-9a6fdecfbb61ce05",
+      "markdown": "\"We said the Third,\" said the Emperor. \"The Fourth were always slow.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-fb782a7b394d5d8b",
+      "markdown": "Bao glanced once at the Fourth's boots. They hadn't moved. Then Wei hit the lower jaw. His sword slid up the red skin without leaving a mark. He put his feet on one lip and the flat of the sword against the other. The row behind him did the same. Some soldiers left gaps at their shoulders so others could come up between them. The jaw caught a whole row of them at once. They were like a net full of sparks pushed into the mouth of a furnace. The net bent. It held.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-6ad2a866fffc3ae8",
+      "markdown": "Mantou's note sharpened. Bao looked down. Under the red and gold, at the side of the calf away from the junk, a barge had come up between two rows. Its red captain planted a foot on the calf and held a branch of living coral across Xiaoqing's path. His armoured glove had the same mark as hers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-13eea28d3756ac83",
+      "markdown": "The red captain put out his free hand. His note grew rough as it rose. *Come home.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-25db2d8e9183d754",
+      "markdown": "Xiaoqing had both feet on the white back. Her hair rose straight up from her head, with the braid curved behind. She let the captain bring the branch low for her wrist and turned the stem above it. The ends touched once. Then he got the heavier blade under hers. For the second crossing she drew back with the weight of it, and he had to go a step farther to stay on his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-d665f238693d5454",
+      "markdown": "The third time she gave him the turn he'd reached for, and stepped out of it. The branch kept going. She put a bare elbow beside his ribs, and the captain went over the side with his free hand still out. He caught the red barge's rail. Xiaoqing laid her own blade flat on the calf's back and went on watching the mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-4195a7ea806436c5",
+      "markdown": "A strip of green moved behind the gold. Light poured out through the wound in Jade Lantern's side in long thin green folds that fell down like breath from a pot. She had got her head away. She turned it back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-d49100c657dfed52",
+      "markdown": "Bao felt her note catch. It would have been easy for her to keep going the way she'd been headed. He could see the open water behind her and two of her barges waiting out of reach of the jaw. She passed the last line of bronze. She took the place the little calf would have been in, with her great brow against the red.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-0fbda4190b180614",
+      "markdown": "The mouth closed a little farther. A face went out. Wei was still there with his broken nose and one shoulder against the dark. The faces next to him disappeared two at a time. Behind them now there was a rim of green inside the rim of red. Bao put both hands on the calf. He could feel the start of a motion he would have to stop or it would go after her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-27cf1ee939c3c9e3",
+      "markdown": "From below him the *Turtle* rocked the wrong way. The upper rail dipped. Bao looked past the mast and caught a white flutter already a boat's length from the planks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch46-prose-f27fbc5c472c487a",
+      "markdown": "The Captain was barefoot. He had the nightshirt on and a boathook out in front of him, and he was going up.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch46",
+  "number": 46,
+  "title": "The Third Celestial Legion"
+}

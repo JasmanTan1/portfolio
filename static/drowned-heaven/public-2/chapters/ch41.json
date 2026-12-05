@@ -1,0 +1,372 @@
+{
+  "blocks": [
+    {
+      "alt": "Jin Heng sets three peach stones upright on the rail, and Bao catches the nearest before it can drift up.",
+      "assetId": "832235e39b7cb35431c7864dc06198db19227af9a1cd05567ed3f1cd67c28b33",
+      "id": "ch41-image-392e015f9a552cdd",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch41-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch41-prose-a47c39e8c2890d49",
+      "markdown": "Jin Heng set three peach stones on the rail, with the long ends pointing up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-11635405f46dfed2",
+      "markdown": "Bao caught the first before the sea could take it. The rail was warm within the lee, but his father had put it at the edge, where the light thinned to white threads. Beyond it the men of the Third stood in their rows. Halfway down a row, about the place where the peach stone would have gone, there was a stretch of dark helmets.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-c015064b02ed0dbb",
+      "markdown": "\"Three times,\" said Jin Heng. He took the stone from Bao and put it back, this time in a knot in the wood. \"First I thought it was the same evening. The snow got higher. It would be on my elbow, then it would be covering the button. I'd think I'd blinked.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-88153fe8fea51e85",
+      "markdown": "\"How long did it feel?\" Xiaoqing asked. Her sword lay across the foot of the rail, the largest branch holding her down by one knee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-d2aa4244bf5efe1d",
+      "markdown": "\"An evening,\" said Jin Heng. \"A long one. Sometimes I'd see a flake go all the way down past the banner. Then I'd look out again, and a man across from me would have a white cap where there hadn't been one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-3025ca7fafa461a7",
+      "markdown": "Bao turned the belt-plate over. On its back his father had scratched six winter knots. He put his thumb over the last one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-0094b8709ad1a3e8",
+      "markdown": "Jin Heng pointed at the first stone. Far above the snow there was nothing to see. His finger stayed pointed for so long that Bao found himself looking up too, at the cold place where the gold light in the helmets faded away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-26201643984c49d5",
+      "markdown": "\"White one first,\" said Jin Heng. \"A long way off. It looked down. I thought it was waiting for the snow to stop.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-f03bd63854252d2c",
+      "markdown": "His hand moved on to the next stone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-9f57ca2a4d094a2a",
+      "markdown": "\"The red came twice,\" said Jin Heng. \"First time it went along that row. Its mouth was open just a bit, like a goat along a hedge.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-e4cbc0019dacd7e7",
+      "markdown": "Bao looked down the line. He knew that motion. All the goats at the foot of Dripstone Peak went up a lane with their heads crooked, picking the soft tips through the fence. They left the sticks. A boy could come back down the same lane and see exactly how far the goat had got.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-4323c38aa4250345",
+      "markdown": "There was an armoured man at the edge of the dark stretch with a light behind the front of his helmet. The man beside him had a helmet front just like it, the two cloud catches still shut and his hand still on the grip of his sword. There was no light at all under that one. The dark carried on for another two dozen men.",
+      "type": "prose"
+    },
+    {
+      "alt": "Through frozen ranks, a vast rose-red shape passes with its mouth slightly open, leaving a line of dark helmets among the steady gold lights",
+      "assetId": "924f653058a52c68167204eae8fff507b35a9717cbed08e2f654ec7254b2107b",
+      "id": "ch41-image-6b697cb86efff504",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch41-prose-d61973ad681979ff",
+      "markdown": "\"What happened to the soldiers?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-b08a7d207760df39",
+      "markdown": "\"Stood there,\" said Jin Heng. \"I watched till I could see the edge of a shield again. All still there. You could have counted them by the shields.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-d3c5cf17573512e1",
+      "markdown": "Bao moved his hand to the third stone. His father put it a little further away, where the rail came up to meet the mast and a man would have to go round to touch it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-4567749fc9a41832",
+      "markdown": "\"Thought I was dreaming it,\" said Jin Heng. \"You don't dream the same goat twice.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-343465dc18b88847",
+      "markdown": "The Emperor was at Bao's shoulder. He had taken his hand off the place where the handle should have been. Bao could see each empty finger through the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-aee408138787bc93",
+      "markdown": "\"They eat Us,\" said the Emperor. \"They always have. A star goes out when a moon takes its light, boy. Every one We have named to you is on a table.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-82c7b2a6922d96ff",
+      "markdown": "Bao tried to think of the names in order. There had been a kitchen boy with bad knees, and a Sister Bai, and the immortals who'd gone into a pot in the Marches. They had got some back. He had never found a way to make the sum come out as if the fifty still missing might turn up somewhere else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-efee07a98c547ce5",
+      "markdown": "\"Fen said a moon must have light,\" Bao said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-46fd9c97e2bb2b16",
+      "markdown": "\"The abbot was the only honest man among them,\" said the Emperor. \"He said so out loud.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-58b9c22313fba6d4",
+      "markdown": "Bao told the others what the Emperor had said. Wu kept his fingers on the first peach stone until Bao was finished. Then he turned it on its side in the knot in the rail, with the blunt end facing out. He didn't ask which table.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch41-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch41-prose-959622fe609c3c00",
+      "markdown": "Three rows away from the banner another man sat cross-legged on a split shield. He was so small and so thickly snowed over that Bao took him for one of the piles that grew on the stumps of soldiers' arms. A hat with two long flaps stuck up out of it. One flap had been sewn up with green wool. The other was the colour of an old onion.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-63650bd93ac5cbf4",
+      "markdown": "Wu saw the hat and went pale.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-7f074ecadf797aa2",
+      "markdown": "\"Little Scoop,\" said Wu, \"let's go the other side of the next row. There's a lot more room.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-aad12a63d36ce954",
+      "markdown": "They had Mantou alongside the junk, taking it slowly between the rows so Old Hu could look at a bladder line. Wu put both hands on the streamer and tried to pull it to the far side of the deck. Mantou turned in a wide curve, took its light straight over the hat, and tucked its nose down to look.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-5e4b809d3afeb99a",
+      "markdown": "The snow under the hat shook. A drop of water left the very end of the onion-coloured flap, straightened out, and fell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-234c27c81e69a720",
+      "markdown": "\"WU GAO!\" said the man under it. His eyes weren't open yet. \"Forty glints.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-810f5c159884cecf",
+      "markdown": "Wu set his feet wide on the deck. He put his hand to the belt where the six tokens hung. He picked the one at the back and held it out over the rail. It was a thin piece of jade with a hole too small for a proper cord.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-3469f189aeae6aa2",
+      "markdown": "\"Now, Old Peng,\" said Wu, \"that was in the year four thousand nine hundred and sixty-two. We should talk about what we agreed on.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-360094e26a8f6859",
+      "markdown": "Peng's eyes came open. He took the token and bit it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-65b8104009e15692",
+      "markdown": "\"It was fish,\" said Peng. He looked down at it. \"Good fish, too.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-747238350dc58f5f",
+      "markdown": "Bao went out on a line and brought him in. Up close the green stitches in his hat had faded almost to white except where the threads crossed. Old Peng of Ladder Town had put that hat on to go and buy a knife in the Slack in the year Bao was born. The knife seller had told Bao once that Peng still had the best stone for sharpening blades in the harbour and nobody knew where he'd put it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-5a75866e791ebca1",
+      "markdown": "\"For the token,\" said Peng, settling onto a jar, \"I'll wait for my money until we find someone who'll take it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-088bfa50f80f1c7a",
+      "markdown": "Wu had reached for the slate in his pocket. He stopped and looked at Peng's teeth again. He took a scrap of paper from behind the slate, wrote forty glints on it and pressed his chalky thumb below the number. Peng tucked the paper in one hat flap and handed back the token, now marked at the edge. Wu threaded it among the other five and moved his belt so the marks faced in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-6b71b725cc758e3a",
+      "markdown": "On the other side of the deck Jin Heng had begun rolling the peach stones down into his net. Old Hu came and stood over him. They looked at each other a while. Bao knew about a winch and a stretched rope at Amberfall. He moved the net out of the way in case the two of them wanted room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-5c61c54c3c1e4e92",
+      "markdown": "Hu held his hand out flat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-ea387ccfb010a8d7",
+      "markdown": "Jin Heng took a pipe out from inside the shirt Bao had mended at the elbow. The bowl was clay and he had stuffed it with a ball of fluff to keep the water out. He pulled the fluff free, picked one last hair out of the stem, and put the pipe into the waiting hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-b01032dfac9c31a8",
+      "markdown": "Hu looked it over. He put it inside his vest beside the pipe he usually carried between his teeth, nodded once, and went back to the winch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-743b88d414b35ca7",
+      "markdown": "\"You borrowed his *pipe*?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-76e99c30ac290ddc",
+      "markdown": "Jin Heng lifted one shoulder. Then he found a bit of fluff he'd missed and put that back inside his shirt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-8f2c1d2c46165d0c",
+      "markdown": "In the evening Wu got a roll of paper from inside the hatch. At the top of it were Bao's fine and the deal to share the helmet. He could see the bill for the fancy cloth on his left hand, written close to the one for the crown, and the price of the borrowed sandal under the crane. The hat was down for six starlit pebbles in letters twice as big as the rest. At the bottom Wu had set down eleven years of bunk, with the last two letters leaning out past the edge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-9ed6aaf4bef9be5a",
+      "markdown": "Jin Heng read it from the beginning. He took a quarter of the night. Wu stayed beside him with his slate on his knees, rubbing his chalk flat on one side and then turning it to rub the other. Bao had time to go below, turn the crane so the wing wouldn't stick in the hatch, and bring up a cup of tea for each of them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-15d46f3b9cd2c224",
+      "markdown": "\"The sandal costs too much,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-f83a32c384255035",
+      "markdown": "Wu took back the roll. He wetted the corner of the chalk and drew half the price through. Jin Heng leaned over and showed him the place where Bao's bunk had been priced with a whole quilt. The two of them set to work on a new price and sent Bao back for a third cup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch41-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch41-prose-e7bb8251540d13d5",
+      "markdown": "A lamp rose above the rim of Bao's cup. Another came up beside it. They showed red through the snow. One blinked twice, and three lamps farther away went out and came on in the same order. Bao set the cup down very carefully so there would be no question of where to put his hand when he wanted it again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-64ec0f4309dc9633",
+      "markdown": "The barges took their places outside the Field. He counted a dozen. A raft hung above the junk, just inside the ring of lamps. It was made from coral branches tied together. Grand Elder Hong Zhenhai stood at one end. He wasn't holding what was left of his sword any more. The tangled top of the tree lay sideways under his feet. It made a perch for two red lamps and a square of board.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-e2c65bd684e461be",
+      "markdown": "He held it up. The words were black.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-30e3ae13dfc6dde8",
+      "markdown": "THE CHAMPION.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-9ff957fd20a7e4ab",
+      "markdown": "Below that, in bigger letters, THE DARK NOON.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-6c755e864b54c8e3",
+      "markdown": "Xiaoqing's armoured glove went round the rail. Bao had seen that grip on the Glory Stair. The thumb moved a little first, so there would be room for the rest of the fist. She let go. She sat down on one of the buckets and drew the sword across her knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-aa04539cc7edcffe",
+      "markdown": "There was a branch near the guard with three little buds on it. She put a hand on the branch and pushed down. It broke across her knee. The broken end was white for a breath before the colour came back into it. She tossed it over. It sank up, turning slowly past Hong's raft.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-4028b2140bf30c94",
+      "markdown": "Another followed it. Then two at once. She worked from the handle out. Bao had seen how far she had to bend just to get the sword through the junk's hatch. The part she'd had to bend for went up past the first red lamp. A hundred little bits broke off it and rose between the lamps like sparks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-f37ecb8339d746a3",
+      "markdown": "What she was left with could go through a ring at the end of a line. She ran her thumb over the old cuts on the handle. Then she lifted the sword, and the tip came up as quickly as her hand did.",
+      "type": "prose"
+    },
+    {
+      "alt": "A red-braided duellist with one coral gauntlet tests a bare red sword stem as its snapped branches sink up between the lights of a waiting fleet",
+      "assetId": "92a4f1525f6736e1519cbad66c2eb1626d3d41454251ce7b79bee22e50200fa3",
+      "id": "ch41-image-c05e04b89cb47714",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch41-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch41-prose-bb7ac174de50a1b7",
+      "markdown": "Xiaoqing gave the little gasp Bao had missed since the Stair. Then the whole laugh came out like a kettle coming to the boil. She stood in the middle of the talking room with the sword level, pointed out beyond the rail. Her feet slipped half a pace before she got them under her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-73313d5578e54321",
+      "markdown": "\"DUEL ME,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-6627ccdba1418626",
+      "markdown": "Hong held the board higher. A branch no thicker than the handle of a spoon floated across the bottom line. He shook the board once, to shake it off. The branch carried on up at exactly the same speed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-22144ef8fbeef259",
+      "markdown": "Wu came to stand beside Xiaoqing. He bent his toes on the deck, settled his belt, and folded his arms. Old Peng had fallen asleep against the jar with the hat flaps hanging down, one in his tea.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch41-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch41-prose-9cd52b855c93d90d",
+      "markdown": "The lamps didn't close. When the snow thickened, a barge shifted to bring its neighbour back in sight, and the gap it left closed again. They took their places as if they meant to be there long enough to need a watch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-38988eac1c0634df",
+      "markdown": "Bao brought the cup he'd left on the rail to his father. Jin Heng took it in both hands. The end of the scarf brushed Bao's lower lip while he watched him. The old man didn't drink. His eye went from one lamp to the next, on around the ring, measuring the same gap that Bao had measured.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-51b78ce25fbd0460",
+      "markdown": "\"They won't come in among these,\" said Jin Heng. \"Nobody does.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-f26c07d502d1c035",
+      "markdown": "Bao could see the nearest plank of the raft through the snow. A red bead on a string hung from it. The string was long enough to trail inside the first row. Hong pulled it clear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch41-prose-e5486fedc797956d",
+      "markdown": "\"Whatever they're waiting for,\" said Jin Heng, and he lifted his eyes past the lamps, \"it's coming here. It always comes here.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch41",
+  "number": 41,
+  "title": "What the Goat Ate"
+}

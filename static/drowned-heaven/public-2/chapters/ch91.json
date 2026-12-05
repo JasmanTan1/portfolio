@@ -1,0 +1,402 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao eyes the children’s stone slide just as a little bronze tallyman opens the side door for him.",
+      "assetId": "1b950a7952673247bb8ae7f6a84cd8ce13b6881f24f2345357155e12d1d53ae1",
+      "id": "ch91-image-f72014176d894a08",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch91-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch91-prose-b6cff8e713780e53",
+      "markdown": "Bao slipped along the side of the Hall of Ten Tides and found that somebody had shut the little door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-b85c8406782dd596",
+      "markdown": "He had come in past washing strung from one jade balcony to the next. Outside that door forty children were taking turns to slide on a sloping stretch of stone. The Emperor had said that a boy could once have had his hands smacked for sliding there. They could come down six at a time now. Bao had planned to join the seventh group and come by the hall again when everybody had gone home.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-0055b1a5eb9fa607",
+      "markdown": "The latch lifted. A tallyman leaned in, swept a child's broomstick out of the way of the door, and bowed to Bao. He opened it all the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-5c6dd9d4b5f5d219",
+      "markdown": "\"THE RIDER MAY COME FORWARD,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-214969c6764c9196",
+      "markdown": "Nine thousand faces turned from the jade pillars and the steps and the doors, all at different speeds. The children arrived round the side of the tallyman a few at a time. Bao looked past them to the latch. A warden had his hand on it now.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-2a5d74983faf18e3",
+      "markdown": "Sunlight reached the throne from a high window. On the throne Wu sat with his feet tucked up and no hat. A little table had been set beside him with a covered pot on it. There were three folds in his purple jacket where he had been sleeping in it, and a little chalk streak at one elbow. Bao had won six jade tokens from him at pebbles the night before. They had had to play on the rough side of the rock, because the Emperor's seat had no level place to put the board down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-6751bb41ae8c68b5",
+      "markdown": "At the long table the Chamberlain rose. It had brought other pieces of bronze up from the old Register. The newest piece lay bare in front of it. Beside its right hand was a pile of papers that had been drying since the first morning of Heaven's righting. Nine days had been enough to colour the top sheet like a dry leaf. Below it the ones that had gone down first were still wet enough to stick at the corners.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-9678ce5f15af3de2",
+      "markdown": "The Chamberlain set its metal pen on the first line. \"THE LATE EMPEROR LAID IT DOWN TO WHOEVER RAISED IT.\" The metal pen slid to the next line. \"THE DROWNED HEAVEN SALVAGE COMPANY RAISED IT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-5e115dd306678c11",
+      "markdown": "Bowl-Master Ke got one finger up as far as his chin. He put it down without rising. Bao knew he had brought three ways to put the people who owned shares in the book. He could see them sticking out of the fold of the man's sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-683e4ec21041295a",
+      "markdown": "The most important thing on the bronze table was the tide-plate from the top of the mast of the *Turtle*. Bao knew its two bent nails. He had caught one cuff on the upper one on the morning the plate went up. This time the whole company could see which way the plate lay. The Chamberlain turned it so the light fell across the words.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-226e39ec16db23df",
+      "markdown": "\"LICENCE ONE OF THE NEW BOOK. LICENCE HOLDER, WU GAO,\" said the Chamberlain. It turned the bronze over. \"ALL GOODS THIS COMPANY'S BOATS BRING BACK FROM ABOVE THE TIDELINE BELONG BY LAW TO WU GAO, THE LICENCE HOLDER. HE HOLDS THEM FOR THE COMPANY. THE HALL GETS ITS TENTH.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f51d8e7937f71b6b",
+      "markdown": "Mu had written small at the end so that it would all fit without turning a corner. At the Chamberlain's nod he took the plate, read the front and then the back, and stood there a little longer looking at his own hand. The brass tallies came down to his ankles again. A single bare loop for a new one hung under the old row at the hem.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-5c7bc350c32d25d2",
+      "markdown": "\"It is in order,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-cb93cfb5d232e697",
+      "markdown": "Pei bent across the table. He put one finger by the line. Bao had seen him make just that frown once over the plate in harbour, waiting while a diver asked him a question. This time he took his hand away without asking anything himself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f6ee064eba13f5fd",
+      "markdown": "The Chamberlain drew the next sheet of bronze near. Bao heard the edge go down into its slot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-d20421be29e335da",
+      "markdown": "\"AFTER EMPEROR LAN,\" said the Chamberlain, \"NO ONE HAS SPOKEN AGAINST THE NEXT NAME IN THE BOOK. WU GAO, UNKNOWN SOVEREIGN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-e402f63043a31ae4",
+      "markdown": "Wu leaned sideways, the way he did to hear on his good side. One eyebrow lifted. The other did not follow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-6e9cc3adfd838cf2",
+      "markdown": "\"THE THRONE HAS SOMEONE ON IT,\" said the Chamberlain. \"HE HAS BEEN ON IT SINCE THE RIGHTING. NO ONE ELSE HERE CAN STAY ON IT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-dbe3f619310e570b",
+      "markdown": "\"It has a flat place in the middle,\" said Xiaoqing. She set her bare-stem sword by the table. \"Move over, Captain.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-354bb3d059f828e1",
+      "markdown": "The Captain drew up his knees. Xiaoqing looked at the rock from the front and from the side. Then she sat down as if it were the stool by the winch. At the fifth breath she put both hands down on the knobs in the rock. At the tenth she put her feet out in front of her and fell off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-211586d46c20a5c1",
+      "markdown": "Pei held out both hands to help her up. She got there ahead of him and pointed to the seat with her pipe. Pei went down with his knees even and his robe smooth under him. Bao counted twelve breaths. At the twelfth Pei came off on his feet, took one step and sat down hard on the floor. He brought the grey of his robe over both knees with care.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-a25b99cdf0519354",
+      "markdown": "Wu put his heels back where they always went. Pei rubbed one dead foot against the other. Under the lid of Wu’s pot lay nine days’ worth of notes from witnesses. The top one began WHERE HE WAS.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-bac1bdcda5f79e1f",
+      "markdown": "\"DOES ANYONE OBJECT,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-fcc3b3c1708f8490",
+      "markdown": "Bao could see the children look at Auntie Ruan, and Auntie Ruan look at Song Yuelin, who had a hand on her sleeve to stop the bells. At the back an opera singer stood up to see who had got to their feet. Only Bowl-Master Ke rose all the way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-e5066942ca690cee",
+      "markdown": "\"I own a share,\" said Ke. \"I'd rather he was where we can find him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-9174730e08234832",
+      "markdown": "He sat down again with all three papers still in his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-3130889c0a792cdc",
+      "markdown": "The Chamberlain lifted the sheet of bronze. \"DOES WU GAO ACCEPT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-267ce97ec15eef7d",
+      "markdown": "Wu put the lid back on the pot and got a good hold on both arms of the rock.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-afdd0d1799ef1f86",
+      "markdown": "\"I was nowhere near it,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch91-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch91-prose-98574bbe59890f05",
+      "markdown": "The Chamberlain stood where the sun took the bronze off its face and put it all down the sheet. It began to read from the top. The wardens listened without moving. Mu kept a hand round the edge of his book. The Captain's bare toes, tucked in on the stone, had gone very still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-7c5f520f58fb7e04",
+      "markdown": "\"WU GAO, THE SOLVENT,\" said the Chamberlain. \"LANTERN-WARDEN OF THE REACH. THE LICENSED. GRAND PATRON OF THE GULLERY.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-790e84976579f7da",
+      "markdown": "At the other end of the hall, the forty children stood six deep, with their broom laid flat among them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-97f8bfd8d2bb91dc",
+      "markdown": "\"SLAYER OF THE TREE,\" said the Chamberlain. \"HE WHO SHOUTED AT THE MOON. SILENT GENERAL OF THE WHALE ROADS. FIRST TENOR, HONORARY, OF THE DEEP STAGE.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-616a50a47da497c9",
+      "markdown": "Song Yuelin rose with her hands inside her sleeves and bowed to the man on the rock. Nothing rang till she straightened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f5e2a463839f0711",
+      "markdown": "\"ENVOY EXTRAORDINARY OF THE FLOOR,\" said the Chamberlain. \"KEEPER OF THE IMPERIAL SLIPPERS. PRESIDENT-FOR-LIFE OF THE DROWNED HEAVEN SALVAGE COMPANY. ADMIRAL OF THE LANTERN ARMADA.\" It took the bare new bronze and set it ahead of the Register. \"AND FIRST EMPEROR OF RAISED HEAVEN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-78a8419488d5a3a3",
+      "markdown": "A metal pen touched the bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-68efe261553305bb",
+      "markdown": "*Tink.*",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch91-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch91-prose-faaadf58a39aa77a",
+      "markdown": "The Emperor's crown came out in the hands of one warden, with another warden to hold up the long cloth hanging from it. It had ten levels. There was a little set of holes under the bottom level to tie it down. The first warden handed the cloth to the second and looked for a hat. The top of Wu's head was bare.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-218162b74132d3c2",
+      "markdown": "\"Little Scoop,\" said Wu, very low. \"I need a—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-559fa242c78ab8d4",
+      "markdown": "Six jade tokens jingled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-7fc5091ae85a246f",
+      "markdown": "Bao leaned round the side of the throne. He took a bracket out of his coat. It came from where the plate had been at the top of the *Turtle*'s mast. It had about as much tar on it as a good bracket ought to have. It would hold that whole wide crown.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-a5f338edf71e713d",
+      "markdown": "\"A hundred and forty-four glints,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-e00021555dff4cab",
+      "markdown": "\"ROBBERY,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-8d0ede078aaeb98d",
+      "markdown": "\"On the account,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-eeab3b41605f7a1c",
+      "markdown": "He handed up the bracket. The Chamberlain got two fingers into the base of the crown and brought the ten levels down straight on the Captain's head. A tallyman bent over from one side and turned the crown a finger to the left. The tallyman looked along the crown at the crooked join above Bao’s eyes. Then it went back to its place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-aede8752b573a907",
+      "markdown": "When the Captain rose the sun went through the little clouds still showing in his purple jacket. At his waist the hem stood away in rags. A little daylight showed in the last tear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-ff49e7541f91a343",
+      "markdown": "\"We have always known—\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-e748d6ba8e6ef6e5",
+      "markdown": "The Hall of Ten Tides tilted just a little. Outside, one great eyelid came shut. The crown slipped a finger farther left. The Captain lifted a hand to it, stopped with the hand in the air, and brought the hand back down to his side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-dcfbbf06c28678e4",
+      "markdown": "The wardens knelt. The Deep Stage rang out in bells. The children threw the broom.",
+      "type": "prose"
+    },
+    {
+      "alt": "A barefoot man in a short ragged purple jacket with a distinctly crooked ten-tier pearl crown, on a rough rock throne amid kneeling bronze wardens and cheering children and singers",
+      "assetId": "17bbc3b0d7cad2c7b8c7e414c976736446e2b255f52da2309b3fec2df77a5617",
+      "id": "ch91-image-53dbecebb65fd9c1",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch91-prose-b71585d6eacfc69e",
+      "markdown": "Mu stepped onto the raised floor. The case-tallies at his hem made a little clicking noise against the edge of the stone. He laid a map along one arm of the rock with his seal holding it down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-d0e88a025a832945",
+      "markdown": "\"The Hall's tenth, to hold for the Floor,\" said Mu. \"One island in ten.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-c29a5da412ee5d9e",
+      "markdown": "Bao could see the little ink shapes in the spaces between the folds. He recognised three of the shaped bays. The Inspector had put his seal next to each of those and all the other islands that had a harbour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-4724f3aa37a27f28",
+      "markdown": "Wu turned a page. \"What keeps the oyster from carrying these off?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-8a5e3bac828ffd5f",
+      "markdown": "\"The rider,\" said Mu. He set one hand on the paper, where the windows of the harbours lay in the sun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-16ba4c5f921aa748",
+      "markdown": "Wu turned his head farther onto his good ear. \"Is that a SMILE?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-3c27de5924a912ee",
+      "markdown": "Mu looked out at the sea. Where there had been a Mirror over Mu's head, there was black water now. It was dark enough to show what Bao might have looked for in the glass. A little daylight broke on it. By the time the Inspector turned back he had his brush out. Below the last entry in his little book on Wu he wrote *Emperor (stated)*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f1ea03835b5cbb2d",
+      "markdown": "The last of the people came to see the bracket and went on toward the soup. Bao picked up the book Wu had left against the leg of the little table. It opened under his hand at the monkeys and the moon. The edge of the page beside the pond was worn like the thumb hollow on a stool. He closed it and slid it under the front edge of the rock, where the Captain could reach it without getting up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch91-prose-33b09a25915bc780",
+      "markdown": "The First Emperor was allowed down in time for soup. Before the hour was up Bao found him in the Hall of Slippers with a board on his knees and a brush in his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-e952331c79cab6a8",
+      "markdown": "He had used the whole width of the board for *HEAVEN*. Below it, the letters were smaller but there was still plenty of room between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-c55581980cef6b74",
+      "markdown": "*ONE OWNER. VIEWS.*",
+      "type": "prose"
+    },
+    {
+      "alt": "A crooked-crowned man squinting down a wet sale board among rows of slippers, one fresh brush mark on his cuff",
+      "assetId": "7421f0e1e3855cffd642326895ea56ff768f0cc7b036cc553f491e4fa1cc7c7a",
+      "id": "ch91-image-c91795f355a600d1",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch91-prose-9d346928a68faaae",
+      "markdown": "Wu painted the last stroke across the foot of the board. He put his elbow on a little shelf while he leaned back to look at it. His crown struck the shelf above the slippers with a sound like a spoon hitting a pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-7db976107c70bb88",
+      "markdown": "Pei came in. He had a new seal in his hand and an old white robe still grey to the knee. He set the seal straight on the wood beside Wu. It read *Chancellor of the Exchequer*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-526d677d133dec90",
+      "markdown": "\"The Hall will not put the sale in the book,\" said Pei. \"I asked.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f6a5b6b690184fd8",
+      "markdown": "\"Then rent it out,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-23381961397acaeb",
+      "markdown": "\"Who to?\" asked Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-0e844d753c9c7e6d",
+      "markdown": "The Captain looked out past the little old shelves. The mountain of colourless light beyond the window was carrying every one of them. A purple ribbon showed at the end of its tail. At the window ledge, where Bao had turned toward the window with him, the daylight still found the white heart under the patch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-f61ae370ac220ebb",
+      "markdown": "\"What does the rider charge?\" asked Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-92e9c12db6422682",
+      "markdown": "Pei had a page ready to unroll. Behind the page Bao could see the Company's book. Heaven was still on the list of what they owned. There was just one name under what they owed. He took the page with the Chancellor's seal at the bottom. It was the fee for carrying one Heaven, to be paid to the rider each day. It never came to an end. He read the number and then went back along it by threes. There were more zeros than on the number he'd crossed out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-3abd94b6f28846e7",
+      "markdown": "\"I'm not collecting that,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-2c8054374fb6fea9",
+      "markdown": "\"No,\" said Pei. \"But he will owe it every day. For ever.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch91-prose-39bf2a850f0e0ad3",
+      "markdown": "They looked at the Emperor. The Emperor had gone the colour of fish.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch91",
+  "number": 91,
+  "title": "By the Book"
+}

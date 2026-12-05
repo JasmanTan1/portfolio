@@ -1,0 +1,439 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao leaves a grey silk-sewn book on Wu’s bunk, a purple square just visible between its pages.",
+      "assetId": "16e6e032836c0413c1c9c7678e3b188ff1fed2fe249af23eeb036f0744fc92a0",
+      "id": "ch26-image-f44212cf3e7180d9",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch26-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch26-prose-897eefe0bd25ae8b",
+      "markdown": "The first starlit pebble stuck in the brass bowl. Old Shen shook the bowl once and it went over to her side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-6275b614cd44d2cb",
+      "markdown": "Bao spat again, with better aim.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-ffbf86a36b075897",
+      "markdown": "\"Thirty-one,\" said Old Shen. \"The bowl takes one spit each. Save the rest.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-d7ebea8acb639d3f",
+      "markdown": "She cut the stitches round the purple square on her coat with the point of a bone needle. Under the patch was another patch, yellow with age. She laid the purple square down and took a flat bundle out of the cuff of her right sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-37f2cc539e4e6bd2-2",
+      "markdown": "For thirty-one he had expected weight. The bundle almost got away from him in the current between the Jaw and the boats. He caught the corner in his teeth. Inside the cloth was a book in a soft grey cover with water marks like the rings in an old stump. Someone had sewn the back with grey silk in small, close stitches. When the thread ran out, they had started over at the top.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-0c78ec4b7da0aa21",
+      "markdown": "*The Gull Stands on Anything.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-e88bc8af68e66cf7",
+      "markdown": "He looked left and right. Then he opened it, only as far as a man might open a book to see that all its pages were there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-48db6f42a751772b",
+      "markdown": "*A master feels the Dao through the bottoms of his feet.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-45b411bd3f7a5177",
+      "markdown": "Bao shut it. Opened it again. Below the line was a drawing of a gull on a stick. The stick was bent halfway to the ground, and the gull had not bothered to fold its other foot down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-158321dda23db297",
+      "markdown": "He went back for the scrap of purple. Shen had put it in the bowl to wipe it. She wrung it out, handed it to him, and brought the first lens down on the next man's goods.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-58ce91d48ebe1631",
+      "markdown": "On the *Turtle*, Old Hu was moving the stone weights from the net to the rail to take the boat down. He let go of a lump of drowned stone. It rose to the end of its short rope and lifted that side of the boat a little. Each stone did the same. Wu was wrapping the mast lamp. He stood with one foot on either side of a seam. The deck came up on the left and went down on the right. His heels went with it and the rest of him stayed where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-240438df0ab4e80d",
+      "markdown": "Bao watched until Hu had shifted three rocks. There wasn't a nail or a peg under either of the Captain's feet. He had never seen those feet slip. He had seen almost everything else on the Captain end up on the deck at one time or another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-db27163cbabd38f7",
+      "markdown": "The last page of the book was pasted shut. There was a sentence in the paste, put there with the wrong end of a brush, each character a different size.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-78ca1b35278616ca",
+      "markdown": "*The last page is for once.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-bfdca03872f5641f",
+      "markdown": "He slipped the purple square between the cover and the first page. He laid the book on Wu's bed below deck. He put a weight the size of a pebble on it so it could not slide. On a slip he wrote *For the Captain's account* and put thirty-one beside it. He began to add *from* in front of the words, found that made less sense than what he already had, and scraped it off with a thumbnail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-13842b3c83197409",
+      "markdown": "Wu came down before Hu dropped the first weight. The peg slid home above him. He was carrying the pagoda by the cord and lifting his shoulders under the beams one at a time. Bao busied himself with the tea-strainer mask, which needed a new tie.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-8ceadf10ec5c226f-2",
+      "markdown": "There was a long while with no sound from the bed. Above them the lowest weight went up past the hull and the bladders took hold. In the quiet space under the beams Mantou let out a yawn that could have blown the coals white and put its head over Bao's ankle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-a2c4f8e767798d6a",
+      "markdown": "\"Thirty-one?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-edc9db6406e5c7ad",
+      "markdown": "\"That's what she charged,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-9e23e6590b778727",
+      "markdown": "\"She paid me nine for it,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-78e129a1f7be67e7-2",
+      "markdown": "He put the book flat inside his robe and tucked his cloth belt around it on both sides. Hu came to tell him they'd reached the first rope for tying up. Wu was still sitting on the bed with one palm across his belly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-e848cee19eb4eddf",
+      "markdown": "Hu waited. He went back up and turned the winch twice. It worked. He turned it back to where it had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch26-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch26-prose-1f009292ddec1658",
+      "markdown": "The *Turtle* came down through Ladder Town's Tideline in broad day, with not one thing under a rain cloth that its owner couldn't name.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-ad1ce434fa36b004",
+      "markdown": "Bao had counted on that making a difference.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-cf97b975abded7b6",
+      "markdown": "Below the Post Rock the Hall had put a board across the window of its scales room. *Bring licensed salvage to the ledge.* In smaller writing, *A licensed boat is weighed every time it comes home.* The brass tide-plate on the *Turtle* had been in the water long enough to turn darker at the corners. It was still bright where the silver seal touched it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-0c53f36eb5292a88",
+      "markdown": "\"Good morning, Inspector,\" said Bao. He let his knees knock a little on the bench as he stood. He had been trying in a mirror and it looked quite natural if he moved one foot at a time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-f29acf085fcc17da",
+      "markdown": "\"Jin Bao,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-429a1fac7e0a480f",
+      "markdown": "They had filled a net on the way down from the Reach. It was a good net. Four lamp bases tucked one inside the next, a corner of a bronze screen with cranes on it, and a roof tile. Two candlesticks with feet like frogs, some rope rings, and a spoon. They had found the spoon in the hollow of a bronze lady's ear. Bao had gone back for it when they were a hundred paces away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-4e91841ed4d9672e",
+      "markdown": "He set the net on the ledge. Mu had a clerk with him, a younger one with a very fine brush and thin arms. The clerk spread the pieces out for the light. The cranes took up half the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-e36a69706864a4ca",
+      "markdown": "The scales had a brass bar that went all the way across the ledge. One pan dipped almost to the stones when the screen went in. Mu weighed the bronze apart from the tile, wrote down what it weighed, and began to share out what they'd found. First went the cranes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-d7958b15d095cd7b",
+      "markdown": "Bao moved closer.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-b011eeb44af7285a",
+      "markdown": "\"That's a whole scene,\" said Bao. \"There'll be a crane's wife on the other half. If we find it, what do we put it with?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-bfc22e8c01c0475d",
+      "markdown": "\"The other half,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-2f3756bbb3e38569",
+      "markdown": "The young clerk picked the screen up by the wings and carried it inside. A corner scraped the side of the door frame. Bao reached out a hand with the door already shut between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-9b18bd4920ef1782",
+      "markdown": "Next went the lamp bases. The small lamp base at the top of the pile had a crack. Bao had planned to slip it in with the rest when he sold them. The man who bought lamps set them in a row with the good sides out. Mu weighed it just as carefully as he had the cranes. Then the rope rings. Then the candlesticks. There had been a space on the *Turtle*'s shelf exactly right for two candlesticks with feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-40718e751b9b0940",
+      "markdown": "\"This is the law?\" said the Emperor. The helmet was on Bao's head for the walk from the boat. In that much daylight he might have been across the harbour with the doors shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-94321091ea3039e7",
+      "markdown": "\"This is the law, Majesty,\" said Bao under his breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-ad4a20aed0e5c242",
+      "markdown": "\"We wrote better,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-6425d9044217e915",
+      "markdown": "Bao put his mouth close to the glass. \"One part in ten, Majesty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-4444d1e1babe2bbb",
+      "markdown": "\"We had a man to tell Us when We had gone too far,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-3e16ce5637e819ef",
+      "markdown": "\"Thank him for me,\" said Bao into the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-887c7f4e0fea8308",
+      "markdown": "\"He did not last,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-303cba6e3de9f9ba",
+      "markdown": "Mu put a small stamp in the spoon's bowl, then another at the back of the tile. He brought both things to the end of the table. The two pans hung level.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-de2d2c87249bfc0c",
+      "markdown": "\"Yours,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "alt": "At a mountain Hall's weighing ledge a clerk carries away a heap of bronze with cranes on a screen, leaving one spoon and one roof tile in a broad brass pan, with a gaunt inspector holding a silver seal and a small diver staring at the spoon.",
+      "assetId": "d447c284308abc4cfe2a5e0d1d6d8762ed1593cf8f085706d583a079e38abfe9",
+      "id": "ch26-image-a20f6239c251168a",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch26-prose-3bf77dfe9fc2664f",
+      "markdown": "Bao pulled his sleeves down over his knuckles before he picked the things up. The handle of the spoon fitted perfectly between two fingers. There was still a tiny Hall stamp in silver warm in it. He could see the corner of Mu's mouth through the gap between the helmet and the glass. It held steady for as long as it took Bao to pick up the tile too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-e65ee526becc4df3",
+      "markdown": "\"Is this going to happen every time?\" Bao asked Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-8ead79252e6542c8",
+      "markdown": "Mu put the stamp in his pocket. The clerk took the empty net off the stones, shook it out, and returned that as well.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-75156b005839dc6c",
+      "markdown": "By the time Bao got back to the Long Rope, Wu was showing the plate to Widow Tang. She had come out from under her red awning with the round iron ladle she used for knocking people off the rope when they had not paid. The wind filled the cloth below her and the steam stood in a sheet over one end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-67bea5d144d12de8-2",
+      "markdown": "\"The Hall itself,\" said Wu. He rolled the words out over the places where the boats were tied up. \"It had its choice of every boat in the Reach, Widow Tang.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-4ee9ebc030c7131d",
+      "markdown": "Tang tapped the plate with the ladle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-1707e7a9d79de5e2",
+      "markdown": "The spoons rang on his hat. She tapped the plate again, more softly, with a nail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-073f5ca2006b5a44",
+      "markdown": "\"That sounds real,\" she said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-586727a1e7fe506f",
+      "markdown": "At the next place to tie up the girl who used to keep a hat for bets had a stall of her own. The painted board was her own hat, pegged up front, and she had made a little stand for a dish of pickles and four shallow cups. She gave Bao two front teeth in a grin when she saw the tile.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-9326298e37fdb7f3",
+      "markdown": "\"How much for that?\" said the betting girl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-5af9b32c453a25da",
+      "markdown": "He priced it by weight, then by the little silver stamp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-803aa757912ab185",
+      "markdown": "\"Three coppers,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-c7a2f5167e52db77",
+      "markdown": "\"I've got two,\" said the betting girl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-de5109bd6d33caa8",
+      "markdown": "He held it out. She took it, stood it up behind her pickles, and put one copper into each of his palms.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-a40719251476ba80",
+      "markdown": "Bao went to the awning for a bowl and folded his father's coat under the bench before sitting. With the buttons gone and one sleeve gone, it took up very little space. Tang set the bowl beside him, looked at the sleeve hanging down, and went to lift more noodles out of the pot. He ate the first bowl quickly. Before he set it on the counter she had the ladle over it and a fresh coil of noodles in the middle. She put the chalk back in its groove without making a mark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-469f07c73a3639eb",
+      "markdown": "He picked up both coppers from the bench. He left one beside the bowl and found the other chalking up a place in his own pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch26-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch26-prose-b82b975bc4771ac4",
+      "markdown": "The bottle-gull came down the Long Rope with the evening floats.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-a7c6597fb5c9aca4-2",
+      "markdown": "The floats were round cages with cork on the bottom and a shaped bottle inside. The morning wind drove them from boat to boat. The gulls carried on when the wind left them, and when it got light the boys along the rope walked out and fetched the bottles back. This one came scraping along the line as fast as it could go and then stopped under the back rail of the *Turtle*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-fdcdb2ed0d8ed6e0",
+      "markdown": "A white head came out of it. One of the wings followed and hit the rail. Wu put a hand over the other wing before the bird could hit anything else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-1dfa6a3d91fe2192",
+      "markdown": "\"Mine,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-8e4c76f0f82f4842",
+      "markdown": "There was a purple strip on the bird's leg. It was a narrow one, with a scrap of gold thread showing at the loose end. Bao had seen the Captain tear a strip from the bottom of his robe to tie to that leg. The edge of the tear was still there, now a finger higher than the cloth next to it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-709b00139588ac15",
+      "markdown": "Wu popped the tube open and shook out a slip. He put it flat on the table and spread both hands on it, as if it took that much looking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-1d697bf9578052fe",
+      "markdown": "Bao was laying the spoon beside the bronze crane. From there he could read the slip sideways.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-b143358b53cb0bf9",
+      "markdown": "*Roof. West sleeping room. Forty-one mouths. You are behind. R.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-723218df8efc05d1",
+      "markdown": "That was the whole of it. She had left a gap after the letter R big enough for Wu to write underneath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-37c4f7f83ea04ef1",
+      "markdown": "He folded it, and folded it again. The bottoms of his ears looked as if somebody had painted them to match his robe.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-e024a2a1f847acfd",
+      "markdown": "\"The Ninefold Tide Fist needs us at once,\" said Wu. \"We'll be off east as soon as the lines come in.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-1620e6dd90717d1b",
+      "markdown": "Bao went to look at the handle that steered the boat, which pointed west because Hu had tied it that way. Far to the east the sea lifted higher above the land and the rain along the Coast thinned to separate silver threads. Beyond that the old charts gave you a great deal of grey rock that broke in thin sheets and three pagodas drawn tipped over for a joke. The boat couldn't stay on the same level as the coast. They would have to follow the Slack up as the ground fell away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-b7b8ea06dd205c96",
+      "markdown": "\"Captain,\" said Bao. \"That's the Barrens.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-c3224e8ce3da3adf",
+      "markdown": "\"It's a short cut,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-d3e3af90d8b3f638",
+      "markdown": "\"To what?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-7ab12a49c8f015ca",
+      "markdown": "Wu got the black cord out from under the hat. A spoon hung from one end by its handle. He took it off carefully and slid it into the wide part of his cloth belt, beside the grey book.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-2e79cb84cf62ea8f",
+      "markdown": "\"You said you'd never go there,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-a7f172479b979b2e-2",
+      "markdown": "Wu tied the cord once and tested it with a thumb. Behind him the gull shifted its feet on the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch26-prose-4fd5a74f9a528cc6",
+      "markdown": "Wu tightened the black cord. \"I said I'd never go *back*.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch26",
+  "number": 26,
+  "title": "Bare Feet"
+}

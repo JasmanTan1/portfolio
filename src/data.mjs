@@ -1,6 +1,12 @@
 // Single source of truth for site content.
 // Change CONTACT_EMAIL here and it updates every page (hero, footer, resume page, mailto links).
 
+import { readFileSync } from 'node:fs';
+
+const drownedHeavenBundle = '/drowned-heaven/public-2/';
+const drownedHeaven = JSON.parse(readFileSync(new URL('../static' + drownedHeavenBundle + 'manifest.json', import.meta.url), 'utf8'));
+const drownedHeavenCover = drownedHeaven.assets[drownedHeaven.cover.assetId];
+
 export const CONTACT_EMAIL = 'jasmantan@hotmail.com';
 // When Cloudflare Email Routing for hello@jasmantan.com is live, change the line
 // above to 'hello@jasmantan.com', re-run `npm run build`, and redeploy. Nothing else to edit.
@@ -109,6 +115,19 @@ export const PROJECTS = [
     built: 'A simulated plant with operator controls, live dashboards, order traceability and a pharma batch walkthrough.',
     outcome: 'The demo runs in the browser with PGlite and simulated plant data.',
     stack: ['TypeScript', 'Kysely', 'PGlite', 'WebAssembly'],
+  },
+  {
+    id: 'drowned-heaven',
+    name: drownedHeaven.title,
+    tagline: 'An illustrated comedy serial, and the reader I built for it: paintings, scene music and offline chapters, in the browser.',
+    image: {
+      src: drownedHeavenBundle + drownedHeavenCover.path,
+      alt: 'A boy balancing on a mooring post under an upside-down sea',
+      width: drownedHeavenCover.width,
+      height: drownedHeavenCover.height,
+    },
+    link: { href: '/drowned-heaven/#ch1', label: 'Read chapter 1', arrow: '→' },
+    stack: ['TypeScript', 'Service worker', 'Web Audio', 'Python importer'],
   },
   {
     id: 'jhub',

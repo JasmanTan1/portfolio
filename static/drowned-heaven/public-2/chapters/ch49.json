@@ -1,0 +1,423 @@
+{
+  "blocks": [
+    {
+      "alt": "A peach stone hangs just off Old Hu’s fingertips, a hand’s width from a racing river of silver sparks.",
+      "assetId": "605508bd6f21c3935890a5e2d3ef2d283b2be6d78f6d3402b5f32d1c6d682f49",
+      "id": "ch49-image-6ae00a75fd4d38a1",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch49-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch49-prose-e79aaa70b07190d8",
+      "markdown": "Old Hu put a peach pit over the rail and let go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-cdc54964a3c2d652",
+      "markdown": "It hung just beyond his brown fingers. It still had a little pink fruit in the little lines. Bao had been wondering whose peach that was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-fd264d9e9b6e206d",
+      "markdown": "A hand's width farther out, the violet sea was full of sparks. They ran past in their thousands, all the same way, a whole river doing its best to get somewhere. Hu flicked the stone into it with one finger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-6c5fb62ecfd6230e",
+      "markdown": "Bao turned his head. He was too late. The stone was gone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-3fac21b21a15f39e",
+      "markdown": "The river was a li wide. From the rail he could see both banks, if a place where the water stopped shining could be called a bank. It bent up on their right and went on round the world. Beyond that curve he could see another river. Above it was another. It was like standing on the Thumb at home, watching a silk seller let a ribbon run out of his hand in long bends.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-fc2db0b0c17d0469",
+      "markdown": "The water at the edge tasted of snow. There was a fine tug behind Bao's ears. In the Hush his heart had learned to beat once an hour, if he let it. It had beaten just once since the first sparks came into view. He knew when the next beat would come. It was like knowing where a knot would catch when he ran a rope through his fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-40c51156b5aa5a76",
+      "markdown": "He ate the last bite of his rice cake. He could go without now. That was a poor reason to waste a rice cake.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-c3e957ff40794167",
+      "markdown": "Below them, in the deep blue water, the Field was still in sight. The spears were specks. They had seemed quite large when he was swimming between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-cdb7e80aa535d205",
+      "markdown": "Far above, a white eye looked down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-d836fcd899a95db7",
+      "markdown": "\"We should go in,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-d9def4efe4e53fe0",
+      "markdown": "Captain Wu nodded hard. Under his grey hatband the rice-steamer creaked. He had taken the slate out of his belt and written FASTER. When Bao looked at the bun, Wu jabbed a thumb at his own chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-2ebb2d4bd78fa832",
+      "markdown": "\"He wants to go faster himself,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-5948147a855bdf64",
+      "markdown": "Wu wiped the slate with his arm and looked at all the water that had gone by while he wrote one word. Then he dug the book out of his shirt. He flipped past the cicada and the praying mantis to a long-legged rabbit with its ears flat, halfway across a field.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-60029216dd8f1737",
+      "markdown": "\"He says he's a rabbit,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-d64ec67e385ed5de",
+      "markdown": "Wu looked at her over the book. One eyebrow went up. The other came down so far it almost joined his moustache.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9ac21c0690de8084",
+      "markdown": "\"An angry rabbit,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-c9d4688734f905ae",
+      "markdown": "Bao tightened the Greygull scarf under his chin. Eleven specks lit his thumb through the gap. The ninth and tenth places stayed dark. \"Can we all try to make it a little harder to spot us?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-b2a4e40ff8a11275",
+      "markdown": "Xiaoqing put her bare red sword stem under her belt. Wu hid the book. Old Hu set his heel against the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-3d06634c2d4dd0ee",
+      "markdown": "Bao went forward and put his bare hand flat on the wet slope in front of the boat. Mist curled around his wrist. The bun's brow was a long way below. There was an eye on each side of that brow. When the left eye swung round to see what he wanted, it lit the whole bottom of the *Turtle*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-f949eb3d7bb8db75",
+      "markdown": "\"In there,\" said Bao, and showed it the sparks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-ff8e8e085c6f4679",
+      "markdown": "Mantou led with its nose. Two bright tracks opened at Mantou's nose and ran the whole length of its back. Mist rolled past the mast. The awning dripped, then all the drops went sideways. For a breath Bao could see the whole hill of its back falling away under the junk, wet and shining. The *Turtle* sat there like a hut a woodcutter had built above the trees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-066699a831751c4c",
+      "markdown": "Wu set the slate against the rail and made the first line of a letter.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-2786c8cb5d79da47",
+      "markdown": "The Field was gone before he made the second.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-4b46c8351db8fb1e",
+      "markdown": "Bao held on until the pull at his ears eased. They were moving with the water now. A spot of roadlight hung just in front of his left thumb, bright as a glint: he could have put a finger through it. He turned to see how far they had come.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-e11a6b704b53b9d2",
+      "markdown": "Down the river for a hundred li lay a shine with no colour in it at all. Every time he moved his head a rainbow slid along it. It went round the last bend and lit the water beyond. On the tail under the back of the junk, a long purple thread streamed straight out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-a6dc2afe8f95f8bb",
+      "markdown": "Captain Wu came over and stood beside him. On his slate he had managed a single S. He turned the slate to his chest.",
+      "type": "prose"
+    },
+    {
+      "alt": "Violet deep water crossed by a broad glittering river of roadlight, a hill-sized colourless whale with mist on its back carrying a tiny squashed-bowl junk, a purple ribbon streaming from its tail",
+      "assetId": "38206630e2b146f5e8a3b72fc4babb08679f563215bd5d9f3b3140300cba3d1b",
+      "id": "ch49-image-0b5adfca7c93614b",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch49-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch49-prose-7156a86e8e497247",
+      "markdown": "A dark rose streak cut across their way. Around its edges it had thinned out to the colour of tea, but the middle was still red. Two narrow bands ran through the red, one blue-white and one grey. They had separated at a bend and come together again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-25bb4d997d32cd18",
+      "markdown": "\"That's him,\" said Xiaoqing. She leaned out a little farther. \"And that's what the Captain let out of him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-cb333dc16b1492aa",
+      "markdown": "Wu put both hands on the rail. He watched the grey until it slid under the front of the junk. Then he went to the back to watch it come out again. He brought the slate with him. He never turned it round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-39646331c44dfefd",
+      "markdown": "Bao put the helmet on. The Road split in the glass, its sparks shining in every fine line of the crack. The empty hole for the pin at the bottom of the glass looked black as a seed. Behind it the Emperor stood with one hand on his sword handle. The blue and gold of his robes faded below his waist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-5a270af200b4fc9d",
+      "markdown": "\"They swam here, strapped together,\" said the Emperor. He looked out over the light as if there ought to be a house at the next turn. \"Ten side by side.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-1abbda1aa1d33f3f",
+      "markdown": "Bao waited.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-0f47d7e03f2c96e4",
+      "markdown": "\"...Nine,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-57ecd1f4614675a1",
+      "markdown": "The rose trail had left little swirls behind it. Each one held a flake of blue-white light that went round and round without ever reaching the red. Bao watched three of them go by. In the fourth, something long and pale turned against the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9b199dd89402bc71",
+      "markdown": "The front of the boat faced up the middle of the Road. The swirls lay just off the right side of the boat. They were close enough for Bao to see specks of light break apart against one pale fin. Between him and the hatch lay a coil of old boat rope. At the other end of the rope, tied where the bun's tail met its back, the purple cloth twitched.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-7937d6f67a958d29",
+      "markdown": "\"Captain,\" said Bao. \"Come away from that side.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch49-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch49-prose-121f71d046dc108c",
+      "markdown": "The road-shark came out of the red.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-8611035b816caf04",
+      "markdown": "It was as long as a barn, with a bottom jaw that stuck out like a shovel. Its side scraped the bun's side. In the Road the scrape ran along the whole hill, one long sound under Bao's feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-0db522e7b79aad5e",
+      "markdown": "The hill disappeared.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-755d214ca39ac356",
+      "markdown": "Bao's stomach came up. Four puffer-fish bladders, used to hanging quiet in the lee below the boat, swung down so hard they slapped its bottom. The bare pressure hit his ribs. Water went into the empty left armhole of his coat and out through the right sleeve. For a moment he could not bend his fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-0bee204bf545e48f",
+      "markdown": "Old Hu had Wu by the back of the belt. The Captain went through the hatch feet first. The peg went in. Only then did the first plank tick.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-0e31d262c766cb0c",
+      "markdown": "The boat lay on her side, caught between the bladders slowing her down and the Road pulling her along. Beyond the rail a single line hung slack in the sparks. At the end of it was a dumpling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-af2d289ab7f31596",
+      "markdown": "The shark turned its small eye on the junk. Bao had the coil up in both arms. He shoved the loose turns under the top of the bronze crane and fed rope out to the Road. The coil flew out like a net thrown wide, all rope and no meat. The shark swam well clear of it. Its tail went by. The water behind it struck the *Turtle* flat across the bottom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-635d2ee83261d8b8",
+      "markdown": "Then it was gone into its red swirl.",
+      "type": "prose"
+    },
+    {
+      "alt": "A squashed-bowl junk askew in a river of sparks, four huge bladders swung beneath her, one tiny white dumpling at the end of her slack mooring line, a barn-sized shark turning away",
+      "assetId": "d5a579f8d97075d1793d8e4f61a6c1bc602a19338ef2c90f68b491352bdedf4f",
+      "id": "ch49-image-bbaf057dad325079",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch49-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch49-prose-50bcd7efd85f0a41",
+      "markdown": "Xiaoqing had a foot hooked round the winch. She pulled the dumpling in close enough for Bao to lift it out of the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-b15774688a88d06e",
+      "markdown": "\"Look at me,\" Bao told it. \"All that growing and your first good idea is to leave the boat standing on air.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-0bc99d352dd35d0d",
+      "markdown": "It got its flippers under his scarf. Its whole tail would have fitted in the bottom of his teacup. Bao rubbed a little circle between its eyes with his left thumb and hummed until it let go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-2bc44b817b41a0f3",
+      "markdown": "The boat settled on mist again. Hu waited until he could stand a spoon on the rail without holding it, then knocked the peg loose. Wu came out with the slate on his head and the Bucket hugged to his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9e55e5e81a86d7be",
+      "markdown": "Bao cut away the extra ropes. He put back one line with a slip-knot, and made Xiaoqing pull the loose end while he watched. The knot fell apart in her hand. Then he tied it again. Old Hu moved his stool to where he could set a foot on the hatch without getting up. Wu set the Bucket back on his head and sat right next to him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-7b885d371f81c861",
+      "markdown": "From inside the red trail came a busy little clicking. A silver head poked out, and then twenty more.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-7f91ab888ace451b",
+      "markdown": "They were moon-lice. Bao had imagined something he could pick out of the stitches of his coat. These were the size of Widow Tang's dog. They swam in quick little bursts, their six legs pulling in pairs, and when they got to the bun they lapped the dew off its skin. One on the rail sat up to wash its front feet. The wet part of its shell caught enough light to make a good enough mirror.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-dfc4cc97b464b9c7",
+      "markdown": "*Six glints the shell. A pair for ten. Need to find out if they bite.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-abb9facf948d1fd2",
+      "markdown": "Xiaoqing stepped down onto the slope beside the junk and bowed to the largest louse. It was shinier than the rest and had a bit of the rose trail stuck to its nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-f25d1eef7f29c447",
+      "markdown": "\"Duel me,\" Xiaoqing told the louse.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-75d1106fcd38f8fa",
+      "markdown": "She drew the bare stem. The louse raised its two front feet. They took one step each to the left. Bao would have paid a copper to watch what they did next. Just then another louse came over the rail and climbed the back of his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-7a24a20ad1f87388",
+      "markdown": "Its feet clicked on the crooked crown. Two pale feelers curved down in front of his eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-185f58f6ee4f4b3c",
+      "markdown": "\"Anyone who wishes to speak to Us may send a group with the proper permission,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9ea2c193dbf1a17c",
+      "markdown": "\"It's washing its behind, Majesty,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-a6069331e70a4f75",
+      "markdown": "\"The speaker will sit properly,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-231e0d645f5bb25b",
+      "markdown": "Bao held as still as he could. The speaker put first one back leg in place, then the other. Below the rail Xiaoqing was bowing to the third louse she'd challenged. Her first two sat shining in a row on a little ridge and went on washing their feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-be90f3ec86c2aa15",
+      "markdown": "The moon-lice left at the next bend as quickly as they had come. One after another they dropped off into a thin trail of silver. The last sprang from the helmet. Bao ducked after it, and the bun coughed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-e29408a3359dcb00",
+      "markdown": "Something struck the foot of the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-ecca7598cdf10b97",
+      "markdown": "Bao found the pearl in the groove beside the mast wedge. It had no colour until he turned it over. Far inside it, where his fingers could not reach, lay one small green glint.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-668cb96edbfb9d87",
+      "markdown": "Xiaoqing came up beside him. She saw what was in his palm. Old Hu's hand rested on the winch. He did not turn it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9427411feeb755f1",
+      "markdown": "The new pocket was inside the chest of the coat. The stitches were big and plain where the needle had gone through two layers. Bao worked the pearl past the corner of the opening and let it settle against his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-c0b3bc51c44aed14",
+      "markdown": "\"For dinner,\" said Bao, pressing the pocket flat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-36fef81d4eadfc43",
+      "markdown": "The rain on his arm was clear. He watched it gather in a shallow mark on the rail and looked up when the first drops in it began to shake.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch49-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch49-prose-a472c10f2319bc6d",
+      "markdown": "There were bells ahead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-9225ae1fccf3e92f",
+      "markdown": "At first he thought the lice had brought something back. Then he saw six shapes in a bright turn of the river. They came down the Road against the light, their feet going through the sparks as neatly as a row of needles. He could hear the harness before he could see the riders.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-ab5053905f6edb1a",
+      "markdown": "They were tide-horses, with long flat heads and manes that streamed the length of their bodies. When one lifted a front foot, its hoof opened into three webbed toes and scooped the water back. On each back sat a rider in silver and blue. Bells rang along the sleeves as they raised their spears to let the *Turtle* go between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-740657644dcc065f",
+      "markdown": "Bao tucked his scarf over his chin. The last time he had seen riders come to meet him on a road, the man in front had wanted a licence. He put a hand on the slip-knot and looked as if he were testing the wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-19734381da9f8a56",
+      "markdown": "The riders turned their horses to swim beside the junk. The tide-horses matched the bun stroke for stroke. The leader rode on until he was level with one lantern eye. He bowed to the hill from his saddle. The bells on the ends of his sleeves rang once.",
+      "type": "prose"
+    },
+    {
+      "id": "ch49-prose-a84f287b3a67a9c3",
+      "markdown": "\"The First Voice of Bellsong sends her best wishes to the Ribbon Star,\" said the rider, \"and asks if it would like to hear an opera.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch49",
+  "number": 49,
+  "title": "Roadlight"
+}

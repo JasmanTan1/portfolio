@@ -1,0 +1,496 @@
+{
+  "blocks": [
+    {
+      "alt": "A little bronze tallyman turns an enormous archive leaf while Bao listens beside the reading bench.",
+      "assetId": "c03fb1ec24259e05e74edc1e5ed4c6347e0be994683cf5bbb3a7d6b5f2d669cc",
+      "id": "ch62-image-6e0f1627e39bd911",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch62-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch62-prose-10f65df548e10262",
+      "markdown": "The Chamberlain put its staff across the doors. The white hoods stopped on their side of it and Bao stopped on his.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4b448786953a3534",
+      "markdown": "The Chamberlain tapped the closed book. \"A RULER'S MESSENGER MAY ENTER THE INNER HALL ONCE WE HAVE WRITTEN DOWN PROOF OF WHO SENT HIM.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-dfa4a7c3aa70e0b8",
+      "markdown": "\"Good,\" said Wu, leaning over the ceiling beam.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-5d9287df5b67838f",
+      "markdown": "\"WRITING IT DOWN TAKES FOUR DAYS,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-18a5e1ff6ab2e406",
+      "markdown": "Bao looked through the clear pillar at the stone on the ceiling. A fine white cloth now lay in the hole where the throne had been on the floor. His breath stirred the water in his helmet. The first cold touch of it on his chin had been a shock. Now he knew when it was coming by the way the Emperor's beard drew back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-57394a5204a5cb34",
+      "markdown": "\"May we see anyone while we wait, Senior?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-45754bdc3d15c5f1",
+      "markdown": "\"TRADESMEN MAY BRING THEIR BILLS TO THE HALL OF SLIPPERS,\" said the Chamberlain. Its lamp-eyes moved from Bao to the folded paper on Wu's belt. \"THERE IS A BENCH BY THE WALL.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-42605eee4618016a",
+      "markdown": "The white hoods turned away first. Every one of them took the same length of step. The one with the box held it flat on his palms, ready for something to be put into it. Bao waited until its corner was out of sight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-0793f9b5c8f8df9b",
+      "markdown": "The Hall of Slippers was a long room lit by one yellow lamp at every tenth shoe shelf. The holes went all the way from the floor to the ceiling. Ten thousand pairs of shoes had been put away there, toes to the front. Bao and Xiaoqing stood at the floor end of a ladder. Wu planted himself on the ceiling beside its other end. A warden stood on the wall on three feet, with its head just above a little stand. On the stand were two curly-toed slippers, small enough for Bao, gold on blue, with wear at the outside corners.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-d6a2d0f3083ea633",
+      "markdown": "The Chamberlain opened a bronze book on the floor. It took a hammer from inside the book's back edge. The hammer had a handle the length of Bao's thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-38de85847a42f42e",
+      "markdown": "\"THE REGISTER OF PRECEDENCE,\" said the Chamberlain. \"WU GAO, THE SOLVENT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-68efe261553305bb",
+      "markdown": "*Tink.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-6881f305b638a1c7",
+      "markdown": "\"Gently with that first one,\" said Wu from the ceiling. \"It's the one people are most likely to question.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-165e0208dce91e68",
+      "markdown": "The Chamberlain went on. Every title went in, even the names the Captain had to mutter when the Chamberlain asked what else there had been. Bao watched his thumb go round the six tokens at his belt. He'd started counting around them a second time by the time the hammer came down on the Deep Stage.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-171e74c9029e6747",
+      "markdown": "A tallyman came out from between the shelves of tide records with a bronze leaf in its claws. The Chamberlain held the Register open at the back. Bao watched the tallyman fit the leaf in against the back of the book.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c3ebfe3ba2b20fdf",
+      "markdown": "\"FAMILY OF THE THIRD TERRACE,\" said the tallyman. \"THE SON DIED BEFORE HIS FATHER. THE UNCLE TAKES THE SEAT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-960ede09d022d809",
+      "markdown": "\"How much do you charge to put one uncle in two books?\" Bao asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-ea8931337103149a",
+      "markdown": "\"HE MOVES TO PRECEDENCE,\" said the tallyman. \"THERE IS ONLY ONE LEAF.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-8fd818bd97f18561",
+      "markdown": "\"ANY MORE TITLES?\" asked the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4f2c5df91b817f4b",
+      "markdown": "Wu looked across the room at Bao. Bao shook his head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-885ea9af62e4b2c1",
+      "markdown": "\"Envoy Extraordinary of the Floor,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-68efe261553305bb-2",
+      "markdown": "*Tink.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-f88cd7d183175724",
+      "markdown": "Bao took a step toward the ladder. The Captain looked over his head at the stand and the stitching on the toes of the slippers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-a011a77e723be313",
+      "markdown": "\"Keeper of the Imperial Slippers,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-68efe261553305bb-3",
+      "markdown": "*Tink.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-1aee564f0168797d",
+      "markdown": "The warden left its place by the stand. It went along the wall to the ceiling holding a slipper upright in each front foot. The Captain held out both hands to take them. The warden bowed at the ankles and walked away. There was room under its chin for three feet as it bowed.",
+      "type": "prose"
+    },
+    {
+      "alt": "A mast-tall bronze Chamberlain striking letters into a great bronze register with a tiny mallet, with a large plumed captain on the ceiling opposite holding a pair of little curly-toed slippers",
+      "assetId": "8428780c9369f08aee6e70bba9dd6c7463ef6893da074db67085256a4a7ac172",
+      "id": "ch62-image-0142ca41300ca389",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch62-prose-3c9c44c08ce19ba2",
+      "markdown": "\"THE HELMET OF THE HOUSEHOLD,\" said the Chamberlain. It had put away the hammer and was looking at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-572241a7696c36ce",
+      "markdown": "Bao lifted his chin a little.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-bd3ee3ebdfefaf5f",
+      "markdown": "\"ONE BILL STILL TO PAY,\" said the Chamberlain. It took a narrow sheet from a slot in the wall. \"THE GUILD OF LAMP-TRIMMERS. YEAR ZERO. INTEREST YET TO BE WORKED OUT.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-caab5deeeccdd382",
+      "markdown": "\"We do not carry money,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-24187154897413b7",
+      "markdown": "\"He doesn't carry money,\" Bao told the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-127ada68c5fbeb78",
+      "markdown": "\"He does not carry money,\" said Wu. For those five words his voice was clear. On the ceiling he drew the slippers to his chest and stood with his eyes shut.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-d0151463bf85a18e",
+      "markdown": "Bao looked up the bill from the bottom. Once, long ago, someone had drawn a straight line under the price of wicks. Then someone else had put a note beside it asking for the bill to be paid before the old year was out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4121e5f0b9a87abb",
+      "markdown": "\"The Guild may send to the palace with a new total,\" Bao told the Chamberlain. On the ceiling the Captain moved his lips around the words “new total.”",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-104da690ee428fb8",
+      "markdown": "The Chamberlain took the bill from Bao and slid it back into its slot. \"WE SHOWED YOU THE BILL. IT STILL HAS TO BE PAID.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-b67d3a2005555ab5",
+      "markdown": "\"Captain,\" said Xiaoqing, \"you'll want to write that down.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c6d985a1b2874000",
+      "markdown": "The Captain felt around his belt for a brush. He had a slipper in either hand. After a little while he put one under each arm and started again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch62-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch62-prose-b6e896fc8c42e7a0",
+      "markdown": "A tallyman lifted a bronze leaf by its edge. The ring it hung on was thicker than a man could grip. When the leaf went over, the sound of it went all along the Archive of Tides and came back off the shelves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-f18352975e620960",
+      "markdown": "Bao and Xiaoqing stood on the floor by the reading bench. Wu had both feet on the ceiling over them and the slippers tucked in his jacket. The bun had moved slowly around the outside of the island while they went from the Hall of Slippers. Its mist showed in the narrow open slots along the ceiling, and its warmth had taken the worst of the cold out of the bronze. A lamp above the tallyman was the colour of tea. Rows of rings went back into the dark, each full of bronze leaves. The last ring held fewer leaves than Bao had fingers on one hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-a7bf8cc11193657b",
+      "markdown": "The tallyman took requests. It had read them a whole leaf on where to put the little dumpling plates at a dinner for the Ministers of the Outer Sea. A space the length of a finger must be left at the edge of every table. In that space the servers had set a dish of clean water for each guest to dip the ends of his chopsticks in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4f77850ae0594df3",
+      "markdown": "\"Go to the night the Legions went down,\" Bao asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-0bb82d468a555a34",
+      "markdown": "One leaf came over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-27170739473de817",
+      "markdown": "\"THE NINE WENT UNDER THE ISLANDS IN THE NIGHT,\" read the tallyman. \"THEY TOOK HOLD OF THE ROOTS. THE LEGIONS WENT DOWN. HEAVEN WENT UNDER IN ONE NIGHT AND ONE DAY.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-17658de65c06b66a",
+      "markdown": "The glass ticked. In the bronze Bao could have heard a grain of sand shift. Bao let the breath he had taken go through his nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-20eda364bb24291c",
+      "markdown": "On the Floor there were temple boards with the Sinking painted on them. The painter put a streak of yellow down the middle of each island so that a child could see where the Dao had cracked. At Ladder Town they had brought a bowl down the row of seats after the telling. Grown people put coppers in it for the moons who had kept the rest of the world from going with Heaven.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-082069d685e26a1a",
+      "markdown": "\"Say the bit about the roots again,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-5102b649798d385d",
+      "markdown": "\"THEY TOOK HOLD OF THE ROOTS,\" said the tallyman. The reading claw rested under the words. On the ceiling Wu set one bare foot against the back of the other. He had been pulling a thread loose from a slipper. He stopped with it still held between two fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-be1c47fe82caa1b9",
+      "markdown": "\"One leaf back, please,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-b9efff5ba18500a4",
+      "markdown": "A leaf went over again. \"THE TENTH WORE NO HARNESS THAT NIGHT,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-e9742887c2d31086",
+      "markdown": "The next leaf had a hinge and nothing else. A sharp edge ran down the whole width of it. Bao almost touched it, then pulled his finger back. Whoever had cut it out had come so near the ring that a little of the bronze there had come off too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-97eb54ccb19904a2",
+      "markdown": "He turned his head so the Emperor could see. The water stood at two fingers. The Emperor looked at the cut edge through it. He kept his hand shut on the place where the sword handle was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-8af5d5aed99ac4e9",
+      "markdown": "\"Last leaf, then,\" said Bao. He waited while the tallyman drew it to the top.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-481b524b7328e188",
+      "markdown": "\"BY ORDER: LET NO ONE IN WHO ASKS IN OUR NAME,\" said the tallyman. \"BY ORDER: REMOVE THE EMPEROR'S TITLE FROM—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-9c677695a0263d04",
+      "markdown": "It ran the claw to the bottom of the leaf and turned it. The back was smooth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-b55e80e73fbcea9f",
+      "markdown": "\"From what?\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c737b6c7ed550807",
+      "markdown": "The tallyman turned it again. There was half a line of writing and a space to put a hand in. It shut the book.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-1258dd8c67bbc6c4",
+      "markdown": "Bao lifted the helmet a little off his shoulders. The air in it tasted of candles put out in a small room. He put the glass back where it belonged and looked at the Emperor. All the Emperor had to do was ask to see the other leaf. Bao would have gone from ring to ring until he found it, if he'd asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-a020c51d98dda815",
+      "markdown": "\"Your slipper's coming apart, Captain,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-55e688a4225e08aa",
+      "markdown": "Wu put the thread back with his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch62-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch62-prose-6ed876a6205d477e",
+      "markdown": "Xiaoqing stuck her head into a space set back into the wall. \"Pot boy,\" she said. \"Look at the elbows on these.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c2822f29e0acc300",
+      "markdown": "Bao went round the corner on the Archive floor. Xiaoqing stood in a space set just a little way back into the wall. Wu stayed on the ceiling at the opening, where a beam left room for his feathers. The tallyman followed Bao in on the floor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-cc5a6513584476f3",
+      "markdown": "Five pale men stood inside. The lamp behind them shone through their ears. The nearest had a high round forehead and both eyebrows raised, as if he'd just heard the price of something he used to get for free. There was a small bronze tag on his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-343323a040a19a4d",
+      "markdown": "\"THE FORMER PERSONS OF THE GRAND SECRETARIES,\" said the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-441ab74156e6c455",
+      "markdown": "Xiaoqing took the nearest by the elbow. The whole arm moved with the hand like a piece of a very thin bowl. A split went down the back, and there was space inside for a person and nothing else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-2405d8fb081fb793",
+      "markdown": "\"It's a peel,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-a88812f84470ce37",
+      "markdown": "Bao put his palms a little way apart and measured the width of those surprised eyebrows. He could see Shen flipping her little round lens down over one eye. What would a man give to have his old face back, if the present one had to last him another thousand years?",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c3f447b63a50a810",
+      "markdown": "\"Does every immortal do that?\" Bao asked the tallyman.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-6964346b084a6697",
+      "markdown": "\"A PERSON SHEDS WHEN HE STOPS BEING WHO HE WAS,\" said the tallyman. \"THE FORMER PERSON STILL LOOKS LIKE HIM.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-6d1e7df99e1d4a4b",
+      "markdown": "\"Good face for lending money,\" said Bao. He put his hands down when the tallyman pulled out a tag.",
+      "type": "prose"
+    },
+    {
+      "alt": "Thin hollow likenesses of old court officials standing in a bronze-lit alcove with tags on their chests, a red-braided swordswoman testing one elbow and a short boy measuring a pair of raised eyebrows with his hands",
+      "assetId": "e8e13690fcef060c4f2e3bb642687946b3d47bfc0b65bca264f144a93e285228",
+      "id": "ch62-image-d4ab15d26be67da8",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch62-prose-44bdab523ab8de29",
+      "markdown": "\"THAT FORMER PERSON'S LAST JOB WAS MINISTER OF SEALS,\" said the tallyman. A little space was worn on the floor in front of the figure, as if people had often come to stand there.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch62-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch62-prose-d45bbe19ab9f29b5",
+      "markdown": "The staff of the Chamberlain rang once against the floor at the end of the row of shelves. It stood there in the light from the reading bench, a leaf balanced on its edge against its book. Beside it, on the floor, stood Pei Lingxu in white. He had no one behind him. It was ten days since the talks and there was no mark on his robe to show where he had stood.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4f567826b2969ce1",
+      "markdown": "\"THE GUESTS OF HIGH RANK ASK FOR THE HELMET OF THE HOUSEHOLD,\" said the Chamberlain. \"THEY SAY IT BELONGS TO HEAVEN'S GUARDIAN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-b9f168adad41be83",
+      "markdown": "\"Do they mean to keep it in the box?\" Bao asked the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-45adb3c1765d417b",
+      "markdown": "\"WE ARE LOOKING AT WHAT THEY ASKED FOR,\" said the Chamberlain. \"WE LOOK AT EACH ONE IN THE ORDER IT CAME IN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-f6b142e41bd13d2b",
+      "markdown": "Bao put a hand on his head. They had put him in the book as a tradesman, one, short. The pot had a line of its own. He looked down to see where Pei's hands were. Both were out of his sleeves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-c54b97bdf4c7fb0c",
+      "markdown": "\"My master Joins when the year turns,\" said Pei. \"From the Vault of Pearls. I'm to go with him.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-10b1d8dd2d6b8718",
+      "markdown": "Bao waited. Ten days ago the white deck had been so clean there was nowhere to stand without seeing yourself in it. Pei had looked at the bun in the box. There had been time for him to say a word. There was time now.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-1affe9d161e1964f",
+      "markdown": "\"Senior Brother,\" Bao said, \"what's in your vault?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-4a7c59773142a8bf",
+      "markdown": "\"Eleven pearls,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-565edb3d87d0506c",
+      "markdown": "\"Whose?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-896881161e4cf2d2",
+      "markdown": "\"The Joined's,\" said Pei. He ran a fingertip along one of the little pearl buttons on his chest. \"The Joined left them behind.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-301f6fe4b9f54556",
+      "markdown": "\"What part of them?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-e6ca445667211465",
+      "markdown": "Pei looked at him. The words had come so easily up to then that Bao could see the moment they ran out.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch62-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch62-prose-ae26c7d773777e6b",
+      "markdown": "The light through the open slots changed. Bao went to one and bent back his head. Far away the cloud of lamp light on the east side of the Wreck had begun to lean. All the little lights under the edges of the roofs pointed one way, as the rain over Ladder Town had once pointed into an eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-a07d52123baf782b",
+      "markdown": "The Chamberlain turned its head and brought its staff upright.",
+      "type": "prose"
+    },
+    {
+      "id": "ch62-prose-89108da917854861",
+      "markdown": "\"A MOON HAS ARRIVED AT THE PEARL GATE,\" said the Chamberlain. \"SHE IS EXPECTED. SHE IS ALWAYS EXPECTED.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch62",
+  "number": 62,
+  "title": "The Archive of Tides"
+}
