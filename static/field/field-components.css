@@ -31,7 +31,7 @@ a[href] { display: inline-flex; align-items: center }
 :is(.dark,.terminal) .field-state-chip.bad { color: #ffaca4 }
 :is(.dark,.terminal) .field-state-chip.hold { color: #ffca73 }
 /* Brand and state controls put colour on their surfaces. Their chips inherit the foreground. */
-:is(.phone-state,.wall-tile.state-DOWN,.wall-exception.state-DOWN) .field-state-chip { color: inherit }
+:is(.phone-state,.wall-exception.state-DOWN) .field-state-chip { color: inherit }
 .field-info { display: inline-flex; flex: none; align-items: center }
 .field-info .field-info-button, .field-tabs > a, .field-tabs > button {
   display: inline-flex; justify-content: center; align-items: center; gap: .35em; min-height: var(--field-target); min-width: var(--field-target) }
