@@ -11,6 +11,8 @@ Most of the code in my projects is written by AI coding agents (Claude Code). I 
 
 ## The rules
 
+::diagram ai-agents-guardrails "The agent only ever commits on its own branch and tests against its own server and database. Checking the claim, merging and deploying are the owner's steps, and only those change the family app."
+
 **Agents work on branches and never merge or deploy.** An agent gets a worktree and a branch. It can commit there. It cannot touch the main branch and it does not deploy. I run the one command that does, so there is always a human decision between "the agent says it works" and "my family's app changes".
 
 **A brief is a contract.** Numbered items, what must not be touched, and how the result will be checked. If I cannot write down how I will check it, I do not understand the task well enough to hand it off.

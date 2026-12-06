@@ -1,0 +1,107 @@
+<!-- The playlist sync that ran for six days (content/blog/playlist-sync-six-days.md, "## Reading the logs").
+     Sequence: one sync pass on Jellyfin 12.1, repeated every pass, and how it ended in "path too long".
+     Two drawings of the same content: .dd-wide (>= 48rem) and .dd-phone (narrower lifeline spacing).
+     Colours and fonts come from the site tokens in static/styles.css (.dd-* rules). Only facts stated in the post. -->
+<svg class="dd-wide" viewBox="0 0 648 512" width="648" height="512" role="img" aria-labelledby="playlist-sync-loop-title playlist-sync-loop-desc">
+  <title id="playlist-sync-loop-title">How a failed read became delete-and-create on every pass</title>
+  <desc id="playlist-sync-loop-desc">On every pass the sync read a playlist with an API key and got 400 Guid can't be empty, fell back to asking whether every user could see it, saw 123 of 125 playlists as shared, planned to make them private and did that by deleting and recreating them, and Jellyfin added a 1 to each new folder name until names reached 255 characters, creation failed with path too long and errors reached about 6,000 an hour.</desc>
+  <defs>
+    <marker id="psw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="psw-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="512"/>
+
+  <!-- lifelines -->
+  <line class="dd-lifeline" x1="112" y1="68" x2="112" y2="500"/>
+  <line class="dd-lifeline" x1="400" y1="68" x2="400" y2="500"/>
+
+  <!-- loop fragment -->
+  <rect class="dd-frame" x="16" y="88" width="608" height="344" rx="4"/>
+  <rect class="dd-tab" x="16" y="88" width="48" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="40" y="102" text-anchor="middle">LOOP</text>
+  <rect class="dd-frame-mask" x="24" y="112" width="196" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="124">[every pass, for six days]</text>
+
+
+  <!-- messages -->
+  <path class="dd-arrow" d="M112,156 H400" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="256" y="148" text-anchor="middle">GET playlist with an API key</text>
+  <path class="dd-arrow dd-dashed" d="M400,196 H112" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="256" y="188" text-anchor="middle">400 "Guid can't be empty"</text>
+  <path class="dd-arrow" d="M112,236 H400" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="256" y="228" text-anchor="middle">fallback: can every user see it?</text>
+  <path class="dd-arrow dd-dashed" d="M400,276 H112" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="256" y="268" text-anchor="middle">yes: 123 of 125 look "shared"</text>
+  <path class="dd-arrow" d="M112,300 H136 Q144,300 144,308 V316 Q144,324 136,324 H112" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="156" y="316">plan: make it private</text>
+  <path class="dd-arrow dd-arrow-accent" d="M112,364 H400" marker-end="url(#psw-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="256" y="356" text-anchor="middle">delete + create the playlist</text>
+  <path class="dd-arrow" d="M400,388 H424 Q432,388 432,396 V404 Q432,412 424,412 H400" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="444" y="404">new folder: name + "1"</text>
+
+  <path class="dd-arrow" d="M400,452 H424 Q432,452 432,460 V468 Q432,476 424,476 H400" marker-end="url(#psw-arrow)"/>
+  <text class="dd-sub" x="444" y="462">255 chars: path too long</text>
+  <text class="dd-sub" x="444" y="480">~6,000 errors an hour</text>
+
+  <!-- actors -->
+  <rect class="dd-mask" x="32" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node" x="32" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="112" y="38" text-anchor="middle">jhub sync</text>
+  <text class="dd-sub" x="112" y="56" text-anchor="middle">playlist mirror</text>
+  <rect class="dd-mask" x="320" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="320" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="400" y="38" text-anchor="middle">Jellyfin 12.1</text>
+  <text class="dd-sub" x="400" y="56" text-anchor="middle">media server</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 528" width="352" height="528" role="img" aria-labelledby="playlist-sync-loop-phone-title playlist-sync-loop-phone-desc">
+  <title id="playlist-sync-loop-phone-title">How a failed read became delete-and-create on every pass</title>
+  <desc id="playlist-sync-loop-phone-desc">On every pass the sync read a playlist with an API key and got 400 Guid can't be empty, fell back to asking whether every user could see it, saw 123 of 125 playlists as shared, planned to make them private and did that by deleting and recreating them, and Jellyfin added a 1 to each new folder name until names reached 255 characters, creation failed with path too long and errors reached about 6,000 an hour.</desc>
+  <defs>
+    <marker id="psp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="psp-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="528"/>
+
+  <!-- lifelines -->
+  <line class="dd-lifeline" x1="60" y1="68" x2="60" y2="516"/>
+  <line class="dd-lifeline" x1="272" y1="68" x2="272" y2="516"/>
+
+  <!-- loop fragment -->
+  <rect class="dd-frame" x="8" y="88" width="336" height="348" rx="4"/>
+  <rect class="dd-tab" x="8" y="88" width="48" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="32" y="102" text-anchor="middle">LOOP</text>
+  <rect class="dd-frame-mask" x="16" y="112" width="196" height="16" rx="2"/>
+  <text class="dd-sub" x="20" y="124">[every pass, for six days]</text>
+
+
+  <!-- messages -->
+  <path class="dd-arrow" d="M60,156 H272" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="166" y="148" text-anchor="middle">GET playlist, API key</text>
+  <path class="dd-arrow dd-dashed" d="M272,196 H60" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="166" y="188" text-anchor="middle">400 "Guid can't be empty"</text>
+  <path class="dd-arrow" d="M60,236 H272" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="166" y="228" text-anchor="middle">fallback: ask every user</text>
+  <path class="dd-arrow dd-dashed" d="M272,292 H60" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="166" y="266" text-anchor="middle">yes: 123 of 125</text>
+  <text class="dd-sub" x="166" y="284" text-anchor="middle">look "shared"</text>
+  <path class="dd-arrow" d="M60,316 H84 Q92,316 92,324 V332 Q92,340 84,340 H60" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="104" y="332">plan: make it private</text>
+  <path class="dd-arrow dd-arrow-accent" d="M60,380 H272" marker-end="url(#psp-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="166" y="372" text-anchor="middle">delete + create</text>
+  <path class="dd-arrow" d="M272,396 H248 Q240,396 240,404 V412 Q240,420 248,420 H272" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="228" y="412" text-anchor="end">new folder: name + "1"</text>
+
+  <path class="dd-arrow" d="M272,460 H248 Q240,460 240,468 V476 Q240,484 248,484 H272" marker-end="url(#psp-arrow)"/>
+  <text class="dd-sub" x="228" y="470" text-anchor="end">255 chars: path too long</text>
+  <text class="dd-sub" x="228" y="488" text-anchor="end">~6,000 errors an hour</text>
+
+  <!-- actors -->
+  <rect class="dd-mask" x="8" y="16" width="104" height="52" rx="6"/>
+  <rect class="dd-node" x="8" y="16" width="104" height="52" rx="6"/>
+  <text class="dd-name" x="60" y="38" text-anchor="middle">jhub sync</text>
+  <text class="dd-sub" x="60" y="56" text-anchor="middle">mirror</text>
+  <rect class="dd-mask" x="200" y="16" width="144" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="200" y="16" width="144" height="52" rx="6"/>
+  <text class="dd-name" x="272" y="38" text-anchor="middle">Jellyfin 12.1</text>
+  <text class="dd-sub" x="272" y="56" text-anchor="middle">media server</text>
+</svg>

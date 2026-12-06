@@ -27,6 +27,8 @@ Control is not the same as a guarantee of privacy. Family photos need access rul
 
 ## What our family uses
 
+::diagram family-home-server-architecture "Everything runs on one used desktop at home. Selected data is backed up to copies in the same house, not to a copy somewhere else."
+
 The media library brings together films and shows the family can watch. The music side holds music I own, playlists and listening features. The phone app makes the library usable away from the computer; the TV app makes it usable with a remote from the sofa.
 
 ![The jhub Family album: a grid of eight everyday photos](/img/blog/family-home-server/web-library.webp "Images: the family album in one grid, from corridor plants to hawker lunch. (Showcase sample content.)")

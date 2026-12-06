@@ -49,6 +49,8 @@ The other approach is to let me gather everything and put more of the puzzle in 
 
 ## Why I stopped
 
+::diagram critter-shelved-decision "Tapping cost nothing, so the safest play was to sweep the room and submit once. I weighed two fixes, then shelved Critter to test a different way to play."
+
 “I'm honestly thinking if I should shelf Critter. We've tried a few but doesn't feel like it would work.”
 
 The rooms looked better, the cases got fairer and the buttons worked. From v6 to v9, I still spent most of my time getting evidence and saved the decision for the end. Fourteen rounds on v9 made the game easier to use. That work was already done, and doing another round just because I’d spent so much time on it would have been sunk cost. What I wanted to test next was a different way to play.

@@ -17,6 +17,8 @@ Nothing had told me. The family could still play music, so nobody complained. Th
 
 ## Reading the logs
 
+::diagram playlist-sync-loop "On Jellyfin 12.1 the sharing read failed, the fallback answered “shared”, and every pass deleted and recreated the playlist until the folder names reached 255 characters."
+
 jhub mirrors each person's playlists into Jellyfin. The first suspect was the obvious one: any song change was handled as "delete the playlist and create it again". That was real, but it only fires when songs change. It did not explain a loop that ran every pass.
 
 The second trigger did. On Jellyfin 12.1, reading one playlist with an API key answers `400 "Guid can't be empty"`, because that call takes the user from the sign-in, and an API key has no user. The sync code had a fallback: if it could not read the sharing state, ask every other user whether they can see the playlist. On 12.1 every user can see every playlist, so 123 of 125 mapped playlists looked "shared". The planner then emitted "make it private", implemented as delete and create, on every pass.

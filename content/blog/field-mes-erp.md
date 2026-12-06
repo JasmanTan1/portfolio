@@ -39,6 +39,8 @@ The dashboard gallery brings together ten views, from wall andon and OEE proof t
 
 ## One engine, several places to run
 
+::diagram field-mes-erp-engines "The same domain and repository code runs against SQL Server and PostgreSQL, and in the browser demo against PGlite inside a web worker, away from the page's main thread."
+
 The application is written in TypeScript, using Kysely for database queries. The shared domain and repository code can run against SQL Server and PostgreSQL, with database-specific adapters where the engines differ. For the browser demo, PGlite runs PostgreSQL in WebAssembly inside a worker. The worker keeps database and simulation work away from the page's main thread, while the interface asks it for data and submits actions.
 
 This architecture serves two purposes. I can exercise the same business ideas against familiar server databases, and a visitor can explore a self-contained plant without setting up a database server. It does not mean that every operational property of SQL Server, PostgreSQL and an embedded browser database is identical. The code needs dialect-specific handling and tests on the actual engines, especially around transactions and concurrent writes.

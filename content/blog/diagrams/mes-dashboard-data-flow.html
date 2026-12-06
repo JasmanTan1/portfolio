@@ -1,0 +1,124 @@
+<!-- MES dashboard data design (content/blog/mes-dashboard-data-design.md, "## The setup").
+     Data flow: where events go, what each dashboard design reads, and where archived rows go.
+     Two drawings of the same content: .dd-wide (>= 48rem) and .dd-phone (vertical).
+     Colours and fonts come from the site tokens in static/styles.css (.dd-* rules). Only facts stated in the post. -->
+<svg class="dd-wide" viewBox="0 0 648 364" width="648" height="364" role="img" aria-labelledby="mes-dashboard-data-flow-title mes-dashboard-data-flow-desc">
+  <title id="mes-dashboard-data-flow-title">Raw events versus hourly totals in the MES demo</title>
+  <desc id="mes-dashboard-data-flow-desc">A writer inserts plant events at a target of 200 a second; the baseline dashboard calculates from the raw production events, while the tuned design also maintains hourly line totals in the same transaction and reads those, and finished orders and old events are moved out of the live tables to an archive that needs maintenance afterwards.</desc>
+  <defs>
+    <marker id="mdw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="mdw-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="364"/>
+
+  <!-- group: live tables -->
+  <rect class="dd-group" x="228" y="40" width="208" height="196" rx="8"/>
+  <text class="dd-eyebrow" x="244" y="60">LIVE TABLES</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M132,100 H244" marker-end="url(#mdw-arrow)"/>
+  <path class="dd-arrow" d="M132,192 H244" marker-end="url(#mdw-arrow)"/>
+  <path class="dd-arrow dd-arrow-accent" d="M420,100 H516" marker-end="url(#mdw-arrow-accent)"/>
+  <path class="dd-arrow" d="M420,192 H516" marker-end="url(#mdw-arrow)"/>
+  <path class="dd-arrow" d="M332,220 V284" marker-end="url(#mdw-arrow)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="144" y="76" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="180" y="88" text-anchor="middle">SAME TXN</text>
+  <rect class="dd-mask" x="152" y="168" width="56" height="16" rx="2"/>
+  <text class="dd-label" x="180" y="180" text-anchor="middle">INSERT</text>
+  <rect class="dd-mask" x="444" y="76" width="48" height="16" rx="2"/>
+  <text class="dd-label dd-label-accent" x="468" y="88" text-anchor="middle">TUNED</text>
+  <rect class="dd-mask" x="440" y="168" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="476" y="180" text-anchor="middle">BASELINE</text>
+  <rect class="dd-mask" x="340" y="248" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="376" y="260" text-anchor="middle">MOVE OUT</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="12" y="72" width="120" height="148" rx="6"/>
+  <rect class="dd-input" x="12" y="72" width="120" height="148" rx="6"/>
+  <text class="dd-name" x="72" y="128" text-anchor="middle">Writer</text>
+  <text class="dd-sub" x="72" y="148" text-anchor="middle">plant events</text>
+  <text class="dd-sub" x="72" y="164" text-anchor="middle">200 events/s</text>
+
+  <rect class="dd-focal" x="244" y="72" width="176" height="56" rx="6"/>
+  <text class="dd-name" x="332" y="96" text-anchor="middle">Hourly line totals</text>
+  <text class="dd-sub" x="332" y="114" text-anchor="middle">tuned design</text>
+
+  <rect class="dd-store" x="244" y="164" width="176" height="56" rx="6"/>
+  <text class="dd-name" x="332" y="188" text-anchor="middle">Production events</text>
+  <text class="dd-sub" x="332" y="206" text-anchor="middle">raw history</text>
+
+  <rect class="dd-mask" x="516" y="72" width="120" height="148" rx="6"/>
+  <rect class="dd-node dd-strong" x="516" y="72" width="120" height="148" rx="6"/>
+  <text class="dd-name" x="576" y="128" text-anchor="middle">Dashboard</text>
+  <text class="dd-sub" x="576" y="148" text-anchor="middle">8 clients</text>
+  <text class="dd-sub" x="576" y="164" text-anchor="middle">2 endpoints</text>
+
+  <rect class="dd-mask" x="244" y="284" width="176" height="64" rx="6"/>
+  <rect class="dd-store" x="244" y="284" width="176" height="64" rx="6"/>
+  <text class="dd-name" x="332" y="304" text-anchor="middle">Archive</text>
+  <text class="dd-sub" x="332" y="322" text-anchor="middle">old orders + events</text>
+  <text class="dd-sub" x="332" y="338" text-anchor="middle">then maintenance</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 384" width="352" height="384" role="img" aria-labelledby="mes-dashboard-data-flow-phone-title mes-dashboard-data-flow-phone-desc">
+  <title id="mes-dashboard-data-flow-phone-title">Raw events versus hourly totals in the MES demo</title>
+  <desc id="mes-dashboard-data-flow-phone-desc">A writer inserts plant events at a target of 200 a second; the baseline dashboard calculates from the raw production events, while the tuned design also maintains hourly line totals in the same transaction and reads those, and finished orders and old events are moved out of the live tables to an archive that needs maintenance afterwards.</desc>
+  <defs>
+    <marker id="mdp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="mdp-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="384"/>
+
+  <!-- group: live tables -->
+  <rect class="dd-group" x="16" y="104" width="320" height="124" rx="8"/>
+  <text class="dd-eyebrow" x="176" y="124" text-anchor="middle">LIVE TABLES</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M98,72 V136" marker-end="url(#mdp-arrow)"/>
+  <path class="dd-arrow" d="M254,72 V136" marker-end="url(#mdp-arrow)"/>
+  <path class="dd-arrow" d="M56,212 V284" marker-end="url(#mdp-arrow)"/>
+  <path class="dd-arrow" d="M148,212 V310 Q148,318 156,318 H168" marker-end="url(#mdp-arrow)"/>
+  <path class="dd-arrow dd-arrow-accent" d="M254,212 V284" marker-end="url(#mdp-arrow-accent)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="106" y="80" width="56" height="16" rx="2"/>
+  <text class="dd-label" x="134" y="92" text-anchor="middle">INSERT</text>
+  <rect class="dd-mask" x="262" y="80" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="298" y="92" text-anchor="middle">SAME TXN</text>
+  <rect class="dd-mask" x="64" y="244" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="100" y="256" text-anchor="middle">MOVE OUT</text>
+  <rect class="dd-mask" x="156" y="244" width="72" height="16" rx="2"/>
+  <text class="dd-label" x="192" y="256" text-anchor="middle">BASELINE</text>
+  <rect class="dd-mask" x="262" y="244" width="48" height="16" rx="2"/>
+  <text class="dd-label dd-label-accent" x="286" y="256" text-anchor="middle">TUNED</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="16" y="16" width="320" height="56" rx="6"/>
+  <rect class="dd-input" x="16" y="16" width="320" height="56" rx="6"/>
+  <text class="dd-name" x="176" y="40" text-anchor="middle">Writer</text>
+  <text class="dd-sub" x="176" y="58" text-anchor="middle">plant events · 200 events/s</text>
+
+  <rect class="dd-store" x="28" y="136" width="140" height="76" rx="6"/>
+  <text class="dd-name" x="98" y="158" text-anchor="middle">Production</text>
+  <text class="dd-name" x="98" y="176" text-anchor="middle">events</text>
+  <text class="dd-sub" x="98" y="198" text-anchor="middle">raw history</text>
+
+  <rect class="dd-focal" x="184" y="136" width="140" height="76" rx="6"/>
+  <text class="dd-name" x="254" y="158" text-anchor="middle">Hourly line</text>
+  <text class="dd-name" x="254" y="176" text-anchor="middle">totals</text>
+  <text class="dd-sub" x="254" y="198" text-anchor="middle">tuned design</text>
+
+  <rect class="dd-mask" x="16" y="284" width="108" height="84" rx="6"/>
+  <rect class="dd-store" x="16" y="284" width="108" height="84" rx="6"/>
+  <text class="dd-name" x="70" y="304" text-anchor="middle">Archive</text>
+  <text class="dd-sub" x="70" y="322" text-anchor="middle">old orders</text>
+  <text class="dd-sub" x="70" y="338" text-anchor="middle">+ old events</text>
+  <text class="dd-sub" x="70" y="354" text-anchor="middle">then maintain</text>
+
+  <rect class="dd-mask" x="168" y="284" width="168" height="68" rx="6"/>
+  <rect class="dd-node dd-strong" x="168" y="284" width="168" height="68" rx="6"/>
+  <text class="dd-name" x="252" y="306" text-anchor="middle">Dashboard</text>
+  <text class="dd-sub" x="252" y="324" text-anchor="middle">8 clients</text>
+  <text class="dd-sub" x="252" y="340" text-anchor="middle">2 endpoints</text>
+</svg>

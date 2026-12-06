@@ -1,0 +1,110 @@
+<!-- Why my speaker played nothing (content/blog/speaker-played-nothing.md, "## The fix: a seekable file, and honest HTTP").
+     Sequence with an ALT fragment: the same mid-file range request against the live pipe and against the converted file.
+     Two drawings of the same content: .dd-wide (>= 48rem) and .dd-phone (narrower lifeline spacing).
+     Colours and fonts come from the site tokens in static/styles.css (.dd-* rules). Only facts stated in the post. -->
+<svg class="dd-wide" viewBox="0 0 648 476" width="648" height="476" role="img" aria-labelledby="speaker-range-request-title speaker-range-request-desc">
+  <title id="speaker-range-request-title">The same range request, before and after the fix</title>
+  <desc id="speaker-range-request-desc">Chrome on the cast receiver asked for bytes=196608- and the live pipe, which said Accept-Ranges: none, answered 200 with the body from byte 0, so play() never started and the element reported error 3; after the sound is converted once into a file with its index at the front, the same request gets 206 Partial Content.</desc>
+  <defs>
+    <marker id="srw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="srw-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="476"/>
+
+  <!-- lifelines -->
+  <line class="dd-lifeline" x1="112" y1="68" x2="112" y2="460"/>
+  <line class="dd-lifeline" x1="416" y1="68" x2="416" y2="460"/>
+
+  <!-- alt fragment -->
+  <rect class="dd-frame" x="16" y="88" width="616" height="352" rx="4"/>
+  <rect class="dd-tab" x="16" y="88" width="40" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="36" y="102" text-anchor="middle">ALT</text>
+  <rect class="dd-frame-mask" x="24" y="112" width="296" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="124">[before: live pipe, Accept-Ranges: none]</text>
+  <line class="dd-lifeline" x1="24" y1="268" x2="624" y2="268"/>
+  <rect class="dd-frame-mask" x="24" y="276" width="168" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="288">[after: seekable file]</text>
+
+
+  <!-- before -->
+  <path class="dd-arrow" d="M112,156 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="148" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-dashed" d="M416,196 H112" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="188" text-anchor="middle">200, body from byte 0</text>
+  <path class="dd-arrow" d="M112,216 H136 Q144,216 144,224 V232 Q144,240 136,240 H112" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="156" y="226">error 3 (decode)</text>
+  <text class="dd-sub" x="156" y="244">play() never starts</text>
+
+  <!-- after -->
+  <path class="dd-arrow" d="M416,312 H440 Q448,312 448,320 V328 Q448,336 440,336 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="460" y="322">converted once,</text>
+  <text class="dd-sub" x="460" y="340">index at the front</text>
+  <path class="dd-arrow" d="M112,380 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="372" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-arrow-accent" d="M416,420 H112" marker-end="url(#srw-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="264" y="412" text-anchor="middle">206 Partial Content</text>
+
+  <!-- actors -->
+  <rect class="dd-mask" x="32" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node" x="32" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="112" y="38" text-anchor="middle">Cast receiver</text>
+  <text class="dd-sub" x="112" y="56" text-anchor="middle">Chrome</text>
+  <rect class="dd-mask" x="336" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="336" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="416" y="38" text-anchor="middle">jhub</text>
+  <text class="dd-sub" x="416" y="56" text-anchor="middle">serves the sound</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 500" width="352" height="500" role="img" aria-labelledby="speaker-range-request-phone-title speaker-range-request-phone-desc">
+  <title id="speaker-range-request-phone-title">The same range request, before and after the fix</title>
+  <desc id="speaker-range-request-phone-desc">Chrome on the cast receiver asked for bytes=196608- and the live pipe, which said Accept-Ranges: none, answered 200 with the body from byte 0, so play() never started and the element reported error 3; after the sound is converted once into a file with its index at the front, the same request gets 206 Partial Content.</desc>
+  <defs>
+    <marker id="srp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="srp-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="500"/>
+
+  <!-- lifelines -->
+  <line class="dd-lifeline" x1="72" y1="68" x2="72" y2="488"/>
+  <line class="dd-lifeline" x1="280" y1="68" x2="280" y2="488"/>
+
+  <!-- alt fragment -->
+  <rect class="dd-frame" x="8" y="88" width="336" height="380" rx="4"/>
+  <rect class="dd-tab" x="8" y="88" width="40" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="28" y="102" text-anchor="middle">ALT</text>
+  <rect class="dd-frame-mask" x="16" y="112" width="148" height="16" rx="2"/>
+  <text class="dd-sub" x="20" y="124">[before: live pipe,</text>
+  <rect class="dd-frame-mask" x="24" y="128" width="156" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="140">Accept-Ranges: none]</text>
+  <line class="dd-lifeline" x1="16" y1="292" x2="336" y2="292"/>
+  <rect class="dd-frame-mask" x="16" y="300" width="168" height="16" rx="2"/>
+  <text class="dd-sub" x="20" y="312">[after: seekable file]</text>
+
+
+  <!-- before -->
+  <path class="dd-arrow" d="M72,176 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="168" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-dashed" d="M280,216 H72" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="208" text-anchor="middle">200, body from byte 0</text>
+  <path class="dd-arrow" d="M72,240 H96 Q104,240 104,248 V256 Q104,264 96,264 H72" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="116" y="250">error 3 (decode)</text>
+  <text class="dd-sub" x="116" y="268">play() never starts</text>
+
+  <!-- after -->
+  <path class="dd-arrow" d="M280,336 H256 Q248,336 248,344 V352 Q248,360 256,360 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="236" y="346" text-anchor="end">converted once,</text>
+  <text class="dd-sub" x="236" y="364" text-anchor="end">index at the front</text>
+  <path class="dd-arrow" d="M72,408 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="400" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-arrow-accent" d="M280,448 H72" marker-end="url(#srp-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="176" y="440" text-anchor="middle">206 Partial Content</text>
+
+  <!-- actors -->
+  <rect class="dd-mask" x="8" y="16" width="128" height="52" rx="6"/>
+  <rect class="dd-node" x="8" y="16" width="128" height="52" rx="6"/>
+  <text class="dd-name" x="72" y="38" text-anchor="middle">Cast receiver</text>
+  <text class="dd-sub" x="72" y="56" text-anchor="middle">Chrome</text>
+  <rect class="dd-mask" x="200" y="16" width="144" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="200" y="16" width="144" height="52" rx="6"/>
+  <text class="dd-name" x="280" y="38" text-anchor="middle">jhub</text>
+  <text class="dd-sub" x="280" y="56" text-anchor="middle">serves the sound</text>
+</svg>

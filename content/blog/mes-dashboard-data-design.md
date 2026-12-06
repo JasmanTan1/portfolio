@@ -23,6 +23,8 @@ Blocking and server capacity can matter in a real installation. Check the actual
 
 ## The setup
 
+::diagram mes-dashboard-data-flow "Both designs take the same events. The tuned one also keeps hourly line totals in the event transaction, so a refresh reads the totals and only checks raw events at the edges of the time window."
+
 The demo simulates four lines and 40 machines. A writer targets 200 events per second while eight concurrent clients refresh two dashboard endpoints. A refresh includes both HTTP responses. Each configuration has a warm-up and at least 80 measured refreshes over at least 15 seconds; p50 is the median and p95 describes a slower refresh near the tail.
 
 The application uses a shared TypeScript repository and Kysely with the same application logic on SQL Server and PostgreSQL. The baseline calculates reports from raw events. The tuned design maintains hourly line totals in the event transaction and uses them for reporting, correcting the edges of the requested time window against event timestamps. Each database also receives engine-specific indexes and settings. This compares complete designs, so it does not isolate the benefit of any one change.

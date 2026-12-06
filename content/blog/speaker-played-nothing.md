@@ -23,6 +23,8 @@ I had the agent reproduce it in real Chrome rather than assume. The result match
 
 ## The fix: a seekable file, and honest HTTP
 
+::diagram speaker-range-request "Before: a live pipe answered a mid-file range request with 200 from byte 0. After: a file converted once, index first, answers the same request with 206 Partial Content."
+
 Instead of a live pipe, the sound is now converted once, when the cast address is created, into a small file with its index at the front. It is kept until the address expires and served the way a file should be:
 
 - `200` with a full body and a length

@@ -1,0 +1,115 @@
+<!-- Building an MES + ERP that runs in your browser (content/blog/field-mes-erp.md, "## One engine, several places to run").
+     Architecture: one shared domain and repository layer, three database engines, and the browser demo's worker.
+     Two drawings of the same content: .dd-wide (>= 48rem) and .dd-phone (vertical).
+     Colours and fonts come from the site tokens in static/styles.css (.dd-* rules). Only facts stated in the post. -->
+<svg class="dd-wide" viewBox="0 0 648 384" width="648" height="384" role="img" aria-labelledby="field-mes-erp-engines-title field-mes-erp-engines-desc">
+  <title id="field-mes-erp-engines-title">One TypeScript domain layer, three database engines</title>
+  <desc id="field-mes-erp-engines-desc">The shared domain and repository code, written in TypeScript with Kysely and database-specific adapters, runs against SQL Server and PostgreSQL and, for the browser demo, against PGlite, PostgreSQL in WebAssembly inside a web worker that also runs the simulator while the page's interface asks it for data and submits actions.</desc>
+  <defs>
+    <marker id="fmw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="384"/>
+
+  <!-- zones -->
+  <rect class="dd-zone" x="12" y="128" width="336" height="100" rx="8"/>
+  <rect class="dd-mask" x="112" y="120" width="136" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="180" y="132" text-anchor="middle">SERVER DATABASES</text>
+  <rect class="dd-zone" x="364" y="128" width="272" height="240" rx="8"/>
+  <rect class="dd-mask" x="456" y="120" width="120" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="516" y="132" text-anchor="middle">IN THE BROWSER</text>
+
+  <!-- group: web worker -->
+  <rect class="dd-group" x="376" y="152" width="248" height="112" rx="8"/>
+  <text class="dd-eyebrow" x="612" y="172" text-anchor="end">WEB WORKER</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M164,48 H108 Q100,48 100,56 V164" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M262,80 V164" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M442,80 V184" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M500,304 V264" marker-end="url(#fmw-arrow)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="508" y="276" width="120" height="16" rx="2"/>
+  <text class="dd-label" x="568" y="288" text-anchor="middle">ASKS · SUBMITS</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="164" y="16" width="320" height="64" rx="6"/>
+  <rect class="dd-focal" x="164" y="16" width="320" height="64" rx="6"/>
+  <text class="dd-name" x="324" y="42" text-anchor="middle">Shared domain + repository</text>
+  <text class="dd-sub" x="324" y="62" text-anchor="middle">TypeScript · Kysely · adapters</text>
+
+  <rect class="dd-mask" x="24" y="164" width="152" height="44" rx="6"/>
+  <rect class="dd-store" x="24" y="164" width="152" height="44" rx="6"/>
+  <text class="dd-name" x="100" y="191" text-anchor="middle">SQL Server</text>
+  <rect class="dd-mask" x="188" y="164" width="148" height="44" rx="6"/>
+  <rect class="dd-store" x="188" y="164" width="148" height="44" rx="6"/>
+  <text class="dd-name" x="262" y="191" text-anchor="middle">PostgreSQL</text>
+
+  <rect class="dd-store" x="388" y="184" width="108" height="68" rx="6"/>
+  <text class="dd-name" x="442" y="206" text-anchor="middle">PGlite</text>
+  <text class="dd-sub" x="442" y="224" text-anchor="middle">PostgreSQL</text>
+  <text class="dd-sub" x="442" y="240" text-anchor="middle">in WASM</text>
+  <rect class="dd-node" x="508" y="184" width="104" height="68" rx="6"/>
+  <text class="dd-name" x="560" y="206" text-anchor="middle">Simulator</text>
+  <text class="dd-sub" x="560" y="224" text-anchor="middle">machines</text>
+  <text class="dd-sub" x="560" y="240" text-anchor="middle">orders</text>
+
+  <rect class="dd-mask" x="376" y="304" width="248" height="48" rx="6"/>
+  <rect class="dd-input" x="376" y="304" width="248" height="48" rx="6"/>
+  <text class="dd-name" x="500" y="324" text-anchor="middle">Interface</text>
+  <text class="dd-sub" x="500" y="342" text-anchor="middle">page main thread</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 516" width="352" height="516" role="img" aria-labelledby="field-mes-erp-engines-phone-title field-mes-erp-engines-phone-desc">
+  <title id="field-mes-erp-engines-phone-title">One TypeScript domain layer, three database engines</title>
+  <desc id="field-mes-erp-engines-phone-desc">The shared domain and repository code, written in TypeScript with Kysely and database-specific adapters, runs against SQL Server and PostgreSQL and, for the browser demo, against PGlite, PostgreSQL in WebAssembly inside a web worker that also runs the simulator while the page's interface asks it for data and submits actions.</desc>
+  <defs>
+    <marker id="fmp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="516"/>
+
+  <!-- zones -->
+  <rect class="dd-zone" x="16" y="112" width="320" height="100" rx="8"/>
+  <text class="dd-eyebrow" x="28" y="200">SERVER DATABASES</text>
+  <rect class="dd-zone" x="16" y="244" width="320" height="256" rx="8"/>
+  <rect class="dd-mask" x="24" y="236" width="120" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="84" y="248" text-anchor="middle">IN THE BROWSER</text>
+
+  <!-- group: web worker -->
+  <rect class="dd-group" x="28" y="268" width="296" height="128" rx="8"/>
+  <text class="dd-eyebrow" x="312" y="286" text-anchor="end">WEB WORKER</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M92,80 V128" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M260,80 V128" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M176,80 V296" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M176,436 V396" marker-end="url(#fmp-arrow)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="184" y="408" width="120" height="16" rx="2"/>
+  <text class="dd-label" x="244" y="420" text-anchor="middle">ASKS · SUBMITS</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="16" y="16" width="320" height="64" rx="6"/>
+  <rect class="dd-focal" x="16" y="16" width="320" height="64" rx="6"/>
+  <text class="dd-name" x="176" y="42" text-anchor="middle">Shared domain + repository</text>
+  <text class="dd-sub" x="176" y="62" text-anchor="middle">TypeScript · Kysely · adapters</text>
+
+  <rect class="dd-mask" x="28" y="128" width="128" height="40" rx="6"/>
+  <rect class="dd-store" x="28" y="128" width="128" height="40" rx="6"/>
+  <text class="dd-name" x="92" y="153" text-anchor="middle">SQL Server</text>
+  <rect class="dd-mask" x="196" y="128" width="128" height="40" rx="6"/>
+  <rect class="dd-store" x="196" y="128" width="128" height="40" rx="6"/>
+  <text class="dd-name" x="260" y="153" text-anchor="middle">PostgreSQL</text>
+
+  <rect class="dd-store" x="40" y="296" width="272" height="40" rx="6"/>
+  <text class="dd-name" x="52" y="321">PGlite</text>
+  <text class="dd-sub" x="300" y="321" text-anchor="end">PostgreSQL in WASM</text>
+  <rect class="dd-node" x="40" y="344" width="272" height="40" rx="6"/>
+  <text class="dd-name" x="52" y="369">Simulator</text>
+  <text class="dd-sub" x="300" y="369" text-anchor="end">machines · orders</text>
+
+  <rect class="dd-mask" x="28" y="436" width="296" height="48" rx="6"/>
+  <rect class="dd-input" x="28" y="436" width="296" height="48" rx="6"/>
+  <text class="dd-name" x="176" y="456" text-anchor="middle">Interface</text>
+  <text class="dd-sub" x="176" y="474" text-anchor="middle">page main thread</text>
+</svg>
