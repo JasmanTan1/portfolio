@@ -1,6 +1,6 @@
 const cachePrefix = 'spirit-island-shell:' + self.registration.scope + ':'
 // Bump the version whenever the app shell changes.
-const cacheName = cachePrefix + 'v1'
+const cacheName = cachePrefix + 'v2'
 const shell = [
   './',
   './index.html',
@@ -19,11 +19,15 @@ const shell = [
   './sw.js',
 ]
 const shellUrls = new Set(shell.map(path => new URL(path, self.registration.scope).href))
+const networkFirst = new Set(['./', './index.html', './app.js', './data.js', './logic.js']
+  .map(path => new URL(path, self.registration.scope).href))
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(cacheName).then(cache =>
-    cache.addAll([...shellUrls].map(url => new Request(url, { cache: 'reload' })))
-  ))
+  event.waitUntil((async () => {
+    const cache = await caches.open(cacheName)
+    await cache.addAll([...shellUrls].map(url => new Request(url, { cache: 'reload' })))
+    await self.skipWaiting()
+  })())
 })
 
 self.addEventListener('activate', event => {
@@ -42,6 +46,18 @@ self.addEventListener('fetch', event => {
   if (!shellUrls.has(url.href)) return
   event.respondWith((async () => {
     const cache = await caches.open(cacheName)
+    if (networkFirst.has(url.href)) {
+      try {
+        const response = await fetch(event.request, { cache: 'no-cache' })
+        if (response.ok) {
+          await cache.put(url.href, response.clone()).catch(() => {})
+          return response
+        }
+        return (await cache.match(url.href)) ?? response
+      } catch {
+        return (await cache.match(url.href)) ?? Response.error()
+      }
+    }
     return (await cache.match(url.href)) ?? fetch(event.request)
   })())
 })
