@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 const drownedHeavenBundle = '/drowned-heaven/public-3/';
 const drownedHeaven = JSON.parse(readFileSync(new URL('../static' + drownedHeavenBundle + 'manifest.json', import.meta.url), 'utf8'));
 const drownedHeavenCover = drownedHeaven.assets[drownedHeaven.cover.assetId];
-const heavensLedgerBundle = '/heavens-ledger/public-1/';
+const heavensLedgerBundle = '/heavens-ledger/public-2/';
 const heavensLedger = JSON.parse(readFileSync(new URL('../static' + heavensLedgerBundle + 'manifest.json', import.meta.url), 'utf8'));
 const heavensLedgerCover = heavensLedger.assets[heavensLedger.cover.assetId];
 
