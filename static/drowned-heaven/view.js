@@ -143,5 +143,6 @@ export function settings(dialog, preferences, change, musicOn, toggleMusic) {
   updateMusic(musicOn);
   if (toggleMusic) music.onclick = () => updateMusic(toggleMusic());
   dialogView(dialog, 'Settings', 'bk-settings',
-    options('Font', 'font', ['serif', 'sans']), size, options('Theme', 'theme', ['light', 'sepia', 'dark']), music, volume);
+    options('Font', 'font', ['serif', 'sans']), size, options('Theme', 'theme', ['light', 'sepia', 'dark']),
+    ...(toggleMusic ? [music, volume] : []));
 }

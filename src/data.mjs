@@ -6,6 +6,9 @@ import { readFileSync } from 'node:fs';
 const drownedHeavenBundle = '/drowned-heaven/public-3/';
 const drownedHeaven = JSON.parse(readFileSync(new URL('../static' + drownedHeavenBundle + 'manifest.json', import.meta.url), 'utf8'));
 const drownedHeavenCover = drownedHeaven.assets[drownedHeaven.cover.assetId];
+const heavensLedgerBundle = '/heavens-ledger/public-1/';
+const heavensLedger = JSON.parse(readFileSync(new URL('../static' + heavensLedgerBundle + 'manifest.json', import.meta.url), 'utf8'));
+const heavensLedgerCover = heavensLedger.assets[heavensLedger.cover.assetId];
 
 export const CONTACT_EMAIL = 'jasmantan@hotmail.com';
 // When Cloudflare Email Routing for hello@jasmantan.com is live, change the line
@@ -128,6 +131,19 @@ export const PROJECTS = [
     },
     link: { href: '/drowned-heaven/#ch1', label: 'Read chapter 1', arrow: '→' },
     stack: ['TypeScript', 'Service worker', 'Web Audio', 'Python importer'],
+  },
+  {
+    id: 'heavens-ledger',
+    name: heavensLedger.title,
+    tagline: 'An illustrated dark cultivation serial: in this world you do not train for power, you borrow it. Same reader, offline chapters included.',
+    image: {
+      src: heavensLedgerBundle + heavensLedgerCover.path,
+      alt: 'A thin young clerk follows an old debt collector down a rainy salt-town lane at dusk',
+      width: heavensLedgerCover.width,
+      height: heavensLedgerCover.height,
+    },
+    link: { href: '/heavens-ledger/#ch1', label: 'Read chapter 1', arrow: '→' },
+    stack: ['Service worker', 'Python importer'],
   },
   {
     id: 'jhub',

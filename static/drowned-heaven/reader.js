@@ -218,7 +218,8 @@ function start(book) {
         el('small', {}, `Chapters ${arc.chapters[0].number}–${arc.chapters.at(-1).number}`)), control));
     }
     update();
-    dialogView(dialog, 'Downloads', 'bk-download-dialog', option, list, status);
+    const hasMusic = Object.keys(book.music.cues).length > 0;
+    dialogView(dialog, 'Downloads', 'bk-download-dialog', ...(hasMusic ? [option] : []), list, status);
   }
 
   function chapterForHash() {

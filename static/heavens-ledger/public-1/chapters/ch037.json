@@ -1,0 +1,396 @@
+{
+  "blocks": [
+    {
+      "id": "ch037-prose-d0dd81013d0b0a45",
+      "markdown": "Mo Zhang ruled a narrow line between the two boxes that held Ruan's name. The left was for the steps Azure Vault had lent him. The right was for the old forty, which the sect had taken out of the Fourth Tally House. A man who came to pay could owe the same lender on both sides of a line thin enough to miss in poor light.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-5735633a236a48a7",
+      "markdown": "From his desk Mo Zhang could see the bronze bell above the wet eaves. The rain had run down the rope and darkened the part where the bell keeper would put his hands. Beneath it, the first runner for Notice Day wiped his feet on the threshold before he brought the lists in.",
+      "type": "prose"
+    },
+    {
+      "alt": "Frame a bronze bell above wet curved eaves through the opening beside Mo Zhang’s desk. Rain has darkened the part of the rope a hand would grasp. Beneath it a runner wipes his feet before bringing in the first Notice Day lists.",
+      "assetId": "f37dbba4e13f2acefa5c5b903e36dc93dbadeaa4c6b178ae416477073e3c0a3c",
+      "id": "ch037-image-ba2a9292c62ddfdc",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch037-prose-31f8184e3e818827",
+      "markdown": "The keeper brought him the first of the Notice Day lists, with the payment dates left clear. For this part of the work the Hall set the halves down before it took any money. A debtor could come to the desk and see what it would take to stay current. If he sent someone else to ask, the clerk gave the same answer, provided the man had brought the right paper.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-e48fd29a6a1efabd",
+      "markdown": "Mo Zhang laid Ruan's contract against the list while the keeper checked its archive number. He let the writing come up for as long as he had a finger on the fold. The two amounts on the list agreed with the red lines. He copied them into their adjacent boxes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-16c4edb4575564e4",
+      "markdown": "*Ruan Bai now owes 15 on step interest and 4 on stone interest, Own down 19.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-c6f199ddb6935edd",
+      "markdown": "*Azure Vault holds a step interest claim of 15 and a stone interest claim of 4, Own up 19.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-d5ea06f344655ba9",
+      "markdown": "The old step principal stood at 300. He drew the rule under the notice without letting the wet ink reach the amount of the loan. The man who had signed the contract had spent years paying for what was still there in black and red. Mo Zhang wondered how long a man would have to hold an empty cup before someone stopped charging him for the first drink.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-b51e4627af027822",
+      "markdown": "The return from Grey Ferry arrived under a stiff cover. It took longer to undo the string than to read Magistrate Pan's line. His half on the sixty was due, and the return showed the twelve stones he'd already set aside against this year's notices. Pan had made it possible to get his interest from him without waiting for him to come out of a warm house. That was as close as the old account had yet got to doing a clerk a favour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-77bd54d94f37b02a",
+      "markdown": "*Pan owes 6 in interest, Own down 6.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-048873d9a5df4c7a",
+      "markdown": "*Azure Vault holds an interest claim on Pan of 6, Own up 6.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-a5edbcfec0818668",
+      "markdown": "The forty and the sixty still made up the old 100 in principal. Mo Zhang entered the same amount under the old account heading and sent the return to the keeper. At the other end of the desk someone called for the steps list to be cleared so the payment slips could be laid out. Shi Kang's name was on it beside a sum of twenty-eight. The notice showed the parts of it separately, 1 on Iron, 14 on Bronze and 13 on the Early Silver draw. Mo Zhang could read them while the clerk slid the list over the edge of the counter for the runner.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-9f6a58c3a66e1a9e",
+      "markdown": "*Shi Kang owes 28 in step interest, Own down 28.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-f192d4825f8a3460",
+      "markdown": "*Azure Vault holds a step interest claim on Shi of 28, Own up 28.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-436ee7e0a332b5cd",
+      "markdown": "Reed's return came up from the lower gate under a paper band. The copy for the spread desk carried the different notes by number. One had a principal of 10 and an Autumn arrear of 1 carried in with it. The other had a principal of 30 and no old arrears. Mo Zhang copied the amounts in order. He left room between them for the checking clerk's finger.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-e9c09843403b3f0f",
+      "markdown": "The smaller note cost its borrower one mark. His Own fell by one. Reed gained a claim for the same mark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-20f324c31a5ae685",
+      "markdown": "The small notice went under the band first. The second was ready to go after it before the man checking the book had finished making the date on the first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-e39328a364f0b1cd",
+      "markdown": "The larger note cost its borrower three marks. His Own fell by three. Reed had three more to collect.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-82d194f8c759b742",
+      "markdown": "At the head of the return the notice amounts were given again so that a man preparing the share above could read the whole list without opening every fold. Azure Vault's own copy gave the shares as 9.5 on Ruan, 3 on Pan and 14 on Shi's steps. The Reed copy gave 0.5 beside the small note and 1.5 beside the larger one. Mo Zhang took the fair sheets up and waited at the side of the desk while the keeper entered the amounts owed upward. The debtors had the rest of the month to find their money. The Treasury had already got a line in the book.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-8edb5a0860049605",
+      "markdown": "Azure Vault owed 26.5 marks on the spring list. The claim for all 26.5 went to the Treasury.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-8d0386985b8f2b59",
+      "markdown": "The keeper moved the Vault sheet to the dry end. Reed's went beside it. The runner checked its seal against the entries.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-59ab7ec82ecc6cff",
+      "markdown": "Reed owed two marks on its list. The Treasury had a claim for both.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-6bf842a996e8b9d4",
+      "markdown": "For the rest of the morning Mo Zhang folded notices as the runners came to fetch them. He learned to turn the bottom edge in far enough that the date was visible and the sums stayed inside. A man could pin one to a door that way without telling the whole street how much the door might cost to open again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch037-prose-4ce49b532a3d3999",
+      "markdown": "On the day of the Close, the pay clerk laid the licensed duty roll edge to edge with his book. Xie Wan had signed Ruan's duty return. A stroke through the space below his last turn left no room for another. The pay clerk stamped the order. He counted nineteen stones from the Hall's tray onto Ruan's side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-9640d3f3cf3046f9",
+      "markdown": "*Ruan Bai receives 19 in stones for licensed work, Own up 19.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-d83a1fc3857a394d",
+      "markdown": "*Azure Vault pays 19 in stones, Own down 19.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-dcad8cf8ba14d781",
+      "markdown": "Ruan came forward with a receipt for his stone half already folded long in his sleeve. He drew it out as the clerk reached for the rods. Ruan tried to steady them. His hand knocked them across the desk. Four of them clattered on the wood and one struck the wall of the pay tray. Ruan took his hand back and set it flat on the counter until the rest of the rods had gone quiet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-227d18c607289b55",
+      "markdown": "“Four first,” he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-ffc93c6c35960662",
+      "markdown": "The pay clerk put the rods straight and took the four stones from the near edge of the tray. He found the name on the first line. He stamped the payment to step interest and pushed the slip across. Mo Zhang thought he heard Ruan start to thank him. The sound stopped when Mo Zhang put the stone receipt down alongside the new one, face up so both could be read.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-8e619e877fffacf0",
+      "markdown": "*Ruan Bai pays 4 in stones against step due, down from 15 to 11.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-8ede8e6c28e0b317",
+      "markdown": "*Azure Vault receives 4 in stones, step interest claim down from 15 to 11.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-f35e7e53bdfec4c5",
+      "markdown": "Fifteen stones lay on Ruan's side. On the clerk's side the same four caught the window light. Their colour was even all the way through. A man who looked only at the stones would have had a hard time saying what had gone wrong with them.",
+      "type": "prose"
+    },
+    {
+      "alt": "At a pay counter four translucent warm amber tally stones sit together on the clerk’s side, with fifteen remaining on Ruan Bai’s side. Ruan’s broad hand lies flat beside the displaced counting rods.",
+      "assetId": "1e192fd79196c8da817d55acdc9c2ccebe164700f642519fb75f989008b8bb95",
+      "id": "ch037-image-86dde8a4149ef130",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch037-prose-c0456f5faa1c5ff0",
+      "markdown": "“It's this box, Pay Clerk,” Mo Zhang said. He set his finger on the receipt Ruan had brought. “He meant four on the old forty.”",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-5df0c98cbf431a97",
+      "markdown": "The pay clerk lifted his slip and looked at the mark he'd put down. “Same holder,” he said. “In the book, please, Keeper.”",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-3525c5d4779421ca",
+      "markdown": "The old keeper came round with the day-book. He kept it on his side of the counter, open to the day's receipts, and drew the routing form from behind the page. The pay clerk entered the old payment number and the line where the payment was meant to go. He checked the sum against both slips while the keeper held the place open with the back of his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-04a2933d04eef961",
+      "markdown": "“Still before the bell,” the keeper said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-80c44152723fd680",
+      "markdown": "The seal came down over the routing form while the ink was fresh. It left the first slip whole. The clerk set it face up and let the four stones stay right where he had put them. Then he copied what the new mark had done.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-1e8befdc9843a310",
+      "markdown": "*Ruan Bai's step due rises by 4 from 11 to 15 and his stone due falls by 4 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-d09ff1adb8b24e9c",
+      "markdown": "*Azure Vault's step interest claim rises by 4 from 11 to 15 and its stone interest claim falls by 4 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-94b3769de02491c4",
+      "markdown": "The keeper checked both ends on the open form. He read from the man's due line across to the holder's claim, then from the holder's other claim back to the other due line. When he shut the book the money was in the same tray. Mo Zhang smoothed the stone receipt and brought it nearer the window so the clerk could set the new stamp beside the old receipt number.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-6e044d82a73caa78",
+      "markdown": "“Now the steps, Senior,” Mo Zhang said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-9fc8d9fa9789d519",
+      "markdown": "Ruan moved the rest of the stones across with the heel of his hand. The pay clerk took them one by one to make sure none had stayed under the tray rim. He entered the ordinary payment on the line where the whole step half stood open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-fc58a0c57a3811e7",
+      "markdown": "*Ruan Bai pays 15 in stones, step due down from 15 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-a1748c857f33b790",
+      "markdown": "*Azure Vault receives 15 in stones, step interest claim down from 15 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-67fd9493be8b0256",
+      "markdown": "Ruan looked from the slip he had brought to the slip the clerk had made. “Did I pay any more for having those four stamped twice?”",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-6c5d0242c3d634f0",
+      "markdown": "The clerk waited until the paste had set before sliding both slips back to him, one over the other with the numbers showing. He had the next man's papers already in his hand. Ruan set the slips apart, turned them to the window and looked through each in turn as if there might be something else on the back. Then he folded them together and put them away where the old receipt had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-7ba083249619a6e9",
+      "markdown": "The pay clerk asked him to bring the routing copy back before he left. Ruan took the papers out again and held both by the corners while the clerk showed him which one it was. The copy for the desk had caught against the fresh seal on the one for Ruan. Mo Zhang worked the corner loose with the flat of a reed without pulling any of the red away. The pay clerk put his copy with the day's receipts and gave the old one its place directly behind it. A man could follow the payment a second time without having to ask where to look first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-91f484f731333507",
+      "markdown": "Mo Zhang pushed the empty tray back from the lip of the counter. Nineteen posted and nineteen paid. The two principals of 300 and 40 still stood. The pay clerk gave Ruan room to pass with his box and went back to his book. Ruan thanked Mo Zhang without looking round. He could tell a clerk by the little sound a tray made when it went back square.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch037-prose-dc933498eace1a9e",
+      "markdown": "The bell keeper leaned over the wet eaves. He checked the rope where it passed the roof. The rain had stopped before noon. The last drops fell from the tiles onto his sleeve. He stepped back onto the platform and out of sight. The bronze rim hung clear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-965e8f648c85fc85",
+      "markdown": "Mo Zhang carried an empty tray out to meet the runners. The Grey Ferry return went into it first. The sheet showed Pan's warrant to take his half from the twelve posted stones, with the pay seal over the receipt. There would be six stones left against the next half, and the principal under the return remained 60.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-d9be80e7d1a5b5cf",
+      "markdown": "*Pan pays 6 from his 12 stones, leaving 6 stones held and 0 in interest due.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-43e8f94e9b95a526",
+      "markdown": "*Azure Vault receives 6 in stones, interest claim down 6 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-8cbcf7b680cabc96",
+      "markdown": "The steps desk sent an ordinary payment sheet on Shi's account. The sum agreed with the full half that had gone to the runner on Notice Day. Beneath the seal the line for step arrears was empty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-08cd2ea28cb36a63",
+      "markdown": "*Shi Kang pays 28 from 59 stones. Stones left 31. Step due 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-c165a48f30ccd570",
+      "markdown": "*Azure Vault receives 28 in stones, step interest claim down 28 to 0.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-589dcdb02e2041c7",
+      "markdown": "Above the eaves the bell rang. The sound came through the doors and left the whole length of the counter quiet between strokes. As the runner from Reed came up the stair, he rested a hand on the rail and let the last stroke die away before he came in. He put his return down with the same side outward as on Notice Day. There were two missed halves on it. The smaller note came first. Mo Zhang lifted the sheet from the tray. The new arrear stood beside the old one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-4f42449375f85613",
+      "markdown": "*The smaller Reed note moves 1 from interest due to arrears, up from 1 to 2.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-2b47dfbfbca1de0d",
+      "markdown": "*Reed moves its claim of 1 from interest to arrears, up from 1 to 2.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-b25cdf87a75539bf",
+      "markdown": "He turned to the other part of the sheet. The other note had missed for the first time, and its line ended at the new arrear. Its number was clear on the outside. The sealed part of the return lay underneath where the runner had set it, out of the way of the counters that worked on totals.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-ebd8c66779c53ac8",
+      "markdown": "*The larger Reed note moves 3 from interest due to arrears, up from 0 to 3.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-be3403f0cb0d3ce0",
+      "markdown": "*Reed moves its claim of 3 from interest to arrears, up from 0 to 3.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-58b8788eee6b9d9c",
+      "markdown": "The runner put a folded call slip on the return. The outside of it gave the amount of the debt, the old and new arrears together and the charge for being called. The clerk checked the figures and set the call beside the late copies from the gate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-ca8e1b42f074f53b",
+      "markdown": "*The borrower on the smaller Reed note owes a penalty of 2, Own down 2.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-c8b33a751650b79a",
+      "markdown": "*Reed holds a penalty claim of 2, Own up 2.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-c079d9cc67c48b96",
+      "markdown": "*On call, principal 10 plus arrears 2 and penalty 2 make 14 due.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-458ae9ad93d480e7",
+      "markdown": "Mo Zhang had seen debtors learn the rule by coming for a paper after the wrong bell. The first miss left them another half in which to find a way through the door with money. The second brought the whole loan to the same desk. It could take a man the rest of his life to earn what had come due in the space between the first stroke and the last. He held the folded call by the clean corner while the keeper marked it for the Hall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-dc66f4f48ce0bb81",
+      "markdown": "The spread orders came down while the runners still had their coats on. The cashier read each amount into the book. Each transfer had its own seal. Heaven's share went up just as fast on a missed payment.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-55a2a22317ce8004",
+      "markdown": "Azure Vault sent up 26.5 marks in stones. The Treasury receipt cleared the claim for 26.5 in full.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-1fdabf91be6df164",
+      "markdown": "He put the Azure Vault copy down on one side of the tray and the Reed copy on the other. The Reed runner stayed to witness the last stamp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-0c6828603d689854",
+      "markdown": "Reed sent up its two marks in stones. The last receipt cleared the Treasury's claim on Reed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-6b30be7c26b538aa",
+      "markdown": "Mo Zhang took the call to the writing desk. The man who used the place beside him had ground fresh ink before he went away. He'd put the stone where either of them could reach it and turned the chipped corner toward his own elbow. Mo Zhang set the folded paper in the dry space beside it.",
+      "type": "prose"
+    },
+    {
+      "alt": "At the writing desk, thin Mo Zhang in tied-back grey sleeves lays a folded call beside a freshly ground inkstone shared between two seats. Its chipped corner points toward the absent clerk’s elbow.",
+      "assetId": "eecaa869c32a90c97537956cf86584fa9ce26ee50f24a82274f78a02d4ff1977",
+      "id": "ch037-image-6975ba83e48b0ab8",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch037-prose-f2fa7ffc41b947c3",
+      "markdown": "When the keeper told him to enter the name for the Hall, he lifted the fold with his thumb. He looked over at the empty place beside him. Then he looked back at the call and read the name of the man who shared his ink pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch037-prose-f2f5280ead05c778",
+      "markdown": "*Lin He.*",
+      "type": "prose"
+    }
+  ],
+  "id": "ch037",
+  "number": 37,
+  "title": "The Same Four"
+}
