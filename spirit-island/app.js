@@ -739,3 +739,9 @@ window.addEventListener('resize', () => {
 })
 render()
 document.fonts.ready.then(() => { if (view === 'Guide') render() })
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(error => {
+    console.warn('Offline setup failed.', error)
+  })
+}
