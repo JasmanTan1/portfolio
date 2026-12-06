@@ -5,6 +5,58 @@ const combine = id => combinations.find(rule => rule.id === id)
 const baselineFear = setup.player_counts.fear.default_fear_cards_by_terror_level
 
 export const lowerDifficultyPercent = 65
+export const schemaVersion = 2
+
+const expansionIds = ['core', ...setup.expansions.map(({ id }) => id)]
+const emptyAdversary = () => ({ id: '', level: 0 })
+
+export function migrateSetup(version, saved) {
+  if (version === schemaVersion && saved) return saved
+  const players = saved?.players
+  return {
+    players: Number.isInteger(players) && players >= 1 && players <= 6 ? players : 2,
+    expansions: [...expansionIds], adversaries: [emptyAdversary()], scenarios: [''],
+    lead: 0, thematic: false, noIncarna: false,
+  }
+}
+
+export function setSecondSlot(config, group, enabled) {
+  const slots = config[group]
+  if (enabled === (slots.length === 2)) return config
+  return {
+    ...config,
+    [group]: enabled ? [...slots, group === 'adversaries' ? emptyAdversary() : ''] : slots.slice(0, 1),
+    ...(group === 'adversaries' ? { lead: 0 } : {}),
+  }
+}
+
+export function adversaryLoss(entry, players, { level = 0, otherLevel = null } = {}) {
+  const loss = entry.loss_condition
+  const boardLabel = players === 1 ? ' board' : ' boards'
+  if (entry.id === 'lantern-synod') {
+    const limit = loss.pyres_per_player * players + loss.pyres_extra
+    const playerLabel = players === 1 ? 'player' : 'players'
+    return { limit, text: 'You lose at ' + limit + ' Pyres (' + loss.pyres_per_player + ' × '
+      + players + ' ' + playerLabel + ' + ' + loss.pyres_extra + '). ' + loss.summary }
+  }
+  if (entry.id === 'france-plantation-colony') {
+    const perPlayer = otherLevel !== null && level >= 2 ? loss.towns_per_player + otherLevel : loss.towns_per_player
+    return { text: 'Start with ' + perPlayer * players + ' Towns (' + perPlayer
+      + ' per player). You lose if a required Town cannot be placed.' }
+  }
+  if (entry.id === 'iron-concordat') {
+    return { text: loss.summary + ' With ' + players + boardLabel
+      + ', you lose below ' + 2 * players + ' Dahan.' }
+  }
+  if (entry.id === 'scotland') {
+    const threshold = loss.coastal_lands_per_board * players + 1
+    return { text: loss.summary + ' With ' + players + boardLabel + ', you lose at ' + threshold + ' such lands.' }
+  }
+  if (entry.id === 'habsburg-livestock-colony') {
+    return { text: loss.summary + ' You lose at ' + (players + loss.threshold_extra) + ' counted Blight.' }
+  }
+  return { text: loss?.summary ?? 'Check your card for the loss condition.' }
+}
 
 export function thematicDifficulty(thematic, branchAndClaw) {
   return thematic ? scoring.thematic_map[Number(branchAndClaw)].difficulty_delta : 0
@@ -44,17 +96,6 @@ export function resolveDifficulty(record, override) {
   return { value: provisionalDifficulty ?? null, unverified: true }
 }
 
-export function customAdversary({ id, name, difficulties, fear, note }) {
-  return {
-    id, name, tag: 'Custom',
-    escalation: { name: 'Escalation', summary: note },
-    levels: difficulties.map((difficulty, level) => ({
-      level, difficulty, fear_cards_by_terror_level: fear[level] ?? [...baselineFear],
-      setup_changes: [], invader_deck_changes: [],
-    })),
-  }
-}
-
 export function selectGame(config, catalog, overrides = {}) {
   const selections = config.adversaries.flatMap(({ id, level }, slot) => {
     const entry = catalog.adversaries.find(adversary => adversary.id === id)
@@ -69,16 +110,19 @@ export function selectGame(config, catalog, overrides = {}) {
     }]
   })
   if (selections.length === 1) selections[0].role = 'leading'
-  const scenario = catalog.scenarios.find(entry => entry.id === config.scenario)
-  const scenarioDifficulty = scenario
-    ? resolveDifficulty(scenario, overrides[scenario.id + ':difficulty'])
-    : { value: 0, unverified: false }
+  const scenarios = config.scenarios.flatMap(id => {
+    const entry = catalog.scenarios.find(scenario => scenario.id === id)
+    return entry ? [{ entry, difficulty: resolveDifficulty(entry, overrides[id + ':difficulty']) }] : []
+  })
+  const scenario = scenarios.every(item => Number.isFinite(item.difficulty.value))
+    ? scenarios.reduce((total, item) => total + item.difficulty.value, 0)
+    : null
   const difficulty = gameDifficulty({
     adversaries: selections.map(item => item.difficulty.value),
-    scenario: scenarioDifficulty.value, thematic: config.thematic,
+    scenario, thematic: config.thematic,
     branchAndClaw: config.expansions.includes('branch-and-claw'),
   })
-  return { selections, scenario, scenarioDifficulty, difficulty }
+  return { selections, scenarios, difficulty }
 }
 
 export function escalationReminder(item, overrides = {}) {
@@ -86,7 +130,7 @@ export function escalationReminder(item, overrides = {}) {
   const { entry, level } = item
   const escalation = entry.escalation
   const correction = overrides[entry.id + ':escalation']
-  const editable = (!escalation?.summary || escalation.placement === null) && entry.tag !== 'Custom'
+  const editable = !escalation?.summary || escalation.placement === null
   const unknown = editable && !correction
   let detail = correction || escalation?.summary || 'Use the escalation on your panel.'
   if (item.role === 'supporting' && escalation?.terrain_specific) {
@@ -103,7 +147,7 @@ export function escalationReminder(item, overrides = {}) {
 
 export function guideSteps(config, game, overrides = {}) {
   const { players, thematic, expansions } = config
-  const { selections, scenario } = game
+  const { selections, scenarios } = game
   const { player_counts: counts } = setup
   const branch = expansions.includes('branch-and-claw')
   const jagged = expansions.includes('jagged-earth')
@@ -145,7 +189,7 @@ export function guideSteps(config, game, overrides = {}) {
     'Place Invaders, Dahan and Blight as printed, using Blight from the box.' + layout + largeLayout)
   if (tokens) {
     add('Island', 'starting-tokens', thematic ? 'Place thematic tokens' : '1 Beasts + 1 Disease per board',
-      scenario?.id === 'second-wave'
+      scenarios.some(({ entry }) => entry.id === 'second-wave')
         ? 'Use the scenario carryover instead of the usual tokens in later waves.'
         : thematic
           ? 'Follow printed token icons. Attach Strife to its pictured Invader.' + (jagged ? ' On older boards, put Badlands in NW7, W9 and E6.' : '')
@@ -255,8 +299,10 @@ export function guideSteps(config, game, overrides = {}) {
     }
     if (entry.loss_condition?.exists !== false && entry.loss_condition) {
       const loss = entry.loss_condition
-      const known = loss.summary && loss.exists && entry.id !== 'habsburg-livestock-colony'
-      const detail = entry.id === 'france-plantation-colony' ? 'Lose when a required Town cannot be placed.' : loss.summary
+      const known = loss.summary && loss.exists
+      const detail = adversaryLoss(entry, players, {
+        level, otherLevel: selections.find(selected => selected !== item)?.level ?? null,
+      }).text
       notes('Foes', entry.id + ':loss', name + ' · Loss condition', known ? [detail] : null,
         (loss.summary ? loss.summary + ' ' : '') + 'Enter the exact loss condition from your panel.')
     }
@@ -271,14 +317,12 @@ export function guideSteps(config, game, overrides = {}) {
   if (selections.length === 2 && selections.some(({ entry }) => entry.id === 'scotland')) {
     add('Foes', 'scotland-combined-setup', 'Scotland · Combined placement', combine('scotland_setup').rule)
   }
-  if (scenario) {
+  for (const { entry: scenario } of scenarios) {
     notes('Foes', scenario.id + ':setup', scenario.name + ' · Setup',
       scenario.setup_changes, 'Enter the scenario setup from your panel.')
+    if (scenario.tag === 'House') {
+      notes('Foes', scenario.id + ':rule', scenario.name + ' · Rules', scenario.rule_changes, '')
+    }
   }
   return guide
-}
-
-export function paginate(items, size) {
-  return Array.from({ length: Math.ceil(items.length / size) }, (_, index) =>
-    items.slice(index * size, (index + 1) * size))
 }

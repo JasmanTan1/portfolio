@@ -347,6 +347,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Fast Start",
           "provisionalDifficulty": null
         },
         {
@@ -370,6 +371,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Surge of Colonists",
           "provisionalDifficulty": null
         },
         {
@@ -393,6 +395,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Efficient",
           "provisionalDifficulty": null
         },
         {
@@ -416,6 +419,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Aggressive Timetable",
           "provisionalDifficulty": null
         },
         {
@@ -439,6 +443,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Ruthlessly Efficient",
           "provisionalDifficulty": null
         },
         {
@@ -462,6 +467,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Terrifyingly Efficient",
           "provisionalDifficulty": null
         }
       ],
@@ -548,6 +554,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Indentured Servants Earn Land",
           "provisionalDifficulty": null
         },
         {
@@ -571,6 +578,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Criminals and Malcontents",
           "provisionalDifficulty": null
         },
         {
@@ -594,6 +602,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "High Immigration (I)",
           "provisionalDifficulty": null
         },
         {
@@ -617,6 +626,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "High Immigration (full)",
           "provisionalDifficulty": null
         },
         {
@@ -638,6 +648,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Local Autonomy",
           "provisionalDifficulty": null
         },
         {
@@ -661,6 +672,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Independent Resolve",
           "provisionalDifficulty": null
         }
       ],
@@ -771,6 +783,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Heavy Mining",
           "provisionalDifficulty": null
         },
         {
@@ -794,6 +807,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Population Pressure at Home",
           "provisionalDifficulty": null
         },
         {
@@ -815,6 +829,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Fine Steel for Tools and Guns",
           "provisionalDifficulty": null
         },
         {
@@ -840,6 +855,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Royal Backing",
           "provisionalDifficulty": null
         },
         {
@@ -861,6 +877,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Mining Rush",
           "provisionalDifficulty": null
         },
         {
@@ -884,6 +901,7 @@ export const data = {
             "book": "Spirit Island Core",
             "page": 22
           },
+          "name": "Prospecting Outpost",
           "provisionalDifficulty": null
         }
       ],
@@ -982,6 +1000,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Frontier Explorers",
           "provisionalDifficulty": null
         },
         {
@@ -1005,6 +1024,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Slave Labor",
           "provisionalDifficulty": null
         },
         {
@@ -1028,6 +1048,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Early Plantations",
           "provisionalDifficulty": null
         },
         {
@@ -1049,6 +1070,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Triangle Trade",
           "provisionalDifficulty": null
         },
         {
@@ -1070,6 +1092,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Slow-Healing Ecosystem",
           "provisionalDifficulty": null
         },
         {
@@ -1093,6 +1116,7 @@ export const data = {
             "book": "Branch & Claw",
             "page": 4
           },
+          "name": "Persistent Explorers",
           "provisionalDifficulty": null
         }
       ],
@@ -1180,6 +1204,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "Hunters Seek Shell and Hide",
           "provisionalDifficulty": null
         },
         {
@@ -1197,6 +1222,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "A Sense for Impending Disaster",
           "provisionalDifficulty": null
         },
         {
@@ -1214,6 +1240,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "Competition Among Hunters",
           "provisionalDifficulty": null
         },
         {
@@ -1233,6 +1260,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "Accelerated Exploitation",
           "provisionalDifficulty": null
         },
         {
@@ -1254,6 +1282,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "Entrench in the Face of Fear",
           "provisionalDifficulty": null
         },
         {
@@ -1271,6 +1300,7 @@ export const data = {
             "book": "Jagged Earth",
             "page": 5
           },
+          "name": "Pressure for Fast Profit",
           "provisionalDifficulty": null
         }
       ],
@@ -1294,18 +1324,18 @@ export const data = {
       "id": "habsburg-livestock-colony",
       "name": "The Habsburg Monarchy (Livestock Colony)",
       "loss_condition": {
-        "summary": "Accumulate Blight from Ravage actions with at least 6 overkill. A player-scaled total triggers defeat.",
+        "summary": "Count Blight taken from the Blight Card during any Ravage that does at least 6 damage beyond the land’s Health. Include Blight from cascades caused by that Ravage.",
         "exists": true,
-        "threshold": null,
+        "threshold_extra": 1,
         "source": {
-          "book": "Official Querki FAQ",
-          "page": "Habsburg-Monarchy-Livestock-Colony"
+          "book": "Nature Incarnate",
+          "page": 14
         }
       },
       "escalation": {
-        "summary": "After Explore, add a Town per board at 4 or fewer Blight, then another at 2 or fewer.",
+        "summary": "After Explore, on each board with up to 4 Blight, add a Town to a land with neither a Town nor Blight. Repeat on boards with up to 2 Blight.",
         "terrain_specific": false,
-        "placement": null,
+        "placement": "A land with neither a Town nor Blight.",
         "source": {
           "book": "Official Querki FAQ",
           "page": "Habsburg-Monarchy-Livestock-Colony"
@@ -1322,7 +1352,7 @@ export const data = {
             3
           ],
           "summary": "Apply the Escalation and any additional loss condition.",
-          "setup_changes": null,
+          "setup_changes": [],
           "invader_deck_changes": [],
           "extra_sources": [
             {
@@ -1339,7 +1369,11 @@ export const data = {
         {
           "level": 1,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
+          "fear_cards_by_terror_level": [
+            3,
+            4,
+            3
+          ],
           "summary": "After Build, matching lands Gather Towns from nonmatching lands in board and land order.",
           "setup_changes": [],
           "invader_deck_changes": [],
@@ -1347,39 +1381,58 @@ export const data = {
             "book": "Official Querki FAQ",
             "page": "Habsburg-Monarchy-Livestock-Colony"
           },
+          "name": "Migratory Herders",
           "provisionalDifficulty": 3
         },
         {
           "level": 2,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
+          "fear_cards_by_terror_level": [
+            4,
+            5,
+            2
+          ],
           "summary": "During play, replace an Inland City Build with two Towns.",
-          "setup_changes": null,
-          "invader_deck_changes": null,
+          "setup_changes": [
+            "On each board add a Town to land 2 and a Town to the highest-numbered land without setup symbols."
+          ],
+          "invader_deck_changes": [],
           "source": {
             "book": "Official Querki FAQ",
             "page": "Island-setup"
           },
+          "name": "More Rural Than Urban",
           "provisionalDifficulty": 5
         },
         {
           "level": 3,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": null,
-          "setup_changes": null,
-          "invader_deck_changes": null,
+          "fear_cards_by_terror_level": [
+            4,
+            5,
+            3
+          ],
+          "summary": "Start with a shorter Stage I.",
+          "setup_changes": [],
+          "invader_deck_changes": [
+            "Remove one additional Stage I Invader Card when building the deck."
+          ],
           "source": {
             "book": "Jagged Earth",
             "page": 22
           },
+          "name": "Fast Spread",
           "provisionalDifficulty": 6
         },
         {
           "level": 4,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "Towns on unblighted lands gain 2 Health. Most targeted Destroy effects deal 2 damage per Town instead.",
+          "fear_cards_by_terror_level": [
+            4,
+            5,
+            3
+          ],
+          "summary": "Towns on unblighted lands gain 2 Health. Most targeted Destroy effects deal 2 damage per Town instead. Effects that destroy all Towns still work normally.",
           "setup_changes": [],
           "invader_deck_changes": [],
           "extra_sources": [
@@ -1392,18 +1445,22 @@ export const data = {
             "book": "Jagged Earth",
             "page": 15
           },
+          "name": "Herds Thrive in Verdant Lands",
           "provisionalDifficulty": 8
         },
         {
           "level": 5,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "A deck reminder triggers immigration into the three Inland lands per board with the fewest Blight.",
-          "setup_changes": [
-            "Use the Wave of Immigration reminder. Its insertion position is unverified."
+          "fear_cards_by_terror_level": [
+            4,
+            6,
+            3
           ],
+          "summary": "When the reminder comes up, add a City to a Coastal land without a City and a Town to each of the three Inland lands with the fewest Blight, on every board.",
+          "setup_changes": [],
           "invader_deck_changes": [
-            "Resolve the Reminder Card after its preceding Explore Card. The reminder is not an Invader Card."
+            "Before the initial Explore, insert the Habsburg Reminder under the top five Invader Cards.",
+            "Resolve the reminder after the preceding Explore Card."
           ],
           "extra_sources": [
             {
@@ -1415,26 +1472,35 @@ export const data = {
             "book": "Official Querki FAQ",
             "page": "Habsburg-Monarchy-Livestock-Colony"
           },
+          "name": "Wave of Immigration",
           "provisionalDifficulty": 9
         },
         {
           "level": 6,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "Ravages can gain 2 damage based on adjacent participating Towns.",
+          "fear_cards_by_terror_level": [
+            5,
+            6,
+            3
+          ],
+          "summary": "Add 2 damage to a Ravage if any adjacent land has a participating Town. The bonus cannot start a Ravage in a land without Invaders.",
           "setup_changes": [],
           "invader_deck_changes": [],
           "source": {
             "book": "Official Querki FAQ",
             "page": "Habsburg-Monarchy-Livestock-Colony"
           },
+          "name": "Far-Flung Herds",
           "provisionalDifficulty": 10
         }
       ],
-      "coverage": "partial",
       "source": {
         "book": "Jagged Earth",
         "page": 22
+      },
+      "panel_source": {
+        "book": "Jagged Earth",
+        "page": "Habsburg Livestock adversary panel"
       },
       "shortName": "Habsburg Livestock",
       "productId": "jagged-earth"
@@ -1443,17 +1509,18 @@ export const data = {
       "id": "scotland",
       "name": "The Kingdom of Scotland",
       "loss_condition": {
-        "summary": null,
-        "exists": null,
+        "summary": "Lose when more than two Coastal lands per board have a City, counting across the whole island.",
+        "exists": true,
+        "coastal_lands_per_board": 2,
         "source": {
-          "book": "Official Querki FAQ",
-          "page": "Kingdom-of-Scotland"
+          "book": "Promo Pack 2",
+          "page": "Scotland adversary panel"
         }
       },
       "escalation": {
-        "summary": "Choose the board with the greatest combined count of Coastal Towns and Cities.",
+        "summary": "On the board with the most Coastal Towns and Cities combined, add one Town to each of the lands with the fewest Towns. Pick as many such lands as there are players.",
         "terrain_specific": false,
-        "placement": null,
+        "placement": "Lands with the fewest Towns.",
         "source": {
           "book": "Official Querki FAQ",
           "page": "Kingdom-of-Scotland"
@@ -1470,7 +1537,7 @@ export const data = {
             3
           ],
           "summary": "Apply the Escalation and any additional loss condition.",
-          "setup_changes": null,
+          "setup_changes": [],
           "invader_deck_changes": [],
           "extra_sources": [
             {
@@ -1487,24 +1554,35 @@ export const data = {
         {
           "level": 1,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "After setup, Coastal Explore Cards swap one Explorer for one Town.",
+          "fear_cards_by_terror_level": [
+            3,
+            4,
+            3
+          ],
+          "summary": "After setup, Explore Cards replace one Explorer with a Town in Coastal lands. The Coastal Lands card does this in up to two lands per board.",
           "setup_changes": [],
           "invader_deck_changes": [],
           "source": {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Trading Port",
           "provisionalDifficulty": 3
         },
         {
           "level": 2,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
+          "fear_cards_by_terror_level": [
+            4,
+            4,
+            3
+          ],
           "summary": "Bring some Stage II cards forward and fix Coastal Lands as the third Stage II card.",
-          "setup_changes": [],
+          "setup_changes": [
+            "Add a City to land 2 on each board."
+          ],
           "invader_deck_changes": [
-            "Set Coastal Lands aside before randomizing Stage II, then place it as the third Stage II card. Move Stage II cards earlier."
+            "Set Coastal Lands as the third Stage II card. Move each of the first two Stage II cards one place earlier."
           ],
           "extra_sources": [
             {
@@ -1516,15 +1594,20 @@ export const data = {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Seize Opportunity",
           "provisionalDifficulty": 4
         },
         {
           "level": 3,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "Coastal Build rules can reach lands without Invaders.",
-          "setup_changes": null,
-          "invader_deck_changes": null,
+          "fear_cards_by_terror_level": [
+            4,
+            5,
+            4
+          ],
+          "summary": "Coastal lands with an adjacent City can Build even if they have no Invaders.",
+          "setup_changes": [],
+          "invader_deck_changes": [],
           "extra_sources": [
             {
               "book": "Jagged Earth",
@@ -1535,28 +1618,38 @@ export const data = {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Chart the Coastline",
           "provisionalDifficulty": 6
         },
         {
           "level": 4,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
+          "fear_cards_by_terror_level": [
+            5,
+            5,
+            4
+          ],
           "summary": "Bring a Stage III card forward.",
-          "setup_changes": null,
+          "setup_changes": [],
           "invader_deck_changes": [
-            "A Stage III card is specially placed earlier in the deck. Its exact placement is unverified."
+            "Replace the last Stage I card with the last Stage III card."
           ],
           "source": {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Ambition of a Minor Nation",
           "provisionalDifficulty": 7
         },
         {
           "level": 5,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "A Ravage that blights Coastal land adds one more Blight to an Ocean.",
+          "fear_cards_by_terror_level": [
+            5,
+            6,
+            4
+          ],
+          "summary": "After a Ravage blights a Coastal land, add a Blight to its board’s Ocean without cascading. Treat that Ocean as a Coastal Wetland for this effect and for moving or removing Blight.",
           "setup_changes": [],
           "invader_deck_changes": [],
           "extra_sources": [
@@ -1569,26 +1662,35 @@ export const data = {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Runoff and Bilgewater",
           "provisionalDifficulty": 8
         },
         {
           "level": 6,
           "difficulty": null,
-          "fear_cards_by_terror_level": null,
-          "summary": "Exports Fuel Inward Growth adds Towns to lands with buildings, even without adjacent buildings.",
-          "setup_changes": null,
-          "invader_deck_changes": null,
+          "fear_cards_by_terror_level": [
+            6,
+            6,
+            4
+          ],
+          "summary": "After Ravage, add a Town to every Inland land that matches a Ravage Card and has a Town or City within Range 1, including in that land itself.",
+          "setup_changes": [],
+          "invader_deck_changes": [],
           "source": {
             "book": "Official Querki FAQ",
             "page": "Kingdom-of-Scotland"
           },
+          "name": "Exports Fuel Inward Growth",
           "provisionalDifficulty": 10
         }
       ],
-      "coverage": "partial",
       "source": {
         "book": "Feather & Flame",
         "page": 2
+      },
+      "panel_source": {
+        "book": "Promo Pack 2",
+        "page": "Scotland adversary panel"
       },
       "shortName": "Scotland",
       "productId": "feather-and-flame"
@@ -1656,6 +1758,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "Avarice Rewarded and Ceaseless Mining",
           "provisionalDifficulty": null
         },
         {
@@ -1675,6 +1778,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "Miners Come From Far and Wide",
           "provisionalDifficulty": null
         },
         {
@@ -1692,6 +1796,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "Mining Boom (I)",
           "provisionalDifficulty": null
         },
         {
@@ -1711,6 +1816,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "Untapped Salt Deposits",
           "provisionalDifficulty": null
         },
         {
@@ -1728,6 +1834,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "Mining Boom (II)",
           "provisionalDifficulty": null
         },
         {
@@ -1747,6 +1854,7 @@ export const data = {
             "book": "Nature Incarnate",
             "page": 12
           },
+          "name": "The Empire Ascendant",
           "provisionalDifficulty": null
         }
       ],
@@ -1802,10 +1910,26 @@ export const data = {
         "name": "The Lamps Are Lit",
         "summary": "On each board, add an Explorer to the Hidden land with most Presence, or the lowest-numbered Coastal land if none. Each Incarna may Push an Explorer."
       },
+      "terms": [
+        {
+          "name": "Pyre",
+          "definition": "A marker for a Hidden land a Ravage directly blighted. Use a spare Blight token, coin or bead, placed on this card. Count them."
+        },
+        {
+          "name": "Seen",
+          "definition": "A land with an Incarna or a Sacred Site (2+ Presence of one Spirit)."
+        },
+        {
+          "name": "Hidden",
+          "definition": "A land with Presence that isn't Seen."
+        }
+      ],
       "tag": "House",
       "loss_condition": {
         "exists": true,
-        "summary": "Track a Pyre when a Ravage directly blights a Hidden land. Lose at 3 × players + 3 Pyres."
+        "summary": "Track a Pyre when a Ravage directly blights a Hidden land.",
+        "pyres_per_player": 3,
+        "pyres_extra": 3
       },
       "levels": [
         {
@@ -1913,6 +2037,28 @@ export const data = {
         "name": "Roll Up, Roll Up!",
         "summary": "On each board, Gather an Explorer into the land with most Explorers. Players break ties."
       },
+      "terms": [
+        {
+          "name": "Roll Up, Roll Up!",
+          "definition": "The Carnival's Escalation. Encore! makes it resolve twice each time it triggers."
+        },
+        {
+          "name": "Strongman",
+          "definition": "The City or Town marked at Level 1. It keeps its piece type."
+        },
+        {
+          "name": "The Duke",
+          "definition": "The City marked at Level 6. Keep its marker distinct from the Strongman's."
+        },
+        {
+          "name": "Highest-numbered board",
+          "definition": "Give each board a number at setup. Use the board with the largest number when placing the Duke."
+        },
+        {
+          "name": "Launch",
+          "definition": "Move the chosen Explorer directly to the specified land on its board."
+        }
+      ],
       "tag": "House",
       "loss_condition": {
         "exists": true,
@@ -2024,6 +2170,24 @@ export const data = {
         "name": "Requisition",
         "summary": "On each board with Explorers, replace one with a Town in the land with most Explorers. Players break ties."
       },
+      "terms": [
+        {
+          "name": "Requisition",
+          "definition": "The Concordat's Escalation. Double Quotas makes it trigger in both Invader Stages II and III."
+        },
+        {
+          "name": "Most built-up land",
+          "definition": "The eligible land with the most Towns and Cities combined. Players break ties."
+        },
+        {
+          "name": "Night Shift",
+          "definition": "The extra Build after the normal Build Step at Level 7 or higher."
+        },
+        {
+          "name": "Martial Law",
+          "definition": "The extra Ravage from a revealed Stage III card at Level 8. Resolve it after that card Builds and Night Shift finishes."
+        }
+      ],
       "tag": "House",
       "loss_condition": {
         "exists": true,
@@ -2647,7 +2811,9 @@ export const data = {
       "name": "The Long Winter",
       "difficulty": -1,
       "setup_changes": [
-        "Run the initial Explore without a season. Lay out Earth, Water and Plant for Autumn, Winter and Spring (or write A / W / S on paper). Mark Autumn for turn 1.",
+        "Run the initial Explore without a season. Lay out Earth, Water and Plant for Autumn, Winter and Spring (or write A / W / S on paper). Mark Autumn for turn 1."
+      ],
+      "rule_changes": [
         "Move the marker one season at Time Passes. Winter skips Mountain and Wetland Builds and adds 1 damage to Dahan when Ravaging a land with Dahan. Start each Spring Spirit Phase with 1 extra Energy per Spirit."
       ],
       "tag": "House"
