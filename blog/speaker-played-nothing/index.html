@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0B0D10">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/styles.css?v=93759bf0">
+<link rel="stylesheet" href="/styles.css?v=7fad87e9">
 <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
 <link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
 
@@ -61,6 +61,112 @@
 <p>The server made the sound on the fly: ffmpeg converted the audio and piped it straight out as a fragmented MP4. That stream has no length, and the response said <code>Accept-Ranges: none</code>. My hypothesis was that Chrome needed to seek in the file, and a pipe cannot be seeked.</p>
 <p>I had the agent reproduce it in real Chrome rather than assume. The result matched: <code>play()</code> never started and the media element reported error 3 (decode). In the reproduction, Chrome asked for <code>Range: bytes=196608-</code>, a point in the middle of the file, and the server answered <code>200</code> with the body from byte 0. A client that asks for the middle and gets the beginning has nothing sensible left to do but fail.</p>
 <h2 id="the-fix-a-seekable-file-and-honest-http">The fix: a seekable file, and honest HTTP</h2>
+<figure class="bp-figure bp-diagram"><svg class="dd-wide" viewBox="0 0 648 476" width="648" height="476" role="img" aria-labelledby="speaker-range-request-title speaker-range-request-desc">
+  <title id="speaker-range-request-title">The same range request, before and after the fix</title>
+  <desc id="speaker-range-request-desc">Chrome on the cast receiver asked for bytes=196608- and the live pipe, which said Accept-Ranges: none, answered 200 with the body from byte 0, so play() never started and the element reported error 3; after the sound is converted once into a file with its index at the front, the same request gets 206 Partial Content.</desc>
+  <defs>
+    <marker id="srw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="srw-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="476"/>
+
+  
+  <line class="dd-lifeline" x1="112" y1="68" x2="112" y2="460"/>
+  <line class="dd-lifeline" x1="416" y1="68" x2="416" y2="460"/>
+
+  
+  <rect class="dd-frame" x="16" y="88" width="616" height="352" rx="4"/>
+  <rect class="dd-tab" x="16" y="88" width="40" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="36" y="102" text-anchor="middle">ALT</text>
+  <rect class="dd-frame-mask" x="24" y="112" width="296" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="124">[before: live pipe, Accept-Ranges: none]</text>
+  <line class="dd-lifeline" x1="24" y1="268" x2="624" y2="268"/>
+  <rect class="dd-frame-mask" x="24" y="276" width="168" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="288">[after: seekable file]</text>
+
+
+  
+  <path class="dd-arrow" d="M112,156 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="148" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-dashed" d="M416,196 H112" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="188" text-anchor="middle">200, body from byte 0</text>
+  <path class="dd-arrow" d="M112,216 H136 Q144,216 144,224 V232 Q144,240 136,240 H112" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="156" y="226">error 3 (decode)</text>
+  <text class="dd-sub" x="156" y="244">play() never starts</text>
+
+  
+  <path class="dd-arrow" d="M416,312 H440 Q448,312 448,320 V328 Q448,336 440,336 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="460" y="322">converted once,</text>
+  <text class="dd-sub" x="460" y="340">index at the front</text>
+  <path class="dd-arrow" d="M112,380 H416" marker-end="url(#srw-arrow)"/>
+  <text class="dd-sub" x="264" y="372" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-arrow-accent" d="M416,420 H112" marker-end="url(#srw-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="264" y="412" text-anchor="middle">206 Partial Content</text>
+
+  
+  <rect class="dd-mask" x="32" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node" x="32" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="112" y="38" text-anchor="middle">Cast receiver</text>
+  <text class="dd-sub" x="112" y="56" text-anchor="middle">Chrome</text>
+  <rect class="dd-mask" x="336" y="16" width="160" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="336" y="16" width="160" height="52" rx="6"/>
+  <text class="dd-name" x="416" y="38" text-anchor="middle">jhub</text>
+  <text class="dd-sub" x="416" y="56" text-anchor="middle">serves the sound</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 500" width="352" height="500" role="img" aria-labelledby="speaker-range-request-phone-title speaker-range-request-phone-desc">
+  <title id="speaker-range-request-phone-title">The same range request, before and after the fix</title>
+  <desc id="speaker-range-request-phone-desc">Chrome on the cast receiver asked for bytes=196608- and the live pipe, which said Accept-Ranges: none, answered 200 with the body from byte 0, so play() never started and the element reported error 3; after the sound is converted once into a file with its index at the front, the same request gets 206 Partial Content.</desc>
+  <defs>
+    <marker id="srp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="srp-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="500"/>
+
+  
+  <line class="dd-lifeline" x1="72" y1="68" x2="72" y2="488"/>
+  <line class="dd-lifeline" x1="280" y1="68" x2="280" y2="488"/>
+
+  
+  <rect class="dd-frame" x="8" y="88" width="336" height="380" rx="4"/>
+  <rect class="dd-tab" x="8" y="88" width="40" height="20" rx="2"/>
+  <text class="dd-eyebrow" x="28" y="102" text-anchor="middle">ALT</text>
+  <rect class="dd-frame-mask" x="16" y="112" width="148" height="16" rx="2"/>
+  <text class="dd-sub" x="20" y="124">[before: live pipe,</text>
+  <rect class="dd-frame-mask" x="24" y="128" width="156" height="16" rx="2"/>
+  <text class="dd-sub" x="28" y="140">Accept-Ranges: none]</text>
+  <line class="dd-lifeline" x1="16" y1="292" x2="336" y2="292"/>
+  <rect class="dd-frame-mask" x="16" y="300" width="168" height="16" rx="2"/>
+  <text class="dd-sub" x="20" y="312">[after: seekable file]</text>
+
+
+  
+  <path class="dd-arrow" d="M72,176 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="168" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-dashed" d="M280,216 H72" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="208" text-anchor="middle">200, body from byte 0</text>
+  <path class="dd-arrow" d="M72,240 H96 Q104,240 104,248 V256 Q104,264 96,264 H72" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="116" y="250">error 3 (decode)</text>
+  <text class="dd-sub" x="116" y="268">play() never starts</text>
+
+  
+  <path class="dd-arrow" d="M280,336 H256 Q248,336 248,344 V352 Q248,360 256,360 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="236" y="346" text-anchor="end">converted once,</text>
+  <text class="dd-sub" x="236" y="364" text-anchor="end">index at the front</text>
+  <path class="dd-arrow" d="M72,408 H280" marker-end="url(#srp-arrow)"/>
+  <text class="dd-sub" x="176" y="400" text-anchor="middle">GET Range: bytes=196608-</text>
+  <path class="dd-arrow dd-arrow-accent" d="M280,448 H72" marker-end="url(#srp-arrow-accent)"/>
+  <text class="dd-sub dd-label-accent" x="176" y="440" text-anchor="middle">206 Partial Content</text>
+
+  
+  <rect class="dd-mask" x="8" y="16" width="128" height="52" rx="6"/>
+  <rect class="dd-node" x="8" y="16" width="128" height="52" rx="6"/>
+  <text class="dd-name" x="72" y="38" text-anchor="middle">Cast receiver</text>
+  <text class="dd-sub" x="72" y="56" text-anchor="middle">Chrome</text>
+  <rect class="dd-mask" x="200" y="16" width="144" height="52" rx="6"/>
+  <rect class="dd-node dd-strong" x="200" y="16" width="144" height="52" rx="6"/>
+  <text class="dd-name" x="280" y="38" text-anchor="middle">jhub</text>
+  <text class="dd-sub" x="280" y="56" text-anchor="middle">serves the sound</text>
+</svg><figcaption>Before: a live pipe answered a mid-file range request with 200 from byte 0. After: a file converted once, index first, answers the same request with 206 Partial Content.</figcaption></figure>
 <p>Instead of a live pipe, the sound is now converted once, when the cast address is created, into a small file with its index at the front. It is kept until the address expires and served the way a file should be:</p>
 <ul><li><code>200</code> with a full body and a length</li><li><code>206 Partial Content</code> for a valid <code>Range</code></li><li><code>416</code> for a range past the end</li></ul>
 <p>The range parser is small and has its own unit test. This is a real extract from the test:</p>
@@ -97,7 +203,7 @@ expect(castCacheDir('/data/jhub').startsWith(os.tmpdir())).toBe(false);</code></
         <li><a href="/blog/critter-shelved/">Why I shelved my detective game</a> <span class="muted small">· 7 min</span></li>
         <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
         <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
-        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 5 min</span></li>
         <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
       </ul>
       <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>

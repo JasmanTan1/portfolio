@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0B0D10">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/styles.css?v=93759bf0">
+<link rel="stylesheet" href="/styles.css?v=7fad87e9">
 <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
 <link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
 
@@ -69,6 +69,117 @@
 <p>The dashboard gallery brings together ten views, from wall andon and OEE proof to genealogy and crew. Each starts with a question, and the views should tell a consistent story about the same event.</p>
 <figure class="bp-figure"><img src="/img/blog/building-mes-erp-browser/dashboard-gallery.webp" alt="FIELD dashboard gallery with ten tiles spanning floor, management, quality and admin views" loading="lazy" width="1440" height="790"><figcaption>The built dashboard gallery gives each role an entry point into the same fictional plant.</figcaption></figure>
 <h2 id="one-engine-several-places-to-run">One engine, several places to run</h2>
+<figure class="bp-figure bp-diagram"><svg class="dd-wide" viewBox="0 0 648 384" width="648" height="384" role="img" aria-labelledby="field-mes-erp-engines-title field-mes-erp-engines-desc">
+  <title id="field-mes-erp-engines-title">One TypeScript domain layer, three database engines</title>
+  <desc id="field-mes-erp-engines-desc">The shared domain and repository code, written in TypeScript with Kysely and database-specific adapters, runs against SQL Server and PostgreSQL and, for the browser demo, against PGlite, PostgreSQL in WebAssembly inside a web worker that also runs the simulator while the page's interface asks it for data and submits actions.</desc>
+  <defs>
+    <marker id="fmw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="384"/>
+
+  
+  <rect class="dd-zone" x="12" y="128" width="336" height="100" rx="8"/>
+  <rect class="dd-mask" x="112" y="120" width="136" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="180" y="132" text-anchor="middle">SERVER DATABASES</text>
+  <rect class="dd-zone" x="364" y="128" width="272" height="240" rx="8"/>
+  <rect class="dd-mask" x="456" y="120" width="120" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="516" y="132" text-anchor="middle">IN THE BROWSER</text>
+
+  
+  <rect class="dd-group" x="376" y="152" width="248" height="112" rx="8"/>
+  <text class="dd-eyebrow" x="612" y="172" text-anchor="end">WEB WORKER</text>
+
+  
+  <path class="dd-arrow" d="M164,48 H108 Q100,48 100,56 V164" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M262,80 V164" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M442,80 V184" marker-end="url(#fmw-arrow)"/>
+  <path class="dd-arrow" d="M500,304 V264" marker-end="url(#fmw-arrow)"/>
+
+  
+  <rect class="dd-mask" x="508" y="276" width="120" height="16" rx="2"/>
+  <text class="dd-label" x="568" y="288" text-anchor="middle">ASKS · SUBMITS</text>
+
+  
+  <rect class="dd-mask" x="164" y="16" width="320" height="64" rx="6"/>
+  <rect class="dd-focal" x="164" y="16" width="320" height="64" rx="6"/>
+  <text class="dd-name" x="324" y="42" text-anchor="middle">Shared domain + repository</text>
+  <text class="dd-sub" x="324" y="62" text-anchor="middle">TypeScript · Kysely · adapters</text>
+
+  <rect class="dd-mask" x="24" y="164" width="152" height="44" rx="6"/>
+  <rect class="dd-store" x="24" y="164" width="152" height="44" rx="6"/>
+  <text class="dd-name" x="100" y="191" text-anchor="middle">SQL Server</text>
+  <rect class="dd-mask" x="188" y="164" width="148" height="44" rx="6"/>
+  <rect class="dd-store" x="188" y="164" width="148" height="44" rx="6"/>
+  <text class="dd-name" x="262" y="191" text-anchor="middle">PostgreSQL</text>
+
+  <rect class="dd-store" x="388" y="184" width="108" height="68" rx="6"/>
+  <text class="dd-name" x="442" y="206" text-anchor="middle">PGlite</text>
+  <text class="dd-sub" x="442" y="224" text-anchor="middle">PostgreSQL</text>
+  <text class="dd-sub" x="442" y="240" text-anchor="middle">in WASM</text>
+  <rect class="dd-node" x="508" y="184" width="104" height="68" rx="6"/>
+  <text class="dd-name" x="560" y="206" text-anchor="middle">Simulator</text>
+  <text class="dd-sub" x="560" y="224" text-anchor="middle">machines</text>
+  <text class="dd-sub" x="560" y="240" text-anchor="middle">orders</text>
+
+  <rect class="dd-mask" x="376" y="304" width="248" height="48" rx="6"/>
+  <rect class="dd-input" x="376" y="304" width="248" height="48" rx="6"/>
+  <text class="dd-name" x="500" y="324" text-anchor="middle">Interface</text>
+  <text class="dd-sub" x="500" y="342" text-anchor="middle">page main thread</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 516" width="352" height="516" role="img" aria-labelledby="field-mes-erp-engines-phone-title field-mes-erp-engines-phone-desc">
+  <title id="field-mes-erp-engines-phone-title">One TypeScript domain layer, three database engines</title>
+  <desc id="field-mes-erp-engines-phone-desc">The shared domain and repository code, written in TypeScript with Kysely and database-specific adapters, runs against SQL Server and PostgreSQL and, for the browser demo, against PGlite, PostgreSQL in WebAssembly inside a web worker that also runs the simulator while the page's interface asks it for data and submits actions.</desc>
+  <defs>
+    <marker id="fmp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="516"/>
+
+  
+  <rect class="dd-zone" x="16" y="112" width="320" height="100" rx="8"/>
+  <text class="dd-eyebrow" x="28" y="200">SERVER DATABASES</text>
+  <rect class="dd-zone" x="16" y="244" width="320" height="256" rx="8"/>
+  <rect class="dd-mask" x="24" y="236" width="120" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="84" y="248" text-anchor="middle">IN THE BROWSER</text>
+
+  
+  <rect class="dd-group" x="28" y="268" width="296" height="128" rx="8"/>
+  <text class="dd-eyebrow" x="312" y="286" text-anchor="end">WEB WORKER</text>
+
+  
+  <path class="dd-arrow" d="M92,80 V128" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M260,80 V128" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M176,80 V296" marker-end="url(#fmp-arrow)"/>
+  <path class="dd-arrow" d="M176,436 V396" marker-end="url(#fmp-arrow)"/>
+
+  
+  <rect class="dd-mask" x="184" y="408" width="120" height="16" rx="2"/>
+  <text class="dd-label" x="244" y="420" text-anchor="middle">ASKS · SUBMITS</text>
+
+  
+  <rect class="dd-mask" x="16" y="16" width="320" height="64" rx="6"/>
+  <rect class="dd-focal" x="16" y="16" width="320" height="64" rx="6"/>
+  <text class="dd-name" x="176" y="42" text-anchor="middle">Shared domain + repository</text>
+  <text class="dd-sub" x="176" y="62" text-anchor="middle">TypeScript · Kysely · adapters</text>
+
+  <rect class="dd-mask" x="28" y="128" width="128" height="40" rx="6"/>
+  <rect class="dd-store" x="28" y="128" width="128" height="40" rx="6"/>
+  <text class="dd-name" x="92" y="153" text-anchor="middle">SQL Server</text>
+  <rect class="dd-mask" x="196" y="128" width="128" height="40" rx="6"/>
+  <rect class="dd-store" x="196" y="128" width="128" height="40" rx="6"/>
+  <text class="dd-name" x="260" y="153" text-anchor="middle">PostgreSQL</text>
+
+  <rect class="dd-store" x="40" y="296" width="272" height="40" rx="6"/>
+  <text class="dd-name" x="52" y="321">PGlite</text>
+  <text class="dd-sub" x="300" y="321" text-anchor="end">PostgreSQL in WASM</text>
+  <rect class="dd-node" x="40" y="344" width="272" height="40" rx="6"/>
+  <text class="dd-name" x="52" y="369">Simulator</text>
+  <text class="dd-sub" x="300" y="369" text-anchor="end">machines · orders</text>
+
+  <rect class="dd-mask" x="28" y="436" width="296" height="48" rx="6"/>
+  <rect class="dd-input" x="28" y="436" width="296" height="48" rx="6"/>
+  <text class="dd-name" x="176" y="456" text-anchor="middle">Interface</text>
+  <text class="dd-sub" x="176" y="474" text-anchor="middle">page main thread</text>
+</svg><figcaption>The same domain and repository code runs against SQL Server and PostgreSQL, and in the browser demo against PGlite inside a web worker, away from the page's main thread.</figcaption></figure>
 <p>The application is written in TypeScript, using Kysely for database queries. The shared domain and repository code can run against SQL Server and PostgreSQL, with database-specific adapters where the engines differ. For the browser demo, PGlite runs PostgreSQL in WebAssembly inside a worker. The worker keeps database and simulation work away from the page's main thread, while the interface asks it for data and submits actions.</p>
 <p>This architecture serves two purposes. I can exercise the same business ideas against familiar server databases, and a visitor can explore a self-contained plant without setting up a database server. It does not mean that every operational property of SQL Server, PostgreSQL and an embedded browser database is identical. The code needs dialect-specific handling and tests on the actual engines, especially around transactions and concurrent writes.</p>
 <p>The simulator advances the fictional production story: machines change state, counts arrive and orders move through operations. A stop, incomplete handling unit or delayed posting becomes a repeatable scenario for people and tests.</p>
@@ -106,7 +217,7 @@
         <li><a href="/blog/critter-shelved/">Why I shelved my detective game</a> <span class="muted small">· 7 min</span></li>
         <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
         <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
-        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 5 min</span></li>
         <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
         <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
       </ul>
