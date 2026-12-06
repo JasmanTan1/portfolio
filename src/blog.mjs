@@ -11,6 +11,8 @@ const staticDir = fileURLToPath(new URL('../static/', import.meta.url));
 const imagePath = String.raw`\/img\/blog\/[a-z0-9-]+\/[\w-]+\.(?:png|webp|svg)`;
 const figureLine = new RegExp(String.raw`^!\[([^\]]*)\]\((${imagePath})\s+"(.*)"\)\s*$`);
 const blogImagePath = new RegExp(`^${imagePath}$`);
+const diagramLine = /^::diagram ([a-z0-9-]+) "(.+)"\s*$/;
+const diagramsDir = fileURLToPath(new URL('../content/blog/diagrams/', import.meta.url));
 const bulletLine = /^[-*]\s+/;
 const numberedLine = /^(\d{1,9})\.\s+/;
 
@@ -43,6 +45,16 @@ function imageSize(src, { optional = false } = {}) {
     if (width && height) return [width, height];
   }
   throw new Error(`Cannot read blog image dimensions: ${src}`);
+}
+
+// A diagram is a repo-authored inline SVG file (content/blog/diagrams/<name>.html), not post text.
+// It is still held to the site rules: no scripts, event handlers, foreign content or outside links.
+function diagramFigure(name, caption) {
+  const svg = readFileSync(join(diagramsDir, `${name}.html`), 'utf8').replace(/<!--[\s\S]*?-->/g, '').trim();
+  if (!/^<svg\b/.test(svg) || /<script|<foreignObject|<image|\son[a-z]+\s*=|\b(?:href|src)\s*=|url\((?!#)|@import|\/\//i.test(svg)) {
+    throw new Error(`Blog diagram ${name}: only self-contained inline SVG is allowed`);
+  }
+  return `<figure class="bp-figure bp-diagram">${svg}<figcaption>${esc(caption)}</figcaption></figure>`;
 }
 
 function imageTag(src, alt, [width, height], attrs = '') {
@@ -98,6 +110,12 @@ export function renderBody(md) {
       i++;
       continue;
     }
+    const diagram = line.match(diagramLine);
+    if (diagram) {
+      out.push(diagramFigure(diagram[1], diagram[2]));
+      i++;
+      continue;
+    }
     const h = line.match(/^(#{2,3})\s+(.*)$/);
     if (h) {
       const level = h[1].length;
@@ -124,7 +142,7 @@ export function renderBody(md) {
       continue;
     }
     const buf = [];
-    while (i < lines.length && lines[i].trim() && !/^(```|#{2,3}\s|[-*]\s|> )/.test(lines[i]) && !numberedLine.test(lines[i]) && !figureLine.test(lines[i])) buf.push(lines[i++]);
+    while (i < lines.length && lines[i].trim() && !/^(```|#{2,3}\s|[-*]\s|> )/.test(lines[i]) && !numberedLine.test(lines[i]) && !figureLine.test(lines[i]) && !diagramLine.test(lines[i])) buf.push(lines[i++]);
     out.push(`<p>${inline(buf.join(' '))}</p>`);
   }
   return out.join('\n');

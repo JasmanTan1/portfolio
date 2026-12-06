@@ -1,0 +1,176 @@
+<!-- Agent Factory architecture (content/blog/agent-factory.md, "## The architecture").
+     Inlined by src/blog.mjs via the "::diagram agent-factory-architecture" line.
+     Two drawings of the same content: .dd-wide (lanes, >= 48rem) and .dd-phone (vertical stack).
+     Colours and fonts come from the site tokens in static/styles.css (.dd-* rules), so both themes work
+     and nothing is fetched. Only facts stated in the post. -->
+<svg class="dd-wide" viewBox="0 0 648 580" width="648" height="580" role="img" aria-labelledby="agent-factory-architecture-title agent-factory-architecture-desc">
+  <title id="agent-factory-architecture-title">The Agent Factory: who does what, and where the gates are</title>
+  <desc id="agent-factory-architecture-desc">The owner gives ideas and decisions; Claude, the orchestrator, keeps a second brain and writes a brief per job; sandboxed workers build (terra, sol-build), review read-only (sol, astra) and design (Claude Fable) inside guard hooks; proof gates send RED work back to Claude and GREEN work to the owner, whose word per item is needed to merge, deploy, install or publish before anything is live.</desc>
+  <defs>
+    <marker id="afw-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="afw-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="648" height="580"/>
+
+  <!-- lanes -->
+  <line class="dd-lane" x1="0" y1="112" x2="648" y2="112"/>
+  <line class="dd-lane" x1="0" y1="216" x2="648" y2="216"/>
+  <line class="dd-lane" x1="0" y1="464" x2="648" y2="464"/>
+  <text class="dd-eyebrow" x="12" y="26">OWNER</text>
+  <text class="dd-eyebrow" x="12" y="130">CLAUDE</text>
+  <text class="dd-eyebrow" x="12" y="234">WORKERS</text>
+  <text class="dd-eyebrow" x="12" y="482">GATES</text>
+
+  <!-- zone: guard hooks wrap every agent command -->
+  <rect class="dd-zone" x="136" y="132" width="292" height="328" rx="8"/>
+  <rect class="dd-mask" x="324" y="124" width="96" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="372" y="136" text-anchor="middle">GUARD HOOKS</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M128,70 H194 Q202,70 202,78 V140" marker-end="url(#afw-arrow)"/>
+  <path class="dd-arrow" d="M260,174 H338 Q346,174 346,182 V228" marker-end="url(#afw-arrow)"/>
+  <path class="dd-arrow" d="M420,268 H472 Q480,268 480,276 V492" marker-end="url(#afw-arrow)"/>
+  <path class="dd-arrow dd-arrow-accent" d="M524,492 V104" marker-end="url(#afw-arrow-accent)"/>
+  <path class="dd-arrow dd-dashed" d="M436,526 H210 Q202,526 202,518 V208" marker-end="url(#afw-arrow)"/>
+  <path class="dd-arrow" d="M568,70 H592" marker-end="url(#afw-arrow)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="137" y="48" width="48" height="16" rx="2"/>
+  <text class="dd-label" x="161" y="60" text-anchor="middle">IDEAS</text>
+  <rect class="dd-mask" x="275" y="150" width="48" height="16" rx="2"/>
+  <text class="dd-label" x="299" y="162" text-anchor="middle">BRIEF</text>
+  <rect class="dd-mask" x="430" y="376" width="40" height="16" rx="2"/>
+  <text class="dd-label" x="450" y="388" text-anchor="middle">WORK</text>
+  <rect class="dd-mask" x="532" y="280" width="48" height="16" rx="2"/>
+  <text class="dd-label dd-label-accent" x="556" y="292" text-anchor="middle">GREEN</text>
+  <rect class="dd-mask" x="301" y="502" width="36" height="16" rx="2"/>
+  <text class="dd-label" x="319" y="514" text-anchor="middle">RED</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="12" y="36" width="116" height="68" rx="6"/>
+  <rect class="dd-input" x="12" y="36" width="116" height="68" rx="6"/>
+  <text class="dd-name" x="70" y="58" text-anchor="middle">Owner</text>
+  <text class="dd-sub" x="70" y="76" text-anchor="middle">ideas and</text>
+  <text class="dd-sub" x="70" y="92" text-anchor="middle">decisions</text>
+
+  <rect class="dd-mask" x="12" y="140" width="116" height="68" rx="6"/>
+  <rect class="dd-store" x="12" y="140" width="116" height="68" rx="6"/>
+  <text class="dd-name" x="70" y="170" text-anchor="middle">Second brain</text>
+  <text class="dd-sub" x="70" y="189" text-anchor="middle">wiki + log</text>
+
+  <rect class="dd-mask" x="144" y="140" width="116" height="68" rx="6"/>
+  <rect class="dd-node" x="144" y="140" width="116" height="68" rx="6"/>
+  <text class="dd-name" x="202" y="162" text-anchor="middle">Orchestrator</text>
+  <text class="dd-sub" x="202" y="180" text-anchor="middle">Claude</text>
+  <text class="dd-sub" x="202" y="196" text-anchor="middle">writes briefs</text>
+
+  <rect class="dd-group" x="272" y="228" width="148" height="224" rx="8"/>
+  <rect class="dd-node" x="280" y="236" width="132" height="64" rx="6"/>
+  <text class="dd-name" x="346" y="258" text-anchor="middle">Builders</text>
+  <text class="dd-sub" x="346" y="275" text-anchor="middle">terra · sol-build</text>
+  <text class="dd-sub" x="346" y="290" text-anchor="middle">code + tests</text>
+  <rect class="dd-node" x="280" y="308" width="132" height="64" rx="6"/>
+  <text class="dd-name" x="346" y="330" text-anchor="middle">Reviewers</text>
+  <text class="dd-sub" x="346" y="347" text-anchor="middle">sol · astra</text>
+  <text class="dd-sub" x="346" y="362" text-anchor="middle">read-only</text>
+  <rect class="dd-node" x="280" y="380" width="132" height="64" rx="6"/>
+  <text class="dd-name" x="346" y="402" text-anchor="middle">Design</text>
+  <text class="dd-sub" x="346" y="419" text-anchor="middle">Claude Fable</text>
+  <text class="dd-sub" x="346" y="434" text-anchor="middle">one batch</text>
+
+  <rect class="dd-mask" x="436" y="492" width="132" height="68" rx="6"/>
+  <rect class="dd-node dd-strong" x="436" y="492" width="132" height="68" rx="6"/>
+  <text class="dd-name" x="502" y="514" text-anchor="middle">Proof gates</text>
+  <text class="dd-sub" x="502" y="532" text-anchor="middle">tests at the</text>
+  <text class="dd-sub" x="502" y="548" text-anchor="middle">exact commit</text>
+
+  <rect class="dd-mask" x="436" y="36" width="132" height="68" rx="6"/>
+  <rect class="dd-focal" x="436" y="36" width="132" height="68" rx="6"/>
+  <text class="dd-name" x="502" y="58" text-anchor="middle">Owner's word</text>
+  <text class="dd-sub" x="502" y="76" text-anchor="middle">merge · deploy</text>
+  <text class="dd-sub" x="502" y="92" text-anchor="middle">install · public</text>
+
+  <rect class="dd-mask" x="592" y="50" width="44" height="40" rx="6"/>
+  <rect class="dd-node" x="592" y="50" width="44" height="40" rx="6"/>
+  <text class="dd-name" x="614" y="75" text-anchor="middle">Live</text>
+</svg>
+<svg class="dd-phone" viewBox="0 0 352 708" width="352" height="708" role="img" aria-labelledby="agent-factory-architecture-phone-title agent-factory-architecture-phone-desc">
+  <title id="agent-factory-architecture-phone-title">The Agent Factory: who does what, and where the gates are</title>
+  <desc id="agent-factory-architecture-phone-desc">The owner gives ideas and decisions; Claude, the orchestrator, keeps a second brain and writes a brief per job; sandboxed workers build (terra, sol-build), review read-only (sol, astra) and design (Claude Fable) inside guard hooks; proof gates send RED work back to Claude and GREEN work to the owner, whose word per item is needed to merge, deploy, install or publish before anything is live.</desc>
+  <defs>
+    <marker id="afp-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head" points="0 0, 8 3, 0 6"/></marker>
+    <marker id="afp-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="dd-head-accent" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="dd-bg" x="0" y="0" width="352" height="708"/>
+
+  <!-- zone: guard hooks wrap the orchestrator and the workers -->
+  <path class="dd-zone" d="M8,96 H172 V188 H288 V420 H8 Z"/>
+  <rect class="dd-mask" x="176" y="180" width="96" height="16" rx="2"/>
+  <text class="dd-eyebrow" x="224" y="192" text-anchor="middle">GUARD HOOKS</text>
+
+  <!-- arrows (before nodes) -->
+  <path class="dd-arrow" d="M68,72 V104" marker-end="url(#afp-arrow)"/>
+  <path class="dd-arrow" d="M92,172 V204" marker-end="url(#afp-arrow)"/>
+  <path class="dd-arrow" d="M92,412 V452" marker-end="url(#afp-arrow)"/>
+  <path class="dd-arrow dd-dashed" d="M280,486 H296 Q304,486 304,478 V92 Q304,84 296,84 H128 Q120,84 120,92 V104" marker-end="url(#afp-arrow)"/>
+  <path class="dd-arrow dd-arrow-accent" d="M148,520 V552" marker-end="url(#afp-arrow-accent)"/>
+  <path class="dd-arrow" d="M148,620 V652" marker-end="url(#afp-arrow)"/>
+
+  <!-- arrow labels -->
+  <rect class="dd-mask" x="12" y="80" width="48" height="16" rx="2"/>
+  <text class="dd-label" x="36" y="92" text-anchor="middle">IDEAS</text>
+  <rect class="dd-mask" x="100" y="180" width="48" height="16" rx="2"/>
+  <text class="dd-label" x="124" y="192" text-anchor="middle">BRIEF</text>
+  <rect class="dd-mask" x="100" y="428" width="40" height="16" rx="2"/>
+  <text class="dd-label" x="120" y="440" text-anchor="middle">WORK</text>
+  <rect class="dd-mask" x="312" y="292" width="36" height="16" rx="2"/>
+  <text class="dd-label" x="330" y="304" text-anchor="middle">RED</text>
+  <rect class="dd-mask" x="156" y="528" width="48" height="16" rx="2"/>
+  <text class="dd-label dd-label-accent" x="180" y="540" text-anchor="middle">GREEN</text>
+
+  <!-- nodes -->
+  <rect class="dd-mask" x="16" y="16" width="264" height="56" rx="6"/>
+  <rect class="dd-input" x="16" y="16" width="264" height="56" rx="6"/>
+  <text class="dd-name" x="148" y="40" text-anchor="middle">Owner</text>
+  <text class="dd-sub" x="148" y="59" text-anchor="middle">ideas and decisions</text>
+
+  <rect class="dd-mask" x="16" y="104" width="148" height="68" rx="6"/>
+  <rect class="dd-node" x="16" y="104" width="148" height="68" rx="6"/>
+  <text class="dd-name" x="90" y="126" text-anchor="middle">Orchestrator</text>
+  <text class="dd-sub" x="90" y="144" text-anchor="middle">Claude</text>
+  <text class="dd-sub" x="90" y="160" text-anchor="middle">writes briefs</text>
+
+  <rect class="dd-mask" x="180" y="104" width="100" height="68" rx="6"/>
+  <rect class="dd-store" x="180" y="104" width="100" height="68" rx="6"/>
+  <text class="dd-name" x="230" y="124" text-anchor="middle">Second</text>
+  <text class="dd-name" x="230" y="141" text-anchor="middle">brain</text>
+  <text class="dd-sub" x="230" y="160" text-anchor="middle">wiki + log</text>
+
+  <rect class="dd-group" x="16" y="204" width="264" height="208" rx="8"/>
+  <text class="dd-eyebrow" x="28" y="222">WORKERS</text>
+  <rect class="dd-node" x="28" y="232" width="240" height="52" rx="6"/>
+  <text class="dd-name" x="148" y="253" text-anchor="middle">Builders</text>
+  <text class="dd-sub" x="148" y="272" text-anchor="middle">terra · sol-build: code + tests</text>
+  <rect class="dd-node" x="28" y="292" width="240" height="52" rx="6"/>
+  <text class="dd-name" x="148" y="313" text-anchor="middle">Reviewers</text>
+  <text class="dd-sub" x="148" y="332" text-anchor="middle">sol · astra: read-only</text>
+  <rect class="dd-node" x="28" y="352" width="240" height="52" rx="6"/>
+  <text class="dd-name" x="148" y="373" text-anchor="middle">Design</text>
+  <text class="dd-sub" x="148" y="392" text-anchor="middle">Claude Fable: one batch</text>
+
+  <rect class="dd-mask" x="16" y="452" width="264" height="68" rx="6"/>
+  <rect class="dd-node dd-strong" x="16" y="452" width="264" height="68" rx="6"/>
+  <text class="dd-name" x="148" y="474" text-anchor="middle">Proof gates</text>
+  <text class="dd-sub" x="148" y="492" text-anchor="middle">tests at the exact commit</text>
+  <text class="dd-sub" x="148" y="508" text-anchor="middle">GREEN · RED · INFRA</text>
+
+  <rect class="dd-mask" x="16" y="552" width="264" height="68" rx="6"/>
+  <rect class="dd-focal" x="16" y="552" width="264" height="68" rx="6"/>
+  <text class="dd-name" x="148" y="574" text-anchor="middle">Owner's word</text>
+  <text class="dd-sub" x="148" y="592" text-anchor="middle">merge · deploy</text>
+  <text class="dd-sub" x="148" y="608" text-anchor="middle">install · public</text>
+
+  <rect class="dd-mask" x="100" y="652" width="96" height="40" rx="6"/>
+  <rect class="dd-node" x="100" y="652" width="96" height="40" rx="6"/>
+  <text class="dd-name" x="148" y="677" text-anchor="middle">Live</text>
+</svg>

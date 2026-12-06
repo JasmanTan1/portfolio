@@ -17,6 +17,8 @@ The hard part was never getting an AI to write code. The hard part was trusting 
 
 ## The architecture
 
+::diagram agent-factory-architecture "The architecture at a glance. Claude turns the owner's ideas into briefs; sandboxed workers build, review read-only and design inside guard hooks; proof gates send RED work back to Claude and GREEN work to the owner, whose word is needed to merge, deploy, install or publish."
+
 **The orchestrator (Claude).** It talks to me and writes a short brief per job: the repo, the one thing to build, the tests to add, the house rules, and the status word to end with (DONE, DONE-UNVERIFIED or BLOCKED).
 
 **Worker lanes (Codex CLI, sandboxed).** One launcher script starts each job detached, on its own branch and worktree, and checks it is still alive after five seconds.
