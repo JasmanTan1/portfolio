@@ -69,9 +69,11 @@ export function chapterView(host, chapter, initial, app) {
   updateAdjacent();
   column.append(chapterNav);
 
+  const hasMusic = Object.keys(app.book.music.cues).length > 0;
   const music = button('Scene music', { class: 'bk-icon' }, icon('music'));
+  // A book without music shows no music control; the empty span keeps the header grid centred.
   const top = el('header', { class: 'bk-reader-top' }, backLink('#book'),
-    el('span', {}, 'Chapter ' + chapter.number), music);
+    el('span', {}, 'Chapter ' + chapter.number), hasMusic ? music : el('span', { 'aria-hidden': true }));
   const percentText = el('span', { 'aria-hidden': true }, '0%');
   const meter = progressBar();
   const hairline = progressBar();
@@ -83,7 +85,6 @@ export function chapterView(host, chapter, initial, app) {
   const toggle = button('Hide reader controls', { class: 'bk-margin-toggle', 'aria-expanded': true }, icon('contents'));
 
   const cue = () => sceneAt(scroller, app.book.music.defaultCueId);
-  const hasMusic = Object.keys(app.book.music.cues).length > 0;
   music.disabled = !hasMusic;
   music.onclick = () => app.toggleMusic(cue());
   contents.onclick = () => app.contents(chapter.number);

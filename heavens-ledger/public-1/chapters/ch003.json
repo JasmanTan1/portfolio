@@ -1,0 +1,426 @@
+{
+  "blocks": [
+    {
+      "id": "ch003-prose-5f8d28a82b12557f",
+      "markdown": "Steward Kou set his cup down and cracked it across the bottom. Tea ran out in a thin brown ring, stopped by the lip of the tray. Mo Zhang slid the papers toward himself before it could get that far. He had seen Kou make a cup last all the way from breakfast to the end of a meal, on a good day.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-ef9737c8c72d5ba4",
+      "markdown": "Kou kept his hand where it was while the cup emptied. The rings on that hand were dull with wear at the back, though the faces nearest the fingernails were bright. His nails themselves were very clean. A silver token hung on a red cord just above his beard, and an abacus sat at the outer edge of his desk where nobody could mistake his room for a place to ask for time.",
+      "type": "prose"
+    },
+    {
+      "alt": "Frame Steward Kou’s desk at tray level. Tea leaks from the cracked base of a cup and stops at the tray lip as a thin clerk’s ink-stained hand draws the papers clear.",
+      "assetId": "6fbe4a0acdab07ae7037af4d128543755a9b2847c57f3fe5c9ffe59afa315ee0",
+      "id": "ch003-image-1050b6c94de7e1b6",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch003-prose-c5a2e20b22643fa8",
+      "markdown": "\"Leave it,\" Kou said when Mo Zhang reached for the tray.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-8444160b7c549937",
+      "markdown": "Mo Zhang put his hands on his knees. Across the yard the men who worked at the scale were bringing the first wet sacks in from the quay. Kou had the shutters open to hear when the work began. He liked to know how much of a man's day he had bought.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-9bccc409dc498fce",
+      "markdown": "\"You go out with Ruan,\" the steward said. \"What do they have in the houses on Salt Lane?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-dc3433a165ea8435",
+      "markdown": "\"Some of them have boats, Steward.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-faca2f8f2273561d",
+      "markdown": "\"Boats make money.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-4b0bea860add216a",
+      "markdown": "\"When they go out, Steward.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b4358c5ca17ece52",
+      "markdown": "Kou looked at him for long enough to let him amend that. Mo Zhang had seen the boats at the wall that morning, tied high for the rain. He could have drawn them on a board and shown the steward the brown line where the water had gone down again. It would have taken up part of an hour Kou had paid for.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-d42c49e29587e2f6",
+      "markdown": "\"Salt's going out again today,\" Mo Zhang said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-a23d9b0e14647828",
+      "markdown": "Kou lifted a letter from under the abacus. The paper had the fine straight edges of work sent down from Azure Vault. He folded it toward himself before Mo Zhang could see more than the start of a long word and the bottom loop of a name.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-27820f114e01eb94",
+      "markdown": "\"Notice Day in four days,\" he said. \"The Deacon is coming for the Autumn Close. Grey Ferry's yield is low.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-381f004e9e3843c2",
+      "markdown": "The men at the scale had begun to call numbers in from the yard. Kou closed one shutter with the tip of his writing stick and let the other stand. Mo Zhang watched the stick come back over the desk. The steward had split one like it before when a junior missed an entry. He could have snapped this one by making a fist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-73886a7c5076a431",
+      "markdown": "\"What do we show the Deacon?\" Kou asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-51452913e02fdd47",
+      "markdown": "\"The statement will show whatever the Vault has posted, Steward.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-03b2e9de5214e712",
+      "markdown": "\"I know what the statement shows. I asked what we show the man.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-68ed60d2e43d0066",
+      "markdown": "Mo Zhang moved the dry papers into a level pile. He did not have the order of the questions yet. Kou sometimes asked one so that a man would answer another and then have to take it back. That could go on for as long as a cup of tea, when the cup lasted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-d4b6157724960a15",
+      "markdown": "The steward had asked for the names of men with wagons on a similar morning when the roads were going soft. By the evening he had all the wagons he wanted, with their drivers told to show up and no one in the yard allowed to say what they would carry. It made no difference whether the wagons had been put aside for better work. A tally house could choose which of a man's debts it wanted him to think about when it asked for a favour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-bb862d8ced85de59",
+      "markdown": "The steward picked up the broken cup and looked through the crack. Set free of its weight, the thin ring of tea on the tray ran as far as a piece of cold ash and stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-cbc9de633c3f76c2",
+      "markdown": "\"I need three defaults by the Close.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-cb12dfbce5d105d7",
+      "markdown": "Kou looked at him as if he had asked for three clean cups. Mo Zhang kept his hands on his knees until the steward moved the abacus. The paper that lay under it was already ruled for a list. The steward had chosen a good sheet, better than the ones Mo Zhang used to mark a balance that was going to change.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-426bfce4e9bf193e",
+      "markdown": "\"There isn't much room up top,\" Kou said. \"Keep your hand small.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-2a1b167d6c1d1042",
+      "markdown": "\"Yes, Steward.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-5db32e72c2ae312f",
+      "markdown": "Kou put a finger on the left edge, where a clerk might have written the day on which the count had been made. He pushed the sheet a little higher. It was plain what he wanted down first, and it was a small thing to make the man say it himself. Mo Zhang waited for him to say it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-c4153425bc26bfa4",
+      "markdown": "Outside, the scale man began a fresh count. Kou turned his head toward the door before bringing his eyes back to the empty paper. The water in the tray had gone very still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch003-prose-26c643a6d1561fd0",
+      "markdown": "\"Hu,\" said Kou. \"The woman with the barge.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b171b01b2042002c",
+      "markdown": "Mo Zhang wrote her name under the heading. The barge went down in the space beside it, in the place the steward indicated with his finger. That was the best of what she had, and a collector would have to start there when the whole loan came due. Ruan's visit for the missed half had settled the amount in red. It could do nothing about the fact of the miss.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b1849fe9ce09008a",
+      "markdown": "\"She paid the spring arrears, Steward,\" Mo Zhang said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-da47d30fee6fda66",
+      "markdown": "\"She was taken for them. You can put a good word in if it keeps the boat above water.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b8e503c5b5bb5d99",
+      "markdown": "Mo Zhang dipped the brush and set down the reason in smaller letters beside the pledge. The note left room for another clerk to write received when the barge came in. The house would find a clerk to do that even if it had to borrow one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-17224e1c534ca258",
+      "markdown": "\"Butcher Zhu,\" Kou said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-6d67b543d02a8d4e",
+      "markdown": "That name was already in the book for the called. The butcher had missed both halves before the house found a day he was at home long enough for a collector to go out. He sold meat with his apron turned so the plain side faced the street, and used the greasy side to wipe the blade when he talked. Mo Zhang had never seen him stop using the blade to talk to anyone on house business.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-6552896c9bf52408",
+      "markdown": "\"Put him down for Lamb Street so the men know where we're going,\" Kou said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-2a1b167d6c1d1042-2",
+      "markdown": "\"Yes, Steward.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-2e305ca4bb5bb1ca",
+      "markdown": "The butcher's address had moved on the last roster because a clerk had been told to put the address of the place where he slept. Mo Zhang copied only the shop now. A man could sleep somewhere different every night if he could afford to order a bed after dark, whereas there was no other shop in Lamb Street where Zhu could afford to work.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-411f044f2bb9d22b",
+      "markdown": "He left a little more space under that name for a date. The clerk who made a list had no say in when a man went out to collect, but he could leave enough room to put the day in clearly. The steward moved his finger lower on the left margin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-2aa4ee92948de14d",
+      "markdown": "\"Ruan Bai. Second miss at the Close.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-843f098832a948ba",
+      "markdown": "Mo Zhang wiped a hair from the tip of his brush. He set the characters down the way he did on a run of meal chits, each on the line with space left for the next. He had seen Ruan write his own name only a few days ago. Ruan never left enough room under it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-c72c93ed6df3e397",
+      "markdown": "\"Another line for the service,\" said Kou. \"Ruan's pledged service to Saltwell Mine, sale at the Close.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-ae422df85c880c2c",
+      "markdown": "The brush was a little dry after Bai. Mo Zhang dipped it again. His hand made the first stroke of Saltwell just as thin as the first stroke of Hu. He put the place of sale at the far right because the steward had asked him to keep his hand small and there was no need to waste the space.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-472314a031fbd2dd",
+      "markdown": "The words put a day on the end of his work here. If the house could take him north with the salt wagons, it would have him there before the river got low. A man sold to the mine would still be able to write. Nobody who bought him would have any reason to ask him to.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-125bc8eac6dfa81f",
+      "markdown": "Kou took the brush to sign the list himself. A list with no hand at its foot could be explained away by calling in the clerk. Mo Zhang held it steady until the steward had made the last stroke and picked up the house chop. The red mark went down square at the corner.",
+      "type": "prose"
+    },
+    {
+      "alt": "Thin Mo Zhang’s ink-stained right hand, grey sleeve tied back, steadies the Close List on Kou’s desk. Above it the steward’s heavy, immaculately clean, ringed hand brings the house chop down square at the corner.",
+      "assetId": "0d691a940c25da41aee54b191e1f7b730f8c2b4ec38d229e1babdf0b40dc7be1",
+      "id": "ch003-image-dcdc8f1fb5cb6e5a",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch003-prose-7e3924d0325c63b7",
+      "markdown": "\"Dry it,\" Kou said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-9eee2296fcc5de8d",
+      "markdown": "Mo Zhang laid a scrap across the signature and did the blotting with the first joints of his fingers. The ink was wet at the far end. He touched a place where the stroke had run past the scrap and held his hand still to look.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-a6c91443c38f6fc3",
+      "markdown": "Kou Wenshan's name rose above the sheet. His page was broad enough to put writing across the steward's sleeve. Mo Zhang could see a line of held stones at ninety-two before the man himself pulled his sleeve in. No ink shifted with the cloth. He wanted to see the lower lines, but the steward was waiting for him to get on with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-2c916514d83c040c",
+      "markdown": "He put a finger on the red chop impression when he moved the blotter. The man's page fell away and a different one took its place. At its head was the Fourth Tally House, plain as the words above the gate. It had fifty-two posted stones. At the bottom there were claims in the house's own name where he expected to find only the fees from taking for the Vault.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-0ee0d4d0135b6116",
+      "markdown": "*Fourth Tally House. Claims held. 100.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-c8ff51bf06f201c6",
+      "markdown": "*Ruan Bai. 40.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-159f4787d5715b48",
+      "markdown": "*Pan. 60.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-c1522d7741ec3d85",
+      "markdown": "He had written Magistrate Pan's name often enough on dinner lists to know which Pan it was. The Vault could lend. The county temple had its own little trade, and he had filed enough papers from other towns to know that it took a charter before a man could put his name on that sort of page. Over the house door they kept a licence to collect. Kou had hung it high and made every new clerk read it before sitting down. The licence gave him no right to lend.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-fbb1df9e4fc36850",
+      "markdown": "\"You can put the list in your case,\" Kou said. \"The signed one. I don't want it on the wall yet.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-afa19629c9cb9fd9",
+      "markdown": "Mo Zhang slid it between the boards of his writing case. The signature would finish drying in there without touching the wood. The steward lifted the tray at last and poured the spilled tea into the cold cup. It ran straight through the cup again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch003-prose-25594fb9ff1d57f7",
+      "markdown": "Feng Er caught him by the collar as he came off the office steps. Mo Zhang had one foot on the ground when he was pulled clear of it. The gravel moved away so fast that he looked down to see if he had stepped off the edge of a stair.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-a6921c2da43510d9",
+      "markdown": "Feng held him away from his body with one hand and cracked the knuckles of the other against his thigh. Mo Zhang could see how little the man had to lean to do it. The iron token struck a button on Feng's coat and made a sound no louder than a beetle tapping a door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-5bf95d37156ddf2a",
+      "markdown": "\"Took you long enough,\" Feng said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-d6929972f6c36566",
+      "markdown": "\"Steward Kou had more work for me, Collector.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-ec0b8a0cc9f418e0",
+      "markdown": "Feng turned him a little toward the yard, where the men at the scale could see. Mo Zhang had his writing case under his arm. He could have taken it in both hands and pulled himself level if there had been anything solid within reach.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-9aeeb453115bd601",
+      "markdown": "\"Some of us do our work out here,\" Feng said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b71fc13b27d7f819",
+      "markdown": "He opened his hand. Mo Zhang got a toe down before the rest of his weight came after it. The collar hung oddly when he touched it. The seam had held and the cloth beside the seam had gone. He would have to pay for the cloth if he wanted the cook's wife to make it good.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-c43b8bcaca042f08",
+      "markdown": "Feng rubbed his knuckles and went up to the steward's door. The men at the scale found a sack that needed more care than any of the ones they had lifted before. Mo Zhang carried the writing case across the yard without looking to see if they would turn around.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-4aa05ea71f5ce90e",
+      "markdown": "By the time he got to the loading steps it was nearly dark. The salt warehouses loomed over the river road, one behind the next, with their big doors shut against the wet. The flat of the sky over them was darker than the roofs. A light in the watch shed struck just far enough to show the grains left in the tracks of the wagons.",
+      "type": "prose"
+    },
+    {
+      "alt": "At near dark the closed salt warehouses recede along Grey Ferry’s river road, their tall doors nearly black under a flat storm sky. A low light from the watch shed catches loose salt in wagon tracks.",
+      "assetId": "3bac4813b8338ce5d3b769d855fedb34bf641de9a70f7238865bc8e9dc1b47d3",
+      "id": "ch003-image-a9c980fa8dc397f7",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch003-prose-a810f0eb4b35974a",
+      "markdown": "Ruan was sitting on an empty handcart with his cape folded under him. He looked for a place to set his gourd and found the rim of a wheel. It fell through the spokes, and Mo Zhang picked it up for him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-bf11fc5fcb31b1fe",
+      "markdown": "\"Have half,\" Ruan said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-80933c44cf0db735",
+      "markdown": "His other hand held a bun in a crumpled bit of paper. He tore it open and offered the larger half without looking to see that it was the larger. Mo Zhang held the paper underneath to catch the bit of filling that fell, wiped the paper clean with the bread and ate that too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-434ec279ba043725",
+      "markdown": "\"Did we have a good spring round, Senior?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-a6c75ff137f6b92c",
+      "markdown": "\"We got home from it.\" Ruan tipped his head to work the last of the wine down. \"Now there's a thing you can tell the Steward from me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-9da668c074fee0c7",
+      "markdown": "\"Do you have a day set for the Close?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-7b5273ec37134a54",
+      "markdown": "\"The Close is a long way off, Little Zhang.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b71c79f2d8d49a19",
+      "markdown": "Ruan pried the lid from the gourd with his teeth. He had taken to asking Mo Zhang to read out the yard roster when there was a chance of rain, so a man could know whether to hang his good clothes up that night. He would have asked about the list the same way if he had known his name was on it. Mo Zhang would have had to tell him how many days to hang up his good clothes for.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-8b28d54109e0a4e4",
+      "markdown": "When he went back in, he took the black book out of his sleeve and put the black edge in line with the edge of the clerks' table. He set out what he had read against the date he had just written. The spring arrears would still be there on Notice Day. Only then would the other half appear beside them, and the old man needed both paid by the last day.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b7e46dd447f8f8f1",
+      "markdown": "*33 days. Ruan needs 30 marks.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-66a303446d2069af",
+      "markdown": "His hand was warm again where the old net-maker's receipt had chilled it. He flexed it and set down the other number he knew. He had never seen an ordinary house seal allowed to put more on a line than it was rated for. What he could do with no seal at all had already cost him more than he had meant to give.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-fe8491d9c861c8c9",
+      "markdown": "*Bare hand: 0.1 tried. Limit unknown.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-ed8c0b627a03a4db",
+      "markdown": "He took the list out of his case and checked that the steward's signature had dried. It had come out with a little hollow at the end, where the blotter had taken up some of the wet ink. He held that place under a finger until a stir at the door made him put it away. The black book went into his left sleeve and the case shut over the signed list just as the steward stepped inside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-200cb35fc29f87c5",
+      "markdown": "Kou stopped with his hand on the door, looking past the tray of pens to the empty benches. The last of the men had gone through the back to eat. Ruan's gourd bumped against the side of the shed outside, once, then again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-1759ae233423d7b3",
+      "markdown": "\"If any of the three can pay, find me a fourth,\" Kou said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-b8f03708ae6237b6",
+      "markdown": "Mo Zhang stood. The part of his collar Feng had torn caught under his chin. The steward looked at that, then at the face above it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch003-prose-61fa0d9140c653b7",
+      "markdown": "\"Saltwell likes them young.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch003",
+  "number": 3,
+  "title": "The Close List"
+}
