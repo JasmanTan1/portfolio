@@ -1,0 +1,318 @@
+{
+  "blocks": [
+    {
+      "alt": "A Great Lamp shines through Hollow Pearl’s descending fin as the weary red whale turns his head toward her.",
+      "assetId": "19625604a9053d8c9082b35b7c08a001f4cd901768d6b86e2e4a275989a62101",
+      "id": "ch80-image-a6deca12bc69b19d",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch80-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch80-prose-fecf23c6b5736774",
+      "markdown": "Hollow Pearl came down out of the black as easily as a hand comes out of a sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-20111ea1d64012a4",
+      "markdown": "The white along her side went to gold where the light turned. Bao could see small rainbows travelling in it. There were whole sheets of them, thin and close together as if the side of a mountain had been lined with the inside of a shell. The Great Lamp behind her put its light all the way through a fin. For a while there were two lights, and then the lamp was behind her and there was only the one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-69c80db0608c6a56",
+      "markdown": "Bao sat hooked on at the forehead, with the *Turtle* behind him and the spread of lamps ahead. He had his hand on the bronze ring. He felt the bun take a breath and not let it out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-912555bb021d40e1",
+      "markdown": "*Oh, little brother,* said Hollow Pearl. *Look what they have done to you.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-ab6f9196b2c53290",
+      "markdown": "Coral Wrath turned his head. The light found his lower jaw first. He brought one ragged flipper forward and paddled once. He looked like a dog trying to stand at the sound of someone lifting the latch on the other side of its door. White-gold came down over the cut in his side. His flipper stopped moving. The tired curve went out of his tail. For a breath he let himself hang in the sea. He kept his head turned up to the one who'd come for him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-dbce7a7028a908a3",
+      "markdown": "She took him in one mouthful.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-8f966858c77844d2",
+      "markdown": "The light closed. Bao saw the red behind it for the length of the closing. Then blue-white ran out to the tips of Hollow Pearl's flippers, and grey after, as far as the edge of her tail. Both turned, once, inside the shell colour and were folded away.",
+      "type": "prose"
+    },
+    {
+      "alt": "A white-gold moon above hundreds of silent boats, blue-white along one flipper and a last ribbon of grey at the tail.",
+      "assetId": "0284bd7fded2606ffec6eb100a5fcabd4555e0f5a346cea8da47f9da0fa9d9d5",
+      "id": "ch80-image-bea01e78b144129e",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch80-prose-a976d5b475f60121",
+      "markdown": "The place that had held two moons held one. Her head was a little farther out across the ships than it had been.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch80-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch80-prose-87280486f34b0c39",
+      "markdown": "No sleeve rang. A red raft drifted sideways into another. Both crews put their hands out and pushed the rafts apart without a word. Bao could have heard one bowl dropped on the farthest of the Gullery barges.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-3591369239903dad",
+      "markdown": "One of the long frame lines hung loose across the bun's nose. Bao watched his father's junk start to take it in, hand over hand. All down the line the boats followed. The lanterns had kept their shape after the rush was over. The tail went first, then the long curve where they'd made the belly. The Great Lamp was where it had been before, alone again over its root.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-a39fa14bb79bb08c",
+      "markdown": "The red captain still had his sword in his hand. Looking down from the forehead Bao could see that the twig which had caught in the rope had got caught again, in the torn flag this time. One of the captain's own men came over and worked it loose by hand. The captain watched the man's fingers at the knot. When the flag came away from the twig he set the blade down across the top edge of the boat, where the man could get past it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-9d55b03a37e27f46",
+      "markdown": "On the bun’s forehead Bao put his thumb beside the ring’s bar. He wanted something he couldn't tell the bun to do, and it knew that much, because he felt it put its head a little lower for him. He pushed himself just far enough round to see the *Turtle*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-8e11f25c8a4467f3",
+      "markdown": "Captain Wu stood at the rail with the Cauldron in both hands. One feather had got turned back against the gull feather. He felt for it, got the other feather, and let his hand drop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-df08ef19891e24a3",
+      "markdown": "\"When I was nine,\" said Wu, \"I watched the Grey Gull go in. The whole top of the hat went in last. We were still looking for it when the raft went out from the rocks.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-1a314870a504c42d",
+      "markdown": "Bao had seen the black cord of the old hat in the Captain's hands when he spoke of that night. He had seen those same hands holding the feather while Wu took the breath for the Cry at the Dark Noon. Under the palms the feathers of the Cauldron bent slowly down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-196b0ec240b1ffce",
+      "markdown": "\"I used to think I'd like to see him go,\" said Wu. His voice came hardly as far as the rail. \"Forty years thinking it. Look at him, Little Scoop. He thought she'd come to fetch him. He didn't know.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-278e595cf144ca89",
+      "markdown": "On the next barge, Auntie Ruan came up among the pots and put out the end of her grey shawl. From her rail to the Captain's hand was just the length of it when it was stretched a little.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-be060517b1e15f8c",
+      "markdown": "\"Sea in my eye,\" said Wu. He took it with his right hand and held it there for a while.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-0afe62800c1d7ff5",
+      "markdown": "Bao turned and looked out at the place where the red moon had been. The lanterns had begun to drift together on their own. One thin light came out past the others to the water in front of Hollow Pearl's mouth. It was the shape of an open door. From where Bao sat he could see all the way through it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-677499033a1520a1",
+      "markdown": "At the court there had been rows of good lamps left on their hooks and no mark where the missing ones had hung but the dark between. He had thought he would be able to see that much here. The water round the door was as clear as it had ever been. It even took the white from her side and put it all the way down to the saddle-posts.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-81fdf3c469bc072b",
+      "markdown": "On the boat right behind them, Bowl-Master Ke lowered the receipt that had slipped from between two of his bowls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-b871928ee8ba5419",
+      "markdown": "Ke opened his mouth. Pei looked at him. Ke laid a bowl over the receipt.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch80-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch80-prose-152472728bbedb5f",
+      "markdown": "Hollow Pearl's eye came round.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-26f45d9b24c02d9a",
+      "markdown": "*There,* said Hollow Pearl. *Now nobody will hurt her but me.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-46955ac22cadc001",
+      "markdown": "Bao had seen that eye laid against the Tideline. Back then he had pinched a collar shut so it would see a pearl in his hand instead of the lights under his chin. He had found a place to put his back to and pointed the crooked crown up, away from himself. The eye came all the way over him now, and there was no place on the forehead his light didn't reach.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-7f366a3dba50a0b3",
+      "markdown": "*And you,* said Hollow Pearl. The light deep in the eye grew warm. *You came up so bright.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-02096507ebe6ad2b",
+      "markdown": "The sea leaned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-3fc02e158b4c3973",
+      "markdown": "The lines that held the boats came away from the roots as far as they could go without breaking. Three hundred boats strained at them. A high little moan came out of the lanterns all together as they tilted along their hooks. Bao saw his coat-tail rise over his shoulder and felt the scarf that was no longer there try to move at his throat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-4a0e1c79d856d965",
+      "markdown": "\"She has bitten second,\" said the Emperor. It was a low sound inside the bronze. \"She thinks they picked the fight. She may bite again.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-8d55fe326faaf66b",
+      "markdown": "Bao got one hand under the ring. Farther down the forehead was the *Turtle*. Then came two neat rows of soup barges and the raft with the red awning. The rest of the boats were behind them. They were all being pulled toward the mouth. If Bao let himself go forward he would draw an eye away from one rail. There would be a good many rails left.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-0bff309f8e3798f2",
+      "markdown": "The bun was frightened. The bun had felt the same fear when it was the size of a dumpling. It had put its cold head under his chin and hung on to the thick cloth. He knew it down the bond, right through to the twitch of the flippers it could not stop. There was another thing there now, very near the fright. The bun felt somebody pulling at its boats. It was mad.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-3145af66533c880f",
+      "markdown": "The bar held. Bao stayed on the forehead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-e3b244533c8d47b0",
+      "markdown": "The bun opened. The mouth did not move.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch80-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch80-prose-d58449ffc8f16fe5",
+      "markdown": "Light went out sideways from the bun's skin. It passed over the nearest lantern like a hen's wing coming down over a chick. There was a man in it with a hat tied under his chin. Bao saw the hat and the light around the man go right through the bun's side. He saw them again inside, just as clear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-0da6a93eaeafaae0",
+      "markdown": "More came in behind him. Rows of gold went into that colourless light. The lamps stood up straight again when they were in it. The little man with the hat even put two hands up and loosened the string under his chin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-a41d2de43660e4d0",
+      "markdown": "The *Turtle* went in up to the mast. Bao could see the plate, all its letters in a row through the side of the bun, and then the wet deck went in too. The soup barges went in steaming. One of the Gullery children had kept hold of a lid and still had it by both ears. Tang's raft turned once under the spread of light and went through nose first with the awning high over it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-79dc835eba2b1e53",
+      "markdown": "The boats were all in by the time the nearest line holding the boats went loose. Through the bun's side Bao could see sails and ropes with people still hanging from them. He could even see the red stick in Brother Tie's hand. None of the lamps had dimmed. Their light showed through as plainly as flames in a round paper lamp.",
+      "type": "prose"
+    },
+    {
+      "alt": "Through the luminous side of a vast shell-pale whale shine thousands of golden lanterns, a squat junk, steaming soup barges and a noodle raft with its red awning still raised.",
+      "assetId": "fcfe34ddb52b35b3c9683b38fb40339c91c37ae1d9265707e6491175f0a8cbf1",
+      "id": "ch80-image-0e7f12313b17a868",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch80-prose-05dd56ad3df665e6",
+      "markdown": "Above them, Hollow Pearl stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-6b042c8b69d76905",
+      "markdown": "The eye held for a breath without the slightest warmth in it. Bao felt the bun set itself under him. In the next breath the light came back behind the black centre of the eye, fine and soft as it had been when she spoke to the red moon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-fde4b6d735bfc600",
+      "markdown": "*Oh, clever girl,* said Hollow Pearl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-e07dd8098c4dfd8a",
+      "markdown": "Bronze warmed behind Bao's ear. Lan stepped out onto the forehead, in the old slippers. The lamp fell to half. From where he stood he could see into the broad side of the bun. There were the rows of lanterns the Court had hung under its roofs five thousand years ago. Even the woman with the comb was there. She'd turned to see if the people behind her had made it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-56b982f94ba5d61a",
+      "markdown": "\"Swallow,\" said Lan. The word went out in a man's ordinary voice. Nothing hurried to obey it. \"It said swallow. It never said eat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-906230f113811b8b",
+      "markdown": "Bao let himself lean a little on the ring. It was warm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-6563ba22ecc2af78",
+      "markdown": "Down inside the light Tang had one finger under the awning. She moved it out a little to feel the wall. Then she reached under the serving plank for the ladle. She looked at it as if she'd picked up the wrong tool, then put it away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-64ae87944141e914",
+      "markdown": "\"Does this cost much?\" called Widow Tang. \"Being in here. Is somebody charging for it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-f25412f8648a4187",
+      "markdown": "Wu stood up at the top of the mast. The Cauldron was still in his hands and the mark left by the edge of the shawl lay across his cheek.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-f37a81b7da62712f",
+      "markdown": "\"First night's free,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-a9e361de201063ef",
+      "markdown": "The Captain looked down between his bare feet at the deck. The boat was inside the light, afloat exactly as it had been in the sea. Bao saw him put the Cauldron back on, and put one foot on the rung to come down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-899da8a9cfb51616",
+      "markdown": "Only the width of the fleet and the Star Fall lay within that light. To the east the edges of the roofs on the throne island still showed, with seven thousand lamps on the hooks below them. Over the roots where the boats had tied up the Great Lamps burned in the black. Bao looked from one to the next. There was room between some of them for whole villages that ought to have had cooking fires.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch80-music-a5e7c002443743c5-3",
+      "type": "music"
+    },
+    {
+      "id": "ch80-prose-fdbb431a7a8f54cf",
+      "markdown": "Hollow Pearl went up. Where her tail came level with the black, the pearl colour faded along it. She could pass into that weight of sea as a fish passes behind a stone. A little higher up she curled around, and the opening her light made in the dark grew narrow enough for an eyelid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-8a775c11d2521dbe",
+      "markdown": "*At the Dark Noon, then,* said Hollow Pearl. *When the year turns. Bring her up to me, child. If you don't, I'll have to come down where your boats are. I'd so much rather you came.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-a27566d4099b8042",
+      "markdown": "Lan stepped back into the glass. Bao sat a little straighter under the ring, with his heart lighting the heel of the hand he held against the forehead. From the bun to the glassy ends of the roots there was water he knew how to price. Beyond the roots the sea went thick and black and hard as a lid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch80-prose-f6aaffcefb4c8e1e",
+      "markdown": "He looked up at it, and began to price the wreck underneath.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch80",
+  "number": 80,
+  "title": "Sea in My Eye"
+}

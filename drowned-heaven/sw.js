@@ -4,7 +4,7 @@ const SHELL_CACHE = CACHE_PREFIX + 'shell-v2';
 const scope = new URL(self.registration.scope);
 const shell = [
   'index.html', 'reader.css', 'reader.js', 'reading.js', 'view.js', 'storage.js', 'inline.js',
-  'position.js', 'scene-music.js', 'offline.js', 'public-3/manifest.json',
+  'position.js', 'scene-music.js', 'offline.js', 'public-4/manifest.json',
   'fonts/literata-normal.woff2', 'fonts/literata-italic.woff2', 'fonts/marcellus-normal.woff2',
   '/favicon.svg',
 ];
@@ -15,8 +15,8 @@ self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL_CACHE);
     await cache.addAll([...shellUrls].map((url) => new Request(url, { cache: 'reload' })));
-    const manifest = await (await cache.match(new URL('public-3/manifest.json', scope))).json();
-    await cache.add(new URL('public-3/' + manifest.assets[manifest.cover.assetId].path, scope));
+    const manifest = await (await cache.match(new URL('public-4/manifest.json', scope))).json();
+    await cache.add(new URL('public-4/' + manifest.assets[manifest.cover.assetId].path, scope));
   })());
 });
 
@@ -45,7 +45,7 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
   const navigation = request.mode === 'navigate' && (url.pathname === scope.pathname || url.pathname === new URL(index).pathname);
-  const bundle = url.origin === scope.origin && url.pathname.startsWith(scope.pathname + 'public-3/');
+  const bundle = url.origin === scope.origin && url.pathname.startsWith(scope.pathname + 'public-4/');
   if (request.method !== 'GET' || (!navigation && !shellUrls.has(url.href) && !bundle)) return;
 
   event.respondWith((async () => {

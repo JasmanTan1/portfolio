@@ -1,0 +1,392 @@
+{
+  "blocks": [
+    {
+      "alt": "One Gullery child sweeps the sunlit island while the other thirty-nine offer advice.",
+      "assetId": "9c52896be0ef5909e0ce344fda5c108a19627d2b1d11a095fde7721c4b8a78a3",
+      "id": "ch92-image-f81f3c06817d913e",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch92-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch92-prose-ff405e2aa211106f",
+      "markdown": "Widow Tang shook out a sheet in the middle of the sun.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-4357f4dcca4354f7",
+      "markdown": "The beam of light came down through the hole in the Mirror, turned the whole depth of the sea gold, and reached the stones below the harbour. At the bottom of it the wet roofs looked as if somebody had turned them all out bright side up. Bao held the other end of the sheet while Tang got her peg in. It hung over the side of the Long Rope until it found the air where things weighed something. The hem went straight down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-b5d586739ada2666",
+      "markdown": "Yesterday there had been washing there too. One of the old ropes had snapped that morning, wet sheets and all. Tang had sent Bao up the Post Rock to put it back. At the top he had been able to look out between two junks and see the beam of light going all the way up toward the hole. At the edge of the gold he could still see the green he had known all his life. The light had found the place between the Thumb and the Post Rock and there was always somebody's washing in it at noon. Barges with light enough to fix nets by used to have to stop work when the shadow came over the harbour. Now they kept working till Tang called them to her stall.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-5043bf941cc6f101",
+      "markdown": "\"What are you stopping for?\" Tang asked. She pulled a second sheet out of the basket. \"A man who owns that much can hold two ends.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-af620d0e4556398b",
+      "markdown": "\"He'd have to have two more hands, Auntie,\" said Bao. He put his first two fingers round the corners of one sheet and his other two round the corners of the next. He had to turn sideways to take the peg in his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-36066c917bae50d9",
+      "markdown": "Below the ledge of the Hall there was a red making its way up toward them. It was a woman carrying the awning poles for Tang's stall on the Coast. She looked nothing like Tang. She knocked on a post for tying up boats just as Tang did, to see if it would stand a hard pull. Bao could see the real red awning at the Saddle Court when he shut his eyes. Tang said the old one would do for another year up there. Down here she had just cut a new piece of cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-4ce53fffe03404d3",
+      "markdown": "On the ledge Mu wrote down the time. Bao could see him hold the thin book so the light took one side of it and left the other clear enough to read. Mu put a mark right beside the others for the whole spring.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-6f7e18f9461db963",
+      "markdown": "\"Right on time,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "alt": "The Long Rope between the rock horns of Ladder Town in a shaft of true sunlight, with Widow Tang pegging washing and a grey-coated inspector noting the hour from a ledge",
+      "assetId": "44a1680816e3452de480297e2ab459bbbb42168af73e79397fc95401394e696f",
+      "id": "ch92-image-ef564d6202ab5841",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch92-prose-4e897b2fd02b888b",
+      "markdown": "At the next post, the girl who used to take bets on runners still had her hat in her left hand. She had all her front teeth now and held her right hand flat as she called across the harbour.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-dd62c66ffd600af1",
+      "markdown": "\"Odds on what season he lasts to,\" the betting girl called. \"Pay before you hear another speech.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-6f81abc83d040576",
+      "markdown": "A drift-junk under the Post Rock had a picture of the Captain on the sail, purple jacket, crooked crown and both hands spread wide. There had been room on that sail for one title, and the people who had painted it had wanted all the ones they had heard. At the back of the boat, a man painted another line of gold letters. They went below the blade that steered it. The betting girl took his copper without asking which way it went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-a61575af5cec7105",
+      "markdown": "\"The Year One goes here,\" Mu said to a clerk, tapping the top of the day's page. \"Leave the old number where it can be read.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-b71455b8a939b68d",
+      "markdown": "Bao leaned back far enough to see that the old number was 4,986. His father had told him that meant he could stop saying *nearly twenty-four* to people who tried to hire him cheaper because of his age. Tang turned his head the other way with a wet sheet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-2bf01b5916164e47",
+      "markdown": "\"Mind the line,\" said Tang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-ddd324618be4208d",
+      "markdown": "He minded it. He waited until the light had gone gold along the last of the rope before he gave the pegs back. He stayed to take down the sheets. By dark there were stars over the Post Rock, steady enough for Tang to find the last peg by. In the morning he took the road back up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch92-prose-a14c1574592049bc",
+      "markdown": "On his first morning back in Heaven he put the helmet under his arm and went down for a bowl before work. The monks served on the hour in the Hall of Ten Tides. Where the feet of the throne had once been over his head there was a long bench and somebody had made space at the end of it. The soup smelled of ginger, and he could hear a man in the Hall of Slippers asking if those shelves could be rented out by the pair.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-f1f0acdf00c84a29",
+      "markdown": "Deng came in from the Imperial kitchen with his hood down and a spoon stuck behind his ear. He found Bao's bowl among the others and filled it again from the pot he carried.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-5a96ffe6c8b69a53",
+      "markdown": "\"Wages?\" Deng asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-343eaff791fb8d42",
+      "markdown": "Bao had seen men who carried goods hold a bill under his nose before his sandals were dry. \"It's for carrying Heaven,\" said Bao. \"The wages are still a bunk.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-0aeac8720d9f01d6",
+      "markdown": "Deng left him the spoon. From the stalls up by the Star, Old Shen sent a boy with two coppers for the soup and another boy after him to spend them. Bao watched them get as far as the pot together. Below Old Shen's stall at the edge of the opening, the two gate ropes lay just where the light changed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-fde4c72e9d0604e7",
+      "markdown": "The Tide Twins kept a gate on either side of the hole. The gates stood three paces apart, where the two ropes crossed. They charged anyone who passed between them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-a35cdc9942864692",
+      "markdown": "The Deep Stage played Act Six to Silver Bell, who was looking at herself in water that moved when she did.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-74d1accdb0146e8b",
+      "markdown": "Forty children swept a whole island with one broom, one sweeping at a time and thirty-nine giving advice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-6b2657bf29992d99",
+      "markdown": "The twelfth pearl sat empty on the Chancellor's desk, holding down a page. The shutters opened toward the part of the Vault where the third star from the left came on at dusk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-93beba3633eb9676",
+      "markdown": "The little turtle on the side of the junk had its eye on the left. Up at her rail Captain Xiaoqing tipped her head back, and the kettle laugh carried all the way to the steps.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-23e0c376ca616e4d",
+      "markdown": "Somewhere past the Star there were bells, and nothing to be seen around them for as far as the water showed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-7e34e39e7a57a6e3",
+      "markdown": "Bao left his bowl with the others and stood aside on the terrace for Inspector Mu to come by in his old coat. There was a second row starting under the first of the tallies now. Far enough past him to be out of the way of the ruined hem, a woman had set a Hall book out at a window. The light fell on her bare face. She wrote down what was on each of his slips.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-bdf7510373b16fd9",
+      "markdown": "\"Anyone ask for the job, Bai Suyin?\" asked Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-23deef5944d28cfe",
+      "markdown": "\"Nobody wants to be the executioner,\" said Bai Suyin. She turned the top page in the book of people waiting for trial. Then she took the next set of numbers from him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-8ab952d207f8b308",
+      "markdown": "In the Saddle Court, steam curled under Widow Tang’s red awning. A mail gull came in under it from the Emperor's shoulder. It turned back into the open air and flew to the Gullery with the day's money on its leg. Wu had a row of people before him in the court. They were all standing in the right places and could hear him explaining how to speak to a visiting prince. He had got to the part in which the prince described his own realm.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch92-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch92-prose-f188baf54cb43bff",
+      "markdown": "Something cold touched Bao's ear. A spot appeared on the ledger a tallyman held open for the people who had come to see the Emperor. Another spot appeared lower down. The tallyman held out a hand and watched the next drop fall through the space beside it and hit the ground.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-b06443d882ac7fb9",
+      "markdown": "It rained all the way across the Saddle Court. It did not hang at the height of the people's noses, or cross the yard backwards toward the sea. The drops hit the jade and bounced, each with a tiny crown of its own. Tang pulled one pole sideways to let the water off the awning. Captain Wu sat up straight and raised one finger to show that he could be heard above it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-dccf0423dbe68c25",
+      "markdown": "A very small fish fell into his lap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-76a2308ea902dd6a",
+      "markdown": "\"THIS MEETING IS OVER,\" said the Chamberlain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-fa39866104a9ed10",
+      "markdown": "Wu had got as far as the second post without straightening his knees. The fish was still in the fold of his jacket. Deng set a pot under it and waited until the Captain would hold still long enough for him to shake out the cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-3e2e058d6a13f658",
+      "markdown": "Beyond the court Pei had the window of his room open. Xiaoqing stopped at it on her way to the *Turtle*. Bao had seen both of them leave their breakfast things on that broad step. His bowl sat upside down. Hers sat right side up beside the wet marks from two pipes. She put her sword on the windowsill. Pei came out with his robe tucked free at the knees, and nobody reached for a brush to keep count.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-7396d9597ccea1cd",
+      "markdown": "Bao went on toward the edge of the Tenth Moon's brow. Its light met the sea in a line with little bends in it, warm at his feet and cool where foam came up through it. Jin Heng stood there checking a line. He had on his old shirt and had got halfway through a knot Bao would have tied twice in the time he'd been waiting for his father. A damp patch on one shoulder told him how long the old man had been at it in the rain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-40f5e14399ed259e",
+      "markdown": "\"Morning,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-06e22a210bec71c1",
+      "markdown": "\"You're late,\" said Bao. He put the helmet down between his feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-aa29453ec66246a5",
+      "markdown": "Jin Heng held out his palm. \"You’ve still got my coin?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-2a0f37f996ef7dc4",
+      "markdown": "Bao held out the coin and its pebble. He'd kept them on the line since the wind inside Hollow Pearl. It had the knot his father had taught him, with one loop tied each way. Jin Heng tugged the loop with his teeth, turned the worn side of the pebble against his thumb, then looked at the coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-92e8fe08d49bea27",
+      "markdown": "Below the grey collar the white at the left ribs caught the light. His father touched the purple elbow. He turned Bao to see the other white patch across the back. Then he ran his thumb over the coral-red patch at the heart. There was a little deep blue beside the worst seam and a bit more where the buttons had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-d61a475ca570f798",
+      "markdown": "\"There's hardly any of mine left,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-1268f6e911f82966",
+      "markdown": "\"The pockets are yours,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-21deb1ba2674db1c",
+      "markdown": "\"Seven of them,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-4ac58f23be3a94e5",
+      "markdown": "A tallyman came running from the Hall of Ten Tides with a roll of paper under its arm. As soon as it saw Bao it slowed enough to show the seal. Then it had to run again because Bao was still walking toward the lip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-898f36e055fbfc88",
+      "markdown": "\"THIS MORNING'S BILL TO THE CROWN FOR CARRYING HEAVEN,\" said the tallyman. It held up the bill by the plain end, as if the other end might be hot. \"MORE THAN ANY EMPEROR HAS EVER OWED.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-56e70c2e992ae38c",
+      "markdown": "Bao took it, folded it small without looking, and put it in the fifteenth pocket. The bronze slip had worked its way up to the knot-chart. He slid the new sheet between those and Old Hu's pipe so the paper would not come out the next time he reached for a tool.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-f11694c3bab7302f",
+      "markdown": "\"What was it?\" asked his father.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-fb3faebb1fd516b7",
+      "markdown": "\"A lot,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-109e38d015c36cf7",
+      "markdown": "\"Is it more than dinner?\" asked Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-282910c53216df5e",
+      "markdown": "\"No,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch92-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch92-prose-7bdc5afc61b712fa",
+      "markdown": "His father brought the coin and pebble out to the very lip, into the sun. He kept the last loop round his finger and opened his hand. The coin fell out of the light and went down. There was a small *plip* where it hit water. For a moment the copper flashed below the foam. The line went along the edge and then hung straight in the air. Bao watched until he could not see the coin any more.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-9fac4e8542de1c95",
+      "markdown": "\"Well,\" said Jin Heng. \"That's new.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "Two divers at the sunlit brow of a vast moon-whale, one lowering a coin toward the open sea as the other reaches for a gold-seamed bronze helmet",
+      "assetId": "ce662930b210baf6d02698975d56bc12e32f3069bb846fca5a4bff00aa66549b",
+      "id": "ch92-image-7dcca2e265a007c4",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch92-prose-51ca9d368b12162b",
+      "markdown": "Bao picked up the helmet. He screwed it down over the collar. The hook was still on the back and the pin still went in all the way. Over his forehead sat a crooked crown. The glass did not take one corner of the sea away from him. He found it so quiet in there that he could hear his father take a hand off the line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-41a504b3b1b32ae9",
+      "markdown": "He waited. By now the Emperor would have found something wrong with the fit. Usually it had to do with the shape of Bao's head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-88b6f5d4051d2512",
+      "markdown": "There was enough quiet for the whole of the next breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-349119aae6a6199a",
+      "markdown": "Bao put his hand against the pocket where he kept his own two pages. There was a new line at the bottom of the short one, under Tang's. He'd had to write it twice to get the pen to go the way he wanted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-04c25a52ea19c285",
+      "markdown": "*Lan. One helmet. A gift.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-552f5c9cba6b3e54",
+      "markdown": "Bao hummed five notes. The moon gave him all five back from somewhere under his feet. It got the last one right.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-20f3e2da95c8217a",
+      "markdown": "Below him the beam of light went straight through the open Star. It was dark to either side. He could still see the bare roots that had hung from the Wreck. He saw the lines of the Whale Roads where the last lights had gone up. Farther in was the Hush, with an empty Field and the Fourth Legion still waiting for a number. The Cathedrals came after it, and Amberfall, and a dim green down where the kelp began. Bao had taken so long getting to know the way up that it was strange how easily he could see it going down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-bad3ae8d32b89677",
+      "markdown": "\"Is this where you test for the next realm?\" asked Jin Heng. He had the line wound up now and his gear ready.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-5c499219379a5203",
+      "markdown": "Bao put a foot where the brow met the water. \"Pei says the test for Breaking-Through is breaking through.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-f4b9b01a17eb6e5d",
+      "markdown": "Jin Heng looked up at the sky, then back at his son. \"Have you remembered lunch?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-1b85caed7799ba3e",
+      "markdown": "Bao patted the side of his coat where Deng had put it. He could still feel a little of the bowl's warmth in his fingers. Somewhere down in the dark was Hollow Pearl, small and quiet. The hole was open. He had left it that way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-1e34bd84dd301325",
+      "markdown": "His father put one foot out on the wet edge beside him and leaned over to see how far the gold went.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch92-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch92-prose-484d73470a12fa33",
+      "markdown": "Far down in the gold, something caught the light. It turned just enough to show bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch92-prose-6e612d6225210223",
+      "markdown": "Jin Bao set his heel against the brow. \"Just the one.\" He pushed off after the glint.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch92",
+  "number": 92,
+  "title": "One More"
+}

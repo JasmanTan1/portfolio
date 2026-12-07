@@ -1,0 +1,412 @@
+{
+  "blocks": [
+    {
+      "alt": "The betting girl peers into a rain barrel while Bao’s bright hand shines through the oak from the far side.",
+      "assetId": "16371ca1fd4953a2b1e067f4e3a0f058f29058a3603c0411a6aca555608cce81",
+      "id": "ch77-image-b226ffc0f87eb131",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch77-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch77-prose-6200101ae1e236c8",
+      "markdown": "Bao got behind the rain barrel before the betting girl could see him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-4b5eb89eba03f39a",
+      "markdown": "He had used it to hide from her when she was still small enough to go through the hole in the Long Rope where the two ends crossed. She was coming from the red awning with her hat on the end of a stick. There were three coins in it. She meant him to double them by lending his name to a race. He had already lost one breakfast getting away from her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-60cc281b3f32d202",
+      "markdown": "The barrel lit up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-8ee1683fd9bbce80",
+      "markdown": "The girl stopped. There was a little wooden plug where the tap had been. She twisted it out and put an eye to the hole. Bao put a hand over his own end of the hole. A small bright hand shone through the barrel.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-20ffdd2c6bf75cbb",
+      "markdown": "\"Three to one you're in there,\" said the betting girl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-94c99e685bfa12c2",
+      "markdown": "\"Go away,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-2060af7695427bb7",
+      "markdown": "She moved the hat to the other side of the barrel, where it was lit very nicely. Two children on a rope ladder threw coppers into it. One missed, and Bao caught the copper and put it in. Then he went out from behind the barrel by the larger side and let her have his name. The girl chalked it on the barrel in case he wanted to use it again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-db18e2f15ee96997",
+      "markdown": "The whole town had taken to noticing him in this way. He'd tried going out in deep blue the evening before. The onion seller had asked him to stand by a basket to light up the bad ones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-e8c0b67a7ebc7577",
+      "markdown": "From the Post Rock the Hall's gulls went up with copies of the Hall's ruling. Each carried a red cord that would take it from harbour to harbour when the paper had been copied. The opera people had sent their own bundles, of the song sheets and the things in the bronze record that there had been no room to sing. The clerk had stamped the page with the twelve names on it and sent it off with the page that showed the nine moons biting the roots. Bao watched a gull take both with a little jolt in its flight, and turn into the south wind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-828a4952f6ff776d",
+      "markdown": "The first boats back from the other ports brought salt, news and copies of rulings wet from the brush. Half the people on the Coast seemed to have seen the opera by then. A sailor down from the point of land told Bao it was all a pack of stage lies. That evening when a moon came up, the sailor kept peeling a pear for his daughter. The girl got the whole peel in one unbroken coil and kept it on her head like a crown, with nobody's hand pressing her down to the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-a52b7ce944b4f885",
+      "markdown": "The ruling let the people who'd brought in the *Turtle* and the thing listed keep them both. Deng carried the funeral bell back from the Hall with the Hall's tag still on the cord. Pei came after him with the pearl in his sleeve. Bao could see the corner of the name-tablet through the fold when Pei shifted his grip.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-ee0c8112c77ebc06",
+      "markdown": "At the white steps, two hundred divers with their hoods down waited for Pei. There was still a watch over the woman who'd taken off her face cloth on the flagship, to hold her for the Hall. These others wanted to know what to do when the watch was done.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-fed31dc3b8ca2e14",
+      "markdown": "\"Tomorrow we take two watches in daylight and two in the dark,\" said Pei. He set a board on the steps and drew lines for the groups. \"If you're off watch, you eat. Deng will tell you where.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-57cbc4fa5dd6441a",
+      "markdown": "A diver with two buttons rubbed the bridge of his nose with an armoured glove. Another turned his head to the rock and pretended to be reading the number for a boat's space.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-f495073373881d06",
+      "markdown": "\"May we eat with the people who have no buttons?\" asked the first diver.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-3ef0b930e1f66991",
+      "markdown": "Pei looked down where his own buttons had been. \"I hope to.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-fef68b6cab748e86",
+      "markdown": "Bao went along the rope to the ledge, where the Inspector was waiting. In the doorway Mu had put a driftwood post across two stools as a stand to show the size of a small new tide-plate. Beside it was a blank plate at least as long as Bao's forearm.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch77-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch77-prose-22e32f959d5333a9",
+      "markdown": "\"A thing for you,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-6b49149dc522c6fe",
+      "markdown": "It was wrapped in the Hall's paper. The Inspector's clerk had run a thread through a knot in the paper and sealed it. The clerk had printed the date too, though the ink was starting to wear away. When Bao drew the paper back, the cloud pattern in the jade came out in the light of his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-2c1818c7887bcdeb",
+      "markdown": "He felt his right hand going to a pocket that had been gone since the Palace of Seventeen Bells.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-3d39f505ee327d51",
+      "markdown": "\"Fifth ledger year,\" said Mu. \"Count the one it came in.\" He tapped the date. \"The owner can't be found. It goes back to the finder after the Hall takes its tenth.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-885d1a6c734e924d",
+      "markdown": "Mu took it back, measured a tenth with the edge of his nail, and snapped it there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-3affe4784934556a",
+      "markdown": "The short piece went into the paper. Mu folded the paper over it and put it beside the brass weight he'd used when he heard the case. Bao slid the rest into a pocket. The light kept shining where the jade touched. For the first time in his life, Bao was carrying it in a pocket the Inspector knew about.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-02a92d0c865f9935",
+      "markdown": "He opened his long page. He ran a line through *Mu Hanshi*. Beside it he wrote, *one chopstick, returned*.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-59837a2a533261ee",
+      "markdown": "The Inspector looked at the throat of Bao's coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-8c4b1d532201bc7f",
+      "markdown": "\"Off, please,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-4e2c22c08861eb3c",
+      "markdown": "Bao reached for his coat. Mu undid his own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-a9ee6387db58004b",
+      "markdown": "First he slipped the arms out, one at a time, with the ends of the sleeves hanging open. Then he put the coat on the scales. The pan hit bottom so hard that both pins rattled. The little brass tags in the loops at the bottom of the coat lay against one another. Each had the air from a case in it, trapped above a slip of paper. At the very end of them was the white seal.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-3a09d6318c7519aa",
+      "markdown": "Mu took his fish-bone pin and cut a seam in the lining. He worked the pin round a curved strip of sharkskin, and when it came away, he held it up to Bao's neck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-576212226a7e6cfb",
+      "markdown": "\"You've nothing to hide in it now,\" said Mu. \"Wear it for the look of the thing.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-845a7c1f1fe9d49a",
+      "markdown": "Bao put the curved strip across the place the scarf had lain. It was a good width. He could still see the light through it on the reflected pan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-3508d14591fc00e0",
+      "markdown": "The wooden leg lifted. Mu rose six inches off the ledge at the foot farthest from Bao. The leg was drowned wood and wanted to sink up. As long as Bao had known the Inspector, the coat had pulled him down as hard as the leg had pulled him up. Mu lowered the other foot to the ledge. It left the stone on its own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-5735bdb9e60aa17a",
+      "markdown": "He took a paddle from the nearest small boat and used the flat of it to bring his shoulders upright. There was a thin book tucked under his arm. The fish-bone pin went through the collar of his shirt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-c5292615434262c7",
+      "markdown": "\"I have read the Writ on an inspector leaving his coast,\" said Mu, rising past the top of the scale. \"There is nothing in it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-f60a29e657ad2193",
+      "markdown": "He went up through the Tideline, right foot first, as easy as a man taking the stairs.",
+      "type": "prose"
+    },
+    {
+      "alt": "Above a grey coat spread across a low brass pan, a shirtsleeved inspector rises upright past the Hall's eaves toward the rippling Tideline, holding a paddle, his dark wooden leg leading.",
+      "assetId": "957023e0976705c736bc10d601603f3202a40df5159240f85c718456aaafedc2",
+      "id": "ch77-image-da24502c847f7f09",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch77-prose-ab4e527d7e9c2b9e",
+      "markdown": "Bao waited until he could be sure the Inspector was going the way he meant to. Then he folded the lining inside his own coat. He took Mu's heavy one down below the *Turtle*'s deck. Behind him the feet of the scales creaked back into place.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch77-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch77-prose-9b747776f8b5bb20",
+      "markdown": "The Hall's clerk waited on the ledge with a brush to write down what happened and a sharp tool to cut it into the brass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-65dfddd326d0f84c",
+      "markdown": "\"Four boats or more under one hand make a fleet,\" said the clerk. \"A fleet has one plate. A plate takes the name of the company and the name of the person who holds the licence.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-a8299e2a6356526c",
+      "markdown": "Both those spaces were still empty on the model. Bao ran a finger down the line for the fee. The number was in old writing and had the Hall's tenth added in someone else's writing. He held the model away from himself until the light went across it at the angle he wanted. He thought there was room to ask.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-349dffd3f55b403d",
+      "markdown": "\"The Red Stem,\" said Xiaoqing. She made a mark on the ledge with the heel of her sword. \"Short. Fits.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-f724bfddb5476e9b",
+      "markdown": "\"The Company of the Twelfth Pearl,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-9a5621ddfe3caf7d",
+      "markdown": "\"Friends,\" said Deng. He went back to scraping his pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-4e97e989aa1ddf69",
+      "markdown": "Jin Heng put down the coil of line he'd brought to keep the boats from going up without the people. He considered both steps and the edge of the lantern-light on the rail. \"Late for Dinner,\" said Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-2d1226b8f27c91f5",
+      "markdown": "\"Does that tenth apply on a new book?\" Bao asked the clerk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-ea0c07c9573edf85",
+      "markdown": "The clerk set the new brass plate on the stand so that the top of it came above the driftwood model. All the hammer work had been done. The old plate, which had hardly any of its letters left, would have gone in the space taken up by the first line alone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-a1bf426f2a88cf1e",
+      "markdown": "THE DROWNED HEAVEN SALVAGE COMPANY.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-e200148a3b275f1b",
+      "markdown": "Below that, in smaller letters, stood LICENCE HOLDER: WU GAO. Then, no smaller than the first, PRESIDENT-FOR-LIFE.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-78e0b9cf8cbf7c02",
+      "markdown": "\"He asked for a style,\" said Wu. \"The first plate in the new book ought to have style.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-384895810aa95312",
+      "markdown": "Xiaoqing turned her mark on the ledge into a hole. Deng stepped back alongside Pei, who was looking as if he had had to sit through Act Three again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-e03867498e4f008a",
+      "markdown": "\"It is a name for people who work for a living,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-aafcddfdc5e7d74f",
+      "markdown": "\"We work for a living,\" Bao told the helmet. \"Ask your door.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-4a4333748a17d639",
+      "markdown": "Above them Mu dipped his paddle through the Tideline and steadied himself at the edge of it. Mu turned the plate over with his paddle. His seal was still wet below the writing. He read it down to the clerk. \"Wu Gao holds the licence. Anything the Company's boats find and bring back from above the Tideline belongs to him to keep for the Company.\" Mu looked down at Bao. \"On the old plate you kept one part in ten. On this fleet plate you bring your own boats and pay your own crews. The Hall takes one part and the Company keeps nine.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-f2659a47434dcf76",
+      "markdown": "The clerk made a mark to say it had been read. Pei looked up and drew his eyebrows together a little. A diver in white came along the rail. He asked how many seats at the table a watch officer got. When Bao looked back, Pei had him holding the front of the plate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-1dd2c63a597fb592",
+      "markdown": "By the end of the afternoon Pei had counted three hundred and ten starlit pebbles from the Deep Stage's trip along the coast. He laid two hundred and fifty-five of them out for the people the Captain owed. Wu sat at the end of the table and signed as each of them came to collect. The signatures started large and became smaller. Three of the people who were owed money stood beside the table and watched him sign the last one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-db255ee8b230b7a8",
+      "markdown": "\"I've owed somebody since I was nineteen,\" said Wu. There was a dot of ink where his brush stood too long after his name. \"What will they talk to me about?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-9e6cfb9ff9383ddd",
+      "markdown": "Bowl-Master Ke had his extra-long bowls stacked under one arm. He moved the last receipt to his other hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-f302de7592563a03",
+      "markdown": "\"Shares,\" said Bowl-Master Ke. He pushed the pebbles back across the table. \"I'll want to watch them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-9568715273589c6e",
+      "markdown": "Old Peng put down a folded note. \"I’ll take shares for mine too,\" Old Peng told Ke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-ddf26afb132f9806",
+      "markdown": "Madam Ping folded her receipt under the tail of her paper carp. \"I'll tie up right behind you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-aeca08212607722b",
+      "markdown": "Eleven more chose to keep a share in the trip. Pei gave them shares for what they'd been paid. He wrote that down and put the stones in a bag of their own. They belonged to the account for the people with shares now. Wu had to turn so as not to see which of the fourteen boats was moving into place behind them first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-6bf0060e1006613f",
+      "markdown": "Bao took the plate out along the deck and held it up to the mast. He needed a holder with a deep slot and two old nail holes. He stood very still and looked at the place he was sure he'd left just such a holder.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-584b26c26b7ac42a",
+      "markdown": "Six tokens jingled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-52234eb6078e9c1e",
+      "markdown": "\"Eighty-nine glints,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-9058271b05e58917",
+      "markdown": "\"No charge,\" said Pei. \"That's from the Company's own mast.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-62823ab82546a73e",
+      "markdown": "Bao put the nail through the first hole. The two men looked at each other long enough for him to do the second.",
+      "type": "prose"
+    },
+    {
+      "alt": "A new brass Company tide-plate nailed to the masthead of the squat Turtle, with a proud man in a plumed cauldron below it and his crew looking up from the deck.",
+      "assetId": "ad1b854a90aa8180aee9d564b8d6eaedd75c75058ab08eb8dcc1050eae742a6b",
+      "id": "ch77-image-4e05b8fe6568caa3",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch77-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch77-prose-5eb9697750432229",
+      "markdown": "There was a knock on the side from a diver's bare knuckles. A diver in a plain helmet reached out from the first junk tied to the line. The diver took a good strong hold of the *Turtle*'s rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-b46406d101f739ca",
+      "markdown": "Deng set the pot down. \"Ruo. I cut your weights at the window.\" The diver turned at his voice.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-49993be63c96ba46",
+      "markdown": "\"Ruo,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-63a2d711600f0908",
+      "markdown": "Ruo set a folded page on the rail and drew a line through her name. Bao opened his own book. Her brush stopped at the broken arm. “That was the fellow who pulled me out,” she said. “You'll have to ask him.” She crossed out the line beneath it. Bao held the page flat until her name was dry.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-ffb75b640249662b",
+      "markdown": "Ruo took hold of the junk’s rope with one hand and pulled back aboard. Bao followed the rope with his eyes. There was another junk behind Ruo's, and behind that one the whole line of them came out from the Long Rope, forty in all. On the last, Jin Heng stood at the steering handle letting the slack come out of his line before he went anywhere.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-c16b0718243fc4af",
+      "markdown": "Widow Tang's awning came by on a raft. It had its own small bladders, four patched round things just the right size. She had her ladle ready, and one end of the red cloth was held clear of the sea by the old spirit-shelf turned on its side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch77-prose-5493a6216b691fdb",
+      "markdown": "\"Well?\" said Tang. \"It's up, isn't it?\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch77",
+  "number": 77,
+  "title": "A Name on the Plate"
+}

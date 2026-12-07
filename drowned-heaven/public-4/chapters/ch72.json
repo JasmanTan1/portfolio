@@ -1,0 +1,419 @@
+{
+  "blocks": [
+    {
+      "alt": "Silver Bell pauses in a turning silver current to look at a gold lantern shaped like a seven-stringed lute.",
+      "assetId": "2531b2096e9adc9cf47a6d804009b6def92d4c8ddc2e1bc63bea2b60d42566c1",
+      "id": "ch72-image-a71a71a56e2b1e4c",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch72-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-1a191b57ecf69068",
+      "markdown": "Bao dropped his last stone for testing the depth into the Bell Road. It went up for half a zhang and then shot sideways out of sight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-0359deef320d073c",
+      "markdown": "He let the line run while it lasted. At the end of it he had a small burn across his palm. He could see what would happen if the bun went down the middle of the Road with twenty thousand lamps behind it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-fe2d183bf432a86a",
+      "markdown": "\"Bank side,\" Bao called to Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-71ad2fcea45aff49",
+      "markdown": "Xiaoqing looped the rope around her winch and drew the *Turtle* over to the edge of the forehead. The bun felt the little change in weight and followed. A few lamp faces turned to look at Bao as they came past. The heads of the bronze wardens went round with theirs, in rows from the saddle-post tally tied at the front to the great purple ribbon standing out behind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-cfead9ecae910883",
+      "markdown": "They had been falling toward the Floor for days. Below the Wreck the water had gone from purple to blue, and here at the pool the Road laid a silver stripe down the middle of it. Bao tasted tin on his tongue. Something was making the teeth of the winch sing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-23718040aedc6705",
+      "markdown": "Silver Bell turned in the pool.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9e7507c9c57b9a88",
+      "markdown": "Her wake swung round after her. Round and round went the light until the currents shone through one another, and at the centre of it she hung with her silver flippers out. A string of notes came rolling off her sides. Bao could feel the low one deep in his chest and the high one in the place where the line had burned him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-bc7212b5194ceafa",
+      "markdown": "*You took them down off the hooks?* said Silver Bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-2da8ba2a37e63b87",
+      "markdown": "The lamps came alongside in a wide fold of gold. Silver Bell went still. Bao watched her eye go from face to face. She sang a short note for a woman with a comb in her hair. The woman took it out and held it up, as if she'd been waiting for somebody to notice it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-d133622a871e231c",
+      "markdown": "*I used to know the tune he played,* said Silver Bell, as a lantern shaped like a round instrument with seven strings came level with her eye. *Give me that side of the pool, little one. There is a way below the Still Gate that will take all your people if you go carefully.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-e1884b0ffa590119",
+      "markdown": "Xiaoqing had already got up off the stool. She put the handle of the winch back with a click.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-d6f08648e529cca8",
+      "markdown": "Silver Bell sang them around the edge of the pool. Bao saw the Still Gate from the side, a dark ring standing in a bent current. A thin stream of water peeled away below it at her note. Down went the *Turtle* in the stream. Down went the bun. The gold followed it around the closed ring like thread through the eye of a bent needle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-28b65325b93da063",
+      "markdown": "*If it comes to teeth, I won't help you there,* said Silver Bell. *I can make this Road ring wherever a red thing swims. Would that do?*",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-0dbe4fe94fca6ccc",
+      "markdown": "\"It would do very well, old master,\" Bao called down the side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9459daa62c04864d",
+      "markdown": "The moon gave a little shake. The whole pool rang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-4035e3da1efabca6",
+      "markdown": "*Silver Bell will do better,* said Silver Bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch72-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-65a70d0fb009b5d2",
+      "markdown": "Lan had Bao bring the ring he had taken from a spare saddle-post down onto the forehead. It was a low bronze arch with a sliding bar across the opening. Deng cut a hand's length from one of the purple ribbon's loose ends. He tied it through the ring and around a pearl on the forehead. Lan showed him where to put the last loop. Deng worked it under the pearl with the end of a spoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9fe01de048b876f6",
+      "markdown": "\"How much weight is it meant to take?\" Deng asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-d8c5a5055c0963ae",
+      "markdown": "\"Ours,\" said the Emperor inside the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-d5f8ff61492e2baf",
+      "markdown": "\"His,\" Bao told Deng. \"Try putting the Captain on it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-639f3a2bc0180edc",
+      "markdown": "The ring took Wu. It took Pei as well, with one foot each and both hands out to the sides. Neither thanked Deng for the experience. Bao let his own weight down beside it and brought the hook at the back of his helmet up under the arch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-0a2757316a067fa3",
+      "markdown": "It went in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-2a3107cea71c5ca8",
+      "markdown": "He slid the ring’s bar shut over the hook. Inside the helmet the bond-pin rang against his cheek. The little click went through the bronze and set all his back teeth together, as if he had bitten on a bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-c19b241e5331e2d4",
+      "markdown": "The bun's eye slid round. Bao could not see it from the forehead, but he felt it turn. He looked to the right, and ahead of him the water began to go sideways.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-cab21ddd843cb270",
+      "markdown": "Lan stepped out. He stood where Bao could see him without turning, with his toes just inside the purple loop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-35633ea3580fd691",
+      "markdown": "\"Sit,\" said Lan. \"Sit *on* the forehead, boy. You are not a sack tied to a railing.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-4b36ed1e5333dc6f",
+      "markdown": "Bao sat. The current ran under his bare forearm. \"Which part do I pull?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-eaa32aef434a6f82",
+      "markdown": "\"None,\" said Lan. Two little blue feet put themselves neatly one beside the other. \"Choose where you want to go. You will find the rest follows.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "On the brow of a hill-sized shell-pale whale, a diver's crooked-crowned helmet is clipped to a ribbon-bound bronze ring while a small emperor in curly slippers demonstrates how to sit.",
+      "assetId": "6c13d0795b860683800a6081ed0e0b013363d7af0a08949d445f644d2655132e",
+      "id": "ch72-image-e08f0d479e8ac010",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch72-prose-20b0dab8f7c814de",
+      "markdown": "Bao knew where he wanted to go. Down. There would be a stall under a red awning and a bowl the size of his face. He'd have noodles with dark vinegar from the jar Widow Tang kept at the back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-e82ecee9d029ad4c",
+      "markdown": "A hill turned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-5e187f3924cb2a79",
+      "markdown": "Ahead of it, where the stream curved down toward the Hush, an old patch of kelp hung by rock tangled in its roots. The bun went straight for it. Nine hundred bronze servants swung out on their clamps. One of them rang a bell and the bell went sideways too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-339e5d7fd5d4d98a",
+      "markdown": "\"Boy,\" said Lan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-a62cfcd43c18e9a3",
+      "markdown": "Bao wanted to stop.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-76f5cd45b760dbc8",
+      "markdown": "The bun stopped. The *Turtle* went on. The bottom of the boat sped past Bao's right ear, with Wu at the steering handle, all six tokens straight out in front of him. The junk slid down the bun's forehead and knocked against its nose. It sounded like a spoon hitting the bottom of a bowl.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-17a102a1a4c0c4e2",
+      "markdown": "Lan shut his eyes. \"We fell off for a year,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-ccaec45294ab0c7f",
+      "markdown": "Deng brought the *Turtle* back with a hook and put a second rope on her. Bao sat very still and tried to think of the Road. Over on the bank was a grey rock with a line of spirit stone showing where one edge had broken. Looking at it felt like looking at a cake with the first slice taken out. Bao licked his lips. He looked at the tallyman who had come up to report the fallen bell. A little gold lamp burned in the hole for the tallyman's left eye.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-ebe085b9cd2dab85",
+      "markdown": "\"You're drooling, pot boy,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-58af2e041d499cbe",
+      "markdown": "\"It's the bun,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-0cfe2b3ab6835fba",
+      "markdown": "The tallyman took a step backward and put his slate over his eye.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch72-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-3b822176ba9ea8f6",
+      "markdown": "Lan bent his knees and sat beside Bao. There was a little blue shadow where the edge of one robe crossed the other.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-f2e60b2449a7c0fd",
+      "markdown": "\"Twenty,\" said Lan, looking down at the knot. \"We thought it was a rope to steer by. That was Our first mistake.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-14eaf3503dacba31",
+      "markdown": "Bao could feel the bun holding itself still for him. Water was running cold into a place under its flipper that had not been scraped that morning. He bent the fingers of his left hand before he understood that he was the one with fingers.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9c2afdc6fa639667",
+      "markdown": "\"What did you take it out for?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-822238183847f9bf",
+      "markdown": "\"So only We would feel it when We pulled back,\" said Lan. His hand lay open on his knee. \"We were very near the shell by then. We thought there was still something We could spare the moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-333317c346fb29ad",
+      "markdown": "Bao could remember the sound the chains made when the pearl opened. He had thought the little thing that came out of it wanted warmth. It had gone straight for the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-32b83d7a20dffd98",
+      "markdown": "\"In the dark,\" said Lan, \"you have somebody there with you. So does the moon. Leave the bond-pin in the glass, boy. Even when you climb down.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-89c26856bb89a238",
+      "markdown": "At thirty he went back into the bronze. In the glass the little lamp stood about two-thirds high. It had burned a good part of the lesson through, though the words had been said quietly and no door had been made to move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-55d0fc346554b85d",
+      "markdown": "Bao touched the gold setting for the pin at the lower right of the glass. Then he took his finger away and laid his palm flat on the forehead. He waited until the bun felt the warmth in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch72-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-9e6f6b38c6e25f57",
+      "markdown": "There was now a light behind the lights. Bao had been watching it since the end of the lesson, because it stayed where it was however fast they went. It divided into two, then into forty. White ships, in two clean lines. The lead ship turned at the bend in the Road. Its silver lamps lit up a long white flag at the bow. The men who called across the water stood on her rails with paper rolled in tubes against the wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-05a1a8c3f4c947ac",
+      "markdown": "\"No arrows,\" said Xiaoqing. She laid her stem along the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-613fac814ae9114b",
+      "markdown": "\"The Regent's flagship,\" said Pei. \"She's sent an officer of claim to each rail. They'll follow us all the way to a Hall, where she can get a rope on the bun without cutting one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-db40695ea19c64df",
+      "markdown": "Bao studied the Road below him. The last grey bank lay between him and the Floor. Beyond it was a long straight stretch of water with no rock to hide a boat behind. The lamps had tucked themselves up under the flippers, row behind row, and the white fleet came down in their old track. He was beginning to see how a fish felt in a channel with a net put in from either end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-161afcdb138b0711",
+      "markdown": "Then the Road rang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-a741be4c077484d9",
+      "markdown": "The note came from below the bank. The bun pressed low to itself, and Bao's mouth filled with the taste of metal. Down under the last of the lamps he saw a red line open in the current. It split. Blue-white came out of one side and grey out of the other, long strips of colour that went drifting off into the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9ee440fb7a17619c",
+      "markdown": "Something under the line came level with the lowest lamps. It hung there with its red eye turned to the gold above it. Bao kept his hand flat. There was a great gap between that eye and the body it belonged to. Beyond the body was a tail that looked ready to sweep the whole bank.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-3f7f7e41c514aba9",
+      "markdown": "The red went on below the lamps. The lamps closed over its track. After a while the Road rang a second time, farther off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-423fd4287772ed9e",
+      "markdown": "\"Well,\" Bao told Silver Bell, though he couldn't see her anywhere, \"that will do.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch72-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-94bfe659cf5f9cde",
+      "markdown": "By morning the lamps had learned to take the bends without piling up. The dim ones worked their way inward to where the bun could find them. One came past the rail close enough to lay a dot of light on Pei's bowl. The bun reached up with its nose, and for five breaths a narrow-faced man carrying a bird on his wrist looked in at them. Deng stared straight back at the man. He had never quite found the eyes in those lights before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-9f70bb065321d0f3",
+      "markdown": "The bird spread its wings. Then there was a lantern again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-a748b2026ff043fa",
+      "markdown": "\"Eat before the broth falls out,\" said Deng, and put a strap across one of Wu's bowls.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-3b337b0d2debff78",
+      "markdown": "Bao saw Pei put down his chopsticks. Xiaoqing had dragged the stool out of the *Turtle* and set it sideways on the forehead. She put two bowls on it, one at either end, and wet the rims to make them stick.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-ebb9559f3676f9ea",
+      "markdown": "\"Duel me,\" said Xiaoqing. She drew the bare coral stem and hit the deck beside each bowl with its tip. \"Between the bowls. First one off the line goes on washing up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-85c9ac00abff62ec",
+      "markdown": "Pei drew his sword. \"Until tomorrow?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-f0a6c7999fb55279",
+      "markdown": "\"After breakfast,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-f4002f41e9b4e303",
+      "markdown": "Bao got his own bowl out of the way. He saw three passes from behind the gold seam in the glass. Pei went straight along the line, as he always did. On the third pass Xiaoqing turned her wrist, got past his sword and put out her foot. Pei stepped on it so lightly that she looked down to see whether he had. Then he stepped off it, and she went across the line into the soup bowl with both knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-fbe2302cb55103b8",
+      "markdown": "Pei set his sword away. He held out a clean part of his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-84239ed88eb9f1dc",
+      "markdown": "\"Tomorrow,\" said Xiaoqing. She wiped both knees with it and went off with the bowls, laughing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-a7df4d209f4a3d9d",
+      "markdown": "The tallyman picked up his slate. He did not appear to know where to put the mark.",
+      "type": "prose"
+    },
+    {
+      "cueId": "chase",
+      "id": "ch72-music-5b3d7e7a15e0c5ff",
+      "type": "music"
+    },
+    {
+      "id": "ch72-prose-1941862810afb8fd",
+      "markdown": "A little green showed down the last straight run. It was the green that had gone into Bao's skin when he was too small to put his head through the ceiling. He saw a kite-ray turn and disappear along the lower edge of it. Then he saw something brown beyond the green. A line of shore. Little mountains with a dribble of sea hanging from one peak to the next.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-fb857fd57410b22a",
+      "markdown": "Four years. He had been able to name a price for the first month away and for every one after, if he tried. Looking at that rag of brown he could not keep the sum straight. He wanted the wet rock and the smell of the stoves and the noise a man made shaking a ladder out to its full length in the morning.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-7c8783dbea9a3b89",
+      "markdown": "The bun moved under him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch72-prose-69b17fa82a1c8955",
+      "markdown": "Bao got his heels in. The bank went up past the bow and the white sails grew as small as stitches. The last ten deep-li came down the length of the bun's body in one long rush. Every lamp in the Star Fall stretched out after it, like sparks when air rushes up a chimney.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch72",
+  "number": 72,
+  "title": "The Hook"
+}

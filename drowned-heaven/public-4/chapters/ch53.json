@@ -1,0 +1,422 @@
+{
+  "blocks": [
+    {
+      "alt": "At the edge of the awning, Bao rubs stove black over paper wrapped round a helmet collar, and the paper tears at a deep gouge.",
+      "assetId": "61b6c5d1369dfae6954fb8216e114ed297f54c8dbf998a9e7eea1760a33f42e8",
+      "id": "ch53-image-827f518095f20a06",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch53-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch53-prose-278e29e0dd1718f4",
+      "markdown": "Bao laid a piece of paper around the collar of the helmet and went over it with a bit of soot from the stove. The pearl took no mark. The paper tore where the pearl had a deep cut, and the soot came off on his thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-17ea793df62fa53e",
+      "markdown": "That was a deep scrape. A man would have had to hold the collar steady to make it. He might have held it between his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-9b6e125f05fa4868",
+      "markdown": "Rain pattered on the deck of the *Turtle*. They had left the Field in spring. Between shows the Deep Stage had spent the summer tied up at the landings. Yesterday Madam Ping had brought out the autumn sleeves. The bun had grown big enough to make rain that cooled before it fell. Even here, where the sea was as warm as a pot left on the stove, the rain felt cold. Bao sat with one knee under the awning and one out in the wet. There was enough light to see the paper. It came from below, through the boards.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-3ebefa5182736311",
+      "markdown": "He laid the paper on his knee. He didn't need it. He had been fitting the words together since Silver Bell turned away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-211d6c476a924e37",
+      "markdown": "*His Unsinking Majesty, Lan, Sovereign of the Ten Tides, Lord of the Floating Court, Rider of the Tenth Moon.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-73f6551e94358018",
+      "markdown": "There it was. He had said it in his head. In Old Shen's stall, with that one word missing, he had watched the Emperor's hand pulled off the sword handle. He had watched him fight to put it back. All that time he had thought the missing bit must be something that had happened to the helmet in the water. It had really happened to a collar on a man's workbench, while a moon watched.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-3d3b91708ba243f4",
+      "markdown": "Bao's lips were shut. He could feel them sticking where he had licked them. He tried the last word again in his head and set the helmet on the cloth. One streak of lamp light made it past the broken corner of the glass and lay crooked across the paper.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-41c7d02d195773e9",
+      "markdown": "\"Tell us what she said,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-47ece352bf8ce3fb",
+      "markdown": "She had come across the rocking ladder bridge from the Deep Stage. Her red braid was dripping. Captain Wu waited on the other side of the mast with the Bucket on his head and a blank slate on his knee. Hu sat on the hatch with the peg across his lap. Out on the water, a group of stage workers had started taking down the kingdom that had made it through the show. You could tell which way each one went by the sleeves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-08e1b90e04cbdb85",
+      "markdown": "\"She said there were ten,\" said Bao. \"The other nine ate the smallest one before they went for Heaven. This is what was left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-51c4dcc696c0779a",
+      "markdown": "Xiaoqing stepped over to the rail and looked down at the rise of the hill.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-10dac89f4102f8ea",
+      "markdown": "\"They *ate* it and it came back as that?\" Xiaoqing asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-e2fd93554e2d47b8",
+      "markdown": "\"A crumb of it,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-746009f55a2d8c04",
+      "markdown": "The bun moved. The rain turned as it breathed, and the shadow of the rope went sliding across its side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-0e3aeb3e0d3b155a",
+      "markdown": "\"I'd come back angrier,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-2a96493f1e9474ab",
+      "markdown": "Captain Wu wrote TEN. He came over until he was close enough to touch the glass. Bao tipped the helmet to see the crown in it and set his finger at the lowest step. He moved it up in ten slow jerks for the Captain. All Wu could see was a pot with a crooked bit of bronze on it. He watched Bao's finger go up to the last step. Then he took the slate under the awning and wrote TEN again, much smaller, right under the first one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-f8de46ae0f171ad5",
+      "markdown": "Xiaoqing asked him for the horn lamp. She took it to the rail and held it out over the bun. You could see its far side only where the Road ran alongside it, edging the curve with silver.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-b4d8e9167714b3a0",
+      "markdown": "\"The eldest was one of the nine?\" Xiaoqing asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-339e5627007a9236",
+      "markdown": "Bao thought of the way the silver lid had come down. \"She counted all of them,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-b9c60972f5df8a23",
+      "markdown": "\"The one that watched us at the Field?\" asked Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-deb9dcdb3291b5cb",
+      "markdown": "\"The eldest picks the fight before it starts,\" said Bao. He set the helmet on a folded cloth. \"Silver says she waits for one of the others to get tired. Then the red one gets a kind word. By the time she goes for anyone herself, it can barely swim. She means to be the last one left.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-e837048c3d005e75",
+      "markdown": "Wu set the slate down with care. Under his left ear three drops of rain ran off the brim, one after the other. He picked up his book. Bao thought he was going to find a picture. He set the book on the deck too.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch53-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch53-prose-37bae41bb4e20934",
+      "markdown": "Captain Wu put a little stool in front of the helmet. He lined it up with the helmet's glass and moved the cloth an inch closer. The Emperor faced away. Under the cracked glass his beard looked like a thin curl of smoke bent by an open door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-7955fc8af91c2b70",
+      "markdown": "Wu bowed to the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-d67423ed852b6998",
+      "markdown": "He straightened. He took two steps backward and set his left hand on his hip. He looked right, toward where the first kingdom would have been. His left eyebrow went up. He waited for a sound Bao could still hear if he closed his eyes, a paper gate falling on a wooden stage.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-76635dc660d16ad7",
+      "markdown": "The Emperor did not turn.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-a32edb7fcdddbae1",
+      "markdown": "Wu took the second kingdom. By the third kingdom he was so close to the helmet that he had to step back to finish the bow. He bowed again, with both hands out this time. He went back and did it all over again with the other eyebrow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-fe4c1ec448d2f767",
+      "markdown": "\"Boy,\" said the Emperor. Bao could barely hear him through the bronze. \"What keeps thumping?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-e55c5ae705a36345",
+      "markdown": "Bao bent to speak close to the glass. \"Being kind, Majesty.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-b260d1a111abfc79",
+      "markdown": "\"Make him stop,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-fefbf2a6d1e080af",
+      "markdown": "Bao took one step towards Wu. The Captain had started on the third kingdom. Two drops hung from his moustache. He bowed low enough to leave both on the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-6e981d08be81abe4",
+      "markdown": "\"Not yet,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "alt": "A broad mute captain in a woven hat taking an extravagant bow before a tiny cracked bronze helmet propped on a cloth, rain falling from his pointed moustache",
+      "assetId": "094c648e0b6e7ddd8b7af6980983f117192e80c2b487932cd9d1f762d5da988a",
+      "id": "ch53-image-f680f75983aca41f",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch53-prose-b4c83cda4dd1bb68",
+      "markdown": "Xiaoqing took the wiping cloth off a line and dried the stool. When the Captain got to the part where he was supposed to go off, she set it down right behind his knees. He sat down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-be5ac70b9457250f",
+      "markdown": "Bao took the helmet under the awning. A cold line around the bowl wet his hand. He had handled enough dented pots to know when the water in one had come through a hole. He turned the glass up and let the little pool inside settle. There was no way to wipe it dry that would keep it dry.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch53-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch53-prose-bace37981e139d60",
+      "markdown": "He screwed the helmet on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-cd4e0c3b800ead29",
+      "markdown": "There was a finger's depth of water in the bottom of the glass. When he tipped his head to the left the water ran that way. The Emperor looked down at it, as if he'd never seen water run across that floor before.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-2bf88838e1fe3daf",
+      "markdown": "\"I've got the word,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-35b728fd2c56099c",
+      "markdown": "\"We know,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-3d25b5a7c5da4989",
+      "markdown": "\"I say all of it and ask,\" said Bao, \"and you have to tell me.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-5465b63513e163ec",
+      "markdown": "\"That is the rule,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-1aac9c4c8bf5283b",
+      "markdown": "In the cracked corner, where the pearl had brought the glass almost all the way to white, the hand on the sword handle was whiter still. It looked as if it could not possibly close any farther.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-79ad1f33f30a6f8f",
+      "markdown": "Bao could hear the winch outside. Hu was slowly feeding out rope so the bun could turn in its sleep. Two planks creaked, then a third, one after the other. The bun had been asleep when they found it too. In the glass the Emperor had been able to look at nothing else. Bao tried to think what he would have paid then to know what the old man was looking at.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-79373733a4fd3341",
+      "markdown": "\"Ask, then,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-6afcc86d1d53ec39",
+      "markdown": "Bao had pulled a lot of things out of wrecks with a hook. You set it where nobody could see the bite, hung on until the thing was in your hands, and sold it. A little mark on the bottom made no difference to the price. Once or twice a buyer had paid him more for it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-a7ab4cd0405c1a0a",
+      "markdown": "He put his fingers through the rain. He could have stood there until the water rose high enough to reach his mouth. He could stand there all night asking whose funeral it was without making a sound.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-3213f33e0fa4b7f2",
+      "markdown": "\"It'd be worth nothing,\" Bao said. \"If I made you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-746012b53f38be81",
+      "markdown": "He took the helmet off. He hung it on the peg by the hook. His hands unlocked one at a time.",
+      "type": "prose"
+    },
+    {
+      "alt": "Night rain on a junk's deck, a scarfed diver hanging a cracked bronze helmet by its hook, a blue-white emperor turned away in the glass and a finger of water in the faceplate",
+      "assetId": "06ed76913c956a9169aa91fbb576449eb5277920bdd754ead67dec8586b8fffe",
+      "id": "ch53-image-9b787d1fd83c884d",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch53-prose-fa3b615be61c4be9",
+      "markdown": "\"You're letting it drip on your bed roll,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-c248abf3e945323d",
+      "markdown": "\"That's the dry end,\" said Bao, and moved the bed roll.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-aad94961fbe25942",
+      "markdown": "It took longer to fold the blanket properly than he had expected. When it was done he set it beside the rest of the things he would have to put away. The funeral bell was under the hatch, tied up in its cord. He could remember when he would have rung it just to see what a man did.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-e246da3b67eb5dbf",
+      "markdown": "\"...You are a poor trader,\" said the Emperor, his voice weak from the peg.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-40e4d0c0398b59f5",
+      "markdown": "\"I'm the best one you've met,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-3e02a9ed6b20dd62",
+      "markdown": "At the hatch Old Hu took the pipe out of his mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-25a1cb76a9d56995",
+      "markdown": "Bao looked up. So did Xiaoqing. Wu took both his hands off his knees. Above the winch the rain went on tapping.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-81cdfa5704846ee8",
+      "markdown": "Hu knocked his pipe out on the rail and put it back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch53-prose-4df75c0d86be5ca5",
+      "markdown": "The ladder bridge at the front had been pulled in for the night. A small boat could have crossed the gap in three breaths. Bao heard nothing from it until a new light swung across his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-cb61068d68d8642b",
+      "markdown": "Lin stood at the *Turtle*'s rail with a paper lamp around a pearl. Its light was thin and yellow. The back of a small boat scraped the *Turtle* below her feet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-0bcdf2c8a4b1cfce",
+      "markdown": "\"Madam Ping thought you could use this,\" said Lin, and held out the lamp.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-9db864274a71fe95",
+      "markdown": "Xiaoqing took it. She looked down at the small boat, then back along the rail. Bao thought she was going to help the girl tie up her boat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-32f901456aaaa9df",
+      "markdown": "\"Come here a breath,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-0a442456b7931ee5",
+      "markdown": "She took Lin's sleeve and shook it. Nothing happened. The ends of the blue sleeves on the barge had rung when one of the dancers got an itch. Lin's sleeve had bells on it from wrist to elbow and Xiaoqing could not get a single one to ring.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-d818eac4ccfc96ab",
+      "markdown": "Lin drew her arm back. Xiaoqing kept the sleeve, turned it out, and pulled a fingerful of wool from the mouth of a bell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-0ba29d96d034f8a4",
+      "markdown": "\"Your sleeves are *stuffed*,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-201888967871cf81",
+      "markdown": "The silver light went out from under the two boats. There had been a whole river of it. Now the only thing Bao could see below the rail was the lamp's yellow shine in the water. It hung in the wet for the time it took Xiaoqing to look at it. Then it went too.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch53-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch53-prose-d8b0638d83f82e3e",
+      "markdown": "Two eyes opened beneath them, a long way apart.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-c87d066a6623c985",
+      "markdown": "The bun's side turned under the *Turtle*. Bao saw the purple ribbon for a moment as it came round the back of the boat. The ribbon snapped in close. The hill was gone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-0b20eab40a7f437d",
+      "markdown": "The deck dropped Floorward as the bladders swung. Cold came through the rail into Bao's hand. Hu had the Captain by the belt. Wu went down through the hatch as fast as a bucket down a well. Hu hit the peg with his palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-eb762bce9f5a39c7",
+      "markdown": "Xiaoqing caught the line. Bao caught the helmet as it bounced off the peg, and put his thumb across the glass.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-8329c2a02151c9d9",
+      "markdown": "The little lamp rolled along the deck. It lit Lin's face from underneath. She had both hands round a shiny black box. She opened it in the path of the boat rope. Bao saw the dumpling slide loose of the purple strip and hunt for a dark place. He had a pocket open. The box was closer.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-a164cc991e41911c",
+      "markdown": "White light filled the box for the space of a blink. The lid came down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-ca8df6c21ba040a4",
+      "markdown": "Bao felt the last warmth go. The hum went with it. There was no rain on the deck any more. One last drop struck the corner of the awning and ran off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-fe9a4391e42fb7ea",
+      "markdown": "Lin stepped backward over the rail, holding the box to her chest. She went down past the small boat. She went down past the two lights. Then the eyes closed and there was nowhere in the dark to say she had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-639ee54a8758e983",
+      "markdown": "For a moment Bao could hear nothing but his own breathing. He pulled the helmet on and caught the rail with both hands. Water ran cold along his jaw.",
+      "type": "prose"
+    },
+    {
+      "id": "ch53-prose-c1710e31db30b96d",
+      "markdown": "The Emperor's beard had pointed at that calf since before it hatched. Now it swung round and held.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch53",
+  "number": 53,
+  "title": "A Hole Where the Word Was"
+}

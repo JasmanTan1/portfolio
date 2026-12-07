@@ -1,0 +1,446 @@
+{
+  "blocks": [
+    {
+      "alt": "Auntie Ruan opens her thick ledger over the firmly closed hatch of the Turtle.",
+      "assetId": "f2e41c459040c2fe86819ae1fc13d6f3ce1c683fd74f4387662831049e3bfd2e",
+      "id": "ch27-image-7efe03c03ab7e14f",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch27-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch27-prose-59ba15b9969537ca",
+      "markdown": "Captain Wu lowered himself through the hatch with a light hammer between his teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-8a418ff9521c2b33",
+      "markdown": "\"Filling cracks,\" he said around it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d00cbfbf82733182",
+      "markdown": "\"The leak's on deck,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d5ee92fbe99ccae6",
+      "markdown": "Wu came up far enough to take the hammer out of his mouth. \"It's travelled.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-7cbc962e53da0c24",
+      "markdown": "He shut the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d72b9720ba7c4805",
+      "markdown": "Old Hu set the boathook in a ring and drew the *Turtle* toward Gullcrag. It was the last landing on the grey rock before the land broke up into islands in a dry valley. The sea was high above it. A tongue of Slack reached out from a slanting lip of rock. Hu had to turn the boat sideways to get her close enough to pass a rope to land.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-3b79430876ce6dbd",
+      "markdown": "Three fallen pagodas lay end to end along the steep rock. They were built of white stone, and under them were houses made of what had come off. Some had narrow red tiles left along the edges of the roof. One had a piece of roof gutter with six little bells still hanging from it. The wind pushed through the mouths of the bells and they rang like poorly shut shutters. Gulls stood on the wind, white underneath and grey above. The air smelled of salt and warm bird and the onion in somebody's lunch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-5be27c09a6325a05",
+      "markdown": "Bao could see the sleeping room from the boat. A square of sailcloth over the west end lifted and dropped. Each time it lifted Bao saw a row of wooden beds with all the covers tied down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-77db0d55338f62b0",
+      "markdown": "The rope went over. A hand caught it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch27-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch27-prose-505362c6d714f232-2",
+      "markdown": "A girl with a basket tied to her back came up the rope. She looked about six. Before Bao got hold of the rope she had one heel over the rail. She looked round the deck as if she knew where everything ought to be.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-05606d0d0fd13085",
+      "markdown": "\"He's below,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-117843ae0fa93965",
+      "markdown": "\"That's all right.\" She caught his sleeve. \"Auntie says we can use anybody.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-20e4f8b4616972e2",
+      "markdown": "She stepped off the rail and pulled him down the rope. Weight came back at the low end, all in a lump. The girl came down on her feet. Bao came down on the basket, which turned out to be full of wool and had very little in it to hurt him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-6c8373a4c3288dca",
+      "markdown": "Other children were climbing the rope by then, hand over hand. One was pulling the ship in from the rail. Another, as small as the girl with the basket, tucked Bao's loose sandal under his arm and went to show it to Hu.",
+      "type": "prose"
+    },
+    {
+      "alt": "A grey shale crag with three fallen white pagodas and a cluster of houses made from their stones, a patched drift-junk hanging just offshore, gulls wheeling, children climbing the boat's rope with a basket of wool and a stolen sandal.",
+      "assetId": "3085ac84491ac234666632ec563b4adb6fbb71cb212cc91d807a709fbc33561d",
+      "id": "ch27-image-bf99541a12ef3fec",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch27-prose-6359b1706f7bccfc",
+      "markdown": "The girl unpacked her wool on a wall and told him to keep hold of one end. She walked away until she had a length that went to the door and back. The elbows of her jacket were dark grey except for one square of thick purple cloth. The tip of a gold cloud went into the join.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-282b31e864640252",
+      "markdown": "A thin boy carrying two buckets had his on his knee. A baby on a widow's hip had one on the bottom of a cloth shoe. A boy a good head taller than Bao came by holding up a torn sleeve for a woman to pin. She set his patch on the good side, so it would still be there when the worn part gave out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-bbdb4590de2a801b",
+      "markdown": "Bao counted. He got twenty-six before six more came out from inside a pagoda, and eight before the buckets had both reached the kitchen. Then there was the baby.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-c2312252fa6ff988",
+      "markdown": "He looked at the back of his left hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-58d190b57fc86f67",
+      "markdown": "\"Stand still for her,\" said a small woman with a ledger under her arm. \"You'll stretch that wool.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-73344a3865f72b87-2",
+      "markdown": "The woman who had spoken was no taller than Bao. Her hair came out white and grey in wet-looking feathers and lay quite flat on one side of her head. The ledger with its leather cover was thick enough to prop a door. The girl said \"Auntie Ruan\" and held out the wool.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-6d5123614ed39d5b",
+      "markdown": "\"Auntie Ruan,\" said Bao. \"The Captain has been looking forward to this visit.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-e1d8ca62bf167a6b",
+      "markdown": "She put the ledger down on the wall and opened it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-9168aeb6ef93902e",
+      "markdown": "\"Eleven months he sent enough to buy painted marbles,\" said Ruan. \"One month he sent seventy glints and I knew he'd robbed someone decent. Where is he?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-07a6d46255b41771",
+      "markdown": "Bao pointed. She gathered her skirts, stepped on the rope, and got on the boat with one hand on the girl's basket. The youngest children came along behind and sat in a row on the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-8c09c50f8b0296b1",
+      "markdown": "\"Gao,\" said Ruan to the hatch. She started a new column with a little wet brush. \"Third month. Two bundles of felt you were bringing yourself.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-93910b8e79ea1c7b",
+      "markdown": "\"Lost at sea,\" said Wu through the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-13332f7adc3b6d8d",
+      "markdown": "\"Fourth month,\" said Ruan. \"Eighty coppers for nails.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d3f3ef069dbced27",
+      "markdown": "\"I gave those to a rider,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-04fc64a83355e239",
+      "markdown": "\"Fifth month,\" said Ruan. \"Two blankets and a wash kettle.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-b811cc80f5525740",
+      "markdown": "\"If you'll just wait while I get this peg out—\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-70bfad745b217639",
+      "markdown": "\"Sixth month,\" said Ruan. \"Three bags of beans.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-839d2f2378d6ee2b",
+      "markdown": "A hammer tapped once on the other side of the wood. The voice came back much higher.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d85b5d920ded513f",
+      "markdown": "\"Those I remember very clearly,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-c62eac1ec39756d6",
+      "markdown": "The children on the rail leaned over as one. Auntie Ruan dipped her brush.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-5d657bae83a45590",
+      "markdown": "Bao went back down the rope with the wool. At the kitchen wall Mantou wriggled out of the bend in Bao's elbow. It went from the size of a dumpling to the size of a small ox in one long yawn. The girl with the basket stopped winding. A boy carrying an armful of onions set the whole lot down, one by one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-5f85336e207860af",
+      "markdown": "By the time it grew dark, six children were riding Mantou and a seventh was following along with both hands on the tail, waiting his turn. It had got a new bow made of a hair-tie next to the purple ribbon. Its honey colour had gone grey-white. A gull stood on the kitchen roof with one side of its tail shorter than the other, looking straight down at it. Mantou sneezed two feathers into a bucket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch27-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch27-prose-1ed9dde688cb6402",
+      "markdown": "Auntie Ruan dipped a scoop into the pot and held it out for Bao to taste. The soup had a skin of yellow oil and the onions had almost melted into it. Out the kitchen window he could see the *Turtle* with the light on in the hold. When the boat swung he saw the light move past the dark, sticky edge of the hatch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-01d96201e5a9048f",
+      "markdown": "\"Was he a boatman when you knew him?\" he asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-1da8749e55d3654a",
+      "markdown": "\"Hadn't a boat.\" Ruan scraped the scoop on the rim. \"Outer disciple of Greygull. Nine years old and paid a copper a day for the washing he brought me. I used to find stones sewn in his sleeves before the weigh.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-bf481bac937d5421",
+      "markdown": "She put three bowls at the bottom of the window to warm. Bao took the fourth off the shelf and put it next to them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-c3446a516b18392d",
+      "markdown": "\"The grey on his hat?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-ee3c625f21c1a830",
+      "markdown": "\"That's what he had left to wear,\" said Ruan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-f238418f0cb3e782",
+      "markdown": "She leaned out the window and called down to a boy below to bring the second bucket. The boy picked it up. Two smaller children took hold of the handle too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-307006312f582377",
+      "markdown": "\"The Grey Gull was loud,\" said Ruan. \"You could hear it laugh through the rock. You'd put a cup down and find it moving. It loved sailors. When a boat went out in trouble, its crew looked for the wake and the gulls found them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-87c1eb18b87b2ead",
+      "markdown": "Bao thought of the grey feather on Wu's hat. He had seen it stay in place when the rest of the hat went over a man's head in pieces.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d7d40cf38535672d",
+      "markdown": "\"Year 4,943,\" said Ruan. \"The red one took it right over this rock. I was bringing in the grey cloth belts. You could see the gulls up in the sea with the fish all round them, and then the sea let go.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-95b6140f4d03d800",
+      "markdown": "She made room for the bucket the children had brought. The big boy's palm was red across the middle from the handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-4613a5ac0156efdc",
+      "markdown": "\"It rained fish for an hour,\" she said. \"A wake's worth. Fish went through the roofs. They came down the chimneys. In the morning you could walk from here to the south pagoda on them. There were no gulls left. There was no Grey Gull.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-2979a821fc3056ed",
+      "markdown": "She began to fill the bowls. Each got the same piece of onion and the same bright splash of oil.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-2bb297df88165c82",
+      "markdown": "\"He went down the mountain on a raft of feathers,\" said Ruan. \"A boy of nine. He won't eat a fish. He won't look at one. Don't laugh at him for it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-ef16af785524a0d9",
+      "markdown": "\"I won't,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-e27536cf2f6b0461",
+      "markdown": "She had warmed forty-one bowls before she finished. She put two spoonfuls in a deep one with a split across the bottom and pointed to a dog under the table. It got to its feet. Bao could hear its tail hit three chair legs on the way out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-ecd845993d8f0556",
+      "markdown": "Out at the boat Old Hu was standing on the closed hatch. He had a hand on the peg. He raised it and knocked once, as if asking somebody in a house to come to the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-a3e0cabeb274331e",
+      "markdown": "Old Hu bent to the gap round the hatch. \"They kept your bowl.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-0107bfdf1715c465",
+      "markdown": "Bao looked up. Hu sat down on the edge of the hatch, set his pipe back in his mouth, and drew his feet clear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-529a246a6470f694-2",
+      "markdown": "Wu came down the rope alone. He had left the hat on the ship. Water from the buckets had spilled on the grey rock below the rope. Thin, loose bits of rock slid all the way down to the kitchen. He put one bare foot on it and then the other, and came across without one stone moving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-57250cd2a7fed14b",
+      "markdown": "The children had cleared a place on the kitchen bench. Above the place there was a shelf of bowls with the names cut in them. Forty-one bowls with the wood bright in the cuts, and one that had been cut a long time ago, dark all the way down into the cuts. *Gao*. The last stroke ran well out onto the bottom.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-2dbf8dfc57926f97-2",
+      "markdown": "Wu took it down and turned it once in his hands. A dry wind came under the kitchen door and stirred the short purple hem.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-90858671bec6e4ef",
+      "markdown": "\"Sea in my eye,\" he said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-4e90e23f4821ce50",
+      "markdown": "Ruan put the scoop in the bowl and filled it above the split.",
+      "type": "prose"
+    },
+    {
+      "alt": "A bareheaded, broad man in shortened purple brocade holding a dark wooden bowl in both hands beneath a shelf of newer bowls, with lamplight on the name cut unevenly into the old wood.",
+      "assetId": "fd522ad888127e925dce5a29c4bee309e3da1a2c01bcdb08e9cca358388af99a",
+      "id": "ch27-image-16c68e10e71e36de",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch27-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch27-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch27-prose-47af961af8e2f9ab",
+      "markdown": "Bao put the last starlit pebbles he hadn't promised to anyone on the kitchen table. Ruan set a nail beside each one and went to get the rest of the nails. What Wu still owed for the wash kettle could wait. The roof could not. The sailcloth came free on one corner before they had finished eating, and the boy in the first bed put his bowl under it by habit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-b38ddc0b1976e15e-2",
+      "markdown": "The *Turtle* had a spare door. They had been calling it a spare door since before Bao joined the boat, though no hole on the boat had ever matched it. They had half a stone lion and nine cracked jars. Bao had a light-pot and a tea-strainer mask. He had once joined a bell and a soup pot lid in a much worse spot. A clear night and a kitchen full of hot water would do him fine.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-de98c0474b75006c",
+      "markdown": "\"How many jars can you spare?\" Bao asked Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-d4fb5d7254ada0a0",
+      "markdown": "\"Sell you ten,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-5bb47cd9e26c79ac",
+      "markdown": "\"We have nine,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-665d9ef4bc6d2b23-2",
+      "markdown": "Wu looked under the bench. Mantou had a piece of a jar on its nose like a second nose. He took the piece off and handed it over without making any more of a fuss than he had to.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-9fbbfea09619db45",
+      "markdown": "They pulled the door up over the west end with the boat rope. Bao set the blue-white thread from his jade teapot along the edge where wood would have to turn into tile. He breathed through the strainer with the shutter open one nail's width, and lifted the softened lip with the clam knife. Each cracked jar went in like a great roof scale over the one below. The lion's half head made a spout. He set it down so that the water came off the fangs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-a10a1c97a7f94f92",
+      "markdown": "The last join took until morning. The roof had a door handle in the middle and a lion's front paw at one end, pointing straight up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-29d6faee458dd195",
+      "markdown": "Ruan carried a bucket up the ladder. She poured it down from the top of the roof. Inside, the boy in the first bed set his bowl in its usual place, waited, and took it back. At the far end the lion spat into a cabbage bed so hard it knocked a leaf off.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-3cdaa5d2cc45e759-2",
+      "markdown": "Wu got down from the ladder. Ruan met him on the lowest step of the ladder with a pair of grey trousers made from rough cloth over her arm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-9b210d3719799cdc",
+      "markdown": "\"You'll freeze to death,\" she said. \"Sixty coppers.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-f86ebde730e88915-2",
+      "markdown": "The Captain took the trousers and drew them on, one foot resting on a beam while he shook the other leg down. Ruan opened the ledger. On the page across from it she had written *Grand Patron of the Gullery* in the Captain's place. The letters were big enough for Bao to see from the hatch. She put the sixty coppers right underneath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-68ba78e1c169289e",
+      "markdown": "She came over to Bao and wound a length of grey cloth twice round his neck, right over his turned collar. He put a hand up to make sure it reached his chin. It did. She caught the loose end and tucked it in so it would stay put if he dived.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch27-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch27-prose-3765526b9855070b",
+      "markdown": "On the outer door a Hall rider had nailed a red sheet while they were on the roof. The wind had lifted the lower corner. Bao knew what would be printed there before he flattened it with his palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-128cc6f5acb56302",
+      "markdown": "\"Red Coral,\" said Ruan. \"They hold that every time their moon's been fed.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-69e06299177013d8",
+      "markdown": "She took the empty bucket from the boy with the bowl. Above them the sea gave a pale red shiver, too high for any shadow to reach the highest line of rock. Auntie Ruan stood with both hands on the bucket handle and watched until it was green again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch27-prose-7687f85295cf29bf",
+      "markdown": "\"It was thin when it took ours,\" she said. \"It isn't thin now.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch27",
+  "number": 27,
+  "title": "The Gullery"
+}

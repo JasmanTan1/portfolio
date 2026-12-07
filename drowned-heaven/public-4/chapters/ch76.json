@@ -1,0 +1,420 @@
+{
+  "blocks": [
+    {
+      "alt": "A translucent emperor in curled slippers folds his hands into his sleeves while Inspector Mu takes his particulars.",
+      "assetId": "b6fe70a48a065fc602994c3a4838b3d1d94c896a6c0cb0c9e99318d71e35614c",
+      "id": "ch76-image-7d035b26194fc206",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch76-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch76-prose-ed58c9312c05979c",
+      "markdown": "Inspector Mu set a single brass weight in the pan and waited for the scales to settle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-296a80710cd53809",
+      "markdown": "They stood as high as a man in the middle of the Hall's ledge. There was his table behind them and an iron bell at his right hand. To Bao's left stood the woman making the claim, with forty white hoods behind her and Elder Wan nearest the scales. To his right was the rope where the *Turtle* was tied. Along it were the places where the Captain and Pei and Deng had put their names. Beyond the rope the whole of Ladder Town hung in the Slack on roofs and ladders and tight lines to hold on to. The town had left an open path down the middle of the air, as if the object to be weighed might come by that way.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-fb01ac5b907c44b8",
+      "markdown": "The object stayed where it was. The bun's underside lay against the Tideline and put the whole open ledge in a light like watered silk. Lanterns hung just inside the water. Drops at the end of the open path held their gold. Below the edge of the ledge, where the rock took the weight again, Bao could hear the man who sold fried onions setting down his pan.",
+      "type": "prose"
+    },
+    {
+      "alt": "An outdoor weighing floor with man-high brass scales, white-robed claimants on one side and a squat junk at the rail on the other, under a green ceiling of water with lanterns suspended above the harbour.",
+      "assetId": "f78d4172a6df541c44a7bd156c760873d2ad26bfe1c67914d0afb62e8a41584e",
+      "id": "ch76-image-ce59c38a3d7983a2",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch76-prose-bdd160f8817f0a90",
+      "markdown": "Mu removed the weight. Both pans came up even.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-dfd2ada0e4d53944",
+      "markdown": "\"Claim on the boat *Turtle* and what she holds,\" said Mu. \"The Hall has the seal of the one making the claim. Sir, have your name ready when I call it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-a2ec368c396ab933",
+      "markdown": "Wu had raised a hand. He lowered it and put it on the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-984d5d6d4166defb",
+      "markdown": "The cloth of pearls at the front of the other side moved a little when the Regent spoke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-ad4ff0a9703bc1c8",
+      "markdown": "\"We have a smaller claim on the boat,\" said the Pearl Regent. \"It carried a moon pearl without the moon's seal. You put the calf on its own line. Only Heaven's guardians can give it away. We have come for both in their name.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-810191bdc4c41cc6",
+      "markdown": "Pei opened the bundle on his arm. Tang had lent him a dry towel. He laid the black tablet on it to keep it from sliding off the table.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-bd8677a70072dd19",
+      "markdown": "\"The pearl was given in return for Elder Shang Qinghe,\" said Pei. \"I bring the name of the man and the thing that came back in his place.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-f619bf69b7594dc1",
+      "markdown": "\"A pearl is a moon's thanks,\" said the Regent. \"Ours has given twelve. The singers say there is a man in one. Show the Hall.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-55ee883bd068be71",
+      "markdown": "Mu's clerk drew twelve little marks on his paper against the Regent's own count. Bao watched the brush lift and start the line under them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-d0411459ed1eda82",
+      "markdown": "Pei stood beside the pan and told the Inspector about supper. Before he had his first button there had been plain broth. After the third there had been a powder in his rice which he was to eat with the rest of it and never spill. After the ninth they gave him the name *polished* and stopped giving his supper to boys who had not got their ninth. At special meals he had sat beside his master. His master had more buttons and a separate dish.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-675bb89c4a452d47",
+      "markdown": "\"What did you see him take up?\" asked Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-2de3144246f8c43b",
+      "markdown": "\"His own hands,\" said Pei. \"He had been told to offer them open.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-8af96253069ad459",
+      "markdown": "On the other side of the pan Elder Wan bent one finger, then another. His eleven buttons gleamed in a straight line to the throat. Pei told the Hall what came down in his master's place. He lifted the pearl with both hands and laid it in the left pan of the scales. The balance dipped to a fist's weight of pearl and stood still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-24d534ead8f03ae9",
+      "markdown": "\"He believes he saw that,\" said the Regent. \"Grief. That's what I found.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-717e12a0bda39bc0",
+      "markdown": "Pei stood back from the pan. He left the tablet where the clerk could read it.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch76-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch76-prose-955659ec07741f88",
+      "markdown": "\"The Hall calls the Emperor,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-d6a15c03ede174bd",
+      "markdown": "The little boy with the basket of fried onions got out from under the rail. Bao took his helmet off, set it at the corner of the table and kept two fingers behind the crooked crown to stop it rolling.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-e6549b7590d016c1",
+      "markdown": "Lan stepped out onto the ledge. One curled slipper found the rock and then the other. From that close up Bao could see the light of the lanterns through the gold at the bottom of his robe. Behind the mended glass the lamp sank. It stopped just above halfway.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-bed302d5b1919d45",
+      "markdown": "The town made a noise like a sail taking wind, as everyone drew a breath. The clerk put down a dot of ink where the first character of the Emperor's name should go.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-50fac7d585f4c4f0",
+      "markdown": "\"Name,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-e5d79c7ee46d9bf7",
+      "markdown": "\"Lan,\" said Lan. He folded both hands into his sleeves.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-3b6b280289dffb42",
+      "markdown": "\"Title,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-580e490e792b9df8",
+      "markdown": "\"His Unsinking Majesty, Sovereign of the Ten Tides, Lord of the Floating Court,\" said Lan.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-d1eb727fc2194236",
+      "markdown": "\"Tide-plate?\" asked Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-c36f7e730fd82f37",
+      "markdown": "Lan looked up and then down the ledge. \"We do not hold one.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-28595c0871e8b8ea",
+      "markdown": "\"The Hall will hear you as an ordinary person,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-42699de40228f27c",
+      "markdown": "Lan looked at the big scales. His beard drew toward the bright curve in the Tideline.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-525ccc2a24f78148",
+      "markdown": "\"We are here as an ordinary person,\" said Lan. He brought his right hand out of his sleeve and showed Mu the empty palm. \"We rang that bell once, on the East Terrace, so the nine would know they might take the moon We had shut in a shell.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-e317383a3c015c85",
+      "markdown": "No one asked him for a second sentence. Deng brought the cracked bell along the rope and laid it on the towel beside Shang Qinghe's name. The tallyman came up and tied a tag to the black cord. The little square of paper swung back and forth without so much as brushing the bronze.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-311455ed9a84cd52",
+      "markdown": "Lan put his hands back in his sleeves. Bao picked up the helmet at the last moment, when the slippers were already going thin at the toes. He could feel the edge of the old pin where it sat in the bronze, as sure under his finger as any of the other six. He put the helmet on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-09cfadf5de96cce6",
+      "markdown": "Mu called the tallyman that had held the lamp over Shang. “Whose hand gave the signal?” The bronze claw pointed across the scales at Bai Suyin. “And whose name did she write afterward?” “SHANG QINGHE,” said the tallyman. The clerk set that down. Mu called Wu. \"Which moon took the Grey Gull?\" The Captain went halfway through rising, took off the Cauldron, and stood up the rest of the way with his head bare.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-f80b1778ded0cdd7",
+      "markdown": "\"Keep it short,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-fee621b711fca3c9",
+      "markdown": "The Captain stood with all six of his tokens quiet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-27f166bef033bb2c",
+      "markdown": "\"Coral Wrath,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-06f98bd0d2c4c037",
+      "markdown": "He sat down. Bao waited with the people on the roofs and the people standing all along the rope. They were going to wait as long as the Captain wanted. Up overhead the bun did not so much as blink.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch76-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch76-prose-149e72928e23f892",
+      "markdown": "Mu put his finger on the page. \"There are goods. There is someone who saw it and has nothing to gain. There is no man on the table.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-ac7094e86384c027",
+      "markdown": "He looked at Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-6891709773035c33",
+      "markdown": "The first time Mu had looked at him like that he had had a jade chopstick in a pocket and his tongue out. Bao could see the Inspector's own book open near his wrist. At the top of one page a pen had made the shape of a crooked crown, and the entry beside it, four years old, began with his name. After four years the Inspector was still waiting to see what would come out of the pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-3d6d459187a8cea6",
+      "markdown": "Bao got up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-bf5b5698d9dfa17a",
+      "markdown": "The end of the scarf was on the left. He had tied it that way so that he could put a hand over his throat and pull the knot shut at the same time. He had done that so often he didn't have to look down now to undo it. Ruan's grey wool came loose a little at a time and then all at once. He laid it down on the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-4dfb076be3849cd4",
+      "markdown": "He drew one breath. One spot lit under his chin, and then the rest. They came up warm against the cold that the scarf had left, thirteen of them, with no dark place between.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-a9cec8f714cc2beb",
+      "markdown": "The man who’d bought a dead clam from Bao for three coppers leaned out over the clerk’s roof. \"Jin Bao.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-830bca53a3b119ea",
+      "markdown": "Bao felt the hand he had held over his heart since the Wreck. He had been keeping the light down with about the effort it took to keep from saying a word when everybody else had finished. He let the hand come off it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-3d6a1adfbc024da3",
+      "markdown": "A lamp came uncovered.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-162cf57d8c89af00",
+      "markdown": "The light passed through his ribs and the deep blue cloth that had been his father's. The deep part of it was gold. A little green went through the gold at the seam of his side. Bao saw it touch the edge of the table and then the ledger, right through the arm he had half raised to his chest. In the Slack, one patch of hanging rain lit bead by bead. Each bead held a picture of a man with a lamp in his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-416360eceb83380f",
+      "markdown": "A fish on the far side of the Tideline turned. Behind the fish a whole group of fish turned, then something so deep Bao could not see what shape it was, and something farther up still. He felt them go round, as he had once felt a small boat come up to his back in the rain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-f1f726fac5d57dc9",
+      "markdown": "He stood where he was. He reached into the low pan, lifted the pearl and held it to his heart.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-5005f912071a7cfb",
+      "markdown": "The hollow in the middle of the pearl was the size of Bao's thumb. The light filled everything except the shape of a kneeling old man. Even the space between his open fingers shone. Bao moved the pearl a little way toward the ledge, so that people below the scales might see the shape of the place he had been taken from.",
+      "type": "prose"
+    },
+    {
+      "alt": "Before the brass scales and a town crowded onto ropes and roofs, a diver shines through his patched indigo coat and lights a large pearl from behind, showing light all through the pearl except for a thumb-sized hollow shaped like a kneeling man with open hands.",
+      "assetId": "b2c575cd0687c8da6ec19b22c6f053c2f560797fa08fa09a903014f7b55f2abd",
+      "id": "ch76-image-c642b992befa20ba",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch76-prose-619093b89cccf657",
+      "markdown": "Pei put two fingers on his master's name. The towel creased.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-bf0e3f0a9431b407",
+      "markdown": "\"I see a trick of light,\" said the Regent.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-5e7bfdfe8fd67585",
+      "markdown": "Bao put the pearl out to her. \"Then put it against yours.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-c79e6169f0e98d21",
+      "markdown": "Elder Wan looked from the pearl to the place his own heart made a little glow through his white robe. The colour drained out of his face until above the collar there was only more of the same colour. His hands opened. He took one step back from the Regent.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch76-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch76-prose-48c58d67f190a6f8",
+      "markdown": "Mu put down the brush. He took the fish-bone pin from the fold of his collar and raised his left arm. He worked the point into a hole Bao had always thought was the head of a pin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-edbb6766123c393d",
+      "markdown": "The cuff clicked open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-de96ab939a8fb0ce",
+      "markdown": "The chain fell slack. Under it a fold of the grey sleeve came away, and paper came out of the sleeve, more folds than Bao could have believed it held. He caught sight of a little pot drawn on the edge of one sheet and a row of marks to keep count the paper had worn through. Mu took the chained ledger in his free hand and set it open under the lamp that was Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-399fc6ecfa704c86",
+      "markdown": "\"Nineteen years,\" said Mu, laying a finger on the pot. \"A head monk with a ladle. I could show the ladle. I could never show him a lantern.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-708f23345b799130",
+      "markdown": "He brought out a short page of the Drowned Writ and read the one rule that stood in a space of its own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-87ff379b9e8fbf7f",
+      "markdown": "\"Anyone who puts out a lantern or has one put out must die,\" read Mu. He laid the page down against the clerk's twelve marks. \"Bai Suyin, called Regent. For having Shang Qinghe's lantern put out. Clerk, open a page for each of the other eleven.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-78c2eeb78332601e",
+      "markdown": "The Regent lifted the cloth from her face herself. One hook caught at her ear. She freed it with the tip of a fingernail. Her hair had been pressed flat above it. There were tired little lines in the face it uncovered. Bao thought she must be about sixty. It was a face that could have looked up from a book in any house on the hill.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-ce33d0b5127edbf5",
+      "markdown": "\"I was chosen at six, too,\" said Bai Suyin. \"I wasn't bright enough. So I kept the books.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-2d380b59acdd83c1",
+      "markdown": "She folded the cloth along the old folds and laid it over her wrists.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-3de2b2ad97634926",
+      "markdown": "Mu took the seal from her belt. It was small, white, and drilled through the handle for the cord. He took the cord out and bent to the one empty loop in his coat. With the fish-bone pin he passed grey thread through the handle and back into the sharkskin. Bao watched him push the point through a third time, lift a loop with his thumb and draw it shut. When he straightened, all the little loops at the bottom of the coat were full.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-15cde49a8bd67829",
+      "markdown": "\"Sentence to be carried out by the Hall's executioner,\" said Mu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-dce76701aba96112",
+      "markdown": "The clerk coughed. \"That job has been open since 4,950, Inspector.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-ab446d6729ea6501",
+      "markdown": "\"Then hold the prisoner until we find one,\" said Mu. He looked along both sides of the ledge. \"Apply to me for the job.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-f22b534fed42e22c",
+      "markdown": "One corner of his mouth came very close to moving.",
+      "type": "prose"
+    },
+    {
+      "alt": "A lean grey-coated inspector with an open ledger cuff sews a white seal into the last empty loop at his hem while an unveiled woman stands before him with her hands folded.",
+      "assetId": "90b68603e564731fdf98cf0e5247230578409eb312f34fd044f54ae422ea3a6f",
+      "id": "ch76-image-0a9459e3b460d357",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch76-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch76-prose-3bf6738b98cd231c",
+      "markdown": "A woman behind Elder Wan lifted a hand and drew her hood down. The next diver did the same. Along the row the hoods went down one by one, like shutters along a street at morning. Bao knew two of the faces nearest Deng. One knew his face and looked at the mark on his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-3127ee626fb94f2b",
+      "markdown": "Far up above the bun there was a little movement in the light. Bao looked because he could not help looking now. It was from so far away there should have been nothing to hear, and it came to him alone, warm as the square of light under a door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch76-prose-f5cee1203983a056",
+      "markdown": "*Oh, child,* said Hollow Pearl. *Look at you. You've ripened.*",
+      "type": "prose"
+    }
+  ],
+  "id": "ch76",
+  "number": 76,
+  "title": "The Second Weighing"
+}

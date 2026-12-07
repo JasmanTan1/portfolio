@@ -1,0 +1,309 @@
+{
+  "blocks": [
+    {
+      "alt": "Wu holds up a blanket to hide the army, but Bao can still see one gold helmet-light through a small hole.",
+      "assetId": "251143c0847e829ddb9ca7f9c8ec349179244666e6d29fbdb4e3e77ede1ae263",
+      "id": "ch42-image-82637d66e837dbde",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch42-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch42-prose-a35f2f8e7fe27467",
+      "markdown": "Captain Wu held the top of a blanket in both hands and climbed onto a jar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-5737a6441447f645",
+      "markdown": "\"Anywhere you can see one, Little Scoop,\" said Wu, \"tell me and I'll hang something over it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-c9f508588bfdcb62",
+      "markdown": "Bao could see one through a hole just above the Captain's knee. It was a gold point under the edge of a bronze helmet. It gave him the end of a row he had worked out by touch the day before. Fifty-six men, with a guard on each leg. The left one was a little heavier because of the buckle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-0f041923881fdcd3",
+      "markdown": "Wu moved one bare foot up to the lip of the jar. The hole came with him. So did Bao's eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-639371a679ea51b7",
+      "markdown": "Old Hu flicked Bao's ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-f547bfb2457f74a2",
+      "markdown": "It had been warm inside the lee. Bao put a hand out beyond it and watched the nails. Here at seven deep-li the grey started in the half moons at the roots. He had put his head out through the hatch at the first rise of the Cathedrals and thought he knew about depth. Since then his bones had found a tide of their own. He had to swim down to come home, where Wu had only to let go. Even so, each time he closed his fingers in open water up here, he felt the little bones press closer together.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-63250ce42fc65ebd",
+      "markdown": "When the moons came, the lid would be shut. They could shut Wu in the hold and pin the hatch. Hu could go on with his vest. Jin Heng had spent six years outside. Xiaoqing's hair had begun to float up even in the hold, the little short strands at the side first. Bao had asked her when she'd noticed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-cab5f5e5480a341d",
+      "markdown": "\"On the Stair,\" Xiaoqing had said. She had shoved the braid down the back of her undershirt and tried tipping her head to keep it there. \"I thought it was her armoured glove pulling.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-f241e3f056041759",
+      "markdown": "Marrow-Tide would give the two of them enough time to get inside if they were near the hatch. They couldn't keep the boat out here together. Bao tried the joints of his hand again, one at a time. Behind the blanket, a flake went through the little hole and came out on his side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-8e4d18b2237956f1",
+      "markdown": "\"When We led the Celestial Legions,\" said the Emperor, \"a man would bring a bucket to his sergeant, and a sergeant would check it.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-49e23c7a8f64490f",
+      "markdown": "\"What's in the bucket, Majesty?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-0b223f1d2fcb0ff1",
+      "markdown": "\"He would find out at the end of the song,\" said the Emperor. \"If he had been able to hear the song, he would take the bucket to the officer above his sergeant. Then they sang the second verse. Only a trained singer can get that part right.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-20d3448fa18bb230",
+      "markdown": "Bao looked at the Emperor. He looked just a little like Wu when Wu had got hold of the Stratagems book and was working out what a picture said.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-8244e4a2687b85d6",
+      "markdown": "\"How did they put their hearts away?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-e748411363f600b2",
+      "markdown": "\"One does not stop the heart,\" said the Emperor. \"One stops wanting the next beat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-a8ec09fab03b35a8",
+      "markdown": "Bao held his breath for a little, to see whether he could catch the space the words left in him. The next beat came at the usual time. The one after it seemed to come faster.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-c93875ece02733c4",
+      "markdown": "Wu fixed the corner of the blanket on a hook and stepped down. He put the jar away exactly where he had found it. A current lifted the bottom edge of the blanket. Bao could see both shin guards on the soldier underneath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch42-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch42-prose-80d57ce26fba0b44",
+      "markdown": "Bao took the blanket down. He folded it as small as he could get it and sat on it at the edge of the lee. With his left knee he could feel the pressure through the folded wool. The right was warm. One side of his face could hear the pieces of flake the calf was chewing to pass the time. There were very few things in the whole sea he could sit beside at this depth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-8bbedb363c227b3e",
+      "markdown": "He looked at the helmets.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-591b1a09cc1431cb",
+      "markdown": "Ten thousand of them. He had a number worked out to four digits for the lot. Since they'd stopped rising it had grown by the price of a shed to store them in and a bed of hot coals to loosen the metal pieces. Then the shed became two sheds, one for weighing and one to keep the tide off the scales. He could pay a man to weigh all day. The man could have a bunk with a quilt worth exactly what he'd paid for it. Bao could stop getting out of bed before the line of daylight reached the Long Rope. He would have to get out of bed the first morning to see what that looked like.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-5ac7a7d8107ac26f",
+      "markdown": "A finger came out of the dark and hit the lowest notch. Bao rubbed the place and looked up. Hu sat where he usually sat for this, arms resting on his knees. Beyond him, facing round the same way as Bao, sat Jin Heng.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-97d88c4d42d1fdd3",
+      "markdown": "It took a while for his father to put his legs where he wanted them. He reached across for a bit of blanket Bao was sitting on, and Bao shifted. Then the old man fixed his eyes on the soldier with the silver catches at the sides of his head. Bao went down the row and came back. His father was still looking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-13817800ba7ed774",
+      "markdown": "\"I had it worked out too,\" said Jin Heng. His voice came from the side Bao could hear. \"To four digits.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-89df0cd5fc364755",
+      "markdown": "Bao made room for the point of his elbow. It was sticking out of the patch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-fb5dab9d85f6d6ff",
+      "markdown": "\"One a year,\" said Jin Heng. \"I'd bring one down each year, as long as I lived. You could leave your rope in the yard to rot.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-d71811685f2574e7",
+      "markdown": "He drew a breath. After a while he looked down at the deck as if he'd put something there and didn't see it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-5ac381b9a9606aec",
+      "markdown": "\"I looked at them so long,\" said Jin Heng, \"I forgot what the number was for.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-d4b9312b433830f8",
+      "markdown": "Bao's mouth opened. He could have shown him how to take them apart to get more of them on a rope. He had a way for the backs and a way for the chest plates. His father had kept a slice of peach in the net in a twist of cloth. Jin Heng brought it out and put the bruised skin against his thumb, so he could eat right round it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-97e6b45d3f89597c",
+      "markdown": "Bao fetched the long page out of his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-4b1b0a25dc0fd8a1",
+      "markdown": "There was a number at the top in messy writing. Ten thousand starlit pebbles. Below it the hand had got a little neater, and the number had got a zero. Under the number he had once set out what he would buy with it. There was a post to tie up a boat. There was a set of bowls with unbroken rims. First on the list was a free afternoon with Jin Heng. They'd sit on the low wall of the Post Rock and eat whatever Widow Tang had in the pot.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-7d470ad6c1cdcff8",
+      "markdown": "Jin Heng sucked peach juice out of the worn end of his thumb. He took his time over it. Bao had never thought to put that time down against the price of an afternoon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-af415ffb8d79e12f",
+      "markdown": "He rested the page on the deck with a hook through the corner so it couldn't sink up. He looked at no numbers for a whole breath. There was a place under his ribs where the next beat would be. He knew where it was without touching it. He let it stay there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-fab84e0b189b0a96",
+      "markdown": "The beat did not come.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch42-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch42-prose-fe136040a82b45a2",
+      "markdown": "Bao waited. Somewhere a long way away there would be another one. He found that he could wait for it. He straightened his fingers on the deck. The boards felt like boards, the way they did on a clear morning in the Slack after the rain had stopped. He could feel the worn places in the wood without needing a puddle to show him where they were.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-d88999805e632409",
+      "markdown": "He sat up. The fold of the blanket fell outside the lee. The cold had gone out of his knees. There was a man in the first helmet with a dent at the top of his nose and one eyebrow that grew higher than the other. His mouth was open. A muscle in his neck stood out as if he'd been shouting for a long time.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-ec9369b8a075b0e6",
+      "markdown": "Sergeant Wei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-80404c35772bb7e1",
+      "markdown": "The next one had freckles. A third looked young enough to have stood at Wu's rail with a slate and been sent to buy a bowl of rice with the change. There were faces behind every one of the lights Bao could see, clear to the end of the Fourth. Up and up, where the lanterns were far apart, each pale gold point had a face turned toward something he couldn't see.",
+      "type": "prose"
+    },
+    {
+      "alt": "A boy sits on a deck with snow on his shoulders, eyes just opening on rows of bronze helmets, each holding a different gold-lit human face turned upward",
+      "assetId": "962f40103f10d50aa3682ee2ddcbc424c0419fc2e21fa27f1e9efd6311ccd55b",
+      "id": "ch42-image-798933c216af8edd",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch42-prose-0c16d986cff8ec62",
+      "markdown": "Hu's knee moved. Bao felt a note like a great slow bell, so low it could have been in the boards under both of them. He turned. A note like a kettle about to boil came from Xiaoqing, who was coiling the bow line without looking where it was going. *Give me the line.* The wanting came from Xiaoqing as clearly as the kettle-note. Bao lifted his foot and passed her the end. No word had passed her lips.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-b68e457d698a2bd8",
+      "markdown": "Jin Heng was a rope drawn tight between a boat and the post it was tied to. Wu was a gull. Bao had to look twice to be sure that note came from the Captain. Wu was easing one corner of the folded blanket out from under Bao's knee. He knew him from the way the note rose at the end, which would have been loud in a room with a hundred other men. Mantou was five little notes together. The calf lifted one flipper out of the snow and put it on the edge of the deck.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-0305539b7987ceb6",
+      "markdown": "The Emperor stood where he had always stood. Bao looked in the glass and the face there was the same. He could have drawn the hard look of his mouth and the narrow nose from the place he'd sat yesterday.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-dde1fc69e0231f55",
+      "markdown": "\"You've a face, Majesty,\" said Bao. He'd leaned back into the lee to say it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-08712877ccb1033c",
+      "markdown": "\"We have always had a face,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-6b66f5f83cb7e759",
+      "markdown": "\"I mean I'd have known you were a person,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-65df80c2dba243ae",
+      "markdown": "The Emperor looked at him. Below the glass his hand was empty.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-39cccd827bf4756f",
+      "markdown": "\"That is the rudest thing you have ever said to Us,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-da0a6d3bea48bd42",
+      "markdown": "Bao sat out beyond the edge again. His nails were their proper colour. He put his thumb on the pulse at his wrist and found he couldn't tell when the next beat would come. He was still there when Xiaoqing brought him a bowl. It smelled of toasted rice. He had not felt hungry since the beat that didn't come. He took the bowl within the lee and scraped it clean at the sides with both chopsticks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch42-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch42-prose-ca870fb6acfd3fb9",
+      "markdown": "Bao sat. Snow built a shelf on his bare shoulder and another on the shoulder with cloth. The red lamps went round the Field, one watch at a time. His father taught Xiaoqing the still-knot, turning her glove over to show her how to use a loop of the cord. Twice she held up a cord that looked right. \"Duel me,\" said Xiaoqing the first time, laying her stem across the cord as a bet. \"Duel me,\" said Xiaoqing the second time, and took the stem off again when Jin Heng pulled the two sides apart. On the third go he couldn't pull it open. She put the cord in her belt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-39cf519ee5c12fa5",
+      "markdown": "Captain Wu lost eleven games of pebbles to Old Peng, who played with shiny game pieces because the bun could not be trusted around the other kind. The bun grew a finger a week. It took a thin chip off one of the blocks of seal-bronze before Bao caught it. The white of its back had a touch of green for days. They cut the rest of that block into a new catch and little pieces to fill the gaps in the brake. They saved a few pieces to teach the calf to go where a man pointed. That last lesson cost twenty-five starlit pebbles over the winter. Bao set down ninety-five in the crane's book and moved the crane's good wing over the latch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-3e93ad4d90457595",
+      "markdown": "His heart beat about two thousand times. That was his father's count, kept by making a stroke inside an old jar for every hour of the watch. Sometimes Bao went to the edge of the Field and back without the heart beating once. He carried a little line and did nothing with it but make sure he could see the banner when he turned. The snow began to come down thinner. From under it a place on Hu's chalk winch showed through, where the line went up by itself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-ae52bf84c506e61f",
+      "markdown": "Bao opened his eyes because a note had changed. It was thin and clean, far beyond the lights he'd been seeing through the snow. Under a ledge on the other side of the Field a white lamp came on. He thought it was a new face until it went out and came on again, a long blink followed by two short ones.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-da18c3449a63b190",
+      "markdown": "He'd heard that shape of warning from the other end of a clearing once, with lamps in a row before a gate and a boy's hand on the wrong rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch42-prose-d4dd22380e7b4995",
+      "markdown": "*Not that one.* Pei.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch42",
+  "number": 42,
+  "title": "One Beat"
+}

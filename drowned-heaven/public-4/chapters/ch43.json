@@ -1,0 +1,336 @@
+{
+  "blocks": [
+    {
+      "alt": "Pei casts a gloved hand’s shadow across the bright water below, revealing the white barge beside the dark Turtle.",
+      "assetId": "72dc10b53f22e8e9ffd196f45d75d9561078089dd82a7b22bdafaaa6174ddaaa",
+      "id": "ch43-image-e4ba4a38f2168729",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch43-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch43-prose-41d07852cffc41b5",
+      "markdown": "Bao took a coil of rope to the rail, changed his mind, and left it there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-fb5ad5c86990f888",
+      "markdown": "The lamp went long, short, short. He set his helmet on and swam across the Field. The first spring light had come down as far as the line of the soldiers' boots. He could still see gold in their faces where the light was strongest. Sergeant Wei had his jaw so far out that Bao could see a missing tooth under the broken nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-3f3742e94922c93d",
+      "markdown": "Bao nodded to him as he passed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-8d36855217849171",
+      "markdown": "He'd never crossed the whole Field in one go. Beyond the Fourth, the Bite opened on his right, round and clear as a bend in a stream where there's a deep hole. He could see the red lamps keeping watch beyond it. They had not moved a barge closer since winter. At the far end, a drowned peak stuck out into the water with a jade slab wedged against it. White light shone under the slab and a faint gold spread above it. He thought the gold was the spring light reaching the upper sea.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-27abeeadc119d56c",
+      "markdown": "A hand in a white glove reached down and closed the lamp. The line of a hook-spear crossed the edge of the slab. Bao swam underneath it and put his hand on the jade.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-6ffcb63d2399070e",
+      "markdown": "Pei swung round. His nine buttons shone in the little light that came through his fingers. Bao knew the stain on his right knee. The loose hair below his silver pin drifted up. Pei waved him in. Bao swam up along the jade as he'd done along the walls of Heaven's old houses. Pei went down to meet him. He had to swim down.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-a522d0437283b795",
+      "markdown": "He caught Bao's wrist and turned him to look back the way he had come.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-44fc63376bdfc891",
+      "markdown": "Against the green-gold of the Shallows, the *Turtle* was a dark patch. Bao could make out the lump of the ballast net, the tip of the mast with its little plate, and a corner of the patched awning. The light seemed to lie right under them, bright as the bottom of the sea over Ladder Town. It was hard to look down there for long.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-98845b302c6a930f",
+      "markdown": "Pei tapped his wrist and pointed a little to the left of the patch.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-f7c5d4b7bcfb2ed6",
+      "markdown": "Bao looked. Nothing. Pei stretched his arm farther, so the white glove put a little shadow across the lower sea. Something came out of that shadow as his eyes settled. A mast. A slight bend of a rail, two white lines against the light. A whole barge floated beside the *Turtle*. Bao and Pei had come close enough to throw a rope to it from their side of the jade.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-5bad8c34f50391c2",
+      "markdown": "Pei drew him down below the jade a pace. From there the lamps showed against the deep blue water. The barge shone. It had six people in hoods on board and one man at a white steering handle that caught the light on each end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-9fb996ffcc8bf36f",
+      "markdown": "Bao looked up again. The barge disappeared, all but the shade left where the glove had been. The patch of the *Turtle* sat in plain view.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-b0ce880e9b4d9aa5",
+      "markdown": "Pei had a small slate in his belt. He wrote a few words and held them up to the white lamp. YOU CAN SEE.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-7bda11b1494ceec8",
+      "markdown": "Bao dipped his head. A loose bunch of his black hair stuck up where he'd tied it with the copper wire. He let Pei see it before he tidied it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-cd2e858f1ec310a3",
+      "markdown": "Pei looked at the helmet. His chalk stopped just short of the slate. He turned the slate over. There were six lines on the back. Pearl Vault came here for every Great Eclipse. They came to bow to the moon that gave them back their strength. A helmet of Heaven's had been seen in this part of the sea. Elder Shang believed it should be handed over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-9c03f459d4904ba2",
+      "markdown": "At the bottom in smaller letters: I HAVE TOLD HIM NOTHING FALSE.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-8be74539f6b315f0",
+      "markdown": "Bao took the chalk. WHAT DID YOU TELL HIM?",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-9b3c34d13cb2db88",
+      "markdown": "Pei rubbed a corner clean. THAT IT IS UGLY.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-4586ca513f86c932",
+      "markdown": "Bao turned the crooked crown up where it could be seen properly. Pei took his slate back and polished it on his sleeve.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch43-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch43-prose-9c6df7817e8fd84a",
+      "markdown": "Heaven's jade had gone dull where it pressed against the peak. From below it looked white because Pearl Vault had hung white lamps in all the old holes. Pearl Vault had set a row of lamps along the top as well. Their hard light lay across the Terrace, a long stone platform. Forty people in white stood on it, their backs straight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-0c62fa29a2a9de05",
+      "markdown": "Pei pointed Bao to a space below the edge of the jade. From there he could see up through a break where a piece of stone rail had been cut away. The men and women on the platform had gloves on. Even when the backs of their robes pressed into the old jade they moved by straightening a hand against it first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-f64879f96a463f16",
+      "markdown": "A tall woman had come out from the group. Pei touched two fingers to the words PEARL REGENT on his slate. Small pearls sewn into the edge of her veil pulled it as straight as a line drawn with a ruler. Bao had seen silk in all sorts of water. It always wanted to rise at the corners. This lay flat across her cheeks.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-688e76eee635d28a",
+      "markdown": "Pei folded his hands and bowed. All down the two rows the people in hoods bowed with him. The white-haired man at the front kept his head bare. He moved forward and knelt. His robe was pulled up around his throat, with a row of pearls along the edge. Bao knew Elder Shang Qinghe by his bow. It took exactly as long as a bow in a hall for the family's dead when you'd brought a gift worth giving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-a909d5ac0a042904",
+      "markdown": "The woman put her hand out. A younger diver brought her a cushion with one pearl on it and a report folded to the width of a palm. On the fold was Elder Shang's seal. The pages had opened just enough to show a drawing of a little light beside the junk. The diver bent to offer it. Bao saw one pearl button below the chin and a little bunch of clean white thread under the button.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-feb5ba7874231a46",
+      "markdown": "The woman took the pearl from the cushion. She pinned it at Elder Shang's throat, above the others, and raised her veil a finger's width. A firm, clear note went through the jade under Bao's hand. The Regent opened the report. Under Shang's seal, in pearl ink, Bao read the answer. POLISHED. CHOSEN. WHEN SHE CALLS, YOU WILL JOIN.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-62fcb7b29af9bb98",
+      "markdown": "Elder Shang bowed his head to the jade. The little spots on Pei's throat lit all the way up, the last one as bright as the first.",
+      "type": "prose"
+    },
+    {
+      "alt": "White-robed watchers beneath lamps on a jade terrace wedged against a drowned peak, a veiled woman pinning a pearl to a kneeling elder's throat, a diver in indigo hidden below the lip",
+      "assetId": "c68dc3dd448214c32b94818d5e8c75d7501ff691bf1f114d41dbc216f67169a3",
+      "id": "ch43-image-399ba85467460101",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch43-prose-98d9b78704224cc3",
+      "markdown": "Bao counted. A button on every hooded robe. Nine on Pei's. Ten on Shang's. He could remember a table laid at the Trials for someone who had not been there. There had been a cup turned up with no finger mark on it, a pair of chopsticks with the tips perfectly level. He tried to remember who had taken the cup away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-c8e34ce290e206d1",
+      "markdown": "At the end of the row one man with his hood down turned his head. The white lamp caught in his teeth. Deng had seen Bao in the gap. He raised a hand slowly, like a man glad to see a friend at the other end of a market.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-11a34f4f9d9f94a2",
+      "markdown": "Pei moved a foot sideways. The edge of his boot came down on the end of Deng's boot. Deng's arm made a little circle and ended in a wave to the empty water next to the stone rail. He held it there until the Pearl Regent turned away. Then he took his foot out from under Pei's and moved it a little closer to the other one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-03060dbc72a727c6",
+      "markdown": "When they were below the ledge again, Bao put out his hand for the slate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-31ccb3ec157850ec",
+      "markdown": "WHEN THEY JOIN, wrote Bao. He had to turn the slate and make the letters small to get the next bit on. HAS ONE EVER COME DOWN?",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-c318159cda55f728",
+      "markdown": "Pei looked at him with the same look he'd given the deep blue coat once, when it still had both sleeves. He took the chalk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-b6c988a44f12add9",
+      "markdown": "Pei wrote WOULD YOU? and passed the slate back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-ad6bd5238ac2f984",
+      "markdown": "The chalk didn't go back into his pocket at once. A pearl-speck low on his throat went dark. The dark spot made it easier for Bao to pick out the others. Then it lit again and Pei held out his hand for the slate.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-0c4c2570b0c612e5",
+      "markdown": "Bao gave it back. There was a blank corner he could have used. He couldn't think what to write in it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-d08fd6d3edb1571a",
+      "markdown": "A flake split as it came down against the edge of the jade. Bao looked up. He could see why the platform faced that way. There was something white-gold a long way off, where he'd thought the faint light came from the spring. It lay with one end a little higher than the other. It didn't have the torn edges a cloud had. If an oar had caught one end and pulled, he thought the other end might have moved with it, with nothing left behind.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-a4846c9e718f5950",
+      "markdown": "\"That is the eldest,\" said the Emperor. \"Do not look long.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-23047e01d797a7a1",
+      "markdown": "Bao put his eyes on Pei's glove. He could no longer see where it ended.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch43-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch43-prose-0f14a99114a9f84e",
+      "markdown": "Bao brought one fact back to the junk. He made the Captain look at the white barge from above for himself. Wu was just able to get as high as the end of the crossbar without putting his feet out of the lee. He came down with a look Bao had seen just before a very expensive hat went over the rail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-5c0ce31cb1f27f63",
+      "markdown": "\"A white boat disappears,\" said Bao. \"A dark one stands out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-4da70d22b945121d",
+      "markdown": "Wu opened the book. He had one corner held down with a cup and another with a token. On the page a praying mantis had folded its front legs under a twig. A cicada sat so close that one of its wings lay across the mantis's legs. A little yellow bird was right behind the mantis, looking at the back of its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-fc2d909024ee0158",
+      "markdown": "Wu set his thumb on the bird.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-b4deed8afa089a6f",
+      "markdown": "\"This time it's foolproof,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-5717344094ecb8ab",
+      "markdown": "They opened the lockers and looked for anything white on board. There was a square cloth for draining soft cheese. In the light it turned out to be yellow. The sack Bao thought was plain had two purple marks big enough to fill most of a hatch. Wu opened a jar by his bed and got out a nightshirt. He shook it. It was white all the way through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-e5d86be66b807732",
+      "markdown": "\"There's the boat,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-562e46b697294ec5",
+      "markdown": "\"Wants a bit of cord, Captain,\" said Bao. \"We could see how far it'll spread if you hang it up first.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-84a43f9f1f5b9771",
+      "markdown": "The Captain pulled one out from his belt. It had the bit of brass at one end Bao had put on it so he could find it in a pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-20c17f7a3c678244",
+      "markdown": "\"Twenty-one glints,\" said Wu. He handed it to Bao before Bao had finished patting the pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-e3485c845b8d00dc",
+      "markdown": "Wu put on the nightshirt over everything. It reached his knees. One thumb poked out, then slipped back into a sleeve. He pulled the neck straight and put a hand over the black cord of the hat. Then he bent his knees and turned sideways to look as thin as he could from above. Xiaoqing had sat down to watch and now rested her face on both hands. Her braid began shaking first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-9a5294ba169890a4",
+      "markdown": "\"I give you nothing at all,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-68857d6174571037",
+      "markdown": "The bun put its white nose up under the brim of the Steamer. The hat went off in a long slow curve, lifting the end of the nightshirt with the cord. Wu crouched lower. Bao threw him the twenty-one-glint rope, which went right through the empty sleeve and fetched the hat back.",
+      "type": "prose"
+    },
+    {
+      "alt": "On a junk's deck a broad captain tries to hide in a white nightshirt over his purple robe and grey trousers, his bell hat dangling from a sleeve while a red-braided swordswoman shakes with laughter",
+      "assetId": "61fbb9517f3dbf80f6293602b6971e5781bca96239dc916a6ae17ba229478b73",
+      "id": "ch43-image-a8f05a4f7808b3ef",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch43-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch43-prose-04bc26032e29b4d3",
+      "markdown": "Bao put the lamp out. He had seen one sort of white that didn't disappear. From the front of the boat, he could still see the light above the platform. It lay at the same angle. He pushed the grey scarf up to his chin and went to the back, where he could keep the mast between it and his face.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-96556b8e58143f04",
+      "markdown": "Mantou stopped by the rail. All the light on deck drew in at once, and the snow went deep blue from the back of the boat to the front. Bao took his hand off the lamp and caught the calf in a fold of his coat. It was already a dumpling. Hu already had Wu seated inside the hatch. The little patch of lee clung to Bao's hands. Mantou's flippers were quiet. Its nose was up, the way a dog lifted its nose for a door it knew.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-847bf97798bf0837",
+      "markdown": "Bao put a hand on the fold and felt the five little notes draw close together.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-14cc4ea17962c6e6",
+      "markdown": "A green light came up from below. Its edge shook a little. Something inside it looked like glowing weed in a jar. The first dark speck looked like a stray bit of the Field. Then steam came off it and sank down through the green. The speck had a sail.",
+      "type": "prose"
+    },
+    {
+      "id": "ch43-prose-dd4fb36094af910e",
+      "markdown": "Beside it came another little boat. A whole line of them came up out of the snow. Steam fell from seven green sails. Something huge and pale rose among them, keeping up with the slowest boat.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch43",
+  "number": 43,
+  "title": "The Tenth Button"
+}

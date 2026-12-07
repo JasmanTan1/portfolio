@@ -9,7 +9,8 @@ const root = document.querySelector('#reader');
 const host = document.querySelector('#view');
 const dialog = document.querySelector('#reader-dialog');
 const notice = document.querySelector('#reader-notice');
-const bookUrl = (path) => new URL('./public-3/' + path, import.meta.url).href;
+const bundle = new URL(root.dataset.bundle, import.meta.url);
+const bookUrl = (path) => new URL(path, bundle).href;
 
 async function get(url, signal) {
   const response = await fetch(url, { signal });

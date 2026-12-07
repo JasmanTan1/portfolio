@@ -1,0 +1,355 @@
+{
+  "blocks": [
+    {
+      "alt": "Hu guides two of Bao’s fingers back onto his wrist while a flake of marrow snow stays balanced on his shoulder.",
+      "assetId": "f35320b32cea9fbd159f09b6c7c6ddc7dd742a73110775932c652058c4015ce4",
+      "id": "ch38-image-ae974f164216537e",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch38-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch38-prose-c53228fc593abdfe",
+      "markdown": "Old Hu laid two of Bao's fingers on his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-52cd427ae97545d4",
+      "markdown": "There was a flake of marrow snow on his shoulder. Bao could look at it or look at the vein under his fingers, and the vein was easier to see with his eyes shut. He shut them. Hu's skin felt warm. The wrist was as solid as a post for tying up boats.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-59942252667339cc",
+      "markdown": "Bao waited for the bump.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-8a6d1ee6e88c5a0c",
+      "markdown": "He had a way of telling when an incense stick would burn down without having to look at it. He had learned it at fourteen, for a shopkeeper who put boys out of his doorway as soon as the stick was done. You counted in lengths of rope. When you had a rope, you coiled it in your head and began another. By the time he opened his eyes, he had enough rope to go from the cheap places to tie up to the Post Rock and back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-bb7a3c72e1ef0458",
+      "markdown": "The snow on Hu's shoulder hadn't shifted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-d68a4c8ca901ba99",
+      "markdown": "Bao took his fingers away. Hu picked them up and put them back. Beside him Wu had the black cord of the Steamer wrapped twice round his first finger. He bent so far over the wrist that a point of his moustache touched it. Xiaoqing leaned in from the other side. The coral sword lay across her back and a branch caught the rail. She left it caught.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-0e29957c49df3849",
+      "markdown": "Something moved under Bao's fingers. He would have missed it if he had begun to coil another rope.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-a18e20f58da49823",
+      "markdown": "\"He's a Still-Heart,\" said Xiaoqing. She stared at the plank Hu's stool rested on. \"All this time we had a deep one aboard. We had him winding the *winch*.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-0c1f94f77b8c9981",
+      "markdown": "Wu's eyebrows went up. They came down halfway, took a little turn toward each other, then settled into two broad, level strokes. He straightened and brushed the snow off his chest.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-0c5d4d2c6ad85f3f",
+      "markdown": "\"Just so,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-e4bd315bf2e4fde5",
+      "markdown": "Hu held out his hand for the chalk.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-8b0d3c9f89b8c8f6",
+      "markdown": "Wu gave it to him. The old man went down on one knee on the deck, where the boards were wet and pale in the light from the calf, and began to draw. He put in a house first. It had a crooked chimney and a pair of shutters. Next to the house he drew a winch as tall as the chimney, with a drum you could have set the whole *Turtle* in. A line went up out of the drum, through the strokes for the bottom of the sea, and far up between two of the deck planks. Six little bald men stood by the winch. He put a turtle on every head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-59fb37525c14a681",
+      "markdown": "Bao had seen a winch like that once, at a harbour where the old beams stuck up out of the Slack like a pair of ribs. He'd thought the beams were for a roof nobody had bothered to finish. The old crews had stood down in the Slack, where a whole drum weighed nothing, and let a line up into the real deep. When the diver tugged, they wound him home with everything he'd tied on.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-cf850cf7748f4ed4",
+      "markdown": "Hu rubbed five men out with the heel of his hand. Then he knocked on the plank over the green picture on the hull and tapped his own head.",
+      "type": "prose"
+    },
+    {
+      "alt": "A chalk winch the height of a house on wet deck planks, with a line leading up and six bald winch-men drawn beneath it, five rubbed out, each head bearing a little turtle",
+      "assetId": "f544f2f0f76a7f157581e40fb98cf0ea21718082b995af7e476460e443d35060",
+      "id": "ch38-image-42972397c850d610",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch38-prose-686de6f3e80d506b",
+      "markdown": "\"She was his before she was mine,\" said Wu. The Captain's fingers were on the slate where the chalk usually sat. \"I only painted her.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-385aed5e8e0060c6",
+      "markdown": "\"From memory?\" asked Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-853b3b2fc3e44f1f",
+      "markdown": "Wu put the slate down across his knees. Bao leaned over the rail. Xiaoqing leaned beside him. The green figure on the hull had peeled a little at one side, leaving three of its round feet and a dot for an eye. Hu sat where they could see the little head and tail on his head without asking him to turn.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-b888ca7a0c651ee4",
+      "markdown": "Mantou came alongside and rested a flipper against the painted figure. Its flipper covered the whole shell.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch38-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch38-prose-91fa5ddf8a93c998",
+      "markdown": "Hu put a stool on deck at the far end of the junk, beyond the talking room. He didn't sit on it. He set the chalk on it and sat cross-legged on the deck, facing inward. With two fingers he pointed at the boards opposite him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-cf90ddce1a47b300",
+      "markdown": "Bao set his helmet straight and went over.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-8aa97a3b79bb344a",
+      "markdown": "The cold got into his bare shoulder before he'd folded the first leg. Sound went at the same place as it had yesterday. Hu's pipe moved a little as he settled his jaw on it. He couldn't hear the rope scrape against the wood, no slow breath. The flakes made a spread of white dots on the dark wood between them, each as sharp as the tip of the chalk. Bao let his palms rest on his knees.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-6efc1d2f7ea07c16",
+      "markdown": "They sat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-712e570580f4d245",
+      "markdown": "He got to forty breaths before he worked out how much marrow snow a man could take down in the light-pot. You'd need somebody who could keep it from turning to water in the Shallows. A cold pot could be worth as much as the snow. There would be a market for peaches in summer if you could keep a pot cold all the way to the cheap places to tie up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-e65976f2e7b712e0",
+      "markdown": "A brown finger flicked the top notch in his ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-b16ba2da6b22cb7b",
+      "markdown": "\"At last,\" said the Emperor. \"In Our day a teacher used a stick.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-cb6af61caff28d3d",
+      "markdown": "Bao sat straighter. He had three notches and Hu had found the sore one on the first try. He looked out past the rail, where the water changed from the white of the lee to dark blue in less space than it took to stretch a hand. A flake made its slow way down. If he put it on his tongue, would it taste of bone?",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-5bb36628e9171f79",
+      "markdown": "Hu held out a palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-67e2e905c69c6fe0",
+      "markdown": "Bao looked down at his own hand. He'd put it on the clam knife without thinking. He took the knife out and laid it in the old man's palm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-ade29e07ad899443",
+      "markdown": "Hu laid the knife between them. He waited for Bao's hands to settle again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-7525794dc3c15606",
+      "markdown": "It was easy to sit when nothing you wanted lay within reach. Bao thought about a bowl of rice. Then he thought of the tin under the hatch where they kept the rice dry. The brim of Wu's hat had left a dent in it. There was a little click in his chest. Hu held out his hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-d19e3bbb0c36aa40",
+      "markdown": "The strainer went out of the ninth pocket.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-fd373e6e308f27bc",
+      "markdown": "The next time it was the one loose glint, in the third pocket in a fold of oiled silk. He put the silk in beside it. Then the pry-bar came off its hook and lay across the two of them. He'd had that bar since there was weight in his feet. He could still see one small cut near the end where he'd tried to open a clam sideways and got the clam shut on it instead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-034512b8df33f4bd",
+      "markdown": "The old man held out his hand again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-7b4c65dceaa3b0b4",
+      "markdown": "Bao made a low sound that he could feel all the way down his neck. He found a bit of line, a bent fishhook, a brass buckle without its pin, a piece of black cake from the bottom corner of the rice tin. Hu laid each thing down by the one before it. It took a long while. At last eleven empty pockets lay flat against Bao and eleven little piles on the deck ran from one knee almost to the rail. His heart was going like a rabbit in a net. He laid both hands on the coat to see if he could hold it still.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-28673ece5b339c34",
+      "markdown": "Hu looked at the helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-27a31082e590fc33",
+      "markdown": "Bao shook his head so hard the glass shifted across the tip of his nose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-aa747cb4cb15bfa9",
+      "markdown": "Hu lifted one shoulder. His eyes went to the left side of Bao's chest, where a short length of Jin Heng's cord pressed through the cloth when he sat like that.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-6e6272b58be652af",
+      "markdown": "Bao pulled the scarf down over it. Hu reached for the bit of cake. He took off one corner with his teeth and put the rest back exactly where it had been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-4c4feec3f06d9407",
+      "markdown": "In the talking room, Wu had got one foot on the stool and one on the deck. He was showing Xiaoqing his own way to sit. She looked past him at Bao. She unhooked the branch from the rail, came out into the quiet and sat. With her hair shaved at the sides and the red braid down her back, it was easy to see the breath start at the bottom of her ribs. She laid the sword across her knees, took nine slow breaths, and went to sleep with her mouth open.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-9c20910e7dddb51d",
+      "markdown": "Bao held very still for a long time. A branch of the sword crept past her elbow. He put a finger under it a moment before the end could scratch her bare shin. Her eyes opened.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-237a8fce25ae3eb7",
+      "markdown": "She looked down at his finger. Bao took the sword by the handle and gave it back to her. She carried it to a board inside the lee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-fedd606c1fb01f0c",
+      "markdown": "\"That's not the same thing,\" said Bao, bringing his empty coat after her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-1393270e8c6794a7",
+      "markdown": "Xiaoqing sat down again. She tucked her armoured glove between her cheek and the mast and was asleep before he had finished his next breath.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch38-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch38-prose-f93089cf80c15161",
+      "markdown": "\"The deep crews stood watch like this,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-b610440ab017702b",
+      "markdown": "Bao had been trying to get everything back into the correct pocket without getting up. He stopped with the knife halfway down his coat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-8e4d18b2237956f1",
+      "markdown": "\"When We led the Celestial Legions,\" said the Emperor, \"they could hold a watch for a season with their hearts put away. We would come by to check the line. An officer of the guard once kept Us waiting till the pear trees flowered. We had asked him for the time.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-6d99b5442145270d",
+      "markdown": "\"Where did they do it?\" Bao asked from the lee. He put his head out while he waited for the answer.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-98b276c1beb41295",
+      "markdown": "\"In the rows,\" said the Emperor. \"Where else would one stand?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-c948cd0dbf40b2ec",
+      "markdown": "Bao waited for something about the Third. The Emperor's beard slid with the turn of Mantou's tail. His eyes were up past the mast, where the junk's light stopped.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-f6146e4243a67652",
+      "markdown": "A soft white rim marked the very edge of his crown. The snow came through it. Bao had seen the Emperor stand in the sun with less to him than a stain on a sheet of paper. Here he could see the narrow lips and the little fold at the top of his nose even when the calf turned away. From halfway down his legs, the blue and gold ran away into water. Bao had thought he'd forget to look after a while. He hadn't.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-9965644dddc8da7f",
+      "markdown": "He put the last hook back in his belt. Hu sat where he'd been sitting all day. As Bao came back, the old man lifted a hand and tapped two fingers against the deck. It could have been another hour, or as long as the coral took to grow over the Cathedrals.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-8cf3b3f4f110d59e",
+      "markdown": "Bao sat.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-cb329d7ee2cd75bf",
+      "markdown": "This time he didn't coil rope. He could feel the blood behind his eyes. He knew just when he would take a breath. He knew when his ribs lifted before it, and when he thought about doing it before that. The breath came. It was as if the body had started it all while he was looking somewhere else.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-72dcaec2f43d2d0d",
+      "markdown": "A flake touched the back of his uncovered hand. He left it there. He was still sitting when the calf brought the talking room over them again. On the other side of the deck the Captain was pouring something hot into a cup, slowly for once, and Bao heard each drop hit.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-720a4af1c920635b",
+      "markdown": "Hu turned his head. He took the pipe out. Bao could see where the stem had worn a small hollow between his lips.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-a3c89f29d8aff140",
+      "markdown": "\"Stop counting,\" said Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-baf4d22a9d2b67bd",
+      "markdown": "He put the pipe back.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-e56d6791274d07db",
+      "markdown": "Bao looked down at his hands. The flake on his left one had caught on the edge of the cloth around his hand, one point stuck under a thread of gold cloud. He had left the knot-chart under the scarf all day. He took it out to give his fingers something to do that the old man couldn't hear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-5816aa97db6dbed2",
+      "markdown": "The coral bead passed through his hand. There were three tight little knots left above it. The last of those sat almost against the big one tied in a loop of the cord. The knots behind him on the cord ran a thumb's length apart, then two thumbs, then a whole hand. Above the bead the knots were closer together. Jin Heng must have been able to see the next mark from the last.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-14a8771051ec7222",
+      "markdown": "Bao lifted the line toward the higher lanterns. The cold had gone into his finger joints and the cord rubbed the skin as he pulled it straight. He could see a line of snowfall a long way overhead, where the deep blue water was a little lighter. It fell cleanly on the left. On the right it fell around something and went on, and then around something else at the same height.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-ba8142567e8172d2",
+      "markdown": "He brought the cord down. The gaps stayed exactly where they were. Between two of the white lines a little piece of solid dark lifted into view as the junk rose, with square shoulders.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-fa2bcbb2d655011f",
+      "markdown": "There was a row behind it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch38-prose-503279f1382a7eed",
+      "markdown": "And a row behind that.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch38",
+  "number": 38,
+  "title": "The Vest"
+}

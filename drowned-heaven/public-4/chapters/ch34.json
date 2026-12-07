@@ -1,0 +1,416 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao tries the bottom hinge of the sealed bronze doors while Mantou lights the white jade disc above him.",
+      "assetId": "ec0c83dc1fc9179c2f2e17ca7511f29d5319901ef2111a48892ee5563cf02372",
+      "id": "ch34-image-5b11361e01af5104",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch34-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-5053fe4f5992ace7",
+      "markdown": "Bao pushed once on the jade with the base of his palm. Both doors gave a little creak, and then the weight came back against him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-2e64ff1f49498fac",
+      "markdown": "\"That was probably the hinges,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-ce3ede84b8e49890",
+      "markdown": "The Emperor did not answer. The water behind them was full of the last thin notes of the choir-fish. In front of them the white jade circle shone across the line where the doors met. A little light went along the silver clouds and stopped at either side of the jade. Bao had seen a seal like it at the Palace of Seventeen Bells. It had taken the Emperor and a lot of glass to get through that one.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-37e0b2e980d35d41",
+      "markdown": "He unhooked the pry-bar anyway. He put it at the bottom of the left door and leaned until the bend in the bar warmed his palm. The blade came out with a flat end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-94287967147fe00c",
+      "markdown": "\"Majesty,\" said Bao. \"May I ask what you wrote to close it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-4daf23b5a4fc1ec5",
+      "markdown": "\"We usually wrote very little on seals,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-66e1038b654a7c7f",
+      "markdown": "\"That's lucky,\" said Bao. \"Try a little.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-1ddc2bb6ec90d3a8-2",
+      "markdown": "He heard Wu take a slow breath beside him. There was room in the lee for them to stand in a row. None of them could go far enough to look for a better tool. Mantou floated above the top of the doors, with its tail in a crack between the bronze and the coral. Bao put one hand on the glass. He knew where the longest thin crack stopped because his little fingernail just fitted between it and the rim.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-3b5c284c5bdbf1f2",
+      "markdown": "\"On your head, boy,\" said the Emperor. \"Wear it properly.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-d827da026f553ae4-2",
+      "markdown": "Bao had pushed the helmet back a little to see the bottom hinge. He straightened it. The old bronze took his next breath all the way in. The hand in the glass stayed on the sword handle. Lan squared his shoulders.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch34-music-a5e7c002443743c5-2",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-6a09072c36af2239",
+      "markdown": "\"Open,\" said the Emperor. Bao felt the note go through the metal.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-22ce530a609deefb-2",
+      "markdown": "Light entered the silver clouds from both edges and ran along them. It was as if somebody had filled a brush with morning and drawn the pattern very fast. It reached the white jade circle. The circle split down the middle. Both big doors swung in, without touching the pry-bar.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-55a4bc5be68ea5c3",
+      "markdown": "*Tick.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-ca20d7a57f005db2",
+      "markdown": "The main crack ran the last distance to the brass rim at the lower right. Bao lifted his hand. There was a thick stream of silver bubbles for a breath, falling past his chin like a ribbon someone had let go. It grew as thin as thread. The five little lines were still there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-780e8efdfedce0ca",
+      "markdown": "Behind the glass the blue and gold of the Emperor's robes was fading halfway up his legs. The bottom edge went like ink when a brush is cleaned. The hand on the empty sword handle flattened against his side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-aa9d344634905c64",
+      "markdown": "\"We signed for it,\" said the Emperor. \"We remember the brush.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-005cf1eb1ee61aa4",
+      "markdown": "Bao took another breath. The glass held it. For a moment he could not think of anything to do with it but take another.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-0ccf72c876df4bcd",
+      "markdown": "Then he stepped through.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch34-music-2b4b2eadf7b2aece-3",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-acacb522fb8dde5c-2",
+      "markdown": "Shelves of jade slips stood like pale dry tiles along the walls. In the deep light, where nothing moved in the cracks, they looked as if a man had just brushed the dust off them. Two round pits the size of big cooking pots lay beside one another. By the smaller of them a mould stood open in two halves. A crack ran clear through its lip. It had been set back from the edge of the pit, just so far as somebody might set aside a split cup to use until a new one came.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e0d1e4084726f1c3-2",
+      "markdown": "Mantou nosed through the doors and rose into the hollow at the top of the Hall. Its light brushed the shelves. In a low bin along the door, bricks of dull bronze lay in a stack. They had drawn up their own little grains of light all over the surface. Bao put the back of a finger against the first of them. It felt cold even through the year-old whale's lee.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e4f9120c5809bacc-2",
+      "markdown": "The top slip stood by itself in a slot on a reading stone. One side showed the same crown as the door. Bao held it up to Mantou's glow. He got as far as *one*, and then there was a written sign made of lines he knew, in an order he had never seen.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-886e572249a9755f",
+      "markdown": "\"Container,\" said the Emperor. \"With a lining of pearl.\" He was reading from over Bao's shoulder in the glass. \"By order of the Crown. One container, to hold a moon.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-18b2545bd3886da0-2",
+      "markdown": "Bao looked up through the water at the blunt white freckles on the bun's forehead. Its black eyes followed a bit of green off the hinge. The bit rose into a hole in the ceiling. Mantou put its mouth to the edge of the hole and found it too small.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-81fb35aa7ada4dbc",
+      "markdown": "\"The metalworker,\" said the Emperor. \"Zhong. The first pour was a test. A crack at the rim. The metalworker kept it. The second came out whole. Sent to the open platform on the east side.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-75fbb3d22213c380-2",
+      "markdown": "A narrow hand had run a line down the edge of the slip. There were no lines to guide it and the brush had slipped on the jade.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-4ceaa97f5b3ab1b4",
+      "markdown": "\"Things made in the same mould remember each other,\" said the Emperor. \"Keep the twins apart.\"",
+      "type": "prose"
+    },
+    {
+      "alt": "A drowned seal foundry with two round casting pits, a mould cracked at its lip, shelves of pale jade slips, and a boy in a bronze helmet holding a slip in the glow of a whale calf.",
+      "assetId": "76409f6f46d4a10106de181c1624acc8762972579fe977ee262a832f109506b2",
+      "id": "ch34-image-b34b4d26d12feac4",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch34-prose-b75cd96474b59a69",
+      "markdown": "Bao went to the mould and followed the cracked lip with his finger. A bad spot there would have been the size of a fingernail on the shell itself. The pearl at the Palace had opened along a line as thin as that. Zhong had hung the shell with the crack on chains in a room with a dead man's seal on the doors. He'd sat by his counting beads with his bell ready. He had rung it so that if anything came looking it would hear a note for the dead and go away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-55dfbfc2be2a3a7e-2",
+      "markdown": "Five thousand years of going away. Bao looked at one pit the size of a cooking pot, then the other. He found he'd been rubbing the part of his hand that had touched the shell. The heel of that palm was warm.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-c57c32177c09e9f4",
+      "markdown": "\"Majesty,\" said Bao. \"What was the second one for?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-3e659f80e816f0ae",
+      "markdown": "\"To hold a moon,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-42058eb55db137e3",
+      "markdown": "\"Which?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-30d9a19e55c648db",
+      "markdown": "The hand went back to the sword handle. It shut where the thing it needed had never hung, just as it always did.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-794387c0f5ed097a",
+      "markdown": "\"We have told you,\" said the Emperor. \"There is a hole.\" He was quiet a little while. \"Boy. Do not ask Us tonight.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-1ca4eab96d440658",
+      "markdown": "Bao laid the slip across his palm, then fitted it under the ties of his coat with the crown against the cloth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch34-prose-077b878367f169c9",
+      "markdown": "Xiaoqing had come up to the workbenches. On her open palm stood an old bronze cup with a chipped base. She set it down by the edge of the stone and spoke to Old Hu, who had just set the Captain's hat beside it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-0c7af084139e9e88",
+      "markdown": "\"The bronze is the same on this as on the bricks,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-29571e809af240ad",
+      "markdown": "Bao put the cup beside an bronze block. Pearl dust showed at the chipped edge, white enough to stand out against the bronze. There was a stiff brush at the back of the bench and an old wick lamp with a green wick. He struck a light into the wick with a little fire from the jade teapot. The wick caught. The bench warmed under it. Mantou's nose came over the edge of the stone and it gave one long hopeful sniff.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-c4e98eaedd234a2d",
+      "markdown": "Bao shut the cover of the light-pot. He waited until the lamp had filled the near side of the room with yellow. Then he took the cup and put it over the wick, mouth down against the bench.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-5aa9a4bb8b06c84f",
+      "markdown": "The yellow went out all at once. He put both palms on the top of the cup. No heat. Mantou poked its nose past the cup and up his sleeve, looking for the warm smell. He lifted the lip. The flame was steady inside it, and the calf came back toward the warmth so fast it knocked the little lamp over. Bao caught it with the cup.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e29d3362d5ae20cf",
+      "markdown": "Nothing outside the bronze could smell what was inside. If you meant to keep a calf alive, that was the first thing you'd buy.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e4841131115c4498-2",
+      "markdown": "He pinched out the flame. The bronze in the bin had the same white specks all the way through, even on the sides that hadn't broken.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-acb93ea4213eacc3",
+      "markdown": "\"Seal-bronze,\" said the Emperor. \"Bronze poured with pearl dust. One could hide a lamp from a moon with that, if one had a large enough cup.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-2122e27551d6291b-2",
+      "markdown": "Bao set the cup down on the lip of the mould. The two halves would make a ball, if somebody had a hot enough fire to melt the metal and time to learn what the little tracks at the corners were for. He had neither. Besides, when the bun made itself small, it would be hard to get a small bun out of a ball in a hurry. He looked for something he could line, and a lid that would sit on its round top. There was a row of broken soup spoons and a pot too narrow to get a thumb into.",
+      "type": "prose"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch34-music-e59beeacfa62e7a4-3",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-5514b679f59478f2",
+      "markdown": "Jade jingled.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-78de0eae52d1b61f",
+      "markdown": "\"One funeral bell with a lid,\" said Wu. \"Hardly used.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-d5465c3bdb85e012",
+      "markdown": "Bao looked at the bell. It was on the workbench with the grey band tilted over the soup lid and three spoons standing out on one side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-cbfe27e51f111f94",
+      "markdown": "\"Thirteen glints,\" said Wu. \"Write it down with the others.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-6f446f648155d5c9",
+      "markdown": "\"It's your hat,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e59ddaf10ab87767",
+      "markdown": "\"It is a hat with a future,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-885335bbb32e7c82",
+      "markdown": "Bao set one bronze block into a stand made from the arms of the cracked mould. He set the other three near the door for Old Hu to bring out to the boat. He put the tea-strainer mask against his mouth, and opened the cover of the light-pot just enough to get a thread of white fire across the bronze block.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-9f5a88bf71c0f91c-2",
+      "markdown": "The pearl in the bronze gave up little spots of brightness as it softened. The bell took the metal in the curve where he guided it with the flat of the clam knife. He worked down from the crown, easing the stream round the base and letting it form a lip. Then he opened the soup lid and held it level by the last bit of handle. He let a little more bronze run around its dented edge. You could make the two fit even though the lid was dented, if you let the rim harden while the lid was shut. He checked that he could get it up again with just the finger of one hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-4328f377bbf3ccc0-2",
+      "markdown": "Last he tied the grey band back on. The feather stuck straight up. Two spoons floated free when he lifted the bell. Hu caught them. The third stayed put across the lid. He held it up. The pagoda now had a thick, too-bright seam running unevenly round its middle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-0bba9dc7500fa6f6",
+      "markdown": "\"That's a bun steamer,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-748e01c92bff18c0",
+      "markdown": "Wu looked at the bell. Hu looked at the bell. Bao looked at Mantou.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-c49f62cf3562e018",
+      "markdown": "Mantou looked at the door.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-536d492f6039da65",
+      "markdown": "Wu picked up the hat. \"Starlit pebbles in here.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-680515e87d4d49d6",
+      "markdown": "The whale calf shrank. For a moment the purple streamer still hung in the shape of the whale. A dumpling went head first into the open bell. Wu brought the lid down. Before its edge could get all the way to the rim a forehead hit it from inside. The hat made one offended *tong*. Bao caught it between his hands as the lid settled into place.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch34-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-7929a296817ffeec",
+      "markdown": "The light went out. The water came in against Bao's ribs, and his hand went cold from the wrist down. Wu clapped a hand to one ear. Hu had him by the belt before the Captain's knees gave.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-838e367bc9c6b994",
+      "markdown": "From inside the closed hat came four notes and a breath. It was the little tune the bun had once hummed on the way up to Amberfall. The last note was an empty breath where the sound ought to be. It started over. The missing note came around again. For a sound so thin it went a long way in the dark.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-974ad2cca312329c",
+      "markdown": "In the glass Lan's palm went flat against the inside of the glass. His mouth had opened before the sound reached Bao's teeth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-e7fc0e5c8677fc01",
+      "markdown": "\"Open it,\" said the Emperor. His palm pressed white against the glass. \"At once. It was shut in before. We cannot—\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-7ed93f924678a505",
+      "markdown": "Bao lifted the lid. Mantou came out against his chest and grew to the size of a big pig. Its breath had warmed again, but its back shook under his fingers. It took his left hand into its mouth up to the cloth around his hand and held it there until he stopped trying to move it. With the bell open the light came back into the room, and he felt the cold pressure go back from his wrists.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-a72d21ef6814e22a",
+      "markdown": "Lan's palm stayed where it was until the steam off the bun cleared the glass from below. No one spoke. Bao sat on the side of the pit with the bun hanging from his hand. Even after the weight of it had gone home through the water he kept his elbow where it was.",
+      "type": "prose"
+    },
+    {
+      "alt": "A mottled bronze bell with a dented spoon-crusted lid, new pearl-flecked rim and a grey feather, held open in two hands beside a whale calf gripping a diver's purple hand wrap.",
+      "assetId": "264e428915002248ec05053d290057f1e2d5bf44ccdff46245e529f4c6bb9969",
+      "id": "ch34-image-fc744cabc74e0b12",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch34-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-5999c45bcce80b2a",
+      "markdown": "\"A little at a time,\" Bao said at last. \"You don't leave a bun in a steamer all day.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-5e5a483762e4748e",
+      "markdown": "Wu fitted the Steamer over his head. The new rim rested on both ears. He drew the black cord under his chin and kept it loose.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-4b86882c8a9d9aac",
+      "markdown": "Mantou let go of Bao. It looked at the hat. For some time its face did not change at all. Then it swam forward two careful strokes and bumped the bell with its head, as serious as a man greeting a gong. Wu held the hat in both hands until it was over.",
+      "type": "prose"
+    },
+    {
+      "cueId": "boss",
+      "id": "ch34-music-a5e7c002443743c5",
+      "type": "music"
+    },
+    {
+      "id": "ch34-prose-c6bc354832c928ff",
+      "markdown": "A long time had gone by since Xiaoqing's voice had come from the end of the bench. Bao picked up the light-pot and looked for her behind the mould. He made out the armoured glove first. It was a bright spot against a doorway in the back wall that had stood open all this while, with dark water beyond it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-ea6a395933a58adc",
+      "markdown": "Steps of brain-coral rose out of the dark in the doorway. The first one was as wide as the street above Widow Tang's kitchen. A red figure stood on it. The armour on the figure had its right shoulder-plate laid down over the chest plate, in the same old way Xiaoqing wore hers. Bao could see the far strap had had an extra notch punched in it and the buckle stood sideways where the guard should have been.",
+      "type": "prose"
+    },
+    {
+      "id": "ch34-prose-364c5961002984b4-2",
+      "markdown": "Xiaoqing put one hand to her own buckle. She took a step toward the figure. On the figure's chest plate, one buckle stood sideways. Xiaoqing's thumb was on the matching one.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch34",
+  "number": 34,
+  "title": "Two Pours"
+}

@@ -1,0 +1,444 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao sings with his heels braced against a bench, Cai covers both ears, and a tide-horse shies hard enough to slacken its traces.",
+      "assetId": "311ed9388ee7c77bd4808009c93cccc3972abfe1cfdcfd4bbf6c911771bb7239",
+      "id": "ch51-image-f212748ba6d26134",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch51-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch51-prose-ab86abc10b974a11",
+      "markdown": "\"Again,\" said Senior Sister Cai, and put both hands over her ears.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-bfe078034a8e964b",
+      "markdown": "Bao took a breath out of habit. He didn't need to breathe anymore. It seemed especially unfair to have to do it for this. He planted both heels against a bench, opened his mouth, and tried to give the woman the note she wanted.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-8bcb65f2ac4c13b5",
+      "markdown": "A tide-horse jumped sideways. Its blue straps went loose, then snapped tight. The bun, which had been listening from the far side of the rope, lifted its chin and joined in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-eaf2650041aa3974",
+      "markdown": "At the end, the black paint brush fell out of Senior Sister Cai's hair. Bao caught it before it could sink up through the drain in the side.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-17bde41f926538ab",
+      "markdown": "\"Was that better?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-68479b9b5b04e57e",
+      "markdown": "\"The first bit was shorter,\" said Senior Sister Cai. She put her brush back, point first this time. \"Come watch the singer with the high voice.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-0108baa1c3763054",
+      "markdown": "The Deep Stage stopped where a narrow strip of silver gave them a landing on each side of the Road. On the high landing one of the barge's carpenters was checking whether two doors fit for the last part of the play. On the lower one was a table with a tea set. Bao could just see them through the specks of light, a li down the Road. Every man and woman who went between the landings took a small boat with a line to each bank. The things they dropped went all the way round the world.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-c8d83ab5a331f6cb",
+      "markdown": "The singer with the high voice sat at the barge's rail and put his feet in the roadlight. A student sat beside him. She picked up his left hand and laid two fingers flat on the inside of his wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-3d1d8d6a90543668",
+      "markdown": "The singer sang one note.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-19fb23eb5f54910a",
+      "markdown": "A single silver speck went out between his heels. Bao saw it cross the opening of the first little bay and keep going. Far down the Road, the cup on the tea table began to ring. A tiny figure took its lid off and jumped back. The lid was ringing too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-4bb914269b5f1819",
+      "markdown": "The singer sat there with his mouth open, quite silent. The student held his wrist. A stage worker came along behind them with a tall stack of trays. Before he got close, the girl stuck out her foot right in his path. The stage worker went round the other side of the mast.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-fb048aa92e1eddc0",
+      "markdown": "\"His soul goes where the note goes,\" said Senior Sister Cai. She moved Bao's fingers along his wrist until he could feel the slow thump under his skin. \"The body sits. If somebody carries it away from the current, the soul has no road home. Keep hold here, the way she's doing.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-83d92992f9eb107b",
+      "markdown": "Bao looked along his bare arm at her hand. It had been a long time since anyone could put a finger to his wrist and count the beats. He made his heart beat quickly a few times for her.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-7e5389c0d7c9507e",
+      "markdown": "\"Pick a note,\" said Cai. \"Put it in the moving water. Let go of your body. Go where the note goes.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-4e086085eb327423",
+      "markdown": "Behind Bao, Captain Wu held up a slate. Bao turned just in time to see him cross out a word. The one he left was DON'T, in letters tall enough for the student to read it on the other side of the rail. She looked at Bao's heels and set the bench a little closer to the water.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-3de6aedb29ce4f1c",
+      "markdown": "\"I'll go once Senior Sister Cai lets me take a note,\" Bao told Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a133036963803081",
+      "markdown": "Cai went to help the singer come back. Bao put on the helmet and took a look at his new face in the glass. The Emperor's face was very still behind it. The little trails left by the tide-horses went across his forehead.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-1dff56f369917535",
+      "markdown": "\"The men who sent Our signals did it with a drum and a great deal of wine,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-964bd92779c97152",
+      "markdown": "\"Have you got a drum, Majesty?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-9f91ae560971b663",
+      "markdown": "\"Some of them took as long as you,\" said the Emperor. \"The going is easy. Find a man to hold your wrist, boy. If you go without one, you'll stay wherever you end up.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-4004e81bd5aedd12",
+      "markdown": "Bao watched the student let go of the singer. The poor man bent forward and looked closely at his wrists, as if there ought to be a bracelet on him now. He stood up and bowed to the girl first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-922745574837eaae",
+      "markdown": "The practice lanterns came on. One by one they lit the little landing tables. Bao could see faces in the true lanterns beyond them, out where the violet deepened. An old woman with a high white hairline had been there every day that week. Every day, though the Stage was travelling up the Road, he passed her face, and she was smiling at something that had happened a long time ago.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-d35fcbc69b90eb96",
+      "markdown": "Bao sat under the lowest lantern and hummed to himself. The bun had stopped singing. He could see the rise of its side beyond the rail and the last of the silver draining towards the tail. It had taken six hands with a net to gather the bells after the shine faded. Madam Ping put them all on a cord with the one she'd saved from the costume room. She hung the cord out of the bun's reach. Bao wondered what she would charge per bell if they needed them.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-199a8e54fd3ff3f3",
+      "markdown": "He hummed five notes. They went up, then down. The last one went somewhere his mouth had to think about.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-e80827578e907040",
+      "markdown": "Senior Sister Cai took her hands away from her ears.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-9c6f7c9c075e5eb4",
+      "markdown": "\"That's old,\" said Cai. \"Where did you get that?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-1797f1a78b84098c",
+      "markdown": "\"A pot,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-30a93b2b738792a4",
+      "markdown": "The bun put its chin on the far rail. The deck tilted a little toward it. Cai looked at the iron tea kettle by his foot. Bao left her looking.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch51-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch51-prose-052e05470f5254d3",
+      "markdown": "Old Hu moved Bao's sandal with two fingers until the water ran over his toes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-ca4ff64220ae6928",
+      "markdown": "The bun lay alongside, broad enough now to keep the horses and the two boats in its lee with space to spare. Bao had his heels against the rail and his feet in the Bell Road. The silver specks came round his ankles in two streams and joined in a little bright braid downstream.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-9814a636cf73da48",
+      "markdown": "Hu sat beside him in the thin vest. The turtle on his head dipped as he leaned forward. He took Bao's left hand and laid two fingers on the inside of the wrist.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-c959e8fbeffe91c1",
+      "markdown": "He set them down exactly as he had on Jin Heng's. The old man's thumb hung out loose. The fingers put almost no weight on Bao at all.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-1ed300156612aad2",
+      "markdown": "Bao had watched Hu bring people home all his life. A rope came in wet over the wheel. Somewhere out of sight a hand would be holding it. Or there'd be a belt tied to it where a hand had let go. He had thought the turtle meant a man who would wind in a body at any depth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-bef1fb76f448b11c",
+      "markdown": "Hu set his feet. There was no rope in either hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-6427ba98dd8d7d6d",
+      "markdown": "Bao sat up. The water was cold where it slipped between his toes. He put the first note into it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-85e26b00b64bb991",
+      "markdown": "On the second, the current took the weight off his heels. On the third he could no longer feel the hem of his coat. On the fourth he almost reached for it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-2e11961e073b7e94",
+      "markdown": "The fifth went into the water and he went with it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-6ea0c9992fac9202",
+      "markdown": "The current drew him out fine as a strand of silk. Far behind him, his two wet heels still knocked against the barge.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-5048a9c4a3c071b1",
+      "markdown": "Behind him, as steady as a hand on a kite string, there was a pull. Ahead he could see the two landings, the carpenter and the table. He went past the table. He could hear the cup before he reached it. It shook and rang on every turn of its base. He could hear the spoons on the barge answering it. He heard the horses too, and something the size of a market up the Road, breathing between notes.",
+      "type": "prose"
+    },
+    {
+      "alt": "A short scarfed diver at an opera barge's rail, eyes shut and feet in silver roadlight, a luminous thread running into the current as a bald man in a thin vest keeps two fingers on his wrist",
+      "assetId": "5097e357b9b7c236ba9b96e854fa5bc16800f6798c416f9b70dbee2d29a612d2",
+      "id": "ch51-image-383c3ba6fb6088c7",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch51-prose-8ba47ed841307480",
+      "markdown": "It took Bao a little while to learn where to listen. It was like coming into a harbour by night. A hundred ropes sang until you turned your head and heard the one holding your boat. Here he heard little voices where parts of the Road crossed. The great voices were where the water ran so fast it shone like a single white line.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-0f54943db2fe6b0f",
+      "markdown": "Far up the silver Road, something turned.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-87b37282c7feb1f8",
+      "markdown": "*See how I turn,* sang the silver one, and her voice rang down the water like the note in the cup. *See.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-895615572360a36a",
+      "markdown": "Farther off, along a road whose light looked red even with his eyes shut, a broken sound came and went.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-5aaffb821cbaeb2a",
+      "markdown": "*It will close.* The red voice stopped for so long Bao thought it was done. *It will close.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-c2363daee8923b32",
+      "markdown": "Beyond either of them somebody counted. There was warmth in the sound of it. It made Bao think of sitting outside a lit house on a cold night. He would have liked to go a little closer. Hu's pull grew firm under his ribs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-384d39fe097f7a6f",
+      "markdown": "Close on his left the specks of light turned aside.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-7b959e20bbaf049c",
+      "markdown": "They ran round the edge of a long gap with nothing in it. Bao could see the edges only where the silver hurried away from the dark. The dark was too thin to be a bank and too long to be a shadow. He tried listening across it. He could hear the far bank clear as the cook hitting a board with her knife. Between, there was room enough for a river and less sound than in the crack of his helmet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-743cebfd191142fe",
+      "markdown": "Bao sent two words back along the current. \"Old Uncle.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-8b27770198af7536",
+      "markdown": "He felt a shake run all the way through him. Hu had felt it. The pull tightened once, firm enough to turn him. The table went by the other way, then the ropes, then the nearest horse's blue straps. Bao came into his own body so slowly that he felt the chill return to each toe on its own.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch51-music-e59beeacfa62e7a4-2",
+      "type": "music"
+    },
+    {
+      "id": "ch51-prose-f1b39766a1e5d1db",
+      "markdown": "\"You're glowing, pot boy,\" said Xiaoqing.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-884cb971f425c309",
+      "markdown": "\"It's the light,\" said Bao. His feet were wet.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a6e7a00eebf9b3c2",
+      "markdown": "\"It's *you*,\" said Xiaoqing. She held up the tray she'd been using to scrape black specks out of the bun's rainwater. In the tray Bao saw himself under the awning. It looked as if somebody had sewn a fine silver thread all the way round him. He pulled his scarf higher. The little light went over the scarf as well.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-41fe7782c4e6c012",
+      "markdown": "Hu took his fingers off Bao's wrist. He went out into the brighter water and moved an empty lantern frame in front of the rail. Now anyone looking could find three good reasons to see a light there. Bao put a hand through the frame and turned it over. By the time it faced the other way he had learned to keep the thread close to his skin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-05a1b2aea5d26268",
+      "markdown": "A loose end of the landing line slipped into a silver stream by the rail. The stream pinched shut behind it, with just the tip poking out. Bao reached from below and gave it a pull. The rope held tight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-12acdc963331802b",
+      "markdown": "\"Wrong side to start it,\" said Senior Sister Cai.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-2e136dfdf382267d",
+      "markdown": "Hu put two fingers in at the place where the stream came in. The silver parted. The loose end came away in Bao's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-6d669db1e37740e0",
+      "markdown": "Wu had spent most of the afternoon watching Hu sit. He held the slate steady against his knee and wrote WHAT IS IT LIKE. He left a whole line, then added NOT TALKING and turned it round where Hu could see.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a8dbd28d9816d96a",
+      "markdown": "Hu looked at the slate. He took the pipe out.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-cdb565d1ff7cb129",
+      "markdown": "\"Restful,\" said Old Hu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a48bbe3c6c0bedb8",
+      "markdown": "Wu sat with the two lines facing out for a while. Then he turned the slate in so fast the rag tucked into the frame came out and floated away. He chased it with his foot and went on writing. From where Bao sat he could see the big letters getting smaller every time he came to the edge. The last line began I HAVE ALWAYS BEEN A MAN OF FEW WERDS and ended very close to the corner.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-97a36beb80c68bdc",
+      "markdown": "Wu held it up.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-3165b4513002b1db",
+      "markdown": "Hu had gone back to his winch. The bun put a lip over the rail and sent the slate spinning out of Wu's hands. It clapped flat on the captain's belly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-63a64c02fc261e41",
+      "markdown": "Wu hugged it. The bun took its lip away.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-afe71ea63c5d5c0f",
+      "markdown": "At the winch, Xiaoqing laid her bare sword on the boards and pulled up the shorter of the two stools. She put it next to Hu's and set her feet the same way. He moved his own foot a little farther out. So did she. Bao had seen them sit that way each evening since they came aboard the Deep Stage. The first thing to go still was always her braid.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-2038ad008cec06ff",
+      "markdown": "On the stair behind the awning stood Lin with a tray. The three cups on it were still full. Bao set his feet flat to give her room.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-b977ff4aa153c5a1",
+      "markdown": "\"Did you hear me call?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-99c7da5334263146",
+      "markdown": "\"I heard nothing,\" said Lin. She came the last step and set the tray beside him. Behind her an empty length of stair looked down into the roadlight.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-ca8d32fb3afb1ba5",
+      "markdown": "Bao took a cup. \"Anybody else?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-f3611c861ffd923b",
+      "markdown": "\"I heard you when your feet hit the boards,\" said Xiaoqing. She offered him the tray to put under the cup. \"I thought you'd come back without them for a bit.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-edeb4ca6279a69c7",
+      "markdown": "Bao tried to drink. His mouth worked. His hands worked. Until he went into the water, he'd always known exactly where his mouth and hands were. Only now did he know how much he'd counted on that.",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch51-music-2b4b2eadf7b2aece-2",
+      "type": "music"
+    },
+    {
+      "id": "ch51-prose-2eaacdf4f73d7ef0",
+      "markdown": "He found Song Yuelin in the narrow room where the new play was being written. Her table had holes for brushes and a slot to keep a stone on the paper. The ink in her pot was very black. Bao looked at it from the door and remembered how far the specks of light had gone to get around the gap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-82f11929d763c488",
+      "markdown": "\"You found your note,\" said Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-0788a2f1a92bff8d",
+      "markdown": "\"Five of them, First Voice,\" said Bao. He set his cup in the nearest hole. \"I heard Silver Bell.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a96c469374738374",
+      "markdown": "\"Did she speak to you?\" asked Song Yuelin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-78ec27558d394e95",
+      "markdown": "\"She was watching herself turn,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-1740e2777948e240",
+      "markdown": "\"Then she had company enough,\" said Song Yuelin. She put her brush down. \"What else?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-68ac933e78b5d517",
+      "markdown": "Bao told her of the red sound, and the last warmth a long way off. He described the gap as well as he could. Side by side with the silver, a river's width of nothing. A thin stream came out of a knot in the floorboards. He put two fingers through it and spread them slowly to show how the light had gone round the gap.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-c172f1fbe0edf81a",
+      "markdown": "One bell in her sleeve rang. Song Yuelin looked down at it. Then she looked out at the Road.",
+      "type": "prose"
+    },
+    {
+      "id": "ch51-prose-a688f947dcf2e084",
+      "markdown": "\"The Ink Road does not run beside ours,\" she said. \"Not unless it has been moved.\"",
+      "type": "prose"
+    }
+  ],
+  "id": "ch51",
+  "number": 51,
+  "title": "Long-Singing"
+}

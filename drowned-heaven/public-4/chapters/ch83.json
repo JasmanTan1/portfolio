@@ -1,0 +1,411 @@
+{
+  "blocks": [
+    {
+      "alt": "Bao offers Mantou a carved jade couple with a tiny jug between them.",
+      "assetId": "637897c0c313adf51af033651c27f63db883ef7ca6d74ebc44363babbd6bc4c3",
+      "id": "ch83-image-5d1af8721f4b2132",
+      "role": "opening",
+      "type": "image"
+    },
+    {
+      "cueId": "whimsy",
+      "id": "ch83-music-e59beeacfa62e7a4",
+      "type": "music"
+    },
+    {
+      "id": "ch83-prose-3a5f51f8ec6d65a1",
+      "markdown": "Bao broke the end off a jade pillar and held it out to a mountain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-029bcc1cbb1675e2",
+      "markdown": "The pillar lay across an island at the Underhang, where it had come out of a hall during the Sinking and taken half the wall with it. It had been a good pillar. It had little doors cut in it all the way up. At each door a jade man and a jade woman stood with a jug between them. Bao had pointed the whole thing out to Mantou. Mantou had rested its chin by the fallen wall and shut both eyes.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-ecece7a63d7dc829",
+      "markdown": "Now one eye opened. Bao held the two jade people out on his palm, with their jug still between them. A ridge of soft lip came over his fingers. When it went away he had his hand and all its fingers, and no jade.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-50d60e1d345d30c3",
+      "markdown": "He could hear the crunch a long way off in the moon.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-04187b821812fb27",
+      "markdown": "\"Give it the pillar,\" said Pei. He had a measuring line across his knees and a brush behind one ear.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-88617eba1d03d011",
+      "markdown": "\"I thought I had,\" said Bao. He got both hands under a broken end and put it up against the bun's lip. This time the other end came along after it. The little doors went by one after another into the soft white fold. Bao let go just before the wall came up against his belly.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-767f8ed86952d71a",
+      "markdown": "He had held a ladle for Elder Fen once, with the whole sea about to break over them. Fen had said that what was in it was given, and that made it different. Bao shook the jade dust off his hands. He could have done better with that pillar in the Ribcage Market than with three weeks' diving.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-28d8cecbaba2e08a",
+      "markdown": "Pei pulled in his line. A tallyman at the other end came with it, far above the drowned roofs.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-5fb0b49df7e1566e",
+      "markdown": "\"One third,\" said Pei, writing a number. \"About. If she's to fit the islands into her glow, she has to be bigger than the islands.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-f10ccbf9166c78d2",
+      "markdown": "Bao looked down past the bun's flipper. The bridges hung in loops, one after the other, to where the lights got thick and began to look like roads at night. Somebody was lighting the lamps at the Saddle Court in order, all the way down one side. He knew that part of the Court well enough to follow the person moving from lamp to lamp. Past that he couldn't even pick out a hall he'd slept in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-5c9ea5da27c05b0c",
+      "markdown": "\"What does she grow on?\" Pei asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-daaeee5de0199927",
+      "markdown": "\"All the things you'd keep dry if the boat leaked,\" said Bao. \"Crust. Jade that's got light down in it. Bronze if it remembers the fire. The pillar would have been ninety starlit pebbles.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-025af64e8b7cf57a",
+      "markdown": "Pei set the brush at the end of one column and drew it down through a great many zeros. \"We have some more pillars.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-break-e3b0c44298fc1c14",
+      "type": "break"
+    },
+    {
+      "id": "ch83-prose-1a52a57b46809cd7",
+      "markdown": "The Chamberlain put a hand on the door of the first storeroom and looked up at the top of the mast. Bao brought the helmet close and listened. The Emperor told him what to say, without putting any of the power of the bronze into it. Bao got as far as the third title before the Chamberlain bowed its head.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-67ef2aaf3672de7d",
+      "markdown": "\"WITH THE EMPEROR'S PERMISSION,\" said the Chamberlain. \"LET THE STORED GOODS BE EATEN.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-c2208dbbc668fb7d",
+      "markdown": "There was a warden beside the Chamberlain, holding a spoon in both hands. Bao knew the spoon. The last time he'd reached for it, the warden had followed him to the end of the hall and blocked the stairs. He had taken the hall the other way round after that and found a second warden in front of him. The spoon had stayed right where it was.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-56f4f37399d059c9",
+      "markdown": "The warden stepped forward now and put it into Bao's hand. A paper tag hung from the handle.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-55cae74fe21a1f19",
+      "markdown": "\"ONE SPOON,\" said the warden.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-af18f9a6fb8439bb",
+      "markdown": "Bao got a thumb under the paper. \"May I take the string off?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-d36a4963af9eb63b",
+      "markdown": "\"ONE STRING,\" said the warden.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-fdb59c9bc5991c60",
+      "markdown": "A second warden arrived with a receipt for the string. By the time Bao had put his mark on both there were three more spoons waiting behind the first. He set off toward the bun. The wardens came too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-2fe5cd24d3269ca8",
+      "markdown": "They brought it all down from hand to hand. Nine hundred bronze men stretched along the bun's back from the Wreck to the fold in the lip where Bao stood. The Emperor's jade dishes went by in sets of ten. Every set was in his hands just long enough for him to see how thin the edges were. There were eight hundred pieces and no two had the same bird on them. By the sixth set he had settled on forty thousand starlit pebbles for the lot. A good market seller could have lived all her life off the lids.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-ef59bebc0336888c",
+      "markdown": "He gave it the lids first.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-217f1cdb34d36830",
+      "markdown": "A seal followed, a great yellow thing with a bridge carved over its back. A bronze statue stood at the other end of the line, so big that the wardens passed it over their heads. Bao had to climb onto its knee to reach the tag at its throat. Somebody's great great aunt. Five thousand years of fingers had worn the name at the bottom of her robe and the tip of each shoe. The bronze had a shine down inside it even there. He could see it getting ready to go, the way the little spoon had when it reached the mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-76507063f9f800d8",
+      "markdown": "*A hundred thousand,* he thought, and knew at once that he would not have taken a glint less.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-54212b0cc23e668b",
+      "markdown": "He put his hand flat on the great knee and pushed.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-da7e2a5e21213373",
+      "markdown": "\"Eat,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-b6627716f045d112",
+      "markdown": "The nose tipped up and the bronze lady went in the long way.",
+      "type": "prose"
+    },
+    {
+      "alt": "A long chain of bronze tallymen on a whale's mountain back passing labelled jade and bronze treasures to a short shining diver by its lip",
+      "assetId": "3f2f3e6adcd5ad4ced885587e49e1a0cad72211ec11ccacd15d0484277c1c42f",
+      "id": "ch83-image-27adca4e18ad0335",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch83-prose-f769e8df7d72583c",
+      "markdown": "Bowl-Master Ke had tied the Creditors' Squadron up where its passengers could see every piece change hands. He stood at his rail for a long while with a paper in his hand. The Company's savings came out, sixty starlit pebbles shining in two neat handfuls. He stood straight. He made it as far as the plank that joined his boat to the wardens' chain.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-d1ace5340fe450cf",
+      "markdown": "\"For everyone who owns a share,\" said Ke.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-56e0c064e6072304",
+      "markdown": "A warden put a bowl in his hands. It was thin green jade with a little foot and a lip that would not drip when anybody drank from it. Ke held it up to the light. One of the birds looked straight down as if there were something in the bowl to see. He turned it over and felt the foot with a thumb.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-d1ace5340fe450cf-2",
+      "markdown": "\"For everyone who owns a share,\" said Ke again. He passed the bowl along. He stood there while the rest of the dishes went by, with his paper folded in half in his belt.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-761005eb0542e028",
+      "markdown": "The money was the last thing Bao gave from the Company's stores. Pei held the box upside down, tapped one corner, and shook the last pebble out into Bao's hand. Bao could tell by the colour. This was the one that had been under the short leg of the money box for a while. Mantou took it anyway.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-16264b5d75b83a4e",
+      "markdown": "Then a small boat came up from under the Wreck with the old red awning folded over its seats. Widow Tang stepped out onto the bun, took a string of coppers off the pot hook and put it into Bao's hand.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-79d312994e364850",
+      "markdown": "\"Hold them over the knot or they'll go loose,\" said Tang.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-440e16280d5bfffd",
+      "markdown": "\"How much do I owe you for these?\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-741b23b8da6011de",
+      "markdown": "Tang pulled a little slate from under the awning. There was a zero on it, drawn round twice. She turned it over. There was a zero there too.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-cb76c4e85760f7de",
+      "markdown": "Jin Heng, behind her, was washing a bowl. He kept at it until she took it away from him and set it on the drying shelf herself.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-6d3ecef3f8b58292",
+      "markdown": "Auntie In brought a hat full of buttons, with Auntie Out holding her by the hand so she could get them loose. Bao picked out one of his own by the mark he'd bitten in it when both his hands had been busy. He rubbed it on his coat. Then he put it back with the others and tipped the hat into the mouth.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1408e6a49410aeb2",
+      "markdown": "A gull came down through the sheltered water from the Gullery barge. On its leg were forty little bags and a strip of purple cloth. A second gull came behind it, carrying the slate with forty names in chalk, each beside a glint.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1c9fd9b8cc63cee5",
+      "markdown": "\"Whose account for this lot?\" Bao asked.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-fbe8bb68541d0224",
+      "markdown": "Captain Wu, on the *Turtle*'s bow, turned slowly round and studied the water the gulls had come from.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-a008f61bf6784143",
+      "markdown": "Pei unscrewed the pearl from the knob at the end of his sword's grip. Mu weighed the knob and wrote its weight below the buttons. He passed Bao the knob and the forty bags of glints. Bao counted forty bags going in.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1299fcff3ba4292b",
+      "markdown": "\"Would you like me to set the tenth aside, Inspector?\" Bao asked him.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-3e3d9393ca2caf46",
+      "markdown": "Mu held out the rest of the day's weights for Bao to look at. Then he shut the lid of his scale. \"The weighing is done.\"",
+      "type": "prose"
+    },
+    {
+      "cueId": "calm",
+      "id": "ch83-music-2b4b2eadf7b2aece",
+      "type": "music"
+    },
+    {
+      "id": "ch83-prose-918195dcb9101d96",
+      "markdown": "Bao had an empty stretch of skin to stand on for a little while. He took out the long page. It was soft where it folded. Almost all the writing was below the top line. He'd written that one the night he'd first stuck his head through the Tideline. Under the last zero he could still see where his brush had stopped the first time. Ten thousand had lasted him about one breath.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-f9a35f9882a8de52",
+      "markdown": "*A hundred thousand starlit pebbles.*",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-5f0f8469a0c569c3",
+      "markdown": "That much had gone into Mantou's mouth about four hundred times that afternoon. The bun lay where the wardens had found it with its eye half closed and a noise deep in it like a pot just starting to bubble. High along its back the small rain it made caught its light. A rainbow hung there.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-8174935f2dd87dd8",
+      "markdown": "Bao borrowed Pei's brush. He crossed out the number all the way to the last zero. The light through his knuckles was just enough to show where the wet ink parted round a knot in the paper.",
+      "type": "prose"
+    },
+    {
+      "alt": "A lit hand drawing a stroke through the top number on a worn salvager's page, with a whale's contented eye beyond the page",
+      "assetId": "ce8c8df3589beadaa5fa5b80eb137db1ae1bd298094d18c7ea57ee13812facd7",
+      "id": "ch83-image-34acdb730a7e2c83",
+      "role": "inline",
+      "type": "image"
+    },
+    {
+      "id": "ch83-prose-72ccd86693712f80",
+      "markdown": "\"What was it for?\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-64aa82e0b62867d1",
+      "markdown": "Bao could still hear the rough edge where the brush had gone through. \"So nobody could tell me to get off their boat.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-656e18b7b75607bd",
+      "markdown": "There was a little shifting under his feet. The bun had turned enough to get the rainbow where it could see it.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-23860a2233c385c2",
+      "markdown": "\"It's a big boat,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1982679101a059c3",
+      "markdown": "Six tokens jingled at his elbow.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-57dbbea811b17930",
+      "markdown": "\"For a hundred and forty-four glints,\" said Wu, \"I could get that back for you.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1bb966151bbb44dd",
+      "markdown": "\"It's gone down a whale, Captain,\" said Bao.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-f8ff91b85bbf5cec",
+      "markdown": "\"On the account,\" said Wu.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-1fdfdb2511b1d5cf",
+      "markdown": "He held out his hand for the brush. Bao gave him the dry end.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-break-e3b0c44298fc1c14-2",
+      "type": "break"
+    },
+    {
+      "id": "ch83-prose-4606bcd895304461",
+      "markdown": "There was nothing left in the storerooms. Bao saw it on his way back from the last pile of crust. One great hall had a mark shaped like a table on the floor, and a little bare patch of stone where each of the legs had been. The white divers had scraped the stone bases right up to the root ends. Heaven smelled of clean wet stone.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-101f9c6125cf37dd",
+      "markdown": "The bun turned its face away from the last handful of jade. It let Bao put it on the lip and then eased it back toward him with the very end of its nose. He could not hear the crunch any more.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-e1cf576bcea285e7",
+      "markdown": "Pei brought the line across again. He took it twice. The bun took a breath halfway through the first try, and the tallyman vanished over its side. Once he took out the extra length from the breath, he got half both times.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-458900d766654ddd",
+      "markdown": "\"I'll take it again if you like,\" said Pei.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-26d6cfe20555d528",
+      "markdown": "Bao looked at the walls. \"What would we feed it?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-ce10a1f9518a58c3",
+      "markdown": "The Emperor stepped out onto the brow. His lamp stood at two-fifths in the glass now. Bao could read the level even without holding the helmet quite straight. The Emperor went along the brow by himself, thin enough to let the ring show through from one side to the other. He laid a hand where it went into the bun's skin.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-7255797d5fc183ee",
+      "markdown": "\"See how she lies,\" said the Emperor.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-a5b7da543f56681e",
+      "markdown": "The bun lay with its belly full and its tail loose. The rain stopped a little way along its back. It had shut both eyes again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-ba75f5cebbdfd2b5",
+      "markdown": "\"She is as big as she can be with what she has,\" said the Emperor. \"They divided her, boy. Nine shares. We saw them handed out.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-662e4a8d86db9e09",
+      "markdown": "Bao turned his palm up. There was still a bit of green jade in the fold of skin below the brand. \"Would there be anything left after all this time?\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-e7ed16397ccdd526",
+      "markdown": "\"In them,\" said the Emperor. His hand rested quietly against the ring. \"Or in what took them.\"",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-7ba4c0e796576f60",
+      "markdown": "Bao put the jade back in his pocket. He counted them on his fingers. Amber, Frost, the Grey Gull. Coral Wrath and what he had bitten out of Jade Lantern. All that had gone into Hollow Pearl, and she'd had a share from the first. He could still picture the two of them, the red and the white-gold, up here at the Underhang. He had seen how little she'd had to move.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-18dcf645e3fa5cda",
+      "markdown": "Ink Tide made seven. Violet Dusk made eight. Ink Tide had taken that one too. Bao still had one finger to lift when he heard the sound from the Road.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-4b8a9317c3ed88e7",
+      "markdown": "Down past the empty stone bases, where the dark lay in the Bell Road, a little silver sound caught on one note and tried again.",
+      "type": "prose"
+    },
+    {
+      "id": "ch83-prose-52f3a4ed7d0b3c6b",
+      "markdown": "It was coming up.",
+      "type": "prose"
+    }
+  ],
+  "id": "ch83",
+  "number": 83,
+  "title": "Everything Must Go"
+}
