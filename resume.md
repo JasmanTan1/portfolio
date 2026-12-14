@@ -1,17 +1,8 @@
 # Jasman Tan — Software Engineer
 
-Backend, integration and workflow-automation developer with 6+ years building production business systems in manufacturing: C#/.NET and T-SQL, SAP ERP integration, and business workflows on a .NET (Orchard Core) workflow engine, used daily across six plants in Asia, Europe and the US. On my own time I do AI-workflow engineering: I direct coding agents with written specs, review every change and verify with tests. Looking for a backend, integration, workflow-automation or AI-workflow role.
+Backend and integration engineer with 6+ years building production manufacturing systems: C#/.NET, T-SQL and SAP ERP integration on a .NET workflow engine used daily across six plants in Asia, Europe and the US. I also build with AI coding agents from written specs, verified by tests.
 
 jasmantan@hotmail.com · jasmantan.com · linkedin.com/in/jasmantan · github.com/JasmanTan1 · Singapore (Sengkang)
-
-## Skills
-- **Hands-on (written by me, can go deep)**: T-SQL / SQL Server (queries, deploy scripts, SAP outbound queues), C# / .NET, workflow design (JSON workflow definitions, Liquid templates), MES and SAP integration, C / C++ (DigiPen, games)
-- **AI-directed (I specify, review and test; I can read and discuss the code)**: JavaScript, TypeScript (Fastify, React), HTML/CSS, Python (build tooling and my own apps, FastAPI), PowerShell, Dart (Flutter), GDScript
-- **Back end & data**: .NET workflow engine (Orchard Core based), SQL Server (multi-database, stored procedures, performance fixes), PostgreSQL/Supabase, SQLite, REST APIs, SAP ERP integration, ETL-style reporting, timezone-correct multi-site data
-- **Front end (AI-directed)**: dashboards, React, installable web apps (offline, web push), Flutter mobile, 6-locale UIs
-- **Engineering practice**: Git/GitHub, GitHub Actions (CI/CD), Playwright end-to-end tests, change-request to production deployment and verification, L1/L2/L3 production support, technical and functional documentation
-- **Operations**: Linux (Ubuntu Server), systemd services and timers, Docker Compose, Cloudflare Tunnel and Zero Trust Access, Tailscale, Caddy (HTTPS), backup and restore
-- **AI-workflow engineering**: Claude Code multi-agent builds (written briefs, isolated git worktrees, branches gated by unit and Playwright suites), LLM tool use in apps, LLM APIs with offline fallbacks
 
 ## Experience
 
@@ -32,6 +23,17 @@ jasmantan@hotmail.com · jasmantan.com · linkedin.com/in/jasmantan · github.co
 
 ### Unity3D Developer (Intern) — Affinixy Pte Ltd · Apr 2019 – Dec 2019
 - Shipped a mobile game to Android and iOS (cubemeltgame.com): core systems, AI, NavMesh pathfinding, gameplay and UI/UX direction.
+
+## Skills
+*Hands-on = written by me, can go deep. AI-directed = I specify, review and test; I can read and discuss the code.*
+
+- **Hands-on**: T-SQL / SQL Server (queries, deploy scripts, SAP outbound queues), C# / .NET, workflow design (JSON workflow definitions, Liquid templates), MES and SAP integration, C / C++ (DigiPen, games)
+- **AI-directed**: JavaScript, TypeScript (Fastify, React), HTML/CSS, Python (build tooling and my own apps, FastAPI), PowerShell, Dart (Flutter), GDScript
+- **Back end & data**: .NET workflow engine (Orchard Core based), SQL Server (multi-database, stored procedures, performance fixes), PostgreSQL/Supabase, SQLite, REST APIs, SAP ERP integration, ETL-style reporting, timezone-correct multi-site data
+- **Front end**: (AI-directed) dashboards, React, installable web apps (offline, web push), Flutter mobile, 6-locale UIs
+- **Engineering practice**: Git/GitHub, GitHub Actions (CI/CD), Playwright end-to-end tests, change-request to production deployment and verification, L1/L2/L3 production support, technical and functional documentation
+- **Operations**: Linux (Ubuntu Server), systemd services and timers, Docker Compose, Cloudflare Tunnel and Zero Trust Access, Tailscale, Caddy (HTTPS), backup and restore
+- **AI-workflow engineering**: Claude Code multi-agent builds (written briefs, isolated git worktrees, branches gated by unit and Playwright suites), LLM tool use in apps, LLM APIs with offline fallbacks
 
 ## Independent projects (2026, github.com/JasmanTan1)
 - **jhub** — private family media app over Jellyfin and Navidrome: one installable web app for the family's video and music library, with per-person libraries and quotas, offline downloads, and web-push actions that work away from home through a Cloudflare Worker relay. TypeScript (Fastify 5, React 19), SQLite with 80+ migrations, Docker Compose; ~3,500 unit tests plus Playwright end-to-end suites gate every deploy. Built with AI coding agents from written briefs.

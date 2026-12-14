@@ -326,23 +326,57 @@ code { font-family: var(--mono); font-size: .88em; background: var(--bg-alt); pa
 .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: 3rem; }
 
 /* ------------------------------------------------------------------ résumé
-   Deliberately plain: the page is the source of the ATS-friendly PDF. */
+   The page is the source of the ATS-friendly PDF: one column, real text, one reading order.
+   Hierarchy comes from size, weight and the one accent, never from boxes or colour fills. */
 
 .resume-bar { background: var(--bg-alt); border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
 .resume-bar p { color: var(--text-muted); max-width: 60ch; margin-bottom: .8rem; }
 .resume-bar-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
 
 .resume { padding: clamp(2rem, 5vw, 3.5rem) 16px; max-width: 52rem; }
-.resume h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); margin-bottom: .8rem; }
-.resume h2 {
-  font-size: 1.15rem; text-transform: uppercase; letter-spacing: .08em;
-  margin-top: 2.4rem; padding-bottom: .4rem; border-bottom: 1px solid var(--border);
-}
-.resume h3 { margin-top: 1.6rem; font-size: 1.05rem; }
 .resume p { color: var(--text-muted); }
-.resume > p:first-of-type { color: var(--text); font-size: 1.05rem; }
 .resume ul { margin: 0; padding-left: 1.15rem; }
-.resume li { margin-bottom: .5rem; color: var(--text-muted); }
+.resume li { margin-bottom: .45rem; color: var(--text-muted); text-wrap: pretty; }
+.resume li::marker { color: var(--accent); }
+.resume li strong { color: var(--text); font-weight: 600; }
+
+.r-top { margin-bottom: 1.1rem; }
+.resume .r-head { font-size: clamp(2rem, 5vw, 2.6rem); font-weight: 800; letter-spacing: -.025em; margin-bottom: .15rem; overflow-wrap: break-word; min-width: 0; }
+.resume .r-role-line { font-size: clamp(1.1rem, 2.6vw, 1.3rem); font-weight: 600; color: var(--text); margin-bottom: .35rem; }
+.resume .r-lead { color: var(--text); font-size: 1.05rem; max-width: 68ch; text-wrap: pretty; margin-bottom: .8rem; }
+.resume .r-contact { font-size: .95rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.r-contact a { color: var(--accent); text-decoration: none; }
+.r-contact a:hover { text-decoration: underline; }
+.r-dot { color: var(--text-muted); padding-inline: .15em; }
+.resume .nobr { white-space: nowrap; }
+
+.r-sec h2 {
+  display: flex; align-items: center; gap: .9rem;
+  font-size: 1.02rem; font-weight: 700; letter-spacing: 0; color: var(--accent);
+  margin: 2.6rem 0 .9rem;
+}
+.r-sec h2::after { content: ""; flex: 1 1 auto; height: 1px; background: var(--border); }
+.r-sec h2 a { color: inherit; text-decoration: none; }
+.r-h2-note { font-weight: 400; color: var(--text-muted); }
+@media (min-width: 48rem) {
+  .r-sk { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: 1.25rem; }
+}
+.r-sec-skills ul { list-style: none; padding-left: 0; }
+.r-sec-skills li { margin-bottom: .55rem; }
+.resume .r-sec-skills > p { font-size: .9rem; margin-bottom: .8rem; }
+
+.r-job { margin: 1.7rem 0 .55rem; font-size: 1.05rem; line-height: 1.35; }
+.r-sec h2 + .r-job { margin-top: 0; }
+.r-role { display: block; font-weight: 700; }
+.r-org { display: block; font-weight: 400; color: var(--text-muted); }
+.r-when { display: block; font-size: .9rem; font-weight: 500; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+/* Wide enough: role and dates share line one, dates flush right; the company sits below. */
+@media (min-width: 36rem) {
+  .r-job { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: baseline; }
+  .r-role { grid-area: 1 / 1; }
+  .r-when { grid-area: 1 / 2; white-space: nowrap; }
+  .r-org { grid-area: 2 / 1 / 3 / 3; }
+}
 
 /* ------------------------------------------------------------------ footer */
 
@@ -354,25 +388,67 @@ code { font-family: var(--mono); font-size: .88em; background: var(--bg-alt); pa
 /* ------------------------------------------------------------------- print */
 
 @media print {
+  /* Print tokens: dark ink on white whatever theme was active, one teal accent that greys
+     cleanly on a black-and-white printer. */
+  :root, :root[data-theme="light"] {
+    color-scheme: light;   /* dark scheme painted the page margins near-black in the PDF */
+    --bg: #FFFFFF;
+    --text: #111418;
+    --text-muted: #2E343C;
+    --text-quiet: #5A626D;
+    --border: #C9D0D8;
+    --border-strong: #9AA3AE;
+    --accent: #0E7490;
+    /* Static (non-variable) TrueType: Chrome embeds a variable font as Type 3, which some
+       ATS parsers read badly. Roboto 400/600/700, Apache-2.0, bundled in /fonts/print/. */
+    --font-print: "Roboto Print", Roboto, Arial, sans-serif;
+  }
   .no-print, .topbar, .footer, .skip-link, .theme-toggle { display: none !important; }
-  @page { size: A4; margin: 14mm 14mm 16mm; }
+  @page { size: A4; margin: 13mm 15mm 13mm; }
   html, body {
-    background: #fff !important; color: #000 !important;
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 10.5pt; line-height: 1.42;
+    background: var(--bg) !important; color: var(--text) !important;
+    font-family: var(--font-print);
+    font-size: 10.4pt; line-height: 1.46;
   }
   .resume { max-width: none; padding: 0; margin: 0; }
-  .resume h1 { font-size: 19pt; margin-bottom: .2rem; }
-  .resume h2 {
-    font-size: 11pt; margin-top: 12pt; margin-bottom: 4pt;
-    border-bottom: .6pt solid #999; padding-bottom: 2pt;
+  .r-top { margin: 0 0 7pt; }
+  .resume .r-head { font-size: 23pt; font-weight: 700; letter-spacing: -.01em; line-height: 1.1; margin: 0 0 2pt; }
+  .resume .r-role-line { font-size: 12pt; font-weight: 600; color: var(--text); margin: 0 0 3pt; }
+  .resume .r-contact { font-size: 9.5pt; white-space: nowrap; color: var(--text-muted); margin: 0; }
+  .r-contact a { color: var(--text-muted); }
+  .r-dot { color: var(--text-muted); padding-inline: .1em; }
+  .resume .r-lead { font-size: 10.7pt; line-height: 1.5; color: var(--text); max-width: none; margin: 0; }
+
+  .r-sec h2 {
+    font-size: 12pt; margin: 20pt 0 6pt; gap: 8pt;
     break-after: avoid; page-break-after: avoid;
   }
-  .resume h3 { font-size: 10.5pt; margin-top: 8pt; break-after: avoid; page-break-after: avoid; }
-  .resume p, .resume li { color: #000 !important; margin-bottom: 3pt; }
-  .resume ul { padding-left: 14pt; margin-bottom: 4pt; }
+  .r-sec h2::after { height: .5pt; background: var(--border); }
+  .r-job {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12pt; align-items: baseline;
+    font-size: 10.6pt; line-height: 1.3; margin: 11pt 0 3pt;
+    break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid;
+  }
+  .r-role { grid-area: 1 / 1; }
+  .r-when { grid-area: 1 / 2; white-space: nowrap; font-size: 9.6pt; color: var(--text-quiet); }
+  .r-org { grid-area: 2 / 1 / 3 / 3; font-size: 10pt; color: var(--text-quiet); }
+
+  .resume p, .resume li { margin-bottom: 2.4pt; }
+  .resume li { color: var(--text-muted); }
+  .resume p, .resume li { text-wrap: pretty; }
+  .resume li strong { color: var(--text); }
+  .resume ul { padding-left: 11pt; margin-bottom: 0; }
   .resume li { break-inside: avoid; page-break-inside: avoid; }
-  a { color: #000 !important; text-decoration: none; }
+  .resume .r-sec-skills > p { font-size: 9.6pt; margin: 0 0 4pt; }
+  .r-sec-skills ul { padding-left: 0; }
+  .r-sec-skills li { margin-bottom: 3pt; }
+  .r-sk { display: grid; grid-template-columns: 42mm minmax(0, 1fr); column-gap: 8pt; }
+  .r-sk-label { white-space: nowrap; }   /* one-line labels keep the text layer in order */
+  .r-sk-label strong { font-weight: 600; }
+  /* A label and its first entry never part at a page foot. */
+  .r-sec h2 + ul > li:first-child, .r-job + ul > li:first-child { break-before: avoid; page-break-before: avoid; }
+  .r-job + ul > li:last-child { break-before: avoid; page-break-before: avoid; }   /* no lone bullet over a page */
+  a { color: inherit !important; text-decoration: none; }
   code { background: none; }
 }
 
