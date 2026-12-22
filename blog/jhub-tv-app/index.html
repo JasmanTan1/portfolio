@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting the family TV player to tell the truth — Jasman Tan</title>
+<meta name="description" content="A native Android TV player with remote-first controls and phone handoff. Frozen captions, quiet dialogue and a queue that stopped at 200 songs exposed the gaps between component tests and watching or listening on the TV.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/jhub-tv-app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="Getting the family TV player to tell the truth — Jasman Tan">
+<meta property="og:description" content="A native Android TV player with remote-first controls and phone handoff. Frozen captions, quiet dialogue and a queue that stopped at 200 songs exposed the gaps between component tests and watching or listening on the TV.">
+<meta property="og:url" content="https://jasmantan.com/blog/jhub-tv-app/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/styles.css?v=d7c27aab">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>Getting the family TV player to tell the truth</h1>
+        <p class="blog-lede">A native Android TV player with remote-first controls and phone handoff. Frozen captions, quiet dialogue and a queue that stopped at 200 songs exposed the gaps between component tests and watching or listening on the TV.</p>
+        <p class="blog-meta"><time datetime="2026-11-05">5 November 2026</time> · 3 min read · by Jasman Tan</p>
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p>jhub needed a player my family could use from the sofa. I designed a native Android TV player inside the same APK as my custom launcher, with Media3 playback and controls for the remote. AI coding agents wrote the code; I directed the work, checked the reports and verified behaviour.</p>
+<p>The brief was a full player, with phone-to-TV playback, progress and a person choice inside jhub. The launcher stayed shared. I kept another TV player available as a fallback for files with demanding styled subtitles.</p>
+<h2 id="design-the-session-boundary-as-well-as-the-screen">Design the session boundary as well as the screen</h2>
+<p>The TV uses a token for each device and person. Pairing is approved by an admin, but the resulting session has ordinary user permissions and that person's own media-server identity. HLS playlists do not carry the media-server token.</p>
+<p>That distinction matters on a shared screen: approving a television should not turn every playback request into an admin request. On the interface side, I kept top pill tabs and a home hero, with supporting information in a right column while video plays. Down opens the column; Back closes it.</p>
+<h2 id="captions-froze-when-playback-changed-state">Captions froze when playback changed state</h2>
+<p>On 3 November, watching on the TV exposed frozen captions and a Reconnecting message. The server logs were clean; the reconnect was a TV-side stream drop. The caption investigation found that cues only ticked while the state was Playing.</p>
+<p>That put the fault in the relationship between playback state and subtitle updates. I directed a caption-freeze fix alongside the TV queue work. The combined branch later recorded 1,188 unit tests and 67 player tests passing with zero failures. That is a useful regression gate, but the notes do not record a later device pass for this exact caption scenario. I would still want to watch it through a reconnect.</p>
+<h2 id="quiet-dialogue-was-an-audio-path-problem">Quiet dialogue was an audio-path problem</h2>
+<p>The same viewing report found quiet dialogue with eight-channel audio through the TV's own speakers. The diagnosis was downmixing, rather than jhub's gain setting.</p>
+<p>The first implementation preferred same-language stereo and added a custom 16-bit downmix for 5.1 and 7.1 audio. Its focused dialogue-mix suite passed 11 of 11 tests. Review then found that stereo selection could choose a commentary track, the normalisation made the output too quiet, and encoded passthrough could bypass the mixer on the BRAVIA.</p>
+<p>The fix round excluded commentary, corrected the centre-channel weighting and added output-encoding diagnostics. My rule was to prefer stereo in the same language when using the TV speakers, without silently choosing a dub. A later release with stereo-track selection was installed on 5 November. The notes record the installation, not a measured loudness improvement, so I have no decibel figure to claim.</p>
+<h2 id="sending-a-queue-was-not-the-same-as-keeping-it-playing">Sending a queue was not the same as keeping it playing</h2>
+<p>Phone-to-TV music initially sent one song. After I chose whole-queue handoff, a device check with a 1,081-song playlist found another boundary: playback started in 3.2 seconds, but the queue was capped at 200 with no refill. Stopping on TV also left the phone ready to resume its old position.</p>
+<p>I kept the 200-song chunk and had the server refill the TV as it played, so continuation could survive a locked phone. Review caught a refill chunk that could be lost when another command overwrote it. The fix used a TV append sequence and a resend cursor, and tied ownership to the same person and the song we had sent.</p>
+<p>The next device check observed refill at 30 or fewer songs remaining: the queue grew from 39 to 229, and the TV reached song 206 without a gap. Stop handed playback back paused, with the phone at 39.4 seconds against the TV's 39.6 seconds. A separate end check confirmed that the last song stopped, the TV returned to its screensaver and the phone did not restart playback.</p>
+<h2 id="what-i-took-from-it">What I took from it</h2>
+<p>The useful tests crossed boundaries: a stream drop while captions were visible, surround audio through built-in speakers, and a queue longer than one command could carry. Those journeys gave me better evidence than a collection of components that each reported success.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/family-home-server/">A family home server, written for families</a> <span class="muted small">· 10 min</span></li>
+        <li><a href="/blog/building-mes-erp-browser/">Building an MES + ERP that runs in your browser</a> <span class="muted small">· 11 min</span></li>
+        <li><a href="/blog/critter-shelved/">Why I shelved my detective game</a> <span class="muted small">· 7 min</span></li>
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/jhub-tv-launcher/">Replacing my TV home screen without losing Settings</a> <span class="muted small">· 3 min</span></li>
+        <li><a href="/blog/jhub-phone-app/">Making jhub feel native on my phone</a> <span class="muted small">· 3 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 5 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>

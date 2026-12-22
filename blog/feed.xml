@@ -43,6 +43,27 @@
       <description>How one person ships many apps with a team of AI agents: an orchestrator that writes briefs, builder and reviewer lanes, guard hooks, a second brain, and gates that need proof. 1,461 agent jobs in November, about 25% first-pass, and the incidents that shaped the rules.</description>
     </item>
     <item>
+      <title>Replacing my TV home screen without losing Settings</title>
+      <link>https://jasmantan.com/blog/jhub-tv-launcher/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/jhub-tv-launcher/</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
+      <description>A custom home screen on my Sony BRAVIA, a Settings button that depended on the launcher I disabled, and a music pill that outlived the music. What I designed and what the real remote exposed.</description>
+    </item>
+    <item>
+      <title>Making jhub feel native on my phone</title>
+      <link>https://jasmantan.com/blog/jhub-phone-app/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/jhub-phone-app/</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
+      <description>Background music, Android Auto, offline downloads and Cast meant moving beyond a web app. Three failures showed why a passing native suite still needed real files, server-shaped fixtures and forced races.</description>
+    </item>
+    <item>
+      <title>Getting the family TV player to tell the truth</title>
+      <link>https://jasmantan.com/blog/jhub-tv-app/</link>
+      <guid isPermaLink="true">https://jasmantan.com/blog/jhub-tv-app/</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
+      <description>A native Android TV player with remote-first controls and phone handoff. Frozen captions, quiet dialogue and a queue that stopped at 200 songs exposed the gaps between component tests and watching or listening on the TV.</description>
+    </item>
+    <item>
       <title>Building with AI agents without losing control</title>
       <link>https://jasmantan.com/blog/ai-agents-without-losing-control/</link>
       <guid isPermaLink="true">https://jasmantan.com/blog/ai-agents-without-losing-control/</guid>

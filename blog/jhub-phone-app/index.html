@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making jhub feel native on my phone — Jasman Tan</title>
+<meta name="description" content="Background music, Android Auto, offline downloads and Cast meant moving beyond a web app. Three failures showed why a passing native suite still needed real files, server-shaped fixtures and forced races.">
+<meta name="author" content="Jasman Tan">
+<link rel="canonical" href="https://jasmantan.com/blog/jhub-phone-app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jasman Tan">
+<meta property="og:title" content="Making jhub feel native on my phone — Jasman Tan">
+<meta property="og:description" content="Background music, Android Auto, offline downloads and Cast meant moving beyond a web app. Three failures showed why a passing native suite still needed real files, server-shaped fixtures and forced races.">
+<meta property="og:url" content="https://jasmantan.com/blog/jhub-phone-app/">
+<meta property="og:image" content="https://jasmantan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasman Tan — Software Engineer, Singapore">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/styles.css?v=d7c27aab">
+<link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Jasman Tan — Build notes">
+<link rel="alternate" type="text/markdown" href="/resume.md" title="Résumé (Markdown)">
+
+<script>/* applied before first paint so a chosen theme never flashes */try{var t=localStorage.getItem('jt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="blog-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/" aria-label="Jasman Tan — home">JasmanTan<span class="accent">._</span></a>
+    <nav aria-label="Sections"><a class="nav-keep" href="/blog/">Blog</a><a class="nav-keep" href="/#work">Portfolio</a></nav>
+    
+<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+  <span class="visually-hidden">Switch between light and dark theme</span>
+  <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></g></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+</button>
+  </div>
+</header>
+
+<main id="main" class="blog">
+  <article class="blog-post">
+    <header class="blog-hero">
+      <div class="blog-wrap">
+        <p class="kicker"><a href="/blog/">// blog</a></p>
+        <h1>Making jhub feel native on my phone</h1>
+        <p class="blog-lede">Background music, Android Auto, offline downloads and Cast meant moving beyond a web app. Three failures showed why a passing native suite still needed real files, server-shaped fixtures and forced races.</p>
+        <p class="blog-meta"><time datetime="2026-11-05">5 November 2026</time> · 3 min read · by Jasman Tan</p>
+      </div>
+    </header>
+    <div class="blog-wrap blog-body">
+<p>I wanted jhub, my family's media hub, to keep playing music in the background, work in Android Auto, save media offline and hand playback to another screen. I designed the native Android app and directed and verified the work. AI coding agents wrote the code.</p>
+<p>I used a gradual replacement plan: move the playback engine and the capabilities that needed Android first, then replace web screens one at a time. That let me keep the existing app usable while the native version grew.</p>
+<h2 id="native-where-the-platform-matters">Native where the platform matters</h2>
+<p>The first native pieces included the Media3 music engine, queue, lock-screen controls, widget, Android Auto, Cast and downloads. Home and Music followed. Less frequent admin pages deliberately stayed web-based.</p>
+<p>Distribution needed its own boundary. The Google Play build has no self-updater and does not request permission to install packages. A separate direct-install flavour keeps the updater. Play testing used the internal track; promotion to production remained a separate decision. A staged app bundle was not a production release.</p>
+<p>For offline use, I specified that a cold start opens saved Home, and that a music queue skips unsaved songs and tells the listener how many it skipped. Video downloads save subtitles alongside the video. The download sheet shows free space and refuses a selection that cannot fit.</p>
+<h2 id="a-saved-video-was-not-necessarily-seekable">A saved video was not necessarily seekable</h2>
+<p>Review of the native video-download work found that the media server's fragmented MP4 could be saved successfully yet lack the index the player needed for seeking. The same review found a progress path that could overwrite the server's position with a value near zero.</p>
+<p>I had the fix work address the file format and position handling together: derive a seek index from the file's <code>mfra</code> data, check it with a real-file test, and guard the position update. Later device testing recorded a saved episode playing offline, resuming and seeking to 20:11 in a 45:12 video.</p>
+<p>That check also found missing subtitle text in both saved and streamed playback. Seeking worked; the whole player was not therefore correct. The notes opened a separate subtitle investigation, and I keep those results separate.</p>
+<h2 id="a-green-cast-module-rejected-real-links">A green Cast module rejected real links</h2>
+<p>On 29 October, the local integration gate found that the Cast link validator compared the path's cast ID with the media item's ID. Those are different identifiers. The result was that every real cast link was refused, despite 83 video-Cast tests passing in that earlier run.</p>
+<p>The fix compared the path with <code>castItemId</code> and added fixtures shaped like the server's actual responses. The recorded checks then passed 85 video-Cast tests and 127 Cast tests in each flavour.</p>
+<p>This was a contract failure between components. More tests around the wrong example would not have helped. The notes explicitly say the earlier fix round had not run on a Chromecast; these counts are evidence for the code path, not a receiver-device result.</p>
+<h2 id="the-flaky-offline-test-was-a-real-race">The flaky offline test was a real race</h2>
+<p>On 3 November, a flaky library test exposed a check-then-suspend race. While the app read a kept copy from disk, a fresh server response could arrive. When the disk read finished, it replaced the fresh state with cached state. The title page then said Offline and hid Download and rating controls while jhub was reachable.</p>
+<p>The fix re-checked state after the disk read, with the same protection in the library list and person playlist. A forced-race test failed with the fix removed: 19 tests ran and one failed. With the fix present, none failed. Three flaky tests also passed all 15 recorded checks.</p>
+<h2 id="what-i-can-claim">What I can claim</h2>
+<p>The 5 November release gate recorded 404 engine tests, 3,724 Direct tests and 3,732 Play tests passing with zero failures, plus screenshot verification and an APK build. Those are historical project results, not tests run for this post.</p>
+<p>Android Auto had a recorded real-car pass by 4 November, while voice, offline and radio in the car remained unchecked. My job was to distinguish those claims, choose the boundaries and make failures reproducible. A native screen count alone would not tell me whether the app was ready.</p>
+      <p class="small muted blog-note">I design, direct and verify the projects I write about. The code is written by AI coding agents (Claude Code). These posts are about what I diagnosed, decided and checked. More on the project: <a href="/jhub/">the jhub case study</a>.</p>
+    </div>
+  </article>
+  <section class="blog-sec blog-more" aria-labelledby="more-h">
+    <div class="blog-wrap">
+      <h2 id="more-h">More build notes</h2>
+      <ul class="blog-more-list">
+        <li><a href="/blog/family-home-server/">A family home server, written for families</a> <span class="muted small">· 10 min</span></li>
+        <li><a href="/blog/building-mes-erp-browser/">Building an MES + ERP that runs in your browser</a> <span class="muted small">· 11 min</span></li>
+        <li><a href="/blog/critter-shelved/">Why I shelved my detective game</a> <span class="muted small">· 7 min</span></li>
+        <li><a href="/blog/mes-dashboard-data-design/">When an MES dashboard gets slower, start with the data design</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/agent-factory/">The Agent Factory: how one person ships many apps with a team of AI agents</a> <span class="muted small">· 8 min</span></li>
+        <li><a href="/blog/jhub-tv-launcher/">Replacing my TV home screen without losing Settings</a> <span class="muted small">· 3 min</span></li>
+        <li><a href="/blog/jhub-tv-app/">Getting the family TV player to tell the truth</a> <span class="muted small">· 3 min</span></li>
+        <li><a href="/blog/ai-agents-without-losing-control/">Building with AI agents without losing control</a> <span class="muted small">· 5 min</span></li>
+        <li><a href="/blog/speaker-played-nothing/">Why my speaker played nothing</a> <span class="muted small">· 4 min</span></li>
+        <li><a href="/blog/playlist-sync-six-days/">The playlist sync that ran for six days</a> <span class="muted small">· 5 min</span></li>
+      </ul>
+      <p class="cs-cta"><a class="btn" href="/blog/">All posts</a> <a class="btn" href="/#work">Back to projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-contact">
+      <a href="mailto:jasmantan@hotmail.com">jasmantan@hotmail.com</a>
+      <a href="https://github.com/JasmanTan1" rel="me noopener">GitHub</a>
+      <a href="https://linkedin.com/in/jasmantan" rel="me noopener">LinkedIn</a>
+      
+    </p>
+    <p class="muted small">Jasman Tan · Singapore · Built as a static site; the source is on GitHub.</p>
+  </div>
+</footer>
+<script src="/main.js?v=46f493dd" defer></script>
+</body>
+</html>
